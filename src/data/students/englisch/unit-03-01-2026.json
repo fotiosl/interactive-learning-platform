@@ -1,0 +1,895 @@
+{
+  "id": "englisch-modul-3",
+  "date": "03.01.2026",
+  "title": "Modul 3: School Events, Student Council, Cherry Farm Blog & Speaking Lab",
+  "description": "Wortschatz und Kontextübungen zu Schulveranstaltungen, Schülervertretung und einem Farm-Blog aus dem Mittleren Westen inklusive freiem Redetraining im Speaking Lab.",
+  "tasks": [
+    {
+      "id": "englisch-school-events-portal",
+      "topicSlug": "school-events-portal",
+      "date": "03.01.2026",
+      "title": "School Events, Student Council & Online Portal",
+      "subject": "Englisch",
+      "topic": "School Events & Community",
+      "dateBadge": "Events & Schulportal",
+      "description": "Amerikanische Schultraditionen und digitales Schulleben: Jahrbuch, Abschlussball (prom), Volleyballteam, Schülerrat (student council), Livestreams und Kommentare im Schulportal.",
+      "type": "input",
+      "inputQuestions": [
+        {
+          "id": "jse-01",
+          "prompt": "An vielen amerikanischen Highschools gestalten Schülerinnen und Schüler ein Jahrbuch mit Fotos und Texten: 'At many American high schools, students create a ... to remember their school experiences.' Welches englische Wort fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "yearbook",
+            "a yearbook",
+            "the yearbook"
+          ],
+          "hint": "Setze die englischen Wörter für Jahr und Buch zu einem einzigen Wort zusammen.",
+          "sampleSolution": "yearbook"
+        },
+        {
+          "id": "jse-02",
+          "prompt": "Was beschreibt der englische Begriff 'prom' im amerikanischen Schulalltag?",
+          "interactionType": "choice",
+          "options": [
+            "Eine wöchentliche Sportstunde in der Schulhalle",
+            "Einen festlichen Abschlussball am Ende des Schuljahres",
+            "Einen schriftlichen Test in den Naturwissenschaften",
+            "Eine kurze Morgenbesprechung im Klassenzimmer"
+          ],
+          "correctAnswers": [
+            "Einen festlichen Abschlussball am Ende des Schuljahres"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Denke an das große Fest mit Musik und Tanz kurz vor dem Schulabschluss.",
+          "sampleSolution": "Einen festlichen Abschlussball am Ende des Schuljahres"
+        },
+        {
+          "id": "jse-03",
+          "prompt": "Bringe die Satzbausteine über die Sportmannschaft der Schule in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "a volleyball team",
+            "at high school",
+            "many students",
+            "join"
+          ],
+          "correctAnswers": [
+            "Many students join a volleyball team at high school.",
+            "At high school many students join a volleyball team.",
+            "At high school, many students join a volleyball team."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst die Schülerinnen und Schüler als Subjekt, dann das Verb und schließlich das Team und den Ort.",
+          "sampleSolution": "Many students join a volleyball team at high school."
+        },
+        {
+          "id": "jse-04",
+          "prompt": "Eine gewählte Gruppe von Schülerinnen und Schülern plant Veranstaltungen und sammelt Spenden für die Schule: 'The ... plans events and does fundraising for the school.' Welcher englische Begriff aus zwei Wörtern fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englischen Begriff eintragen...",
+          "correctAnswers": [
+            "student council",
+            "the student council"
+          ],
+          "hint": "Kombiniere das englische Wort für Lernende bzw. Studierende mit dem Begriff für Rat oder Gremium.",
+          "sampleSolution": "student council"
+        },
+        {
+          "id": "jse-05",
+          "prompt": "Klicke auf die beiden Wörter im Satz, die bedeuten, dass Sportereignisse direkt in Echtzeit im Internet übertragen werden.",
+          "interactionType": "word_select",
+          "words": [
+            "Most",
+            "high",
+            "schools",
+            "live",
+            "stream",
+            "American",
+            "football",
+            "games",
+            "online."
+          ],
+          "correctAnswers": [
+            "live stream"
+          ],
+          "placeholder": "Klicke auf die passenden Wörter...",
+          "hint": "Suche das zweigliedrige Verb direkt vor 'American football games'.",
+          "sampleSolution": "live stream"
+        },
+        {
+          "id": "jse-06",
+          "prompt": "Auf der digitalen Lernplattform dürfen alle ihre Meinung zu Beiträgen schreiben: 'All students can post ... on the school portal.' Welches englische Nomen im Plural für 'Kommentare' fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Wort im Plural eintragen...",
+          "correctAnswers": [
+            "comments"
+          ],
+          "hint": "Das englische Wort unterscheidet sich vom deutschen Wort nur durch einen fehlenden Vokal am Ende und das Plural-s.",
+          "sampleSolution": "comments"
+        },
+        {
+          "id": "jse-07",
+          "prompt": "Welches englische Wort ergänzt den Satz sinngemäß: 'You can join the afternoon club, but it's ... OK if you don't'?",
+          "interactionType": "choice",
+          "options": [
+            "hardly",
+            "seldom",
+            "barely",
+            "totally"
+          ],
+          "correctAnswers": [
+            "totally"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Gesucht ist ein verstärkendes Adverb mit der Bedeutung 'völlig' oder 'komplett'.",
+          "sampleSolution": "totally"
+        },
+        {
+          "id": "jse-08",
+          "prompt": "Klicke auf die Mannschaftssportart im Satz, bei der zwei Teams mit jeweils sechs Personen einen Ball über ein Netz schlagen.",
+          "interactionType": "word_select",
+          "words": [
+            "Two",
+            "teams",
+            "of",
+            "six",
+            "players",
+            "meet",
+            "for",
+            "a",
+            "volleyball",
+            "match",
+            "after",
+            "class."
+          ],
+          "correctAnswers": [
+            "volleyball"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche die Ballsportart direkt vor dem Wort 'match'.",
+          "sampleSolution": "volleyball"
+        },
+        {
+          "id": "jse-09",
+          "prompt": "Bringe die Satzbausteine über die Aufgaben der Schülervertretung in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "for the school",
+            "plans events",
+            "the student council",
+            "and does fundraising"
+          ],
+          "correctAnswers": [
+            "The student council plans events and does fundraising for the school.",
+            "The student council does fundraising and plans events for the school."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle die Gruppe als Subjekt an den Anfang und verbinde dann ihre beiden Tätigkeiten mit 'and'.",
+          "sampleSolution": "The student council plans events and does fundraising for the school."
+        },
+        {
+          "id": "jse-10",
+          "prompt": "Welcher englische Begriff passt zu dieser Erklärung: 'a book remembering important events of the school year'?",
+          "interactionType": "choice",
+          "options": [
+            "yearbook",
+            "notebook",
+            "schedule",
+            "homepage"
+          ],
+          "correctAnswers": [
+            "yearbook"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Überlege, welches Buch die Erinnerungen eines ganzen Schuljahres festhält.",
+          "sampleSolution": "yearbook"
+        },
+        {
+          "id": "jse-11",
+          "prompt": "Alle freuen sich schon Monate vorher auf den festlichen Abschlussball: 'The ... is the biggest event of the school year, and everyone looks forward to it.' Welches kurze englische Wort mit vier Buchstaben fehlt?",
+          "interactionType": "input",
+          "placeholder": "Kurzes englisches Nomen eintragen...",
+          "correctAnswers": [
+            "prom",
+            "the prom"
+          ],
+          "hint": "Es ist die kurze amerikanische Bezeichnung für die große Schulparty zum Jahresende.",
+          "sampleSolution": "prom"
+        },
+        {
+          "id": "jse-12",
+          "prompt": "Welches Nomen entspricht der englischen Umschreibung: 'an answer to or thought on something'?",
+          "interactionType": "choice",
+          "options": [
+            "contest",
+            "council",
+            "comment",
+            "concert"
+          ],
+          "correctAnswers": [
+            "comment"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Denke an eine kurze Rückmeldung oder Bemerkung unter einem Online-Beitrag.",
+          "sampleSolution": "comment"
+        },
+        {
+          "id": "jse-13",
+          "prompt": "Bringe die Satzbausteine über die Online-Diskussion auf der Schulplattform in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "on the school portal",
+            "comments",
+            "all students",
+            "can post"
+          ],
+          "correctAnswers": [
+            "All students can post comments on the school portal.",
+            "On the school portal all students can post comments.",
+            "On the school portal, all students can post comments."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst die Personen, dann das Hilfsverb mit dem Vollverb und schließlich, was sie wo schreiben können.",
+          "sampleSolution": "All students can post comments on the school portal."
+        },
+        {
+          "id": "jse-14",
+          "prompt": "Wenn man ein Sportereignis direkt in Echtzeit über das Internet verfolgt oder überträgt, nennt man das auf Englisch '...'. Trage diesen Ausdruck aus zwei Wörtern ein.",
+          "interactionType": "input",
+          "placeholder": "Englischen Ausdruck eintragen...",
+          "correctAnswers": [
+            "live stream",
+            "livestream",
+            "live-stream",
+            "to live stream"
+          ],
+          "hint": "Kombiniere das Adjektiv für Echtzeit mit dem englischen Wort für Strom oder Datenfluss.",
+          "sampleSolution": "live stream"
+        },
+        {
+          "id": "jse-15",
+          "prompt": "Im Satz 'The team does fundraising for the school' steckt das Wort 'fundraising'. Was ist damit gemeint?",
+          "interactionType": "choice",
+          "options": [
+            "Das Gestalten von digitalen Schulzeugnissen",
+            "Das Sammeln von Geldspenden für Schulprojekte",
+            "Das Reinigen von Sporthallen nach dem Spiel",
+            "Das Überprüfen von täglichen Anwesenheitslisten"
+          ],
+          "correctAnswers": [
+            "Das Sammeln von Geldspenden für Schulprojekte"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Achte auf den Wortteil 'fund' (Geldmittel) und 'raise' (Mittel aufbringen).",
+          "sampleSolution": "Das Sammeln von Geldspenden für Schulprojekte"
+        },
+        {
+          "id": "jse-16",
+          "prompt": "Klicke auf das Wort im Satz, das eine Aussage stark bekräftigt und 'völlig' bedeutet:",
+          "interactionType": "word_select",
+          "words": [
+            "Don't",
+            "worry",
+            "about",
+            "missing",
+            "practice",
+            "today,",
+            "it's",
+            "totally",
+            "OK."
+          ],
+          "correctAnswers": [
+            "totally"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche das Adverb mit der Endung -ly direkt vor 'OK.'.",
+          "sampleSolution": "totally"
+        },
+        {
+          "id": "jse-17",
+          "prompt": "Bei welcher Hallen- oder Strandsportart spielen zwei Teams mit je sechs Personen und schlagen den Ball über ein hohes Netz: 'Many schools have a ... team'?",
+          "interactionType": "input",
+          "placeholder": "Sportart auf Englisch eintragen...",
+          "correctAnswers": [
+            "volleyball",
+            "a volleyball"
+          ],
+          "hint": "Die Sportart heißt im Deutschen und Englischen genau gleich und beginnt nicht mit Fuß oder Hand.",
+          "sampleSolution": "volleyball"
+        },
+        {
+          "id": "jse-18",
+          "prompt": "Welcher englische Satz verwendet das Adverb 'totally' und das Adjektiv 'total' grammatikalisch richtig?",
+          "interactionType": "choice",
+          "options": [
+            "The match was a totally success, so everyone felt total happy.",
+            "The match was a totally success, so everyone felt totally happy.",
+            "The match was a total success, so everyone felt total happy.",
+            "The match was a total success, so everyone felt totally happy."
+          ],
+          "correctAnswers": [
+            "The match was a total success, so everyone felt totally happy."
+          ],
+          "placeholder": "Passenden Satz auswählen...",
+          "hint": "Vor einem Nomen steht im Englischen ein Adjektiv ohne -ly, vor einem anderen Adjektiv jedoch ein Adverb auf -ly.",
+          "sampleSolution": "The match was a total success, so everyone felt totally happy."
+        }
+      ]
+    },
+    {
+      "id": "englisch-jakes-cherry-farm",
+      "topicSlug": "jakes-cherry-farm",
+      "date": "03.01.2026",
+      "title": "Jake's Cherry Farm Blog: Farming & Business Vocabulary",
+      "subject": "Englisch",
+      "topic": "Farming & Rural Life",
+      "dateBadge": "Cherry Farm & Blog",
+      "description": "Einblicke in eine Kirschfarm in Lake Geneva (Wisconsin): Anbau von Kirschen, Weideflächen für Kühe, steigende Produktionskosten, Betriebsgröße in Acres und Verkauf auf dem Bauernmarkt.",
+      "type": "input",
+      "inputQuestions": [
+        {
+          "id": "jcf-01",
+          "prompt": "Auf dem Bauernhof wachsen rote Steinfrüchte an vielen Bäumen: 'Jake's family has a farm. They have cows and grow ... .' Welches englische Wort im Plural für 'Kirschen' fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Wort im Plural eintragen...",
+          "correctAnswers": [
+            "cherries"
+          ],
+          "hint": "Beachte bei der Mehrzahlbildung die englische Rechtschreibregel für Nomen auf Konsonant + y.",
+          "sampleSolution": "cherries"
+        },
+        {
+          "id": "jcf-02",
+          "prompt": "Welches Wort ergänzt die Lücke über das Futter für die Kühe sinnvoll: 'There's a lot of ... on the farm, too. It's for the cows.'?",
+          "interactionType": "choice",
+          "options": [
+            "chalk",
+            "steel",
+            "grass",
+            "glass"
+          ],
+          "correctAnswers": [
+            "grass"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Überlege, was grüne Wiesen bedeckt und von Rindern gefressen wird.",
+          "sampleSolution": "grass"
+        },
+        {
+          "id": "jcf-03",
+          "prompt": "Dieses Jahr sind die Ausgaben für den Anbau gestiegen: 'This year the ... of cherries is higher than last year.' Welches englische Nomen für 'Kosten' steht hier im Singular?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "cost"
+          ],
+          "hint": "Das englische Wort hat vier Buchstaben und beginnt nicht mit 'p' wie Preis.",
+          "sampleSolution": "cost"
+        },
+        {
+          "id": "jcf-04",
+          "prompt": "Im Blog heißt es: 'We have a family farm. We grow ... trees.' Welches Wort passt vor 'trees', wenn es um Obstbäume geht?",
+          "interactionType": "choice",
+          "options": [
+            "cherry",
+            "dairy",
+            "butter",
+            "cheese"
+          ],
+          "correctAnswers": [
+            "cherry"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Drei Begriffe stammen aus der Milchwirtschaft, nur einer bezeichnet eine Frucht.",
+          "sampleSolution": "cherry"
+        },
+        {
+          "id": "jcf-05",
+          "prompt": "Bringe die Satzbausteine darüber, was Jake auf der Farm besonders genießt, in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "under the trees",
+            "on the farm",
+            "i love living",
+            "and lying in the grass"
+          ],
+          "correctAnswers": [
+            "I love living on the farm and lying in the grass under the trees.",
+            "I love living on the farm and lying under the trees in the grass."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle zuerst an den Anfang, was man gern tut und wo man lebt, und hänge dann die Pause im Schatten an.",
+          "sampleSolution": "I love living on the farm and lying in the grass under the trees."
+        },
+        {
+          "id": "jcf-06",
+          "prompt": "In den USA gibt man die Fläche von Feldern oft in einer historischen Maßeinheit an: 'We have trees on about 20 ... of land.' Welches englische Wort im Plural fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englische Flächeneinheit eintragen...",
+          "correctAnswers": [
+            "acres"
+          ],
+          "hint": "Das englische Flächenmaß entspricht ungefähr 4.047 Quadratmetern und wird im Deutschen ähnlich geschrieben.",
+          "sampleSolution": "acres"
+        },
+        {
+          "id": "jcf-07",
+          "prompt": "Weil die Nachfrage steigt, erweitert der Vater den Betrieb: 'That's why Jake's dad ... the production.' Welches Verb in der 3. Person Singular passt?",
+          "interactionType": "choice",
+          "options": [
+            "decreases",
+            "cancels",
+            "reduces",
+            "increases"
+          ],
+          "correctAnswers": [
+            "increases"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Gesucht ist ein Verb mit der Bedeutung 'erhöhen' oder 'ausweiten'.",
+          "sampleSolution": "increases"
+        },
+        {
+          "id": "jcf-08",
+          "prompt": "Klicke auf das englische Verb im Satz, das 'herstellen' oder 'erzeugen' bedeutet:",
+          "interactionType": "word_select",
+          "words": [
+            "In",
+            "summer,",
+            "I",
+            "help",
+            "my",
+            "family",
+            "to",
+            "produce",
+            "the",
+            "best",
+            "cherries",
+            "in",
+            "the",
+            "area."
+          ],
+          "correctAnswers": [
+            "produce"
+          ],
+          "placeholder": "Klicke auf das passende Verb...",
+          "hint": "Suche das Vollverb im Infinitiv nach 'to'.",
+          "sampleSolution": "produce"
+        },
+        {
+          "id": "jcf-09",
+          "prompt": "Welches Wort ergänzt den Rückblick auf den schweren Start sinngemäß: 'We work hard, which was difficult in the ..., but now it feels natural'?",
+          "interactionType": "choice",
+          "options": [
+            "formation",
+            "beginning",
+            "equipment",
+            "direction"
+          ],
+          "correctAnswers": [
+            "beginning"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Gesucht ist das englische Nomen für 'Anfang', abgeleitet vom Verb 'to begin'.",
+          "sampleSolution": "beginning"
+        },
+        {
+          "id": "jcf-10",
+          "prompt": "Viele Kundinnen und Kunden wollen die Früchte kaufen: 'That's why my dad wants to ... the size of the farm.' Welches englische Verb für 'vergrößern / erweitern' fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Verb im Infinitiv eintragen...",
+          "correctAnswers": [
+            "increase",
+            "to increase"
+          ],
+          "hint": "Denke an das Verb, das immer dann genutzt wird, wenn etwas größer oder mehr werden soll.",
+          "sampleSolution": "increase"
+        },
+        {
+          "id": "jcf-11",
+          "prompt": "Bringe die Satzbausteine über den Verkauf der Ernte am Wochenende in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "at the local farmer's market",
+            "our cherries",
+            "we sell",
+            "every saturday"
+          ],
+          "correctAnswers": [
+            "Every Saturday, we sell our cherries at the local farmer's market.",
+            "Every Saturday we sell our cherries at the local farmer's market.",
+            "We sell our cherries at the local farmer's market every Saturday."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst den Wochentag (oder stelle ihn ans Satzende) und ordne dann Subjekt, Verb, Objekt und Ort.",
+          "sampleSolution": "Every Saturday, we sell our cherries at the local farmer's market."
+        },
+        {
+          "id": "jcf-12",
+          "prompt": "Welches Satzpaar verwendet die Verben 'increase' und 'produce' genau richtig?",
+          "interactionType": "choice",
+          "options": [
+            "We want to produce the size of our farm and increase the best apples in the region.",
+            "We want to produce the size of our farm and produce the best apples in the region.",
+            "We want to increase the size of our farm and produce the best apples in the region.",
+            "We want to increase the size of our farm and increase the best apples in the region."
+          ],
+          "correctAnswers": [
+            "We want to increase the size of our farm and produce the best apples in the region."
+          ],
+          "placeholder": "Passenden Satz auswählen...",
+          "hint": "Unterscheide genau: Welches Verb bedeutet eine Fläche oder Menge vergrößern, und welches bedeutet etwas anbauen oder herstellen?",
+          "sampleSolution": "We want to increase the size of our farm and produce the best apples in the region."
+        },
+        {
+          "id": "jcf-13",
+          "prompt": "Klicke auf das englische Wort im Satz, das eine große landwirtschaftliche Fläche bezeichnet:",
+          "interactionType": "word_select",
+          "words": [
+            "The",
+            "orchard",
+            "covers",
+            "about",
+            "twenty",
+            "acres",
+            "of",
+            "sunny",
+            "land",
+            "near",
+            "the",
+            "lake."
+          ],
+          "correctAnswers": [
+            "acres"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche die Flächeneinheit direkt nach der Zahl 'twenty'.",
+          "sampleSolution": "acres"
+        },
+        {
+          "id": "jcf-14",
+          "prompt": "Am Anfang war die Hofarbeit anstrengend, doch mittlerweile passt alles gut: 'We work hard, which was difficult at first, but now it's ... OK with me.' Welches Adverb für 'völlig / komplett' fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Adverb eintragen...",
+          "correctAnswers": [
+            "totally"
+          ],
+          "hint": "Bilde das passende Adverb auf -ly aus dem Grundwort für 'gesamt / völlig'.",
+          "sampleSolution": "totally"
+        },
+        {
+          "id": "jcf-15",
+          "prompt": "Wo verkaufen Landwirte am Wochenende frisches Obst und Gemüse direkt an die Menschen aus der Umgebung?",
+          "interactionType": "choice",
+          "options": [
+            "At a local farmer's market",
+            "Inside a large sports arena",
+            "At an international airport",
+            "Inside a modern post office"
+          ],
+          "correctAnswers": [
+            "At a local farmer's market"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Suche den englischen Ausdruck für einen regionalen Wochen- oder Bauernmarkt.",
+          "sampleSolution": "At a local farmer's market"
+        },
+        {
+          "id": "jcf-16",
+          "prompt": "Bringe die Satzbausteine über die gestiegenen Preise beim Obstanbau in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "has gone up",
+            "the cost",
+            "this year",
+            "of cherries"
+          ],
+          "correctAnswers": [
+            "The cost of cherries has gone up this year.",
+            "This year the cost of cherries has gone up.",
+            "This year, the cost of cherries has gone up."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst die Kosten mit dem Genitiv 'of ...', dann das Verb für 'steigen' und die Zeitangabe.",
+          "sampleSolution": "The cost of cherries has gone up this year."
+        },
+        {
+          "id": "jcf-17",
+          "prompt": "Klicke auf das Nomen im Satz, das den Start oder Anfang einer neuen Aufgabe beschreibt:",
+          "interactionType": "word_select",
+          "words": [
+            "Getting",
+            "up",
+            "at",
+            "five",
+            "o'clock",
+            "was",
+            "hard",
+            "in",
+            "the",
+            "beginning,",
+            "but",
+            "now",
+            "we",
+            "enjoy",
+            "it."
+          ],
+          "correctAnswers": [
+            "beginning"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche das Substantiv direkt nach 'in the'.",
+          "sampleSolution": "beginning"
+        },
+        {
+          "id": "jcf-18",
+          "prompt": "Die ganze Familie arbeitet Hand in Hand für Spitzenqualität: 'They all work hard to ... the best fruit in the area.' Welches englische Verb für 'herstellen / erzeugen' fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Verb eintragen...",
+          "correctAnswers": [
+            "produce",
+            "to produce"
+          ],
+          "hint": "Das englische Verb ist eng mit dem deutschen Fremdwort 'produzieren' verwandt.",
+          "sampleSolution": "produce"
+        }
+      ]
+    },
+    {
+      "id": "englisch-speaking-school-events-farm",
+      "topicSlug": "speaking-school-events-farm",
+      "date": "03.01.2026",
+      "title": "Speaking Lab: Talking About School Events & Farm Life",
+      "subject": "Englisch",
+      "topic": "Oral Fluency & Expressing Opinions",
+      "dateBadge": "Speaking & Redemittel",
+      "description": "Souveräne Wortmeldungen im Unterricht: Ideen verknüpfen (although, besides, therefore), Zustimmung und Gegensätze formulieren sowie eigene Mini-Beiträge zu Schulveranstaltungen und Landleben.",
+      "type": "input",
+      "readingText": {
+        "title": "Speaking Booster – How to Connect Ideas & Keep Talking in Class",
+        "content": "Mit vier einfachen Bausteinen klingen deine englischen Wortmeldungen im Unterricht sofort strukturiert und souverän:\n\n1. ANKNÜPFEN & ZUSTIMMEN (Building on a classmate's idea):\n   - \"I completely agree with that point, and besides, ...\" (Da stimme ich völlig zu, und außerdem...)\n   - \"That's a good point — let me add one more detail: ...\"\n\n2. GEGENSÄTZE & FOLGEN VERBINDEN (Connectors):\n   - \"Although it takes a lot of work, ...\" (Obwohl es viel Arbeit macht, ...)\n   - \"Therefore, ...\" / \"That's why ...\" (Deshalb / Aus diesem Grund ...)\n\n3. EHRLICHE MEINUNG & ZEIT GEWINNEN (Natural starters):\n   - \"To be honest, I would prefer ...\" (Ehrlich gesagt würde ich ... bevorzugen)\n   - \"Let me think about it for a second...\"\n\n4. WORTLÜCKEN ÜBERBRÜCKEN (Keep talking!):\n   Fällt dir ein einzelnes Wort nicht sofort ein, brich nicht ab — umschreibe es kurz mit einfachen Wörtern (z. B. \"a special book with school photos\" statt \"yearbook\").",
+        "source": "Speaking Guide: Active Classroom Participation"
+      },
+      "inputQuestions": [
+        {
+          "id": "jsef-01",
+          "prompt": "Eine Mitschülerin hat gerade gesagt, dass sie einen Schülerrat sinnvoll findet. Wie knüpfst du im Unterricht souverän an ihre Aussage an und ergänzt deinen eigenen Gedanken?",
+          "interactionType": "choice",
+          "options": [
+            "You already said everything, so I will stay completely silent.",
+            "I completely agree with her point, and besides, it teaches teamwork.",
+            "That is totally wrong because nobody ever listens to students.",
+            "Please translate your last sentence into German for the class."
+          ],
+          "correctAnswers": [
+            "I completely agree with her point, and besides, it teaches teamwork."
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Suche die höfliche Anknüpfung, die Zustimmung zeigt und mit einem Verbindungswort ein neues Argument ergänzt.",
+          "sampleSolution": "I completely agree with her point, and besides, it teaches teamwork."
+        },
+        {
+          "id": "jsef-02",
+          "prompt": "Vervollständige den Gesprächsbeitrag mit dem englischen Bindewort für 'obwohl': '... working on a farm is tiring, Jake loves lying under the trees.'",
+          "interactionType": "input",
+          "placeholder": "Englisches Bindewort eintragen...",
+          "correctAnswers": [
+            "although",
+            "Although"
+          ],
+          "hint": "Gesucht ist eine Konjunktion mit acht Buchstaben, die einen Widerspruch oder Gegensatz einleitet.",
+          "sampleSolution": "Although"
+        },
+        {
+          "id": "jsef-03",
+          "prompt": "Bringe die Satzbausteine für eine gut begründete Wortmeldung über das Jahrbuch in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "a yearbook is great",
+            "all your school memories",
+            "in my view",
+            "because it keeps"
+          ],
+          "correctAnswers": [
+            "In my view, a yearbook is great because it keeps all your school memories.",
+            "In my view a yearbook is great because it keeps all your school memories.",
+            "A yearbook is great because it keeps all your school memories, in my view.",
+            "A yearbook is great because it keeps all your school memories in my view."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst die Meinungsformel, dann die Aussage über das Jahrbuch und hänge zuletzt die Begründung mit 'because' an.",
+          "sampleSolution": "In my view, a yearbook is great because it keeps all your school memories."
+        },
+        {
+          "id": "jsef-04",
+          "prompt": "Klicke auf das englische Verbindungswort im Satz, mit dem ein weiteres Argument ('außerdem') eingeleitet wird:",
+          "interactionType": "word_select",
+          "words": [
+            "Volleyball",
+            "is",
+            "really",
+            "exciting.",
+            "Besides,",
+            "playing",
+            "in",
+            "a",
+            "team",
+            "helps",
+            "you",
+            "make",
+            "new",
+            "friends."
+          ],
+          "correctAnswers": [
+            "Besides,",
+            "Besides"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche das Wort am Anfang des zweiten Satzes.",
+          "sampleSolution": "Besides"
+        },
+        {
+          "id": "jsef-05",
+          "prompt": "Mit welcher Redewendung sagst du im Gespräch ehrlich deine Meinung: 'To be ..., I would prefer playing volleyball to organizing the prom.'? Welches englische Adjektiv für 'ehrlich' fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Adjektiv eintragen...",
+          "correctAnswers": [
+            "honest"
+          ],
+          "hint": "Das Wort beginnt im Englischen mit einem stummen 'h' und bedeutet aufrichtig.",
+          "sampleSolution": "honest"
+        },
+        {
+          "id": "jsef-06",
+          "prompt": "Du willst im Unterricht erklären, welche Folge eine steigende Nachfrage für eine Farm hat. Welcher Satz verknüpft Grund und Folge sprachlich am besten?",
+          "interactionType": "choice",
+          "options": [
+            "Many people buy cherries, unless her father ignores the trees.",
+            "Many people buy cherries, although her dad reduces the farm.",
+            "Many people buy cherries, whereas the orchard disappears soon.",
+            "Many people buy cherries, so Jake's dad increases the farm size."
+          ],
+          "correctAnswers": [
+            "Many people buy cherries, so Jake's dad increases the farm size."
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Achte auf das kurze Bindewort, das eine logische Konsequenz ('deshalb / also') ausdrückt.",
+          "sampleSolution": "Many people buy cherries, so Jake's dad increases the farm size."
+        },
+        {
+          "id": "jsef-07",
+          "prompt": "Bringe die Satzbausteine für ein Pro-Argument über Live-Übertragungen von Schulspielen in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "can watch",
+            "families at home",
+            "the game together",
+            "when schools live stream"
+          ],
+          "correctAnswers": [
+            "When schools live stream, families at home can watch the game together.",
+            "When schools live stream families at home can watch the game together.",
+            "Families at home can watch the game together when schools live stream."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Starte mit dem Nebensatz ('When ...') oder stelle die Familien als Subjekt an den Satzanfang.",
+          "sampleSolution": "When schools live stream, families at home can watch the game together."
+        },
+        {
+          "id": "jsef-08",
+          "prompt": "Klicke auf das Wort im Satz, das eine Schlussfolgerung ('deshalb / daher') ausdrückt:",
+          "interactionType": "word_select",
+          "words": [
+            "Fresh",
+            "fruit",
+            "from",
+            "a",
+            "farmer's",
+            "market",
+            "tastes",
+            "great.",
+            "Therefore,",
+            "many",
+            "neighbors",
+            "shop",
+            "there",
+            "every",
+            "Saturday."
+          ],
+          "correctAnswers": [
+            "Therefore,",
+            "Therefore"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche das einleitende Übergangswort zu Beginn des zweiten Satzes.",
+          "sampleSolution": "Therefore"
+        },
+        {
+          "id": "jsef-09",
+          "prompt": "Du bist mitten in einem englischen Satz und dir fällt plötzlich ein Fachwort wie 'yearbook' nicht ein. Wie sprichst du flüssig weiter, ohne ins Stocken zu geraten?",
+          "interactionType": "choice",
+          "options": [
+            "Umschreibe den Begriff kurz als 'a special book with photos of our school year'",
+            "Frage sofort laut auf Deutsch nach, ob jemand das Buch heute dabeihat",
+            "Brich deinen Satz mitten im Wort ab und setze dich wieder still hin",
+            "Lies einfach den letzten Satz aus deinem Heft noch einmal wortwörtlich vor"
+          ],
+          "correctAnswers": [
+            "Umschreibe den Begriff kurz als 'a special book with photos of our school year'"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Gute Sprecherinnen und Sprecher erklären ein fehlendes Wort einfach mit leichteren Begriffen auf Englisch.",
+          "sampleSolution": "Umschreibe den Begriff kurz als 'a special book with photos of our school year'"
+        },
+        {
+          "id": "jsef-10",
+          "prompt": "Ergänze den wichtigen Satzbaustein für den zweiten Teil der 3-Satz-Regel: 'One main ... why I like team sports is the great community.' Welches englische Wort für 'Grund' fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "reason"
+          ],
+          "hint": "Es ist das übliche englische Substantiv für Begründung oder Ursache.",
+          "sampleSolution": "reason"
+        },
+        {
+          "id": "jsef-11",
+          "prompt": "Bringe die Satzbausteine über die Vorteile einer aktiven Schülervertretung in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "new sports equipment",
+            "for example",
+            "for our school",
+            "the student council can buy"
+          ],
+          "correctAnswers": [
+            "For example, the student council can buy new sports equipment for our school.",
+            "For example the student council can buy new sports equipment for our school.",
+            "The student council can buy new sports equipment for our school, for example.",
+            "The student council can buy new sports equipment for our school for example."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Beginne mit dem Beispiel-Signalwort und nenne danach, wer was für wen anschaffen kann.",
+          "sampleSolution": "For example, the student council can buy new sports equipment for our school."
+        },
+        {
+          "id": "jsef-12",
+          "prompt": "Welche Antwort klingt im Unterricht besonders natürlich, wenn du vor dem Antworten kurz ein bis zwei Sekunden überlegen möchtest?",
+          "interactionType": "choice",
+          "options": [
+            "Please skip me now because I am still reading the prompt",
+            "Ask someone in the front row while I open my dictionary",
+            "That's a good point — let me think about it for a second",
+            "Nobody knows the answer to such a tricky question today"
+          ],
+          "correctAnswers": [
+            "That's a good point — let me think about it for a second"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Suche die höfliche Formulierung, die kurz Zeit verschafft und Interesse am Thema zeigt.",
+          "sampleSolution": "That's a good point — let me think about it for a second"
+        },
+        {
+          "id": "jsef-13",
+          "prompt": "Speaking Challenge 1 – School Events (3-Satz-Regel):\nStell dir vor, deine Lehrkraft fragt im Unterricht: 'Do you think schools should have a student council, a yearbook, or a big prom? Which one is best and why?'\n\nSprich deine Antwort zuerst dreimal laut auf Englisch aus:\n1. Aussage (Point): 'In my view, a ... is the best idea for a school.'\n2. Begründung (Reason): 'One main reason is that ...'\n3. Beispiel (Example): 'For example, ...'\n\nNotiere deine gesprochenen Sätze danach hier:",
+          "interactionType": "input",
+          "isOpenEnded": true,
+          "placeholder": "Zuerst laut auf Englisch sprechen! Danach deine drei Sätze hier notieren...",
+          "hint": "Nutze Begriffe wie 'student council', 'plans events', 'fundraising', 'yearbook', 'memories' oder 'prom'.",
+          "sampleSolution": "In my view, an active student council is the best idea for a school. One main reason is that students can share their own wishes and make school life more exciting. For example, the student council can organize a volleyball tournament or do fundraising for new sports equipment."
+        },
+        {
+          "id": "jsef-14",
+          "prompt": "Speaking Challenge 2 – Farm Life & Farmer's Market (Freies Sprechen):\nIm Blog erzählt Jake von der Arbeit auf der Kirschfarm und dem Verkauf am Samstag auf dem lokalen Bauernmarkt.\n\nSprich zuerst laut und flüssig auf Englisch (mindestens 3 Sätze):\n1. Würdest du gern einmal einen Sommer auf einer Obstfarm helfen oder lieber auf dem Markt verkaufen? ('To be honest, I would prefer to...')\n2. Warum wäre das spannend oder anstrengend? ('Although ..., I think ...')\n3. Kaufst du oder deine Familie manchmal direkt auf einem Wochenmarkt ein?\n\nSchreibe deine gesprochenen Sätze anschließend hier auf:",
+          "interactionType": "input",
+          "isOpenEnded": true,
+          "placeholder": "Laut und deutlich sprechen! Danach deine Sätze hier eintragen...",
+          "hint": "Verwende Bausteine wie 'To be honest...', 'Although it is hard work in the beginning...', 'Besides...' und 'farmer's market'.",
+          "sampleSolution": "To be honest, I would prefer selling the cherries at the local farmer's market. Although working on a 20-acre farm sounds interesting, I think talking to customers every Saturday would be even more fun. Besides, it is great to see how happy people are when they buy fresh local fruit."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,971 @@
+{
+  "id": "grammatik-modul-4",
+  "date": "04.01.2026",
+  "title": "Modul 4: Sprachkunde-Generalprobe – Stolperfallen & sicherer Mix",
+  "description": "Vertiefendes Abschluss-Training zu typischen Wortarten-Fallen (Großbuchstaben), Zeitformen, Nachsilben, zusammengesetzten Wörtern, Adjektivsteigerung, Pronomen und Aufforderungssätzen.",
+  "tasks": [
+    {
+      "id": "grammatik-gp-wortarten-grossbuchstaben",
+      "topicSlug": "gp-wortarten-grossbuchstaben",
+      "date": "04.01.2026",
+      "title": "Wortarten-Detektiv: GROSSBUCHSTABEN & typische Fallen",
+      "subject": "Deutsch",
+      "topic": "Wortarten im Text",
+      "dateBadge": "Check 1",
+      "description": "Bestimme Nomen, Verben, Adjektive und Pronomen auch dann sicher, wenn ein ganzer Text in GROSSBUCHSTABEN steht – und lass keine Hilfsverben oder Pronomen aus.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: So umgehst du jede Wortarten-Falle",
+        "content": "Wenn ein Text komplett in GROSSBUCHSTABEN steht, hilft dir das genaue Prüfen Wort für Wort:\n\n1. Nomen erkennen ohne Großschreib-Hilfe:\n   • Teste „der, die, das“: DER WETTBEWERB, DIE SKULPTUR, DAS GESICHT, DER MUT, DAS WASSER.\n\n2. Versteckte Verben NICHT übersehen:\n   • Nicht nur „spielen“ oder „bauen“ sind Verben – auch Hilfsverben (sein: ist, war, wäre • haben: hat, haben) und Modalverben (konnte, will, muss) sind echte Verben!\n   • Prüfe: Kann ich es an ich/du/wir anpassen? (ich konnte, wir konnten → Verb!)\n\n3. Keine falschen Adjektive anstreichen:\n   • Wörter wie BALD, ANSCHLIESSEND, DANACH, HOFFENTLICH oder BEINAHE sind KEINE Adjektive! Sie passen nicht vor ein Nomen („das balde Kind“ geht nicht!).\n   • Echte Adjektive passen vor ein Nomen: das feuchte Holz, der geschickte Künstler, ein schräges Dach.\n\n4. Alle Pronomen mitnehmen (und von Artikeln trennen):\n   • Pronomen sind ich/du/er/sie/es/wir/ihr, aber auch MEINEM, UNSER, MICH, UNS, SICH!\n   • Achtung: „der, die, das, dem“ vor einem Nomen sind Artikel (Begleiter), keine Pronomen."
+      },
+      "checklistItems": [
+        {
+          "id": "chk-gp-wg-1",
+          "text": "Ich prüfe Wörter in GROSSBUCHSTABEN sauber mit der Artikel-, Personen- und Wie-Probe.",
+          "category": "Großbuchstaben"
+        },
+        {
+          "id": "chk-gp-wg-2",
+          "text": "Ich übersehe keine Hilfsverben (wäre, haben) und keine Modalverben (konnte).",
+          "category": "Versteckte Verben"
+        },
+        {
+          "id": "chk-gp-wg-3",
+          "text": "Ich verwechsle Zeitwörter (bald, anschließend, hoffentlich) nicht mit Adjektiven und erkenne Pronomen wie unser, meinem, mich.",
+          "category": "Adjektiv- & Pronomen-Falle"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-gp-wg-01",
+          "prompt": "Im Satz „BALD GEHEN WIR WIEDER ZUM SPIELPLATZ.“ steht alles in Großbuchstaben. Welches Wort ist KEIN Adjektiv?",
+          "context": "Teste die Probe vor einem Nomen!",
+          "interactionType": "choice",
+          "options": [
+            "Das Wort geschickt",
+            "Das Wort bald",
+            "Das Wort schräg",
+            "Das Wort feucht"
+          ],
+          "correctAnswers": [
+            "Das Wort bald"
+          ],
+          "hint": "Setze jedes der vier Wörter vor das Nomen „Kind“ oder „Haus“ und höre genau hin, was nicht passt.",
+          "placeholder": "Wähle das Wort, das kein Adjektiv ist...",
+          "sampleSolution": "bald (Zeitwort/Adverb – man kann nicht „das balde Haus“ sagen!)"
+        },
+        {
+          "id": "lg-gp-wg-02",
+          "prompt": "Text in GROSSBUCHSTABEN! Klicke auf beide Nomen in diesem Satz:",
+          "context": "Mache bei jedem Wort im Kopf die Artikelprobe.",
+          "interactionType": "word_select",
+          "words": [
+            "DIE",
+            "GESCHICKTEN",
+            "KÜNSTLER",
+            "FORMEN",
+            "VORSICHTIG",
+            "EIN",
+            "SCHRÄGES",
+            "DACH."
+          ],
+          "correctAnswers": [
+            "KÜNSTLER DACH"
+          ],
+          "hint": "Suche nur die beiden Wörter, die Menschen oder Dinge benennen und einen Artikel tragen.",
+          "sampleSolution": "KÜNSTLER, DACH"
+        },
+        {
+          "id": "lg-gp-wg-03",
+          "prompt": "Zu welcher Wortart gehört das Wort „UNSER“ (wie in „unser Garten“)?",
+          "context": "Vorsicht Falle: Nicht mit Adjektiv verwechseln!",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Pronomen",
+            "ein Pronomen",
+            "Fürwort",
+            "ein Fürwort",
+            "Possessivpronomen"
+          ],
+          "hint": "Dieses Wort zeigt, wem etwas gehört, genau wie „mein“ und „dein“.",
+          "placeholder": "Wortart eingeben...",
+          "sampleSolution": "Pronomen (besitzanzeigendes Fürwort)"
+        },
+        {
+          "id": "lg-gp-wg-04",
+          "prompt": "In diesem Satz versteckt sich ein Modalverb: „ABER ICH KONNTE MICH NOCH FESTHALTEN.“ Welches Wort ist ein zweites Verb neben „festhalten“?",
+          "context": "Übersehe keine gebeugten Hilfs- oder Modalverben!",
+          "interactionType": "choice",
+          "options": [
+            "Das Wort ABER",
+            "Das Wort MICH",
+            "Das Wort NOCH",
+            "Das Wort KONNTE"
+          ],
+          "correctAnswers": [
+            "Das Wort KONNTE"
+          ],
+          "hint": "Teste, welches Wort du an „ich, du, wir“ anpassen kannst.",
+          "placeholder": "Wähle das zweite Verb...",
+          "sampleSolution": "KONNTE (von können – ich konnte, du konntest, wir konnten)"
+        },
+        {
+          "id": "lg-gp-wg-05",
+          "prompt": "Klicke in diesem Satz auf ALLE ZWEI Verben (Hilfsverb + zweiter Verbteil!):",
+          "context": "Prüfe das ganze Prädikat genau von vorn bis hinten.",
+          "interactionType": "word_select",
+          "words": [
+            "ANSCHLIESSEND",
+            "HABEN",
+            "WIR",
+            "IM",
+            "SANDKASTEN",
+            "EINE",
+            "SCHÖNE",
+            "BURG",
+            "GEBAUT."
+          ],
+          "correctAnswers": [
+            "HABEN GEBAUT"
+          ],
+          "hint": "Ein Teil ist ein kurzes Hilfsverb an zweiter Stelle, der andere Teil steht ganz am Satzende.",
+          "sampleSolution": "HABEN, GEBAUT (2. Vergangenheit von bauen)"
+        },
+        {
+          "id": "lg-gp-wg-06",
+          "prompt": "Klicke in diesem Satz auf ALLE ZWEI Pronomen:",
+          "context": "Denke auch an besitzanzeigende Pronomen!",
+          "interactionType": "word_select",
+          "words": [
+            "ICH",
+            "GEHE",
+            "MIT",
+            "MEINEM",
+            "KLEINEN",
+            "BRUDER",
+            "ZUM",
+            "SPIELPLATZ."
+          ],
+          "correctAnswers": [
+            "ICH MEINEM"
+          ],
+          "hint": "Ein Pronomen steht ganz vorn für die Person, das andere zeigt, zu wem der Bruder gehört.",
+          "sampleSolution": "ICH, MEINEM"
+        },
+        {
+          "id": "lg-gp-wg-07",
+          "prompt": "Warum ist das Wort „HOFFENTLICH“ in „HOFFENTLICH GEHEN WIR BALD WIEDER HIN.“ KEIN Adjektiv?",
+          "context": "Wähle die passende Erklärung aus.",
+          "interactionType": "choice",
+          "options": [
+            "Weil man es weder steigern noch vor ein Nomen setzen kann",
+            "Weil es am Satzanfang steht und darum immer ein Nomen ist",
+            "Weil es eine Tätigkeit zeigt und deshalb zu den Verben gehört",
+            "Weil es immer ein Nomen ersetzt und ein kurzes Pronomen ist"
+          ],
+          "correctAnswers": [
+            "Weil man es weder steigern noch vor ein Nomen setzen kann"
+          ],
+          "hint": "Erinnere dich an die beiden wichtigsten Proben für echte Wie-Wörter.",
+          "placeholder": "Wähle die richtige Begründung...",
+          "sampleSolution": "Weil man es weder steigern noch vor ein Nomen setzen kann."
+        },
+        {
+          "id": "lg-gp-wg-08",
+          "prompt": "Klicke auf das eine echte Adjektiv in diesem Satz in GROSSBUCHSTABEN:",
+          "context": "Lass dich von „DANACH“ und „DIE“ nicht ablenken!",
+          "interactionType": "word_select",
+          "words": [
+            "DANACH",
+            "VERFOLGEN",
+            "DIE",
+            "NEUGIERIGEN",
+            "ZUSCHAUER",
+            "GENAU",
+            "DIE",
+            "ARBEIT."
+          ],
+          "correctAnswers": [
+            "NEUGIERIGEN"
+          ],
+          "hint": "Frage: Wie sind die Zuschauer? Das gesuchte Wort steht direkt vor dem Nomen.",
+          "sampleSolution": "NEUGIERIGEN"
+        },
+        {
+          "id": "lg-gp-wg-09",
+          "prompt": "Zu welcher Wortart gehört das Wort „MUT“ im Satz „Für den Sprung braucht man viel Mut“?",
+          "context": "Verwechsle es nicht mit dem ähnlichen Adjektiv!",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Nomen",
+            "ein Nomen",
+            "Namenwort",
+            "ein Namenwort"
+          ],
+          "hint": "Teste, ob „der“ davor passt – anders als bei „mutig“!",
+          "placeholder": "Wortart eingeben...",
+          "sampleSolution": "Nomen (der Mut – dagegen wäre „mutig“ ein Adjektiv)"
+        },
+        {
+          "id": "lg-gp-wg-10",
+          "prompt": "Im Satz „WIR SPIELEN AUF DEM HOHEN KLETTERGERÜST.“ steht das Wort „DEM“. Welche Wortart ist „DEM“?",
+          "context": "Achte genau auf den Unterschied zwischen Artikel und Pronomen.",
+          "interactionType": "choice",
+          "options": [
+            "Ein besitzanzeigendes Pronomen",
+            "Ein kurzes Hilfsverb im Satz",
+            "Ein Artikel vor dem Nomen",
+            "Ein gebeugtes Adjektiv"
+          ],
+          "correctAnswers": [
+            "Ein Artikel vor dem Nomen"
+          ],
+          "hint": "Es begleitet direkt „das Klettergerüst“ – genau wie „der, die, das“.",
+          "placeholder": "Wähle die richtige Wortart...",
+          "sampleSolution": "Ein Artikel vor dem Nomen (bestimmter Begleiter von „das Klettergerüst“)"
+        }
+      ]
+    },
+    {
+      "id": "grammatik-gp-verben-zeitformen",
+      "topicSlug": "gp-verben-perfekt-praeteritum",
+      "date": "04.01.2026",
+      "title": "Verben-Generalprobe: Personalformen, 1. & 2. Vergangenheit",
+      "subject": "Deutsch",
+      "topic": "Verben & Zeitformen-Mix",
+      "dateBadge": "Check 2",
+      "description": "Meistere knifflige Personalformen wie „nehmen“, wechsle sicher zwischen Gegenwart, 1. Vergangenheit (Präteritum) und 2. Vergangenheit (Perfekt) und achte auf Vorsilben.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Zeitformen-Trio & knifflige Personalformen",
+        "content": "So behältst du bei Verben in jeder Zeitform volle Punktzahl:\n\n1. Knifflige Personalformen in der Gegenwart (gut einprägen!):\n   • nehmen: ich nehme • du nimmst (Doppel-m!) • er/sie/es nimmt (Doppel-m!) • wir nehmen • ihr nehmt • sie nehmen\n   • springen (Gegenwart!): sie springen (NICHT „sie springten“!)\n   • erhalten: du erhältst • binden: sie binden • treffen: ich treffe\n\n2. Die 6 Personalform-Namen:\n   • Einzahl: 1. Person = ich • 2. Person = du • 3. Person = er, sie, es\n   • Mehrzahl: 1. Person = wir • 2. Person = ihr • 3. Person = sie\n\n3. Das Zeitformen-Trio (Gegenwart – 1. Vergangenheit – 2. Vergangenheit):\n   • fahren: sie fahren – sie fuhren – sie sind gefahren\n   • ziehen: sie ziehen – sie zogen – sie haben gezogen\n   • tragen: sie tragen – sie trugen – sie haben getragen\n   • leben: er lebt – er lebte – er hat gelebt\n   • erreichen: sie erreicht – sie erreichte – sie hat erreicht\n   • konstruieren: sie konstruieren – sie konstruierten – sie haben konstruiert\n\n4. Hilfsverb-Trick für die 2. Vergangenheit (Perfekt):\n   • Bei Bewegung von A nach B (fahren, gehen, fliegen, springen) → meist SEIN (sie sind gefahren).\n   • Bei den meisten anderen Verben → HABEN (sie haben gezogen, er hat erfunden)."
+      },
+      "checklistItems": [
+        {
+          "id": "chk-gp-vz-1",
+          "text": "Ich schreibe „du nimmst“ und „er nimmt“ sicher mit Doppel-m und verwechsle in der Gegenwart nicht die Endungen.",
+          "category": "Personalformen"
+        },
+        {
+          "id": "chk-gp-vz-2",
+          "text": "Ich bilde die 2. Vergangenheit (Perfekt) sicher mit „haben“ oder „sein“ und dem richtigen zweiten Verbteil.",
+          "category": "2. Vergangenheit"
+        },
+        {
+          "id": "chk-gp-vz-3",
+          "text": "Ich kann jedes Verb sauber in Gegenwart, 1. Vergangenheit und 2. Vergangenheit setzen.",
+          "category": "Zeitformen-Mix"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-gp-vz-01",
+          "prompt": "Welche Schreibweise ist für das Verb „nehmen“ in der 2. und 3. Person Einzahl richtig?",
+          "context": "Achte ganz genau auf den Buchstaben in der Mitte!",
+          "interactionType": "choice",
+          "options": [
+            "du nimst – er nimt",
+            "du nehmst – er nehmt",
+            "du nimmst – er nimmt",
+            "du nihmst – er nihmt"
+          ],
+          "correctAnswers": [
+            "du nimmst – er nimmt"
+          ],
+          "hint": "Sprich das „i“ kurz und knackig aus – nach einem kurzen Selbstlaut wird der Mitlaut verdoppelt.",
+          "placeholder": "Wähle die richtige Schreibweise...",
+          "sampleSolution": "du nimmst – er nimmt (beide mit Doppel-m!)"
+        },
+        {
+          "id": "lg-gp-vz-02",
+          "prompt": "Setze das Verb „springen“ in die 3. Person Mehrzahl der Gegenwart: „Die Kinder (sie) ... über das Seil.“",
+          "context": "Vorsicht: Es ist Gegenwart, keine Vergangenheit!",
+          "interactionType": "input",
+          "correctAnswers": [
+            "springen",
+            "sie springen"
+          ],
+          "hint": "In der 3. Person Mehrzahl der Gegenwart stimmt das Verb genau mit der Grundform überein.",
+          "placeholder": "Verb in der Gegenwart...",
+          "sampleSolution": "sie springen (nicht „springten“!)"
+        },
+        {
+          "id": "lg-gp-vz-03",
+          "prompt": "Setze „fahren“ in die 2. Vergangenheit (Perfekt): „Vor langer Zeit ... die Menschen mit Holzrädern ...“",
+          "context": "Schreibe das Hilfsverb und das zweite Verb zusammen auf.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "sind gefahren",
+            "sie sind gefahren"
+          ],
+          "hint": "Bewegung von A nach B bildet die 2. Vergangenheit mit einer Form von „sein“ in der Mehrzahl.",
+          "placeholder": "Perfekt-Form eingeben...",
+          "sampleSolution": "sind gefahren"
+        },
+        {
+          "id": "lg-gp-vz-04",
+          "prompt": "Welche Zeitformen-Reihe (Gegenwart – 1. Vergangenheit – 2. Vergangenheit) stimmt zu 100 %?",
+          "context": "Prüfe alle drei Spalten jeder Antwort genau.",
+          "interactionType": "choice",
+          "options": [
+            "sie ziehen – sie zogen – sie haben gezogen",
+            "sie ziehen – sie ziehten – sie haben gezieht",
+            "sie ziehen – sie zogen – sie sind geziehen",
+            "sie ziehen – sie zugen – sie haben gezogen"
+          ],
+          "correctAnswers": [
+            "sie ziehen – sie zogen – sie haben gezogen"
+          ],
+          "hint": "Dieses starke Verb verändert seinen Selbstlaut zu einem „o“ und nutzt das Hilfsverb „haben“.",
+          "placeholder": "Wähle die richtige Reihe...",
+          "sampleSolution": "sie ziehen – sie zogen – sie haben gezogen"
+        },
+        {
+          "id": "lg-gp-vz-05",
+          "prompt": "Setze „erreichen“ in die 2. Vergangenheit (Perfekt): „Die Laufmaschine ... hohes Tempo ...“",
+          "context": "Vorsicht bei der untrennbaren Vorsilbe „er-“!",
+          "interactionType": "input",
+          "correctAnswers": [
+            "hat erreicht",
+            "sie hat erreicht"
+          ],
+          "hint": "Verben mit der untrennbaren Vorsilbe „er-“ bekommen im Perfekt kein zusätzliches „ge-“.",
+          "placeholder": "Perfekt-Form eingeben...",
+          "sampleSolution": "hat erreicht (NICHT „geerreicht“!)"
+        },
+        {
+          "id": "lg-gp-vz-06",
+          "prompt": "Bestimme die genaue Personalform: „Ein Kind verteilt die Stöcke.“ Zu welcher Person gehört „es verteilt“?",
+          "context": "Schreibe Person und Zahl auf, wie im Spickzettel.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "3. Person Einzahl",
+            "3 Person Einzahl",
+            "dritte Person Einzahl"
+          ],
+          "hint": "Überlege: „ich“ ist die erste, „du“ die zweite und „er, sie, es“ die nächste Person – für ein einzelnes Kind.",
+          "placeholder": "Personalform benennen...",
+          "sampleSolution": "3. Person Einzahl"
+        },
+        {
+          "id": "lg-gp-vz-07",
+          "prompt": "Wie lautet der Satz mit „konstruieren“ in der 2. Vergangenheit (Perfekt) richtig?",
+          "context": "Vorsicht bei Verben auf „-ieren“!",
+          "interactionType": "choice",
+          "options": [
+            "Zwei Franzosen haben das Hochrad gekonstruiert.",
+            "Zwei Franzosen sind das Hochrad konstruiert.",
+            "Zwei Franzosen haben das Hochrad konstruierten.",
+            "Zwei Franzosen haben das Hochrad konstruiert."
+          ],
+          "correctAnswers": [
+            "Zwei Franzosen haben das Hochrad konstruiert."
+          ],
+          "hint": "Verben auf „-ieren“ bekommen im Perfekt kein „ge-“ davor und nutzen „haben“.",
+          "placeholder": "Wähle den richtigen Perfekt-Satz...",
+          "sampleSolution": "Zwei Franzosen haben das Hochrad konstruiert."
+        },
+        {
+          "id": "lg-gp-vz-08",
+          "prompt": "Klicke auf beide Teile des Verbs in der 2. Vergangenheit:",
+          "context": "Markiere das Hilfsverb und das zweite Verb am Ende.",
+          "interactionType": "word_select",
+          "words": [
+            "Damals",
+            "haben",
+            "starke",
+            "Pferde",
+            "alle",
+            "schweren",
+            "Kutschen",
+            "gezogen."
+          ],
+          "correctAnswers": [
+            "haben gezogen"
+          ],
+          "hint": "Das Hilfsverb steht an zweiter Stelle, der zweite Verbteil ganz am Ende des Satzes.",
+          "sampleSolution": "haben gezogen"
+        },
+        {
+          "id": "lg-gp-vz-09",
+          "prompt": "Bilde aus den Bausteinen einen richtigen Satz in der 2. Vergangenheit (Perfekt):",
+          "context": "Ordne alle Kacheln zu einem sauberen Satz.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "getragen",
+            "ihre reiter",
+            "früher",
+            "haben",
+            "die pferde"
+          ],
+          "correctAnswers": [
+            "früher haben die pferde ihre reiter getragen",
+            "die pferde haben früher ihre reiter getragen",
+            "die pferde haben ihre reiter früher getragen",
+            "ihre reiter haben die pferde früher getragen"
+          ],
+          "hint": "Das Hilfsverb kommt an die zweite Stelle, das zweite Verb mit „ge-“ ganz an den Schluss.",
+          "placeholder": "Ordne die Satzbausteine...",
+          "sampleSolution": "Früher haben die Pferde ihre Reiter getragen."
+        },
+        {
+          "id": "lg-gp-vz-10",
+          "prompt": "Welcher Satz steht in der 1. Vergangenheit (Präteritum) mit einem trennbaren Verb?",
+          "context": "Prüfe Zeitform und Verbklammer genau.",
+          "interactionType": "choice",
+          "options": [
+            "Ich rase direkt nach dem Start los.",
+            "Ich raste direkt nach dem Start los.",
+            "Ich bin direkt nach dem Start losgerast.",
+            "Ich werde direkt nach dem Start losrasen."
+          ],
+          "correctAnswers": [
+            "Ich raste direkt nach dem Start los."
+          ],
+          "hint": "Die 1. Vergangenheit kommt ohne Hilfsverb aus und nutzt bei diesem Verb die Endung -te.",
+          "placeholder": "Wähle den Satz in der 1. Vergangenheit...",
+          "sampleSolution": "Ich raste direkt nach dem Start los. (Grundform: losrasen)"
+        }
+      ]
+    },
+    {
+      "id": "grammatik-gp-woerter-verzaubern",
+      "topicSlug": "gp-woerter-verzaubern-grossschreibung",
+      "date": "04.01.2026",
+      "title": "Wörter verzaubern: Endungen & Großschreibung sicher prüfen",
+      "subject": "Deutsch",
+      "topic": "Wörter verzaubern",
+      "dateBadge": "Check 3",
+      "description": "Trainiere genau die kniffligen Nomen-Endungen (-heit, -keit, -ung, -nis) mit konsequenter Großschreibung, Adjektiv-Endungen und Signalwörter wie „viel“ und „zum“.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Nie wieder Groß- und Kleinschreibung verwechseln",
+        "content": "Achte beim Wörter-Verzaubern immer auf ZWEI Dinge – die richtige Endung UND Groß oder klein:\n\n1. Nomen-Endungen (-heit, -keit, -ung, -nis) → IMMER GROSS!\n   • Merkwörter zum genauen Hinschauen:\n     faul → die Faulheit (mit -heit, NICHT -keit!)\n     finster → die Finsternis (mit -nis, NICHT -heit!)\n     müde → die Müdigkeit (mit -ig-keit, NICHT -nis!)\n     überraschen → die Überraschung (mit Doppel-r!)\n     sauber → die Sauberkeit • gesund → die Gesundheit • klug → die Klugheit • tapfer → die Tapferkeit • erlauben → die Erlaubnis • erleben → das Erlebnis\n\n2. Adjektiv-Endungen (-ig, -lich, -haft, -los, -bar, -voll) → IMMER klein!\n   • Sinn → sinnvoll, sinnlos • wundern → wunderbar, wundervoll • hören → hörbar • Traum → traumhaft, traumlos • Mut → mutig, mutlos.\n\n3. Signalwörter zaubern Adjektive & Verben groß:\n   • Nach viel, wenig, etwas: viel Leckeres • etwas Spannendes • wenig Neues\n   • Nach zum, beim, vom, das: zum Turnen • beim Schwimmen • das Spielen\n   • Ohne Signalwort bleiben sie klein: Der Film war sehr spannend. • Gemeinsam spielen sie."
+      },
+      "checklistItems": [
+        {
+          "id": "chk-gp-wv-1",
+          "text": "Ich schreibe Nomen mit -heit, -keit, -ung und -nis IMMER mit großem Anfangsbuchstaben.",
+          "category": "Nomen-Endungen"
+        },
+        {
+          "id": "chk-gp-wv-2",
+          "text": "Ich kenne die kniffligen Formen Faulheit, Finsternis, Müdigkeit und Überraschung (mit rr).",
+          "category": "Stolperwörter"
+        },
+        {
+          "id": "chk-gp-wv-3",
+          "text": "Ich erkenne Signalwörter (viel, etwas, zum, beim, vom) und entscheide sicher zwischen groß und klein.",
+          "category": "Signalwörter"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-gp-wv-01",
+          "prompt": "Verzaubere das Wort „faul“ in ein richtiges Nomen. Welche Schreibweise stimmt genau?",
+          "context": "Achte auf Großschreibung UND die richtige Endung!",
+          "interactionType": "choice",
+          "options": [
+            "groß geschrieben: die Faulheit",
+            "klein geschrieben: die faulheit",
+            "groß geschrieben: die Faulkeit",
+            "klein geschrieben: die faulkeit"
+          ],
+          "correctAnswers": [
+            "groß geschrieben: die Faulheit"
+          ],
+          "hint": "Nomen werden immer großgeschrieben – und sprich die Endung laut aus: klingt es weich mit -heit oder hart mit -keit?",
+          "placeholder": "Wähle das richtige Nomen...",
+          "sampleSolution": "die Faulheit (großgeschrieben und mit -heit!)"
+        },
+        {
+          "id": "lg-gp-wv-02",
+          "prompt": "Verzaubere „finster“ in das passende Nomen mit einer Endung aus -heit, -keit, -ung oder -nis:",
+          "context": "Denke an den großen Anfangsbuchstaben!",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Finsternis",
+            "die Finsternis"
+          ],
+          "hint": "Es passt hier genau dieselbe Endung wie bei „Erlaubnis“ und „Geheimnis“.",
+          "placeholder": "Nomen eingeben...",
+          "sampleSolution": "die Finsternis (nicht „Finsterheit“!)"
+        },
+        {
+          "id": "lg-gp-wv-03",
+          "prompt": "Verzaubere „müde“ in das richtige Nomen:",
+          "context": "Achte auf Großschreibung und alle Buchstaben in der Mitte.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Müdigkeit",
+            "die Müdigkeit"
+          ],
+          "hint": "Zwischen dem Wortstamm und der Endung -keit steht wie bei „Schnelligkeit“ noch ein kleines „ig“.",
+          "placeholder": "Nomen eingeben...",
+          "sampleSolution": "die Müdigkeit (nicht „Müdnis“!)"
+        },
+        {
+          "id": "lg-gp-wv-04",
+          "prompt": "Welches Nomen aus dem Verb „überraschen“ ist fehlerfrei geschrieben?",
+          "context": "Prüfe Anfangsbuchstaben und die Mitte des Wortes ganz genau.",
+          "interactionType": "choice",
+          "options": [
+            "klein mit einem r: die überaschung",
+            "groß mit einem r: die Überaschung",
+            "groß mit zwei r: die Überraschung",
+            "klein mit zwei r: die überraschung"
+          ],
+          "correctAnswers": [
+            "groß mit zwei r: die Überraschung"
+          ],
+          "hint": "Im Verb „überraschen“ treffen zwei gleiche Mitlaute aufeinander – und Nomen schreibt man groß.",
+          "placeholder": "Wähle das richtige Nomen...",
+          "sampleSolution": "die Überraschung (groß und mit Doppel-r!)"
+        },
+        {
+          "id": "lg-gp-wv-05",
+          "prompt": "Verzaubere das Verb „hören“ mit einer passenden Adjektiv-Endung (-ig, -lich, -haft, -los, -bar, -voll) in ein Adjektiv:",
+          "context": "Denke an die Kleinschreibung bei Adjektiven!",
+          "interactionType": "input",
+          "correctAnswers": [
+            "hörbar"
+          ],
+          "hint": "Wie nennt man ein Geräusch, das man gut hören kann?",
+          "placeholder": "Adjektiv eingeben...",
+          "sampleSolution": "hörbar"
+        },
+        {
+          "id": "lg-gp-wv-06",
+          "prompt": "Setze das Wort „LECKERES“ richtig (groß oder klein!) in die Lücke ein: „Das Vogelbaby hofft, dass die Mama viel ... mitbringt.“",
+          "context": "Schau genau auf das Wort direkt vor der Lücke!",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Leckeres"
+          ],
+          "hint": "Das Wort „viel“ ist ein Signalwort, das Adjektive zu Nomen verzaubert.",
+          "placeholder": "Wort richtig einsetzen...",
+          "sampleSolution": "Leckeres (groß wegen des Signalworts „viel“!)"
+        },
+        {
+          "id": "lg-gp-wv-07",
+          "prompt": "Welche zwei Adjektive kann man richtig aus dem Nomen „Sinn“ mit Endungen zaubern?",
+          "context": "Prüfe Bedeutung und Kleinschreibung genau.",
+          "interactionType": "choice",
+          "options": [
+            "sinnbar und sinnlich",
+            "sinnlos und sinnvoll",
+            "sinnig und sinnhaft",
+            "sinnheit und sinnkeit"
+          ],
+          "correctAnswers": [
+            "sinnlos und sinnvoll"
+          ],
+          "hint": "Adjektive bleiben klein – und überlege, welche beiden Endungen „ohne Sinn“ und „mit viel Sinn“ bedeuten.",
+          "placeholder": "Wähle das richtige Paar...",
+          "sampleSolution": "sinnlos und sinnvoll"
+        },
+        {
+          "id": "lg-gp-wv-08",
+          "prompt": "Groß oder klein? Ergänze „TURNEN“ passend in der Lücke: „Alina geht heute Nachmittag zum ...“",
+          "context": "Prüfe, ob ein Signalwort vor der Lücke steht.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Turnen"
+          ],
+          "hint": "In „zum“ steckt der Artikel „dem“ (zu dem) – darum wird das Verb dahinter zum Nomen.",
+          "placeholder": "Wort richtig einsetzen...",
+          "sampleSolution": "Turnen (groß nach dem Signalwort „zum“)"
+        },
+        {
+          "id": "lg-gp-wv-09",
+          "prompt": "Groß oder klein? Ergänze „SPANNEND“ passend in der Lücke: „Der neue Abenteuerfilm im Kino war sehr ...“",
+          "context": "Achte genau darauf, ob hier ein Nomen-Signalwort steht.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "spannend"
+          ],
+          "hint": "„sehr“ macht kein Nomen – es beschreibt nur, wie der Film war.",
+          "placeholder": "Wort richtig einsetzen...",
+          "sampleSolution": "spannend (klein, weil es ein normales Adjektiv bleibt)"
+        },
+        {
+          "id": "lg-gp-wv-10",
+          "prompt": "In welcher Reihe sind ALLE drei verzauberten Nomen richtig geschrieben?",
+          "context": "Achte auf Großschreibung und exakte Endungen.",
+          "interactionType": "choice",
+          "options": [
+            "sauberkeit, Gesundheit, Erlebnis",
+            "Sauberkeit, Klugheit, erlaubnis",
+            "Tapferheit, Meinung, Geheimnis",
+            "Sauberkeit, Tapferkeit, Erlaubnis"
+          ],
+          "correctAnswers": [
+            "Sauberkeit, Tapferkeit, Erlaubnis"
+          ],
+          "hint": "Prüfe bei jeder Reihe zwei Dinge: Sind alle drei Wörter groß und stimmen alle Endungen?",
+          "placeholder": "Wähle die fehlerfreie Reihe...",
+          "sampleSolution": "Sauberkeit, Tapferkeit, Erlaubnis"
+        }
+      ]
+    },
+    {
+      "id": "grammatik-gp-komposita-steigerung",
+      "topicSlug": "gp-zusammengesetzte-woerter-steigerung",
+      "date": "04.01.2026",
+      "title": "Zusammengesetzte Wörter zerlegen & Adjektive steigern",
+      "subject": "Deutsch",
+      "topic": "Wortbau & Steigerung",
+      "dateBadge": "Check 4",
+      "description": "Setze Nomen genau aus den vorgegebenen Wörtern zusammen, bestimme die Wortarten der beiden Teile und steigere Adjektive fehlerfrei in Grundstufe, Höherstufe und Höchststufe.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Zusammengesetzte Wörter & Steigerungs-Check",
+        "content": "Zwei wichtige Bausteine für sichere Punkte:\n\n1. Zusammengesetzte Wörter genau bilden & zerlegen:\n   • Benutze GENAU die vorgegebenen Wörter (keine Verkleinerung und keine Extra-Endung erfinden!):\n     Sahne + Torte = Sahnetorte (NICHT Sahnetörtchen!)\n     bunt + Papier = Buntpapier (NICHT Buntespapier!)\n     kleben + Stoff = Klebstoff • radieren + Gummi = Radiergummi\n   • Beim Zerlegen bestimmst du die Wortart beider Teile:\n     Schultasche = Schule (Nomen) + Tasche (Nomen)\n     Schnellzug = schnell (Adjektiv) + Zug (Nomen)\n     Fahrrad = fahren (Verb) + Rad (Nomen)\n     Grünpflanze = grün (Adjektiv) + Pflanze (Nomen)\n\n2. Adjektive steigern (Grundstufe – Höherstufe – Höchststufe):\n   • hell – heller – am hellsten • schlau – schlauer – am schlausten\n   • nass – nässer – am nässesten (mit Umlaut!)\n   • gut – besser – am besten (einfaches s, NICHT „am bessten“!)\n   • Immer an das kleine „am“ in der Höchststufe denken!"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-gp-ks-1",
+          "text": "Ich baue zusammengesetzte Nomen genau aus den vorgegebenen Wörtern ohne Extra-Endungen.",
+          "category": "Zusammensetzen"
+        },
+        {
+          "id": "chk-gp-ks-2",
+          "text": "Ich kann jedes zusammengesetzte Wort in zwei Teile zerlegen und die Wortart von beiden nennen.",
+          "category": "Zerlegen"
+        },
+        {
+          "id": "chk-gp-ks-3",
+          "text": "Ich schreibe die Höchststufe immer mit „am“ und achte auf Sonderformen wie „am besten“ und Umlaute.",
+          "category": "Steigerung"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-gp-ks-01",
+          "prompt": "Setze genau diese beiden Wörter zusammen: „bunt“ + „Papier“. Welches Nomen ist richtig?",
+          "context": "Schleiche keine zusätzliche Endung dazwischen!",
+          "interactionType": "choice",
+          "options": [
+            "das Buntespapier",
+            "das Buntepapier",
+            "das Buntspapier",
+            "das Buntpapier"
+          ],
+          "correctAnswers": [
+            "das Buntpapier"
+          ],
+          "hint": "Adjektiv in der Grundform + Nomen einfach direkt zusammenkleben und groß anfangen.",
+          "placeholder": "Wähle das richtige Nomen...",
+          "sampleSolution": "das Buntpapier"
+        },
+        {
+          "id": "lg-gp-ks-02",
+          "prompt": "Setze das Verb „kleben“ und das Nomen „Stoff“ zu einem zusammengesetzten Nomen zusammen:",
+          "context": "Denke an den verkürzten Verbstamm und die Großschreibung.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Klebstoff",
+            "der Klebstoff"
+          ],
+          "hint": "Streiche die Endung -en vom Verb weg und hänge das zweite Wort direkt an.",
+          "placeholder": "Zusammengesetztes Nomen...",
+          "sampleSolution": "der Klebstoff"
+        },
+        {
+          "id": "lg-gp-ks-03",
+          "prompt": "Setze genau diese beiden Wörter ohne Veränderung zusammen: „Sahne“ + „Torte“ =",
+          "context": "Verwende wirklich exakt beide Wörter aus der Aufgabe.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Sahnetorte",
+            "die Sahnetorte"
+          ],
+          "hint": "Erfinde keine Verniedlichungsform, sondern verbinde beide Nomen genau so, wie sie dastehen.",
+          "placeholder": "Zusammengesetztes Nomen...",
+          "sampleSolution": "die Sahnetorte (nicht „Sahnetörtchen“!)"
+        },
+        {
+          "id": "lg-gp-ks-04",
+          "prompt": "Aus welchen beiden Wortarten besteht das zusammengesetzte Wort „Schnellzug“?",
+          "context": "Zerlege das Wort in 1. Wort und 2. Wort.",
+          "interactionType": "choice",
+          "options": [
+            "Verb + Nomen",
+            "Adjektiv + Nomen",
+            "Nomen + Nomen",
+            "Pronomen + Nomen"
+          ],
+          "correctAnswers": [
+            "Adjektiv + Nomen"
+          ],
+          "hint": "Frage beim ersten Teil: Wie fährt der Zug?",
+          "placeholder": "Wähle die passende Kombination...",
+          "sampleSolution": "Adjektiv (schnell) + Nomen (Zug)"
+        },
+        {
+          "id": "lg-gp-ks-05",
+          "prompt": "Zerlege das Wort „Radiergummi“: Wie heißt das erste Wort in seiner Grundform?",
+          "context": "Das erste Wort ist ein Verb!",
+          "interactionType": "input",
+          "correctAnswers": [
+            "radieren"
+          ],
+          "hint": "Welches Tunwort steckt im vorderen Teil, wenn man einen Bleistiftstrich wegmacht?",
+          "placeholder": "Grundform des Verbs...",
+          "sampleSolution": "radieren (Verb) + Gummi (Nomen)"
+        },
+        {
+          "id": "lg-gp-ks-06",
+          "prompt": "Wie heißt die Höchststufe von „gut“? Achte auf „am“ und die richtige Anzahl an „s“!",
+          "context": "Schreibe die vollständige Höchststufe auf.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "am besten"
+          ],
+          "hint": "Anders als bei „besser“ brauchst du in der Höchststufe nur ein einzelnes „s“ vor dem „t“.",
+          "placeholder": "Höchststufe eingeben...",
+          "sampleSolution": "am besten (nicht „am bessten“!)"
+        },
+        {
+          "id": "lg-gp-ks-07",
+          "prompt": "Welche Steigerungsreihe für „nass“ ist mit Umlaut und „am“ sauber gebildet?",
+          "context": "Prüfe alle drei Stufen genau.",
+          "interactionType": "choice",
+          "options": [
+            "nass – nässer – am nässesten",
+            "nass – nassner – am nassesten",
+            "nass – nässer – nässesten",
+            "nass – nässter – am nässten"
+          ],
+          "correctAnswers": [
+            "nass – nässer – am nässesten"
+          ],
+          "hint": "Achte auf das Doppel-s, die Umlaut-Pünktchen und das kleine Begleitwort vor der Höchststufe.",
+          "placeholder": "Wähle die richtige Reihe...",
+          "sampleSolution": "nass – nässer – am nässesten"
+        },
+        {
+          "id": "lg-gp-ks-08",
+          "prompt": "Wie heißt die Höchststufe von „schlau“?",
+          "context": "Vergiss das kleine Begleitwort vor dem Wort nicht.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "am schlausten",
+            "am schlauesten"
+          ],
+          "hint": "Verbinde das Begleitwort der Höchststufe mit dem Adjektiv und der Endung -sten.",
+          "placeholder": "Höchststufe eingeben...",
+          "sampleSolution": "am schlausten"
+        },
+        {
+          "id": "lg-gp-ks-09",
+          "prompt": "Aus welchen beiden Wortarten besteht „Grünpflanze“?",
+          "context": "Bestimme 1. Wort und 2. Wort genau.",
+          "interactionType": "choice",
+          "options": [
+            "Nomen + Verb",
+            "Verb + Nomen",
+            "Adjektiv + Nomen",
+            "Nomen + Adjektiv"
+          ],
+          "correctAnswers": [
+            "Adjektiv + Nomen"
+          ],
+          "hint": "Farben beschreiben, wie etwas aussieht – zu welcher Wortart gehört also der erste Teil?",
+          "placeholder": "Wähle die richtige Kombination...",
+          "sampleSolution": "Adjektiv (grün) + Nomen (Pflanze)"
+        }
+      ]
+    },
+    {
+      "id": "grammatik-gp-pronomen-aufforderung",
+      "topicSlug": "gp-pronomen-und-aufforderungen",
+      "date": "04.01.2026",
+      "title": "Pronomen-Reihen & Aufforderungssätze-Finish",
+      "subject": "Deutsch",
+      "topic": "Pronomen & Aufforderung",
+      "dateBadge": "Check 5",
+      "description": "Meistere die letzten Feinheiten bei Besitz- und Rückbezugs-Pronomen sowie knifflige Fahrrad-Aufforderungssätze in Einzahl und Mehrzahl.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Pronomen-Passgenauigkeit & Fahrrad-Aufforderungen",
+        "content": "Noch einmal die zwei wichtigsten Feinheiten vor dem Test:\n\n1. Pronomen müssen GENAU zur Person passen:\n   • Peter (männlich, er) → SEIN Geld wurde gestohlen. ER geht zur Polizei. (NICHT „Ihr Geld“!)\n   • Susi (weiblich, sie) → Sie fährt mit IHREN Schwestern. SIE freuen SICH sehr.\n   • Toni kauft SICH neue Schuhe. Sie gehören jetzt IHM.\n   • Besitz-Reihe: meine – deine – seine – ihre – unsere – eure – ihre\n   • Rückbezugs-Reihe: mich – dich – sich – uns – euch – sich\n\n2. Knifflige Aufforderungssätze bei Fahrradregeln:\n   • „den Helm nicht vergessen“ → Vergiss den Helm nicht! (Einzahl) • Vergesst den Helm nicht! (Mehrzahl)\n   • „den Abstand zum Vordermann einhalten“ → Halte den Abstand zum Vordermann ein! (trennbares Verb!)\n   • „das Fahrrad richtig abstellen“ → Stelle das Fahrrad richtig ab! (Mehrzahl: Stellt ... ab!)\n   • „nach vorne schauen“ → Schaue nach vorne! (Mehrzahl: Schaut nach vorne!)"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-gp-pa-1",
+          "text": "Ich prüfe bei jedem Pronomen genau, auf welche Person es sich bezieht (er → sein/ihm, sie → ihr/ihren).",
+          "category": "Pronomen-Bezug"
+        },
+        {
+          "id": "chk-gp-pa-2",
+          "text": "Ich kann die ganze Besitz-Reihe (meine ... eure) und Rückbezugs-Reihe (mich ... euch) auswendig.",
+          "category": "Pronomen-Reihen"
+        },
+        {
+          "id": "chk-gp-pa-3",
+          "text": "Ich bilde starke und trennbare Aufforderungssätze (Vergiss!, Halte ... ein!, Stellt ... ab!) fehlerfrei.",
+          "category": "Aufforderungssätze"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-gp-pa-01",
+          "prompt": "Welches Pronomen passt genau zu Peter? „Peter ist sauer. ... Geld wurde gestohlen.“",
+          "context": "Prüfe genau, auf welche Person sich das Pronomen bezieht!",
+          "interactionType": "choice",
+          "options": [
+            "Ihr Geld wurde gestohlen.",
+            "Sein Geld wurde gestohlen.",
+            "Euer Geld wurde gestohlen.",
+            "Unser Geld wurde gestohlen."
+          ],
+          "correctAnswers": [
+            "Sein Geld wurde gestohlen."
+          ],
+          "hint": "Peter ist ein einzelner Junge („er“) – welches Besitz-Fürwort gehört zu „er“?",
+          "placeholder": "Wähle den richtigen Satz...",
+          "sampleSolution": "Sein Geld wurde gestohlen. (er → sein)"
+        },
+        {
+          "id": "lg-gp-pa-02",
+          "prompt": "Ergänze das fehlende Pronomen in der Reihe: „Wir putzen unsere Zähne. Ihr putzt ... Zähne.“",
+          "context": "Schreibe nur das eine fehlende Wort auf.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "eure"
+          ],
+          "hint": "Welches Besitz-Fürwort passt zu „ihr“?",
+          "placeholder": "Pronomen eingeben...",
+          "sampleSolution": "eure (Ihr putzt eure Zähne.)"
+        },
+        {
+          "id": "lg-gp-pa-03",
+          "prompt": "Ergänze das passende Pronomen: „Toni kauft sich neue Schuhe. Sie gehören jetzt ...“",
+          "context": "Die Schuhe gehören Toni (einem Jungen).",
+          "interactionType": "input",
+          "correctAnswers": [
+            "ihm"
+          ],
+          "hint": "Frage: Wem gehören die Schuhe jetzt?",
+          "placeholder": "Pronomen eingeben...",
+          "sampleSolution": "ihm"
+        },
+        {
+          "id": "lg-gp-pa-04",
+          "prompt": "Welche Rückbezugs-Reihe (Reflexivpronomen) zu „sich ärgern“ ist komplett richtig?",
+          "context": "Prüfe alle sechs Personen von ich bis sie.",
+          "interactionType": "choice",
+          "options": [
+            "mich – dich – ihn – uns – euch – sie",
+            "mir – dir – sich – uns – euch – sich",
+            "mich – dich – sich – uns – euch – sich",
+            "mein – dein – sein – unser – euer – ihr"
+          ],
+          "correctAnswers": [
+            "mich – dich – sich – uns – euch – sich"
+          ],
+          "hint": "Sprich im Kopf mit: „Ich ärgere ..., du ärgerst ..., er ärgert ..., wir ärgern ..., ihr ärgert ..., sie ärgern ...“.",
+          "placeholder": "Wähle die richtige Reihe...",
+          "sampleSolution": "mich – dich – sich – uns – euch – sich"
+        },
+        {
+          "id": "lg-gp-pa-05",
+          "prompt": "Fahrradregel für ein einzelnes Kind: „den Helm nicht vergessen“. Schreibe den Aufforderungssatz:",
+          "context": "Achtung: Bei „vergessen“ ändert sich in der Einzahl der Selbstlaut!",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Vergiss den Helm nicht!",
+            "Vergiss den Helm nicht"
+          ],
+          "hint": "Denke an „du vergisst“ – lass das Pronomen und die Endung weg und stelle das Verb ganz nach vorn.",
+          "placeholder": "Aufforderungssatz eingeben...",
+          "sampleSolution": "Vergiss den Helm nicht!"
+        },
+        {
+          "id": "lg-gp-pa-06",
+          "prompt": "Bilde aus den Bausteinen einen Aufforderungssatz (Einzahl) mit trennbarem Verb:",
+          "context": "Denke daran, wo Verb und Vorsilbe stehen müssen.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "zum vordermann",
+            "ein",
+            "den abstand",
+            "halte"
+          ],
+          "correctAnswers": [
+            "halte den abstand zum vordermann ein"
+          ],
+          "hint": "Der gebeugte Teil des Verbs steht ganz vorn, die abgetrennte Vorsilbe ganz am Ende.",
+          "placeholder": "Ordne die Satzbausteine...",
+          "sampleSolution": "Halte den Abstand zum Vordermann ein!"
+        },
+        {
+          "id": "lg-gp-pa-07",
+          "prompt": "Du rufst der ganzen Gruppe zu: „das Fahrrad richtig abstellen“. Welcher Aufforderungssatz stimmt?",
+          "context": "Achte auf Mehrzahl und die trennbare Vorsilbe.",
+          "interactionType": "choice",
+          "options": [
+            "Stellt das Fahrrad richtig ab!",
+            "Stelle das Fahrrad richtig ab!",
+            "Abstellt das Fahrrad richtig!",
+            "Ihr stellt das Fahrrad richtig ab!"
+          ],
+          "correctAnswers": [
+            "Stellt das Fahrrad richtig ab!"
+          ],
+          "hint": "Für mehrere Kinder brauchst du die ihr-Form ohne das Wort „ihr“ – und die Vorsilbe wandert nach hinten.",
+          "placeholder": "Wähle die richtige Mehrzahl...",
+          "sampleSolution": "Stellt das Fahrrad richtig ab!"
+        },
+        {
+          "id": "lg-gp-pa-08",
+          "prompt": "Klicke auf alle drei Pronomen in diesen zwei Sätzen:",
+          "context": "Prüfe Personal-, Besitz- und Rückbezugs-Pronomen!",
+          "interactionType": "word_select",
+          "words": [
+            "Morgen",
+            "fährt",
+            "Susi",
+            "mit",
+            "ihren",
+            "Schwestern",
+            "weg.",
+            "Sie",
+            "freuen",
+            "sich",
+            "sehr."
+          ],
+          "correctAnswers": [
+            "ihren Sie sich"
+          ],
+          "hint": "Im ersten Satz steht ein Besitz-Pronomen, im zweiten Satz stehen ein Personalpronomen und ein Rückbezugs-Pronomen.",
+          "sampleSolution": "ihren, Sie, sich"
+        },
+        {
+          "id": "lg-gp-pa-09",
+          "prompt": "Welche Aufforderung für mehrere Kinder gehört zu der Regel „nach vorne schauen“?",
+          "context": "Prüfe Verbform, Satzstellung und Satzzeichen genau.",
+          "interactionType": "choice",
+          "options": [
+            "Schau bitte nach vorne!",
+            "Ihr schaut nach vorne.",
+            "Schaut ihr nach vorne?",
+            "Schaut nach vorne!"
+          ],
+          "correctAnswers": [
+            "Schaut nach vorne!"
+          ],
+          "hint": "Für mehrere Personen brauchst du die ihr-Form direkt am Satzanfang ohne Pronomen und mit Ausrufezeichen.",
+          "placeholder": "Wähle den richtigen Satz...",
+          "sampleSolution": "Schaut nach vorne!"
+        }
+      ]
+    }
+  ]
+}

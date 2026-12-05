@@ -1,0 +1,15 @@
+{
+  "slug": "englisch-new-york",
+  "name": "Englisch: USA, New York, High School & Thanksgiving",
+  "grade": "Mittelstufe • Wortschatz & Speaking",
+  "schoolType": "Wortschatz, Landeskunde & Speaking",
+  "subject": "Englisch",
+  "avatarLetter": "E",
+  "notesForTeacher": "Didaktischer Schwerpunkt: Themenwortschatz & Landeskunde USA – New York City (Reise, Hotel, Skyline, Opposites), US High School Life & Electives, School Events & Farm Blog sowie Thanksgiving Traditions inklusive strukturierter Speaking Labs.",
+  "units": [
+    "unit-01-01-2026.json",
+    "unit-02-01-2026.json",
+    "unit-03-01-2026.json",
+    "unit-04-01-2026.json"
+  ]
+}

@@ -1,0 +1,694 @@
+{
+  "id": "englisch-grammatik-modul-3",
+  "date": "03.01.2026",
+  "title": "Modul 3: Vertiefung – going-to future, Zeitenvergleich, Komparativ & E-Mail-Textaufgaben",
+  "description": "Kompakte Trainingsrunde zu going-to future („is going to go“), Simple Past vs. Simple Present, Adjektivsteigerung im Komparativ sowie zwei alltagsnahen Textverstehens- und E-Mail-Aufgaben.",
+  "tasks": [
+    {
+      "id": "enggram-eng-d5-going-to-past-present",
+      "topicSlug": "going-to-future-past-present",
+      "date": "03.01.2026",
+      "title": "Englisch: going-to future („is going to go“) & Simple Past vs. Simple Present",
+      "subject": "Englisch",
+      "topic": "going-to future & Zeiten",
+      "dateBadge": "going-to future & Zeiten",
+      "description": "Übe Zukunftspläne mit going to (besonders bei dem Verb go: is going to go) und unterscheide sicher zwischen Gewohnheiten im Simple Present und abgeschlossener Vergangenheit im Simple Past.",
+      "type": "input",
+      "readingText": {
+        "title": "Wissensbox: going-to future, Simple Present & Simple Past",
+        "content": "Schau bei jedem Satz auf das Signalwort und überlege, ob es um Alltag, Vergangenheit oder einen Zukunftsplan geht:\n\n1. going-to future (Pläne für die Zukunft: tomorrow, next Saturday, this weekend):\n   • Bildung: am / is / are + going to + Grundform\n   • ACHTUNG bei dem Verb „go“: Das Wort „go“ kommt zweimal vor (einmal in „going to“, einmal als das eigentliche Verb)!\n     – Bejahte Form: Mia is going to go to the cinema tomorrow. (NIEMALS das zweite go weglassen!)\n     – Verneinte Form: We aren't going to go by train.\n     – Frage: Is Lena going to go to the lake?\n\n2. Simple Present (Gewohnheiten & Alltag: always, every Friday, usually):\n   • Grundform (bei he / she / it mit -s oder -es: Ben rides, Mia watches)\n   • Verneinung: don't / doesn't + Grundform (She doesn't eat broccoli.)\n\n3. Simple Past (Vergangenheit: yesterday, last Tuesday, last month):\n   • regelmäßig + -ed (visited, cooked) / unregelmäßig 2. Form (buy -> bought, go -> went)\n   • Verneinung: didn't + Grundform (Luca didn't finish his homework.)",
+        "source": "English Grammar • Tenses & going-to future"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-d5-gf-1",
+          "text": "Ich lasse bei „is going to go“ das zweite Verb go nicht weg.",
+          "category": "going-to future"
+        },
+        {
+          "id": "chk-d5-gf-2",
+          "text": "Ich trenne Gewohnheiten (Simple Present) sauber von Vergangenem (Simple Past).",
+          "category": "Zeitenwahl"
+        },
+        {
+          "id": "chk-d5-gf-3",
+          "text": "Ich verneine richtig mit doesn't / don't (Present) und didn't + Grundform (Past).",
+          "category": "Verneinung"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "enggram-d5-gf-01",
+          "prompt": "Welcher Satz mit „going to“ und dem Verb „go“ ist für einen Plan morgen richtig?",
+          "context": "Achte auf alle Teile: Form von be + going to + Grundform go.",
+          "interactionType": "choice",
+          "options": [
+            "Tomorrow, Mia going to go to the cinema.",
+            "Tomorrow, Mia is going to go to the cinema.",
+            "Tomorrow, Mia is go to the cinema soon.",
+            "Tomorrow, Mia is going to goes to the cinema."
+          ],
+          "correctAnswers": [
+            "Tomorrow, Mia is going to go to the cinema."
+          ],
+          "placeholder": "Wähle den richtigen Satz...",
+          "hint": "Nach is + going to bleibt das Vollverb am Ende unverändert in der Grundform.",
+          "sampleSolution": "Tomorrow, Mia is going to go to the cinema."
+        },
+        {
+          "id": "enggram-d5-gf-02",
+          "prompt": "Bilde das going-to future mit dem Verb „go“: „Next Saturday, Tom ... (go) to his friend's birthday party.“",
+          "context": "Schreibe alle vier Wörter hinter Tom bis zur Klammer auf.",
+          "interactionType": "input",
+          "placeholder": "Zukunftsform eingeben...",
+          "correctAnswers": [
+            "is going to go",
+            "'s going to go"
+          ],
+          "hint": "Nach der passenden Einzahlform von be und going to folgt noch die Grundform des Verbs aus der Klammer.",
+          "sampleSolution": "is going to go (Tom = he -> is going to + go)."
+        },
+        {
+          "id": "enggram-d5-gf-03",
+          "prompt": "Wie verneinst du diesen Zukunftsplan richtig: „We ... (not go) by train next Sunday.“?",
+          "context": "Setze not direkt an die passende Form von be für we.",
+          "interactionType": "choice",
+          "options": [
+            "Die richtige Form lautet don't going to go",
+            "Die richtige Form lautet aren't go to go",
+            "Die richtige Form lautet didn't going to go",
+            "Die richtige Form lautet aren't going to go"
+          ],
+          "correctAnswers": [
+            "Die richtige Form lautet aren't going to go"
+          ],
+          "placeholder": "Wähle die richtige Verneinung...",
+          "hint": "Verneine direkt die Pluralform von be vor going to und dem Grundverb.",
+          "sampleSolution": "aren't going to go"
+        },
+        {
+          "id": "enggram-d5-gf-04",
+          "prompt": "Ordne die Bausteine zu einer Frage im going-to future über das Wochenende:",
+          "context": "Bei einer Frage steht is ganz vorne vor dem Namen.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "to the lake",
+            "this weekend",
+            "going to go",
+            "is",
+            "lena"
+          ],
+          "correctAnswers": [
+            "is lena going to go to the lake this weekend"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Starte mit dem Hilfsverb is, nenne dann die Person, danach going to go mit Ziel und Zeit.",
+          "sampleSolution": "Is Lena going to go to the lake this weekend?"
+        },
+        {
+          "id": "enggram-d5-gf-05",
+          "prompt": "Welche Zeitform passt zur regelmäßigen Gewohnheit: „Every Friday afternoon, Ben ... (ride) his bike to basketball training.“?",
+          "context": "Every Friday signalisiert das Simple Present.",
+          "interactionType": "choice",
+          "options": [
+            "Die richtige Form lautet rides",
+            "Die richtige Form lautet rode",
+            "Die richtige Form lautet riding",
+            "Die richtige Form lautet rided"
+          ],
+          "correctAnswers": [
+            "Die richtige Form lautet rides"
+          ],
+          "placeholder": "Wähle die passende Verbform...",
+          "hint": "Every Friday zeigt etwas Regelmäßiges in der Gegenwart; denke bei Ben an die 3. Person Einzahl.",
+          "sampleSolution": "rides (he/she/it im Simple Present bekommt ein -s)."
+        },
+        {
+          "id": "enggram-d5-gf-06",
+          "prompt": "Setze das Verb ins Simple Past: „Last Tuesday, Hannah ... (buy) two tickets for the school concert.“",
+          "context": "Das Verb buy ist in der Vergangenheit unregelmäßig.",
+          "interactionType": "input",
+          "placeholder": "Verbform im Simple Past...",
+          "correctAnswers": [
+            "bought"
+          ],
+          "hint": "Last Tuesday steht in der Vergangenheit; das Verb in der Klammer hat eine bekannte unregelmäßige 2. Form.",
+          "sampleSolution": "bought (buy -> bought)"
+        },
+        {
+          "id": "enggram-d5-gf-07",
+          "prompt": "Welcher verneinte Satz beschreibt etwas aus der Vergangenheit richtig?",
+          "context": "Das Signalwort Yesterday verlangt das Simple Past.",
+          "interactionType": "choice",
+          "options": [
+            "Yesterday, Luca doesn't finish his homework.",
+            "Yesterday, Luca didn't finished his homework.",
+            "Yesterday, Luca didn't finish his homework.",
+            "Yesterday, Luca not finished his homework."
+          ],
+          "correctAnswers": [
+            "Yesterday, Luca didn't finish his homework."
+          ],
+          "placeholder": "Wähle den fehlerfreien Satz...",
+          "hint": "Nach dem verneinten Past-Hilfsverb steht das Vollverb immer wieder in der unveränderten Grundform.",
+          "sampleSolution": "Yesterday, Luca didn't finish his homework."
+        },
+        {
+          "id": "enggram-d5-gf-08",
+          "prompt": "Verneine im Simple Present: „My little sister ... (not eat) broccoli because she prefers carrots.“",
+          "context": "Der ganze Satz drückt eine Gewohnheit in der Gegenwart aus.",
+          "interactionType": "input",
+          "placeholder": "Verneinung eingeben...",
+          "correctAnswers": [
+            "doesn't eat",
+            "does not eat"
+          ],
+          "hint": "My little sister entspricht she — wähle die passende Verneinungsform von do in der Gegenwart plus Grundform.",
+          "sampleSolution": "doesn't eat (oder does not eat)"
+        },
+        {
+          "id": "enggram-d5-gf-09",
+          "prompt": "Klicke im Satz auf die beiden Wörter, die als Signalwort zeigen, dass du hier das Simple Past brauchst:",
+          "context": "Dieses Signalwort benennt einen vergangenen Zeitraum.",
+          "interactionType": "word_select",
+          "words": [
+            "Last",
+            "month,",
+            "our",
+            "class",
+            "visited",
+            "a",
+            "science",
+            "museum",
+            "in",
+            "Nuremberg."
+          ],
+          "correctAnswers": [
+            "Last month"
+          ],
+          "placeholder": "Klicke auf das Signalwort...",
+          "hint": "Suche die Zeitangabe für die Vergangenheit ganz am Anfang des Satzes.",
+          "sampleSolution": "Last month"
+        },
+        {
+          "id": "enggram-d5-gf-10",
+          "prompt": "Welche Verbform ergänzt diesen Satz logisch und richtig: „I already packed my backpack because we ... (go) on a trip tomorrow.“?",
+          "context": "Schau auf das Signalwort tomorrow ganz am Ende des Satzes.",
+          "interactionType": "choice",
+          "options": [
+            "Am besten passt went für gestern",
+            "Am besten passt are going to go",
+            "Am besten passt always go im Alltag",
+            "Am besten passt didn't go gestern"
+          ],
+          "correctAnswers": [
+            "Am besten passt are going to go"
+          ],
+          "placeholder": "Wähle die passende Form...",
+          "hint": "Der Rucksack ist für morgen schon gepackt — hier geht es um einen festen Zukunftsplan.",
+          "sampleSolution": "are going to go (Zukunftsplan für tomorrow mit we)."
+        }
+      ]
+    },
+    {
+      "id": "enggram-eng-d5-komparativ",
+      "topicSlug": "komparativ-vergleiche-praxis",
+      "date": "03.01.2026",
+      "title": "Englisch: Komparativ – Adjektive richtig steigern & vergleichen",
+      "subject": "Englisch",
+      "topic": "Komparativ & Vergleiche",
+      "dateBadge": "Komparativ & Vergleiche",
+      "description": "Übe alle wichtigen Steigerungsformen im Englischen: kurze Adjektive (+ -er / Verdopplung), Endung -y (-ier), lange Adjektive (more ...), unregelmäßige Formen (better, worse) und das Vergleichswort than.",
+      "type": "input",
+      "readingText": {
+        "title": "Wissensbox: Die 4 Regeln für den Komparativ",
+        "content": "Wenn du zwei Personen, Dinge oder Tage vergleichst, brauchst du den Komparativ und „than“:\n\n1. Kurze Adjektive (1 Silbe) → + -er:\n   • fast → faster\n   • Verdopplung (kurzer Vokal + 1 Konsonant am Ende): thin → thinner, big → bigger, hot → hotter\n\n2. Adjektive auf Konsonant + -y → -y wird zu -ier:\n   • busy → busier, funny → funnier, heavy → heavier\n\n3. Lange Adjektive (ab 2/3 Silben, nicht auf -y) → more + Adjektiv:\n   • comfortable → more comfortable, exciting → more exciting\n\n4. Unregelmäßige Formen & Vergleichswort:\n   • good → better | bad → worse\n   • „als“ heißt beim Vergleich immer „than“ (mit a, niemals then!).",
+        "source": "English Grammar • Comparative"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-d5-kp-1",
+          "text": "Ich verdopple bei kurzen Adjektiven wie thin -> thinner und ändere -y zu -ier.",
+          "category": "Schreibregeln"
+        },
+        {
+          "id": "chk-d5-kp-2",
+          "text": "Ich nutze more bei langen Adjektiven und kenne good -> better sowie bad -> worse.",
+          "category": "Lange & unregelmäßige Formen"
+        },
+        {
+          "id": "chk-d5-kp-3",
+          "text": "Ich verwende beim Vergleichen immer than mit a.",
+          "category": "Vergleichswort"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "enggram-d5-kp-01",
+          "prompt": "Wie lautet der richtige Komparativ von „thin“ in diesem Satz: „This paper is ... than cardboard.“?",
+          "context": "Achte auf den kurzen Vokal vor dem einzelnen n.",
+          "interactionType": "choice",
+          "options": [
+            "Die richtige Form lautet thiner",
+            "Die richtige Form lautet more thin",
+            "Die richtige Form lautet thinner",
+            "Die richtige Form lautet thinnest"
+          ],
+          "correctAnswers": [
+            "Die richtige Form lautet thinner"
+          ],
+          "placeholder": "Wähle die passende Form...",
+          "hint": "Nach einem kurzen Vokal und einem einzelnen Konsonanten verdoppelst du den Endbuchstaben vor -er.",
+          "sampleSolution": "thinner"
+        },
+        {
+          "id": "enggram-d5-kp-02",
+          "prompt": "Setze das Adjektiv auf -y in den Komparativ: „Saturday mornings are ... (busy) than Sunday mornings.“",
+          "context": "Schau auf die letzten beiden Buchstaben von busy.",
+          "interactionType": "input",
+          "placeholder": "Komparativ eingeben...",
+          "correctAnswers": [
+            "busier"
+          ],
+          "hint": "Bei Konsonant plus y am Wortende verwandelt sich das y vor -er in ein i.",
+          "sampleSolution": "busier"
+        },
+        {
+          "id": "enggram-d5-kp-03",
+          "prompt": "Welche Steigerung passt in den Satz: „Our new sofa is ... (comfortable) than the old wooden chairs.“?",
+          "context": "comfortable ist ein langes Wort mit mehreren Silben.",
+          "interactionType": "choice",
+          "options": [
+            "Die Form lautet more comfortable",
+            "Die Form lautet comfortabler",
+            "Die Form lautet most comfortable",
+            "Die Form lautet comfortablier"
+          ],
+          "correctAnswers": [
+            "Die Form lautet more comfortable"
+          ],
+          "placeholder": "Wähle die passende Form...",
+          "hint": "Lange Adjektive mit drei oder mehr Silben steigert man im Englischen mit einem eigenen Wort davor.",
+          "sampleSolution": "more comfortable"
+        },
+        {
+          "id": "enggram-d5-kp-04",
+          "prompt": "Welcher unregelmäßige Komparativ von „good“ passt hier: „Ben's second drawing looks much ... (good) than his first one.“?",
+          "context": "Verwende die unregelmäßige Steigerungsform von good.",
+          "interactionType": "input",
+          "placeholder": "Unregelmäßiger Komparativ...",
+          "correctAnswers": [
+            "better"
+          ],
+          "hint": "Das deutsche Wort heißt besser — wie heißt diese bekannte unregelmäßige Form auf Englisch?",
+          "sampleSolution": "better"
+        },
+        {
+          "id": "enggram-d5-kp-05",
+          "prompt": "Welcher ganze Vergleichssatz ist komplett richtig geschrieben?",
+          "context": "Prüfe Steigerungsform und Vergleichswort in jedem Satz ganz genau.",
+          "interactionType": "choice",
+          "options": [
+            "A cheetah is faster then a brown horse.",
+            "A cheetah is more fast than a brown horse.",
+            "A cheetah is fastter than a brown horse.",
+            "A cheetah is faster than a brown horse."
+          ],
+          "correctAnswers": [
+            "A cheetah is faster than a brown horse."
+          ],
+          "placeholder": "Wähle den fehlerfreien Satz...",
+          "hint": "Kurzes Adjektiv mit -er (ohne Verdopplung bei st am Ende) plus das Vergleichswort mit a.",
+          "sampleSolution": "A cheetah is faster than a brown horse."
+        },
+        {
+          "id": "enggram-d5-kp-06",
+          "prompt": "Setze das Adjektiv in den Komparativ: „The storm today was ... (bad) than the rain last Monday.“",
+          "context": "Auch bad wird im Englischen unregelmäßig gesteigert.",
+          "interactionType": "input",
+          "placeholder": "Komparativ eingeben...",
+          "correctAnswers": [
+            "worse"
+          ],
+          "hint": "Es bedeutet schlimmer auf Englisch und ist eine völlig eigene Form statt badder.",
+          "sampleSolution": "worse (bad -> worse)"
+        },
+        {
+          "id": "enggram-d5-kp-07",
+          "prompt": "Klicke im Satz auf das englische Vergleichswort für „als“:",
+          "context": "Dieses kurze Wort verbindet die beiden verglichenen Dinge.",
+          "interactionType": "word_select",
+          "words": [
+            "Cycling",
+            "uphill",
+            "is",
+            "much",
+            "harder",
+            "than",
+            "riding",
+            "down",
+            "the",
+            "street."
+          ],
+          "correctAnswers": [
+            "than"
+          ],
+          "placeholder": "Klicke auf das Vergleichswort...",
+          "hint": "Suche das kurze Wort mit vier Buchstaben direkt hinter dem gesteigerten Adjektiv.",
+          "sampleSolution": "than"
+        },
+        {
+          "id": "enggram-d5-kp-08",
+          "prompt": "Ordne die Bausteine zu einem vollständigen englischen Vergleichssatz:",
+          "context": "Vergleiche den Preis von zwei Fahrzeugen miteinander.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "than a new car",
+            "is cheaper",
+            "this red bike"
+          ],
+          "correctAnswers": [
+            "this red bike is cheaper than a new car"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle das rote Fahrrad an den Anfang, dann das Verb mit Steigerung und zuletzt den Vergleich.",
+          "sampleSolution": "This red bike is cheaper than a new car."
+        }
+      ]
+    },
+    {
+      "id": "enggram-eng-d5-textverstehen",
+      "topicSlug": "englisch-textverstehen-praxis",
+      "date": "03.01.2026",
+      "title": "Englisch: Textverstehen – Fakten finden, ganze Sätze & Vokabeln",
+      "subject": "Englisch",
+      "topic": "Textverstehen & Textaufgaben",
+      "dateBadge": "Textverstehen & Textaufgaben",
+      "description": "Lies den englischen Text über ein Winter-Wochenende genau durch, finde Details für Tabellen heraus, erschließe Vokabeln aus dem Text und formuliere ganze Antwortsätze.",
+      "type": "input",
+      "readingText": {
+        "title": "Reading Text: A Winter Weekend near Munich",
+        "content": "Last weekend, Mia and her brother Luca visited their grandparents in a small village near Munich. On Saturday morning, they went to an ice rink in the town centre. Luca skated faster than Mia, and both children laughed a lot. After skating, Grandma cooked warm vegetable soup in her kitchen.\n\nEvery winter, the village has a cosy Christmas market on the main square. Mia always drinks hot apple juice there, while Luca usually buys roasted chestnuts. They don't stay outside very long when the wind gets icy.\n\nNext Saturday, Mia is going to go sledging on the big hill behind the village. Her cousin Max is going to bring his wooden sledge at 2 p.m. Luca isn't going to go sledging because he prefers to build a huge snowman in the garden.",
+        "source": "English Reading Comprehension • Winter Story"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-d5-tv-1",
+          "text": "Ich finde genaue Angaben wie Ort oder Uhrzeit im passenden Absatz.",
+          "category": "Scanning"
+        },
+        {
+          "id": "chk-d5-tv-2",
+          "text": "Ich überprüfe Aussagen mit dem Text und achte auf Zeitformen.",
+          "category": "Textbelege"
+        },
+        {
+          "id": "chk-d5-tv-3",
+          "text": "Ich antworte bei offenen Fragen in ganzen englischen Sätzen mit Subjekt und Verb.",
+          "category": "Ganze Sätze"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "enggram-d5-tv-01",
+          "prompt": "Tabellen-Eintrag (Ort): Wohin gingen Mia und Luca am Samstagmorgen? Antworte auf Englisch.",
+          "context": "Schau im zweiten Satz des ersten Absatzes genau nach.",
+          "interactionType": "input",
+          "placeholder": "Englischen Ort eingeben...",
+          "correctAnswers": [
+            "to an ice rink",
+            "an ice rink",
+            "to the ice rink",
+            "the ice rink",
+            "ice rink",
+            "to an ice rink in the town centre",
+            "ice rink in the town centre"
+          ],
+          "hint": "Suche im ersten Absatz die englische Ortsangabe direkt hinter „they went“.",
+          "sampleSolution": "to an ice rink (in the town centre)"
+        },
+        {
+          "id": "enggram-d5-tv-02",
+          "prompt": "Wer war laut dem ersten Absatz auf dem Eis schneller unterwegs?",
+          "context": "Prüfe die Textstelle mit dem Komparativ im ersten Absatz.",
+          "interactionType": "choice",
+          "options": [
+            "Grandma war schneller als beide Kinder",
+            "Mia war schneller als ihr Bruder Luca",
+            "Luca war schneller als seine Schwester Mia",
+            "Beide fuhren genau im gleichen Tempo"
+          ],
+          "correctAnswers": [
+            "Luca war schneller als seine Schwester Mia"
+          ],
+          "placeholder": "Wähle die richtige Aussage...",
+          "hint": "Lies im ersten Absatz genau den Satz mit „faster than“.",
+          "sampleSolution": "Luca war schneller als seine Schwester Mia („Luca skated faster than Mia“)."
+        },
+        {
+          "id": "enggram-d5-tv-03",
+          "prompt": "Vokabel im Text: Welches zweigliedrige englische Wort aus dem zweiten Absatz passt in die Lücke? „Every winter, the village has a cosy ... on the main square.“",
+          "context": "Übernimm das passende Nomen aus zwei Wörtern buchstabengenau aus dem zweiten Absatz.",
+          "interactionType": "input",
+          "placeholder": "Englische Wörter eingeben...",
+          "correctAnswers": [
+            "Christmas market",
+            "a Christmas market"
+          ],
+          "hint": "Lies den ersten Satz des zweiten Absatzes — achte auf die Großschreibung des ersten Wortes.",
+          "sampleSolution": "Christmas market"
+        },
+        {
+          "id": "enggram-d5-tv-04",
+          "prompt": "Warum will Luca am nächsten Samstag laut dem dritten Absatz nicht mit Schlitten fahren?",
+          "context": "Suche im letzten Satz nach dem Grund mit „because“.",
+          "interactionType": "choice",
+          "options": [
+            "Weil er lieber einen riesigen Schneemann im Garten baut",
+            "Weil er am Nachmittag zurück nach München fährt",
+            "Weil er seinem Cousin beim Einkaufen auf dem Markt hilft",
+            "Weil er eine warme Gemüsesuppe in der Küche kocht"
+          ],
+          "correctAnswers": [
+            "Weil er lieber einen riesigen Schneemann im Garten baut"
+          ],
+          "placeholder": "Wähle den richtigen Grund...",
+          "hint": "Lies den allerletzten Satz des Textes ganz bis zum Ende durch.",
+          "sampleSolution": "Weil er lieber einen riesigen Schneemann im Garten baut („he prefers to build a huge snowman in the garden“)."
+        },
+        {
+          "id": "enggram-d5-tv-05",
+          "prompt": "Tabellen-Eintrag (Uhrzeit): Um wie viel Uhr bringt Cousin Max nächsten Samstag seinen Holzschlitten mit?",
+          "context": "Schau im zweiten Satz des dritten Absatzes nach der Uhrzeit.",
+          "interactionType": "input",
+          "placeholder": "Uhrzeit eingeben...",
+          "correctAnswers": [
+            "2 p.m.",
+            "2 pm",
+            "at 2 p.m.",
+            "at 2 pm",
+            "14 Uhr",
+            "um 14 Uhr",
+            "14:00",
+            "um 14:00"
+          ],
+          "hint": "Die Zeitangabe steht direkt am Ende des Satzes über Cousin Max.",
+          "sampleSolution": "at 2 p.m."
+        },
+        {
+          "id": "enggram-d5-tv-06",
+          "prompt": "Ordne die Bausteine zu einem vollständigen englischen Antwortsatz über Mias Plan am nächsten Samstag:",
+          "context": "Nutze die Formulierung aus dem dritten Absatz.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "on the big hill",
+            "mia is going to go",
+            "sledging",
+            "next saturday"
+          ],
+          "correctAnswers": [
+            "next saturday mia is going to go sledging on the big hill",
+            "mia is going to go sledging on the big hill next saturday"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle die Zeitangabe ganz nach vorn oder ganz ans Ende; nach going to go folgt die Tätigkeit auf dem Hügel.",
+          "sampleSolution": "Next Saturday, Mia is going to go sledging on the big hill."
+        },
+        {
+          "id": "enggram-d5-tv-07",
+          "prompt": "Freies Schreiben in ganzen Sätzen: Beantworte die Frage auf Englisch: „What does Mia always drink at the Christmas market?“",
+          "context": "Schau in den zweiten Absatz und schreibe einen ganzen englischen Satz mit Subjekt und Verb. Vergleiche danach mit der Musterlösung.",
+          "interactionType": "input",
+          "isOpenEnded": true,
+          "placeholder": "Ganzen englischen Satz schreiben...",
+          "hint": "Beginne mit Mia als Subjekt und achte auf das -s am Verb im Simple Present.",
+          "sampleSolution": "Mia always drinks hot apple juice at the Christmas market."
+        },
+        {
+          "id": "enggram-d5-tv-08",
+          "prompt": "Freies Schreiben in ganzen Sätzen: Beantworte die Frage auf Englisch im Simple Past: „What did Grandma cook after skating?“",
+          "context": "Nimm die Informationen aus dem letzten Satz des ersten Absatzes.",
+          "interactionType": "input",
+          "isOpenEnded": true,
+          "placeholder": "Ganzen englischen Satz schreiben...",
+          "hint": "Verwende Grandma als Subjekt und die Vergangenheitsform cooked aus dem Text.",
+          "sampleSolution": "Grandma cooked warm vegetable soup in her kitchen after skating."
+        }
+      ]
+    },
+    {
+      "id": "enggram-eng-d5-textaufgaben-email",
+      "topicSlug": "englisch-textaufgaben-email-praxis",
+      "date": "03.01.2026",
+      "title": "Englisch: Textaufgaben 2 – E-Mail verstehen, Tabelle & ganze Sätze",
+      "subject": "Englisch",
+      "topic": "Textverstehen – E-Mail & Details",
+      "dateBadge": "Textverstehen – E-Mail & Details",
+      "description": "Lies Sophies E-Mail über den Ausflug nach Bristol aufmerksam durch, fülle kurze Tabellen-Infos aus, finde ein Wort aus dem Textzusammenhang und schreibe ganze englische Antwortsätze.",
+      "type": "input",
+      "readingText": {
+        "title": "Reading Text: Sophie's Email – Plans for Our Class Trip to Bristol",
+        "content": "From: sophie.baker@schoolmail.uk\nSubject: Plans for Our Class Trip to Bristol\n\nHi Sam,\n\nI hope you are well! Yesterday afternoon, our class talked about our upcoming school trip to Bristol. Last year, we went to a small village in Wales, and the bus ride took four hours. Everyone thinks Bristol is more exciting than the small village, because there are bigger museums and a famous harbour.\n\nEvery Wednesday, Mrs Taylor meets the travel group in Room 12 at 3:30 p.m. She always checks the packing list with us. On trips, students don't take heavy suitcases because a backpack is easier to carry.\n\nNext Friday morning, our class is going to go to Bristol by train! We are going to visit the science centre first, and afterwards we are going to go to an old ship museum near the river. I am really looking forward to the trip.\n\nSee you soon!\nSophie",
+        "source": "English Reading Comprehension • Email & Class Trip"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-d5-tv2-1",
+          "text": "Ich finde genaue Angaben (Ort, Raum, Zeit) direkt im passenden Absatz.",
+          "category": "Tabellen-Details"
+        },
+        {
+          "id": "chk-d5-tv2-2",
+          "text": "Ich erkenne Begründungen mit because und Vergleiche mit faster / bigger / easier.",
+          "category": "Textverständnis"
+        },
+        {
+          "id": "chk-d5-tv2-3",
+          "text": "Ich beantworte Fragen in ganzen englischen Sätzen mit der passenden Zeitform.",
+          "category": "Ganze Sätze"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "enggram-d5-tv2-01",
+          "prompt": "Tabellen-Eintrag (Ort): Wohin fuhr Sophies Klasse letztes Jahr auf Klassenfahrt? Antworte auf Englisch.",
+          "context": "Schau im ersten Absatz genau nach dem Satz mit „Last year“.",
+          "interactionType": "input",
+          "placeholder": "Englischen Ort eingeben...",
+          "correctAnswers": [
+            "to a small village in Wales",
+            "a small village in Wales",
+            "Wales",
+            "in Wales",
+            "a small village"
+          ],
+          "hint": "Suche im ersten Absatz die Ortsangabe direkt hinter „we went“.",
+          "sampleSolution": "to a small village in Wales"
+        },
+        {
+          "id": "enggram-d5-tv2-02",
+          "prompt": "Warum findet die Klasse Bristol spannender als das Ziel vom letzten Jahr?",
+          "context": "Lies das Ende des ersten Absatzes genau durch.",
+          "interactionType": "choice",
+          "options": [
+            "Weil die Busfahrt nach Bristol länger dauert",
+            "Weil das kleine Dorf größere Museen besitzt",
+            "Weil es in Bristol größere Museen gibt",
+            "Weil ihre Lehrerin direkt dort wohnt"
+          ],
+          "correctAnswers": [
+            "Weil es in Bristol größere Museen gibt"
+          ],
+          "placeholder": "Wähle die richtige Begründung...",
+          "hint": "Suche im ersten Absatz die Stelle direkt hinter „more exciting ... because“.",
+          "sampleSolution": "Weil es in Bristol größere Museen gibt („because there are bigger museums and a famous harbour“)."
+        },
+        {
+          "id": "enggram-d5-tv2-03",
+          "prompt": "Tabellen-Eintrag (Raum): In welchem Raum trifft Mrs Taylor die Reisegruppe jeden Mittwoch?",
+          "context": "Suche im ersten Satz des zweiten Absatzes nach der genauen Raumnummer.",
+          "interactionType": "input",
+          "placeholder": "Raumangabe eingeben...",
+          "correctAnswers": [
+            "Room 12",
+            "in Room 12",
+            "12"
+          ],
+          "hint": "Der Raum steht im zweiten Absatz direkt vor der Uhrzeit.",
+          "sampleSolution": "Room 12"
+        },
+        {
+          "id": "enggram-d5-tv2-04",
+          "prompt": "Warum nehmen die Schülerinnen und Schüler keinen schweren Koffer mit auf die Fahrt?",
+          "context": "Prüfe den letzten Satz des zweiten Absatzes.",
+          "interactionType": "choice",
+          "options": [
+            "Weil sich ein Rucksack leichter tragen lässt",
+            "Weil der Zug keine Taschen transportiert",
+            "Weil die Fahrt genau vier Stunden dauert",
+            "Weil alle schon am Mittwoch heimfahren"
+          ],
+          "correctAnswers": [
+            "Weil sich ein Rucksack leichter tragen lässt"
+          ],
+          "placeholder": "Wähle den passenden Grund...",
+          "hint": "Schau im zweiten Absatz nach dem Satz mit „heavy suitcases because ...“.",
+          "sampleSolution": "Weil sich ein Rucksack leichter tragen lässt („because a backpack is easier to carry“)."
+        },
+        {
+          "id": "enggram-d5-tv2-05",
+          "prompt": "Lückentext ohne deutsche Vorgabe: Welches englische Wort aus dem zweiten Absatz passt in die Lücke? „Every Wednesday, Mrs Taylor checks the ... list with the students.“",
+          "context": "Übernimm das fehlende englische Wort direkt vor list aus dem zweiten Absatz.",
+          "interactionType": "input",
+          "placeholder": "Englisches Wort eingeben...",
+          "correctAnswers": [
+            "packing",
+            "packing list"
+          ],
+          "hint": "Lies den zweiten Satz des zweiten Absatzes genau nach.",
+          "sampleSolution": "packing"
+        },
+        {
+          "id": "enggram-d5-tv2-06",
+          "prompt": "Ordne die Bausteine zu einem vollständigen englischen Antwortsatz über die Hinfahrt nach Bristol:",
+          "context": "Nutze den ersten Satz aus dem dritten Absatz.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "by train",
+            "our class",
+            "is going to go",
+            "to bristol",
+            "next friday"
+          ],
+          "correctAnswers": [
+            "next friday our class is going to go to bristol by train",
+            "our class is going to go to bristol by train next friday"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle unsere Klasse mit is going to go nach vorn, dann Ziel und Verkehrsmittel.",
+          "sampleSolution": "Next Friday, our class is going to go to Bristol by train."
+        },
+        {
+          "id": "enggram-d5-tv2-07",
+          "prompt": "Freies Schreiben in ganzen Sätzen: Beantworte die Frage auf Englisch im Simple Past: „How long did the bus ride to Wales take last year?“",
+          "context": "Schau in den zweiten Satz des ersten Absatzes und schreibe einen ganzen englischen Satz. Vergleiche danach mit der Musterlösung.",
+          "interactionType": "input",
+          "isOpenEnded": true,
+          "placeholder": "Ganzen englischen Satz schreiben...",
+          "hint": "Verwende die unregelmäßige Vergangenheitsform took aus dem ersten Absatz.",
+          "sampleSolution": "Last year, the bus ride to Wales took four hours."
+        },
+        {
+          "id": "enggram-d5-tv2-08",
+          "prompt": "Freies Schreiben in ganzen Sätzen: Beantworte die Frage auf Englisch mit going to: „Which two places is the class going to visit in Bristol?“",
+          "context": "Lies den zweiten Satz im dritten Absatz genau durch und formuliere einen ganzen Satz.",
+          "interactionType": "input",
+          "isOpenEnded": true,
+          "placeholder": "Ganzen englischen Satz schreiben...",
+          "hint": "Nenne die beiden Orte, die die Klasse zuerst und danach im dritten Absatz besucht.",
+          "sampleSolution": "First, the class is going to visit the science centre, and afterwards they are going to go to an old ship museum."
+        }
+      ]
+    }
+  ]
+}

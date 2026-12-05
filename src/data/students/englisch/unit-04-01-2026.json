@@ -1,0 +1,868 @@
+{
+  "id": "englisch-modul-4",
+  "date": "04.01.2026",
+  "title": "Modul 4: Thanksgiving Traditions, Feast, Travel & Speaking Lab",
+  "description": "Amerikanische Feiertagstraditionen rund um Thanksgiving, Festessen, Familienbesuche und Winterwetter mit abwechslungsreichen Wortschatz-, Satzbau- und Speaking-Übungen.",
+  "tasks": [
+    {
+      "id": "englisch-thanksgiving-traditions",
+      "topicSlug": "thanksgiving-traditions",
+      "date": "04.01.2026",
+      "title": "Thanksgiving Traditions: Holiday, Dinner & Winter Weather",
+      "subject": "Englisch",
+      "topic": "Thanksgiving & Traditions",
+      "dateBadge": "Thanksgiving Basics",
+      "description": "Amerikanische Feiertagstraditionen rund um Thanksgiving: Truthahn aus dem Ofen, Kürbiskuchen zum Nachtisch, winterliches Wetter und selbst gemachtes Essen mit der Familie.",
+      "type": "input",
+      "inputQuestions": [
+        {
+          "id": "jtg-01",
+          "prompt": "Am vierten Donnerstag im November feiern Familien in den USA ein großes Erntedankfest: '... is an important holiday in the USA.' Welcher englische Feiertagsname fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englischen Feiertagsnamen eintragen...",
+          "correctAnswers": [
+            "Thanksgiving",
+            "thanksgiving"
+          ],
+          "hint": "Setze die englischen Wörter für danken und geben zu einem großgeschriebenen Feiertagsnamen zusammen.",
+          "sampleSolution": "Thanksgiving"
+        },
+        {
+          "id": "jtg-02",
+          "prompt": "Welches traditionelle Gericht steht am Abend des großen amerikanischen Familienfestes bei vielen Familien im Mittelpunkt?",
+          "interactionType": "choice",
+          "options": [
+            "Grilled salmon with boiled potatoes",
+            "Roast turkey as the main dinner dish",
+            "Cheese sandwiches with green salad",
+            "Tomato soup with toasted white bread"
+          ],
+          "correctAnswers": [
+            "Roast turkey as the main dinner dish"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Überlege, welcher große Geflügelbraten typisch für das amerikanische Festessen im Herbst ist.",
+          "sampleSolution": "Roast turkey as the main dinner dish"
+        },
+        {
+          "id": "jtg-03",
+          "prompt": "Bringe die Satzbausteine darüber, wie das Festtagsessen zubereitet wird, in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "in the oven",
+            "for many hours",
+            "the dinner",
+            "is cooked"
+          ],
+          "correctAnswers": [
+            "The dinner is cooked in the oven for many hours.",
+            "For many hours, the dinner is cooked in the oven.",
+            "For many hours the dinner is cooked in the oven.",
+            "In the oven, the dinner is cooked for many hours.",
+            "In the oven the dinner is cooked for many hours."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst das Essen als Subjekt, dann das Verb und schließlich den Ort und die Dauer.",
+          "sampleSolution": "The dinner is cooked in the oven for many hours."
+        },
+        {
+          "id": "jtg-04",
+          "prompt": "Zum Nachtisch gibt es im Herbst oft einen typischen orangefarbenen Kuchen: 'For dessert, there's often ... pie.' Welches englische Wort für 'Kürbis' fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "pumpkin",
+            "a pumpkin"
+          ],
+          "hint": "Denke an das große, runde Herbstgemüse, das man auch zu Halloween schnitzt.",
+          "sampleSolution": "pumpkin"
+        },
+        {
+          "id": "jtg-05",
+          "prompt": "Klicke auf das englische Verb im Satz, das winterliches Wetter mit weißen Flocken beschreibt:",
+          "interactionType": "word_select",
+          "words": [
+            "In",
+            "late",
+            "November,",
+            "it",
+            "can",
+            "even",
+            "start",
+            "to",
+            "snow",
+            "during",
+            "the",
+            "afternoon."
+          ],
+          "correctAnswers": [
+            "snow"
+          ],
+          "placeholder": "Klicke auf das passende Verb...",
+          "hint": "Suche das Vollverb im Infinitiv direkt nach dem Wort 'to'.",
+          "sampleSolution": "snow"
+        },
+        {
+          "id": "jtg-06",
+          "prompt": "Was bedeutet der englische Ausdruck 'homemade food'?",
+          "interactionType": "choice",
+          "options": [
+            "Fertiggerichte aus dem Tiefkühlregal im Supermarkt",
+            "Schnelles Essen von einem kleinen Straßenstand",
+            "Teure Speisen aus einem bekannten Restaurant",
+            "Selbst zubereitetes Essen aus der eigenen Küche"
+          ],
+          "correctAnswers": [
+            "Selbst zubereitetes Essen aus der eigenen Küche"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Achte auf die beiden Wortteile für Zuhause und gemacht.",
+          "sampleSolution": "Selbst zubereitetes Essen aus der eigenen Küche"
+        },
+        {
+          "id": "jtg-07",
+          "prompt": "Du schaust aus dem Fenster und siehst genau jetzt weiße Flocken vom Himmel fallen: 'Look, it's ... !' Welche englische Verlaufsform (-ing-Form) von 'schneien' fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englische -ing-Form eintragen...",
+          "correctAnswers": [
+            "snowing"
+          ],
+          "hint": "Signalwörter wie 'Look!' verlangen im Englischen das Present Progressive mit der Endung -ing.",
+          "sampleSolution": "snowing"
+        },
+        {
+          "id": "jtg-08",
+          "prompt": "Bringe die Satzbausteine über einen gemütlichen Feiertag zu Hause in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "their homemade food",
+            "stay at home",
+            "and enjoy",
+            "people"
+          ],
+          "correctAnswers": [
+            "People stay at home and enjoy their homemade food."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle die Personen als Subjekt nach vorn und beschreibe danach, wo sie bleiben und was sie genießen.",
+          "sampleSolution": "People stay at home and enjoy their homemade food."
+        },
+        {
+          "id": "jtg-09",
+          "prompt": "Vokal-Rätsel: Ergänze die beiden fehlenden Vokale im englischen Wort für das Küchengerät zum Backen: '_ v _ n'.",
+          "interactionType": "input",
+          "placeholder": "Vollständiges Wort eintragen...",
+          "correctAnswers": [
+            "oven",
+            "the oven",
+            "an oven"
+          ],
+          "hint": "Darin werden Kuchen, Brot und Braten bei hoher Hitze gebacken.",
+          "sampleSolution": "oven"
+        },
+        {
+          "id": "jtg-10",
+          "prompt": "Du möchtest auf Englisch sagen, dass du gerade einen Kürbiskuchen als Nachspeise zubereitest. Welcher Satz ist korrekt?",
+          "interactionType": "choice",
+          "options": [
+            "I'm making pumpkin pie for dessert.",
+            "I'm doing apple soup for breakfast.",
+            "I'm cooking melon bread for lunch.",
+            "I'm buying onion cake for snacks."
+          ],
+          "correctAnswers": [
+            "I'm making pumpkin pie for dessert."
+          ],
+          "placeholder": "Passenden Satz auswählen...",
+          "hint": "Achte auf das richtige Verb beim Backen und die genaue Übersetzung für Kürbiskuchen und Nachtisch.",
+          "sampleSolution": "I'm making pumpkin pie for dessert."
+        },
+        {
+          "id": "jtg-11",
+          "prompt": "Vokal-Rätsel: Ergänze die fehlenden Vokale im englischen Wort für Truthahn: 't _ rk _ y'.",
+          "interactionType": "input",
+          "placeholder": "Vollständiges Wort eintragen...",
+          "correctAnswers": [
+            "turkey",
+            "a turkey"
+          ],
+          "hint": "Das gesuchte Wort hat sechs Buchstaben und bezeichnet das traditionelle Hauptgericht am großen Herbstfeiertag.",
+          "sampleSolution": "turkey"
+        },
+        {
+          "id": "jtg-12",
+          "prompt": "Klicke auf das englische Adjektiv im Satz, das ausdrückt, dass alle Speisen frisch zu Hause zubereitet wurden:",
+          "interactionType": "word_select",
+          "words": [
+            "Every",
+            "single",
+            "dish",
+            "on",
+            "the",
+            "long",
+            "table",
+            "is",
+            "homemade",
+            "today."
+          ],
+          "correctAnswers": [
+            "homemade"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche das zusammengesetzte Eigenschaftswort direkt nach 'is'.",
+          "sampleSolution": "homemade"
+        },
+        {
+          "id": "jtg-13",
+          "prompt": "In welchem Satzpaar werden die Verbformen 'snow' und 'snowing' grammatikalisch richtig verwendet?",
+          "interactionType": "choice",
+          "options": [
+            "It can start to snowing early, and look, it's snow outside!",
+            "It can start to snowing early, and look, it's snowing outside!",
+            "It can start to snow early, and look, it's snowing outside!",
+            "It can start to snow early, and look, it's snow outside!"
+          ],
+          "correctAnswers": [
+            "It can start to snow early, and look, it's snowing outside!"
+          ],
+          "placeholder": "Passendes Satzpaar auswählen...",
+          "hint": "Nach 'start to' steht immer die Grundform, während nach 'Look, it's ...' die Verlaufsform auf -ing folgt.",
+          "sampleSolution": "It can start to snow early, and look, it's snowing outside!"
+        },
+        {
+          "id": "jtg-14",
+          "prompt": "Vokal-Rätsel: Ergänze die beiden fehlenden Vokale im englischen Wort für Kürbis: 'p _ mpk _ n'.",
+          "interactionType": "input",
+          "placeholder": "Vollständiges Wort eintragen...",
+          "correctAnswers": [
+            "pumpkin",
+            "a pumpkin"
+          ],
+          "hint": "Schreibe das komplette englische Wort mit sieben Buchstaben für das orangefarbene Herbstgemüse auf.",
+          "sampleSolution": "pumpkin"
+        },
+        {
+          "id": "jtg-15",
+          "prompt": "Bringe die Satzbausteine über das Backen von Kuchen in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "in the oven",
+            "are baked",
+            "before dinner",
+            "pies"
+          ],
+          "correctAnswers": [
+            "Pies are baked in the oven before dinner.",
+            "Before dinner, pies are baked in the oven.",
+            "Before dinner pies are baked in the oven.",
+            "Pies are baked before dinner in the oven."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst die Kuchen als Subjekt, dann die Passivform des Verbs sowie Ort und Zeitpunkt.",
+          "sampleSolution": "Pies are baked in the oven before dinner."
+        },
+        {
+          "id": "jtg-16",
+          "prompt": "Welcher englische Satz drückt im amerikanischen Englisch richtig aus, dass der Erntedankfeiertag der Lieblingstag des Jahres ist?",
+          "interactionType": "choice",
+          "options": [
+            "Thanksgiving are my favorite weeks of the year.",
+            "Thanksgiving is my favorite day of the year.",
+            "Thanksgiving were my favorite days of the year.",
+            "Thanksgiving be my favorite hour of the year."
+          ],
+          "correctAnswers": [
+            "Thanksgiving is my favorite day of the year."
+          ],
+          "placeholder": "Passenden Satz auswählen...",
+          "hint": "Ein einzelner Feiertag steht im Singular und braucht deshalb die passende Verbform von 'to be' sowie das Wort für Tag.",
+          "sampleSolution": "Thanksgiving is my favorite day of the year."
+        },
+        {
+          "id": "jtg-17",
+          "prompt": "Vokal-Rätsel: Ergänze die vier fehlenden Vokale im englischen Wort für 'selbst gemacht': 'h _ m _ m _ d _'.",
+          "interactionType": "input",
+          "placeholder": "Vollständiges Wort eintragen...",
+          "correctAnswers": [
+            "homemade",
+            "home-made",
+            "home made"
+          ],
+          "hint": "Verbinde die beiden englischen Wörter für Zuhause und gemacht ohne Leerzeichen.",
+          "sampleSolution": "homemade"
+        },
+        {
+          "id": "jtg-18",
+          "prompt": "Welches Küchengerät beschreibt der Satz: 'Pies and roast meat are baked inside it for a long time'?",
+          "interactionType": "choice",
+          "options": [
+            "A deep kitchen sink",
+            "A wooden cutting board",
+            "A small metal spoon",
+            "A hot baking oven"
+          ],
+          "correctAnswers": [
+            "A hot baking oven"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Achte auf das Verb 'baked' und überlege, wo Kuchen und Braten erhitzt werden.",
+          "sampleSolution": "A hot baking oven"
+        }
+      ]
+    },
+    {
+      "id": "englisch-thanksgiving-feast-travel",
+      "topicSlug": "thanksgiving-feast-travel",
+      "date": "04.01.2026",
+      "title": "Thanksgiving Feast, Family Visits & Travel",
+      "subject": "Englisch",
+      "topic": "Feast, Family & Travel",
+      "dateBadge": "Feast & Travel",
+      "description": "Festessen, Familienbesuch und Reise-Redemittel: Maisbrot (cornbread), Pekannusskuchen (pecan pie), Punsch, geheime Rezepte, Zimtplätzchen, Koffer packen sowie englische Alltagsausdrücke.",
+      "type": "input",
+      "inputQuestions": [
+        {
+          "id": "jtf-01",
+          "prompt": "Für das Festessen backt die Mutter ein typisch amerikanisches Maisbrot: 'My mom always makes ... for dinner.' Welches zusammengesetzte englische Wort fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "cornbread",
+            "corn bread"
+          ],
+          "hint": "Setze die englischen Wörter für Mais und Brot ohne Leerzeichen zusammen.",
+          "sampleSolution": "cornbread"
+        },
+        {
+          "id": "jtf-02",
+          "prompt": "Welches englische Wort passt genau zu dieser Erklärung: 'It's a nut. You use it for pies and desserts.'?",
+          "interactionType": "choice",
+          "options": [
+            "punch",
+            "wheat",
+            "pecan",
+            "sugar"
+          ],
+          "correctAnswers": [
+            "pecan"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Gesucht ist eine typische nordamerikanische Nusssorte, die im Deutschen ganz ähnlich heißt.",
+          "sampleSolution": "pecan"
+        },
+        {
+          "id": "jtf-03",
+          "prompt": "Die Tante mischt ein süßes Partygetränk für die jüngeren Gäste: 'My aunt prepares a special ... for the kids.' Welches englische Wort für 'Punsch' fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "punch",
+            "a punch"
+          ],
+          "hint": "Das englische Wort hat fünf Buchstaben und unterscheidet sich vom deutschen Begriff nur durch einen weggelassenen Konsonanten.",
+          "sampleSolution": "punch"
+        },
+        {
+          "id": "jtf-04",
+          "prompt": "Bringe die Satzbausteine über das streng gehütete Familienrezept in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "is a secret",
+            "the recipe",
+            "she says",
+            "that"
+          ],
+          "correctAnswers": [
+            "She says that the recipe is a secret."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle die sprechende Person mit dem Redeverb an den Anfang und leite den Nebensatz mit 'that' ein.",
+          "sampleSolution": "She says that the recipe is a secret."
+        },
+        {
+          "id": "jtf-05",
+          "prompt": "Welche englische Redewendung sagst du zu jemandem, der gleich eine Flugreise antritt ('You say it to someone who is going on a plane trip')?",
+          "interactionType": "choice",
+          "options": [
+            "Safe flight!",
+            "Good choice!",
+            "Nice dinner!",
+            "Warm winter!"
+          ],
+          "correctAnswers": [
+            "Safe flight!"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Kombiniere das Adjektiv für sicher mit dem englischen Nomen für Flug.",
+          "sampleSolution": "Safe flight!"
+        },
+        {
+          "id": "jtf-06",
+          "prompt": "Die Großeltern bringen bei ihrer Flugreise immer ein großes Gepäckstück voller Schokolade mit: 'Their ... is always full of chocolate.' Welches englische Wort für 'Koffer' fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "suitcase",
+            "a suitcase"
+          ],
+          "hint": "Es ist größer als eine kleine Tasche und setzt sich aus den englischen Wörtern für Anzug und Hülle bzw. Kasten zusammen.",
+          "sampleSolution": "suitcase"
+        },
+        {
+          "id": "jtf-07",
+          "prompt": "Klicke auf das süßliche Gewürz im Satz, das man gern für Plätzchen und Kuchen verwendet:",
+          "interactionType": "word_select",
+          "words": [
+            "I",
+            "also",
+            "love",
+            "Grandma's",
+            "warm",
+            "cinnamon",
+            "cookies",
+            "in",
+            "winter."
+          ],
+          "correctAnswers": [
+            "cinnamon"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche das Gewürz direkt vor dem Wort 'cookies'.",
+          "sampleSolution": "cinnamon"
+        },
+        {
+          "id": "jtf-08",
+          "prompt": "Wann benutzt man im Englischen den lobenden Ausruf 'Good job!'?",
+          "interactionType": "choice",
+          "options": [
+            "When someone is boarding an airplane for a holiday",
+            "When someone refuses to share a hidden recipe",
+            "When someone packs warm jackets for a trip",
+            "When someone has completed a task really well"
+          ],
+          "correctAnswers": [
+            "When someone has completed a task really well"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Überlege, was man sagt, wenn jemand etwas besonders gut hinbekommen hat.",
+          "sampleSolution": "When someone has completed a task really well"
+        },
+        {
+          "id": "jtf-09",
+          "prompt": "Wie nennt man auf Englisch etwas, das man niemandem weitererzählt ('something that you don't tell others'): 'She says that the recipe is a ... .'?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "secret",
+            "a secret"
+          ],
+          "hint": "Das englische Nomen mit sechs Buchstaben ist eng mit dem Wort für geheim verwandt.",
+          "sampleSolution": "secret"
+        },
+        {
+          "id": "jtf-10",
+          "prompt": "Welche englische Erklärung beschreibt das Wort 'cornbread' am genauesten?",
+          "interactionType": "choice",
+          "options": [
+            "A cold party drink made from sweet red berries",
+            "A traditional bread made from corn, not wheat",
+            "A crunchy tree nut used for dark chocolate bars",
+            "A brown spice used to bake sweet winter biscuits"
+          ],
+          "correctAnswers": [
+            "A traditional bread made from corn, not wheat"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Achte auf die Getreideart, die schon im ersten Wortteil steckt.",
+          "sampleSolution": "A traditional bread made from corn, not wheat"
+        },
+        {
+          "id": "jtf-11",
+          "prompt": "Dieses braune Gewürz schmeckt süßlich, ist aber kein Zucker, und gehört in viele Winterplätzchen: 'I also love Grandma's ... cookies.' Welches englische Wort für 'Zimt' fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "cinnamon"
+          ],
+          "hint": "Achte bei diesem achtbuchstabigen Gewürz genau auf das doppelte 'n' in der Wortmitte.",
+          "sampleSolution": "cinnamon"
+        },
+        {
+          "id": "jtf-12",
+          "prompt": "Bringe die Satzbausteine über die Anreise der Großeltern in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "for the holiday",
+            "by plane",
+            "my grandparents",
+            "come"
+          ],
+          "correctAnswers": [
+            "My grandparents come by plane for the holiday.",
+            "My grandparents come for the holiday by plane.",
+            "For the holiday, my grandparents come by plane.",
+            "For the holiday my grandparents come by plane."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle die Großeltern mit dem Verb nach vorn und ergänze danach das Verkehrsmittel und den Anlass.",
+          "sampleSolution": "My grandparents come by plane for the holiday."
+        },
+        {
+          "id": "jtf-13",
+          "prompt": "Welcher Begriff passt zu dieser englischen Umschreibung: 'larger than a bag; you use it to pack clothes and things for travelling'?",
+          "interactionType": "choice",
+          "options": [
+            "recipe",
+            "bakery",
+            "suitcase",
+            "cookie"
+          ],
+          "correctAnswers": [
+            "suitcase"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Denke an das große Gepäckstück, das man für eine längere Reise packt.",
+          "sampleSolution": "suitcase"
+        },
+        {
+          "id": "jtf-14",
+          "prompt": "Nach dem selbstständigen Backen lobt die Großmutter ihre Enkelkinder mit dem englischen Ausdruck für 'Gut gemacht!': 'Grandma said: ...' Trage diesen kurzen Ausdruck aus zwei Wörtern ein.",
+          "interactionType": "input",
+          "placeholder": "Englischen Ausdruck eintragen...",
+          "correctAnswers": [
+            "Good job!",
+            "Good job",
+            "good job!",
+            "good job"
+          ],
+          "hint": "Verbinde das Adjektiv für gut mit dem englischen Wort für Aufgabe oder Arbeit.",
+          "sampleSolution": "Good job!"
+        },
+        {
+          "id": "jtf-15",
+          "prompt": "Klicke auf das Wort im Satz, das die bestimmte Nusssorte im Kuchen benennt:",
+          "interactionType": "word_select",
+          "words": [
+            "Every",
+            "autumn,",
+            "we",
+            "bake",
+            "a",
+            "sweet",
+            "pecan",
+            "pie",
+            "for",
+            "the",
+            "whole",
+            "family."
+          ],
+          "correctAnswers": [
+            "pecan"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche das Wort direkt vor 'pie'.",
+          "sampleSolution": "pecan"
+        },
+        {
+          "id": "jtf-16",
+          "prompt": "Deine Großeltern steigen bald ins Flugzeug. Mit welchem zweigliedrigen englischen Wunsch wünschst du ihnen 'Guten Flug!'?",
+          "interactionType": "input",
+          "placeholder": "Englischen Wunsch eintragen...",
+          "correctAnswers": [
+            "Safe flight!",
+            "Safe flight",
+            "safe flight!",
+            "safe flight",
+            "Have a safe flight!",
+            "Have a safe flight"
+          ],
+          "hint": "Nutze das Adjektiv für sicher zusammen mit dem Nomen für Flug.",
+          "sampleSolution": "Safe flight!"
+        },
+        {
+          "id": "jtf-17",
+          "prompt": "Wofür steht das Wort 'punch' im Zusammenhang mit einer Familienfeier?",
+          "interactionType": "choice",
+          "options": [
+            "A sweet party drink served to guests",
+            "A warm wool coat worn during snowfall",
+            "A heavy travel bag carried on a plane",
+            "A spicy soup cooked with fresh corn"
+          ],
+          "correctAnswers": [
+            "A sweet party drink served to guests"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Überlege, was die Tante für die Kinder zum Trinken vorbereitet.",
+          "sampleSolution": "A sweet party drink served to guests"
+        },
+        {
+          "id": "jtf-18",
+          "prompt": "Bringe die Satzbausteine über das gemeinsame Plätzchenbacken im letzten Jahr in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "made some cookies",
+            "last year",
+            "my sister and i",
+            "ourselves"
+          ],
+          "correctAnswers": [
+            "My sister and I made some cookies ourselves last year.",
+            "Last year, my sister and I made some cookies ourselves.",
+            "Last year my sister and I made some cookies ourselves."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst beide Personen als Subjekt, dann das Verb mit Objekt und 'ourselves', und setze die Zeitangabe an den Anfang oder ans Ende.",
+          "sampleSolution": "My sister and I made some cookies ourselves last year."
+        }
+      ]
+    },
+    {
+      "id": "englisch-speaking-thanksgiving-traditions",
+      "topicSlug": "speaking-thanksgiving-traditions",
+      "date": "04.01.2026",
+      "title": "Speaking Lab: Describing Holidays, Food & Family Traditions",
+      "subject": "Englisch",
+      "topic": "Oral Fluency & Cultural Traditions",
+      "dateBadge": "Speaking & Traditions",
+      "description": "Sicher auf Englisch über Feste, Lieblingsessen und Familientraditionen sprechen: Gerichte und Begriffe umschreiben, höflich reagieren und eigene 3-Satz-Beiträge frei formulieren.",
+      "type": "input",
+      "readingText": {
+        "title": "Speaking Booster – Talking About Holidays, Food & Explaining Words",
+        "content": "Mit diesen vier Bausteinen sprichst du im Unterricht sicher über Feste, Essen und unbekannte Wörter:\n\n1. WÖRTER UMSCHREIBEN (Paraphrasing like a pro):\n   - \"It's a traditional bread made from corn, not wheat.\"\n   - \"It's a sweet spice that you use to bake cakes and biscuits.\"\n   - \"You say it when someone has done something well.\"\n\n2. ÜBER FESTE & TRADITIONEN SPRECHEN (Holidays & routines):\n   - \"My favorite holiday of the year is ... because ...\"\n   - \"On special holidays, my family usually stays at home and enjoys ...\"\n   - \"What I like most is ...\"\n\n3. FREUNDLICH REAGIEREN (Warm everyday reactions):\n   - \"Safe flight!\" (vor einer Flugreise)\n   - \"Good job!\" (als Lob für eine tolle Leistung)\n   - \"That sounds delicious!\" (wenn jemand von leckerem Essen erzählt)\n\n4. 3-SATZ-REGEL FÜR WORTMELDUNGEN (Point – Reason – Example):\n   - Satz 1 (Point): Klare Aussage oder Lieblingsfest nennen\n   - Satz 2 (Reason): Kurze Begründung (\"One reason is that ...\")\n   - Satz 3 (Example): Konkretes Beispiel (\"For example, ...\")",
+        "source": "Speaking Guide: Holidays, Food & Paraphrasing"
+      },
+      "inputQuestions": [
+        {
+          "id": "jst-01",
+          "prompt": "Du möchtest im Unterricht das Wort 'cinnamon' auf Englisch umschreiben, ohne das deutsche Wort zu nennen. Welche Erklärung hilft deinen Mitschülerinnen und Mitschülern am besten?",
+          "interactionType": "choice",
+          "options": [
+            "It's a large piece of luggage you take on a plane trip.",
+            "It's a warm bread made from yellow corn instead of wheat.",
+            "It's a sweet brown spice you use for cakes and biscuits.",
+            "It's a cold winter drink you prepare for a big family."
+          ],
+          "correctAnswers": [
+            "It's a sweet brown spice you use for cakes and biscuits."
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Überlege, welche Eigenschaft und welche Verwendung in Backrezepten typisch für dieses Gewürz sind.",
+          "sampleSolution": "It's a sweet brown spice you use for cakes and biscuits."
+        },
+        {
+          "id": "jst-02",
+          "prompt": "Eine Mitschülerin erzählt begeistert vom selbst gemachten Kürbiskuchen ihrer Familie. Wie reagierst du begeistert auf Englisch: 'That sounds ... !'? Welches englische Adjektiv für 'köstlich / sehr lecker' fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Adjektiv eintragen...",
+          "correctAnswers": [
+            "delicious",
+            "tasty",
+            "yummy"
+          ],
+          "hint": "Nutze das ausdrucksstarke englische Adjektiv für köstlich aus den höflichen Alltagsreaktionen.",
+          "sampleSolution": "delicious"
+        },
+        {
+          "id": "jst-03",
+          "prompt": "Bringe die Satzbausteine für eine persönliche Aussage über das gemeinsame Familienessen in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "homemade food",
+            "is enjoying",
+            "what i like most",
+            "with my family"
+          ],
+          "correctAnswers": [
+            "What I like most is enjoying homemade food with my family."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle die einleitende Redewendung für 'Was ich am meisten mag' nach vorn und verbinde sie dann mit dem Verb und den Details.",
+          "sampleSolution": "What I like most is enjoying homemade food with my family."
+        },
+        {
+          "id": "jst-04",
+          "prompt": "Klicke auf die beiden Wörter im Satz, mit denen du erklärst, aus welcher Zutat ein Gericht hergestellt wird:",
+          "interactionType": "word_select",
+          "words": [
+            "Traditional",
+            "cornbread",
+            "is",
+            "usually",
+            "made",
+            "from",
+            "corn",
+            "and",
+            "baked",
+            "in",
+            "a",
+            "hot",
+            "oven."
+          ],
+          "correctAnswers": [
+            "made from"
+          ],
+          "placeholder": "Klicke auf die passenden Wörter...",
+          "hint": "Suche die zweigliedrige Wendung direkt vor 'corn'.",
+          "sampleSolution": "made from"
+        },
+        {
+          "id": "jst-05",
+          "prompt": "Dein Austauschpartner erzählt dir, dass seine Großeltern morgen aus einem anderen Bundesstaat einfliegen. Welche kurze englische Reaktion passt in dieser Situation am besten?",
+          "interactionType": "choice",
+          "options": [
+            "That's wonderful — I wish them a safe flight!",
+            "That's surprising — I always forget my recipe!",
+            "That's funny — my kitchen oven is very small!",
+            "That's unlucky — we never bake sweet cookies!"
+          ],
+          "correctAnswers": [
+            "That's wonderful — I wish them a safe flight!"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Wähle die freundliche Antwort, die den Reisenden einen guten Flug wünscht.",
+          "sampleSolution": "That's wonderful — I wish them a safe flight!"
+        },
+        {
+          "id": "jst-06",
+          "prompt": "Ergänze den praktischen Umschreibungs-Baustein für Speisen: 'Pecan pie is a sweet dessert ... with nuts.' Welches englische Partizip für 'gemacht / hergestellt' fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Verb eintragen...",
+          "correctAnswers": [
+            "made"
+          ],
+          "hint": "Gesucht ist die dritte Verbform (Past Participle) von 'to make'.",
+          "sampleSolution": "made"
+        },
+        {
+          "id": "jst-07",
+          "prompt": "Bringe die Satzbausteine zusammen, um eine höfliche Redewendung auf Englisch zu erklären.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "something well",
+            "you say it",
+            "has done",
+            "when someone"
+          ],
+          "correctAnswers": [
+            "You say it when someone has done something well.",
+            "When someone has done something well, you say it.",
+            "When someone has done something well you say it."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle die allgemeine Formel ('Man sagt es ...') voran und ergänze dann den Bedingungssatz mit 'when'.",
+          "sampleSolution": "You say it when someone has done something well."
+        },
+        {
+          "id": "jst-08",
+          "prompt": "Du sollst im Unterricht erklären, was ein 'suitcase' ist, ohne Deutsch zu sprechen. Welche englische Paraphrase trifft den Begriff am klarsten?",
+          "interactionType": "choice",
+          "options": [
+            "It's a small cup you fill with warm fruit juice.",
+            "It's a written list of ingredients for a dinner.",
+            "It's a round nut you put on top of sweet cakes.",
+            "It's a large bag you use to pack your clothes."
+          ],
+          "correctAnswers": [
+            "It's a large bag you use to pack your clothes."
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Denke an die Größe und den praktischen Zweck beim Packen für eine Reise.",
+          "sampleSolution": "It's a large bag you use to pack your clothes."
+        },
+        {
+          "id": "jst-09",
+          "prompt": "Klicke auf die beiden Wörter im Satz, mit denen der dritte Schritt der 3-Satz-Regel eingeleitet wird:",
+          "interactionType": "word_select",
+          "words": [
+            "Homemade",
+            "meals",
+            "bring",
+            "people",
+            "together.",
+            "For",
+            "example,",
+            "we",
+            "always",
+            "bake",
+            "cookies",
+            "with",
+            "our",
+            "grandparents."
+          ],
+          "correctAnswers": [
+            "For example,",
+            "For example"
+          ],
+          "placeholder": "Klicke auf die passenden Wörter...",
+          "hint": "Suche den englischen Ausdruck für 'zum Beispiel' zu Beginn des zweiten Satzes.",
+          "sampleSolution": "For example"
+        },
+        {
+          "id": "jst-10",
+          "prompt": "Mit welchem häufigen Adverb erzählst du über feste Familientraditionen: 'On special holidays, my family ... stays at home and cooks together.'? Welches englische Wort für 'normalerweise / gewöhnlich' fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Adverb eintragen...",
+          "correctAnswers": [
+            "usually",
+            "normally"
+          ],
+          "hint": "Gesucht ist das bekannte Häufigkeitsadverb auf -ly mit der Bedeutung 'gewöhnlich'.",
+          "sampleSolution": "usually"
+        },
+        {
+          "id": "jst-11",
+          "prompt": "Ein Mitschüler hat gerade zum ersten Mal allein Plätzchen gebacken und zeigt dir ein Foto davon. Wie lobst du ihn freundlich und natürlich auf Englisch?",
+          "interactionType": "choice",
+          "options": [
+            "Safe flight! I hope the airplane arrives on time.",
+            "Good job! Those homemade cookies look amazing.",
+            "No thanks! I only drink punch at winter parties.",
+            "Be quiet! My aunt keeps her recipe very hidden."
+          ],
+          "correctAnswers": [
+            "Good job! Those homemade cookies look amazing."
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Suche das passende Lob für eine gelungene Leistung mit einem direkten Bezug zum Foto.",
+          "sampleSolution": "Good job! Those homemade cookies look amazing."
+        },
+        {
+          "id": "jst-12",
+          "prompt": "Bringe die Satzbausteine für den Begründungsschritt einer Wortmeldung über Familienfeste in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "time together",
+            "one reason is",
+            "that everyone",
+            "can spend"
+          ],
+          "correctAnswers": [
+            "One reason is that everyone can spend time together."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle die Begründungsformel nach vorn und hänge danach den 'that'-Satz über die gemeinsame Zeit an.",
+          "sampleSolution": "One reason is that everyone can spend time together."
+        },
+        {
+          "id": "jst-13",
+          "prompt": "Speaking Challenge 1 – Favorite Holiday & Food (3-Satz-Regel):\nStell dir vor, deine Lehrkraft fragt im Unterricht: 'What is your favorite holiday of the year, and what food do you like to eat on that day?'\n\nSprich deine Antwort zuerst dreimal laut auf Englisch aus:\n1. Aussage (Point): 'My favorite holiday of the year is ...'\n2. Begründung (Reason): 'One reason is that ...'\n3. Beispiel (Example): 'For example, we usually eat ...'\n\nNotiere deine gesprochenen Sätze danach hier:",
+          "interactionType": "input",
+          "isOpenEnded": true,
+          "placeholder": "Zuerst laut auf Englisch sprechen! Danach deine drei Sätze hier notieren...",
+          "hint": "Nutze Ausdrücke wie 'homemade food', 'in the oven', 'cinnamon cookies', 'stay at home' oder 'with my family'.",
+          "sampleSolution": "My favorite holiday of the year is Christmas. One reason is that the whole family stays at home and spends a lot of time together. For example, we usually enjoy homemade food from the oven and bake sweet cinnamon cookies for dessert."
+        },
+        {
+          "id": "jst-14",
+          "prompt": "Speaking Challenge 2 – Explain a Word Without German (Paraphrasieren):\nStell dir vor, du möchtest einer Austauschschülerin oder einem Austauschschüler zwei Begriffe aus der Küche oder vom Reisen erklären, ohne das deutsche Wort zu benutzen: 'cornbread' und 'suitcase'.\n\nSprich beide Umschreibungen zuerst laut und flüssig auf Englisch (mindestens 2 Sätze pro Begriff):\n1. Was ist es? ('It's a kind of ... / It's larger than ...')\n2. Wofür oder wann benutzt man es? ('You eat it ... / You use it to ...')\n\nSchreibe deine gesprochenen Erklärungen anschließend hier auf:",
+          "interactionType": "input",
+          "isOpenEnded": true,
+          "placeholder": "Laut und deutlich sprechen! Danach deine Erklärungen hier eintragen...",
+          "hint": "Verwende Bausteine wie 'It's a traditional bread made from...', 'You eat it for dinner...' und 'You use it to pack clothes for travelling'.",
+          "sampleSolution": "Cornbread is a traditional American bread made from corn, not wheat. Many families bake it in the oven and eat it for dinner at Thanksgiving. A suitcase is much larger than a normal bag. You use it to pack your clothes and presents when you travel by plane or train."
+        }
+      ]
+    }
+  ]
+}

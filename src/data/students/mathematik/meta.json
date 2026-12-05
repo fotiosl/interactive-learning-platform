@@ -1,0 +1,14 @@
+{
+  "slug": "mathematik-statistik-geometrie",
+  "name": "Mathematik: Statistik, Geometrie & Algebra",
+  "grade": "Mittelstufe • Daten, Raum & Zahlen",
+  "schoolType": "Statistik, Pythagoras & Algebra",
+  "subject": "Mathematik",
+  "avatarLetter": "M",
+  "notesForTeacher": "Didaktischer Schwerpunkt: Statistische Kennwerte (Minimum, Maximum, Spannweite, Mittelwert, Modalwert & Median), Quantile & Quartilsabstand, Satz des Pythagoras (Katheten, Hypotenuse, ebene Figuren, 3D-Raumdiagonale, Umkehr- & Alltagsaufgaben) sowie rationale Zahlen und Klapustri-Termberechnungen.",
+  "units": [
+    "unit-01-01-2026.json",
+    "unit-02-01-2026.json",
+    "unit-03-01-2026.json"
+  ]
+}

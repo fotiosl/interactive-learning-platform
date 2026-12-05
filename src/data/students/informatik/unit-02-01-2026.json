@@ -1,0 +1,688 @@
+{
+  "id": "informatik-modul-2",
+  "date": "02.01.2026",
+  "title": "Modul 2: Java-Vertiefung – Checkliste, Scanner, if/else, switch & Praxis-Check",
+  "description": "Umfassende 41-Punkte-Kompetenzcheckliste sowie vertiefende Programmieraufgaben zu Variablen, Konsoleneingabe mit Scanner, Verzweigungen (if/else, switch), Schleifen und einem abschließenden Praxis-Check.",
+  "tasks": [
+    {
+      "id": "informatik-m2-checkliste",
+      "topicSlug": "java-m2-checkliste",
+      "date": "02.01.2026",
+      "title": "Java-Vertiefung: Interaktive Checkliste & Wissens-Check (Kapitel 1 bis 8)",
+      "subject": "Informatik",
+      "topic": "Java-Vertiefung: Checkliste & Theorie",
+      "dateBadge": "Java-Checkliste",
+      "description": "Gehe alle 41 Lernziele des Grundlagenmoduls durch und hake ehrlich ab, was du ohne Hilfe kannst. Prüfe dein theoretisches Verständnis bei Code-Analyse, Fehlermeldungen und Struktogrammen.",
+      "type": "checklist",
+      "readingText": {
+        "title": "Java-1 Grundlagen – Leitfaden zur Java-Vertiefung (Kapitel 1 bis 8)",
+        "content": "Hier findest du die umfassende Checkliste für den sicheren Einstieg in die Java-Programmierung.\nNimm dir jede Kompetenz vor und hake sie ab. Wenn du bei einem Punkt unsicher bist, programmiere die passende Aufgabe im Reiter „Übungsaufgaben“ noch einmal selbst!\n\nDie 7 zentralen Stationen der Textanalyse:\n1. First Steps: Klassenstruktur, main-Methode, System.out.println() vs. print(), Übersetzungsprozess (.java → javac → .class → java JVM).\n2. Variablen & Datentypen: Deklaration, Initialisierung, Datentypen (String, int, double, boolean), Schreibweisen (\"Text\", Punkt bei Kommazahlen, true/false klein), String-Verkettung (+) und Gültigkeitsbereiche.\n3. Scanner: Benutzereingaben über System.in einlesen, Scanner schließen, EVA-Prinzip (Eingabe - Verarbeitung - Ausgabe).\n4. Konvertieren: Scanner-Strings mit Double.parseDouble() und Integer.parseInt() in Zahlen wandeln, NumberFormatException verstehen.\n5. Verzweigungen: if, else if, else, Vergleichsoperatoren (==, !=, <, >, <=, >=), logische Verknüpfungen (&&, ||, !), String-Vergleich mit .equals().\n6. Mehrfachauswahl: switch / case / default, Funktion von break und Fall-Through, Struktogramme.\n7. while-Schleifen: Die drei Zutaten (Startwert, Bedingung, Veränderung), Eingabe-Wiederholung, Summen & Zähler, Endlosschleifen abbrechen.",
+        "source": "Informatik • Kurs Java-1 • Grundlagentraining"
+      },
+      "checklistItems": [
+        {
+          "id": "java-m2-k1-1",
+          "text": "Ich kann den Grundaufbau eines Java-Programms aufschreiben (Klasse, main-Methode, Anweisungen).",
+          "category": "Kapitel 1 – First Steps"
+        },
+        {
+          "id": "java-m2-k1-2",
+          "text": "Ich kann erklären, warum Dateiname und Klassenname exakt übereinstimmen müssen.",
+          "category": "Kapitel 1 – First Steps"
+        },
+        {
+          "id": "java-m2-k1-3",
+          "text": "Ich kann mit System.out.println() ausgeben und kenne den Unterschied zu print() (Zeilenumbruch).",
+          "category": "Kapitel 1 – First Steps"
+        },
+        {
+          "id": "java-m2-k1-4",
+          "text": "Ich kann den Weg vom Quellcode zum Programm beschreiben (.java → javac → .class → java / JVM).",
+          "category": "Kapitel 1 – First Steps"
+        },
+        {
+          "id": "java-m2-k1-5",
+          "text": "Ich kann Semikolons und geschweifte Klammern korrekt setzen und typische Compiler-Fehler deuten.",
+          "category": "Kapitel 1 – First Steps"
+        },
+        {
+          "id": "java-m2-k2-1",
+          "text": "Ich kann Variablen deklarieren, initialisieren und ihren Wert später im Code neu zuweisen.",
+          "category": "Kapitel 2 – Variablen & Typen"
+        },
+        {
+          "id": "java-m2-k2-2",
+          "text": "Ich kann den passenden Datentyp wählen: String (Text), int (Ganzzahl), double (Kommazahl), boolean (Wahrheitswert).",
+          "category": "Kapitel 2 – Variablen & Typen"
+        },
+        {
+          "id": "java-m2-k2-3",
+          "text": "Ich schreibe Literalwerte korrekt: \"Text\" in Anführungszeichen, Kommazahlen mit Punkt (z. B. 3.49), true/false kleingeschrieben.",
+          "category": "Kapitel 2 – Variablen & Typen"
+        },
+        {
+          "id": "java-m2-k2-4",
+          "text": "Ich vergebe sprechende Variablennamen in camelCase (z. B. gesamtPreis, istSchueler).",
+          "category": "Kapitel 2 – Variablen & Typen"
+        },
+        {
+          "id": "java-m2-k2-5",
+          "text": "Ich kann erklären, warum \"5\" + \"3\" den Text \"53\" ergibt und 5 + 3 die Zahl 8.",
+          "category": "Kapitel 2 – Variablen & Typen"
+        },
+        {
+          "id": "java-m2-k2-6",
+          "text": "Ich kann Text und Variablen mit dem Pluszeichen (+) zu einer zusammenhängenden Bildschirmausgabe verbinden.",
+          "category": "Kapitel 2 – Variablen & Typen"
+        },
+        {
+          "id": "java-m2-k2-7",
+          "text": "Ich kann erklären, in welchem Block eine Variable gilt (Gültigkeitsbereich / Scope).",
+          "category": "Kapitel 2 – Variablen & Typen"
+        },
+        {
+          "id": "java-m2-k3-1",
+          "text": "Ich kann erklären, wozu import java.util.Scanner; am Dateianfang nötig ist.",
+          "category": "Kapitel 3 – Scanner"
+        },
+        {
+          "id": "java-m2-k3-2",
+          "text": "Ich kann ein Scanner-Objekt anlegen: Scanner eingabe = new Scanner(System.in);",
+          "category": "Kapitel 3 – Scanner"
+        },
+        {
+          "id": "java-m2-k3-3",
+          "text": "Ich kann mit nextLine() Benutzereingaben von der Tastatur zeilenweise einlesen.",
+          "category": "Kapitel 3 – Scanner"
+        },
+        {
+          "id": "java-m2-k3-4",
+          "text": "Ich kann ein Programm nach dem EVA-Prinzip (Eingabe, Verarbeitung, Ausgabe) aufbauen.",
+          "category": "Kapitel 3 – Scanner"
+        },
+        {
+          "id": "java-m2-k4-1",
+          "text": "Ich kann erklären, warum nextLine()-Eingaben vor Rechenoperationen umgewandelt werden müssen.",
+          "category": "Kapitel 4 – Typkonvertierung"
+        },
+        {
+          "id": "java-m2-k4-2",
+          "text": "Ich kann Integer.parseInt() und Double.parseDouble() sicher anwenden.",
+          "category": "Kapitel 4 – Typkonvertierung"
+        },
+        {
+          "id": "java-m2-k4-3",
+          "text": "Ich kann eine Zahl bei Bedarf mit String.valueOf() in Text umwandeln.",
+          "category": "Kapitel 4 – Typkonvertierung"
+        },
+        {
+          "id": "java-m2-k4-4",
+          "text": "Ich erkenne eine NumberFormatException und kann ihre Ursache (z. B. Komma statt Punkt oder Buchstabe) benennen.",
+          "category": "Kapitel 4 – Typkonvertierung"
+        },
+        {
+          "id": "java-m2-k4-5",
+          "text": "Ich kann mit den Grundrechenarten (+, -, *, /) rechnen und setze Klammern mathematisch richtig.",
+          "category": "Kapitel 4 – Typkonvertierung"
+        },
+        {
+          "id": "java-m2-k5-1",
+          "text": "Ich kann einseitige (if) und zweiseitige Verzweigungen (if ... else) programmieren.",
+          "category": "Kapitel 5 – if / else"
+        },
+        {
+          "id": "java-m2-k5-2",
+          "text": "Ich beherrsche alle Vergleichsoperatoren: ==, !=, >, <, >=, <=.",
+          "category": "Kapitel 5 – if / else"
+        },
+        {
+          "id": "java-m2-k5-3",
+          "text": "Ich kann mehrere Fälle mit else if staffeln und die logische Reihenfolge der Prüfungen begründen.",
+          "category": "Kapitel 5 – if / else"
+        },
+        {
+          "id": "java-m2-k5-4",
+          "text": "Ich kann Bedingungen mit && (UND), || (ODER) und ! (NICHT) sinnvoll verknüpfen.",
+          "category": "Kapitel 5 – if / else"
+        },
+        {
+          "id": "java-m2-k5-5",
+          "text": "Ich kann Wertebereiche präzise formulieren (z. B. alter >= 14 && alter < 18).",
+          "category": "Kapitel 5 – if / else"
+        },
+        {
+          "id": "java-m2-k5-6",
+          "text": "Ich vergleiche Strings ausnahmslos mit .equals() und weiß, warum == bei Objekten nur Speicheradressen prüft.",
+          "category": "Kapitel 5 – if / else"
+        },
+        {
+          "id": "java-m2-k5-7",
+          "text": "Ich rücke geschachtelte Verzweigungen sauber ein, um den Code lesbar zu halten.",
+          "category": "Kapitel 5 – if / else"
+        },
+        {
+          "id": "java-m2-k5-8",
+          "text": "Ich kann Verzweigungen als DIN-Struktogramm zeichnen und bestehende Struktogramme in Java-Code übersetzen.",
+          "category": "Kapitel 5 – if / else"
+        },
+        {
+          "id": "java-m2-k6-1",
+          "text": "Ich kann eine switch-Anweisung mit case-Zweigen und default strukturieren.",
+          "category": "Kapitel 6 – switch / case"
+        },
+        {
+          "id": "java-m2-k6-2",
+          "text": "Ich weiß genau, was break bewirkt und was beim unbeabsichtigten Durchfallen (Fall-Through) passiert.",
+          "category": "Kapitel 6 – switch / case"
+        },
+        {
+          "id": "java-m2-k6-3",
+          "text": "Ich kann begründen, wann switch ideal ist (feste Einzelwerte) und wann else if nötig ist (Bereiche, double).",
+          "category": "Kapitel 6 – switch / case"
+        },
+        {
+          "id": "java-m2-k6-4",
+          "text": "Ich kann eine else-if-Kette in ein switch überführen und umgekehrt.",
+          "category": "Kapitel 6 – switch / case"
+        },
+        {
+          "id": "java-m2-k6-5",
+          "text": "Ich kann eine Mehrfachauswahl als Struktogramm darstellen.",
+          "category": "Kapitel 6 – switch / case"
+        },
+        {
+          "id": "java-m2-k8-1",
+          "text": "Ich kann eine while-Schleife schreiben und weiß, dass die Bedingung VOR jedem Durchlauf geprüft wird (kopfgesteuert).",
+          "category": "Kapitel 8 – while-Schleife"
+        },
+        {
+          "id": "java-m2-k8-2",
+          "text": "Ich beachte die drei Pflichtzutaten jeder Zählschleife: Startwert, Schleifenbedingung und Veränderung im Rumpf.",
+          "category": "Kapitel 8 – while-Schleife"
+        },
+        {
+          "id": "java-m2-k8-3",
+          "text": "Ich kann eine Benutzereingabe in einer while-Schleife so lange wiederholen lassen, bis sie gültig ist.",
+          "category": "Kapitel 8 – while-Schleife"
+        },
+        {
+          "id": "java-m2-k8-4",
+          "text": "Ich kann Werte in einer Schleife akkumulieren (aufsummieren) oder Durchläufe mitzählen.",
+          "category": "Kapitel 8 – while-Schleife"
+        },
+        {
+          "id": "java-m2-k8-5",
+          "text": "Ich kann erklären, warum eine Endlosschleife entsteht, und weiß, wie man sie im Terminal mit Strg + C abbricht.",
+          "category": "Kapitel 8 – while-Schleife"
+        },
+        {
+          "id": "java-m2-k8-6",
+          "text": "Ich kann für vorgegebenen fremden Schleifencode genau nachvollziehen, wie oft er läuft und was gedruckt wird.",
+          "category": "Kapitel 8 – while-Schleife"
+        },
+        {
+          "id": "java-m2-k8-7",
+          "text": "Ich kann Schleifenabläufe als Struktogramm darstellen.",
+          "category": "Kapitel 8 – while-Schleife"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "chk-th-01-k1",
+          "prompt": "Weg vom Quellcode zum Programm: Welche Reihenfolge beschreibt die Übersetzung in Java korrekt?",
+          "interactionType": "choice",
+          "options": [
+            ".java-Datei (Quellcode) → javac (Compiler) → .class-Datei (Bytecode) → java / JVM (Ausführung)",
+            ".class-Datei (Quellcode) → java / JVM (Compiler) → .java-Datei → Betriebssystem (Ausführung)",
+            ".java-Datei (Quellcode) → JVM (Interpreter) → Maschinencode → javac (Compiler)",
+            ".class-Datei (Quellcode) → javac (Bytecode) → JVM (Maschinencode) → .java-Datei"
+          ],
+          "correctAnswers": [
+            ".java-Datei (Quellcode) → javac (Compiler) → .class-Datei (Bytecode) → java / JVM (Ausführung)"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "javac erzeugt aus dem Quellcode Bytecode, den die virtuelle Maschine (JVM) danach interpretiert.",
+          "sampleSolution": ".java-Datei → javac (Compiler) → .class-Datei (Bytecode) → java / JVM (Ausführung). Der Compiler übersetzt in Bytecode, den die JVM plattformunabhängig ausführt."
+        },
+        {
+          "id": "chk-th-02-k2",
+          "prompt": "Code-Tracer: Was gibt folgendes Code-Fragment auf der Konsole aus?\n\nint a = 5;\nString b = \"3\";\nSystem.out.println(a + b);",
+          "interactionType": "choice",
+          "options": [
+            "8",
+            "53",
+            "a + b",
+            "Fehler"
+          ],
+          "correctAnswers": [
+            "53"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Überlege, was geschieht, wenn ein int und ein String mit dem Plus-Operator verknüpft werden.",
+          "sampleSolution": "53 (Da mindestens ein Operand ein String ist, wird die Zahl 5 in Text umgewandelt und mit \"3\" zu \"53\" verkettet)."
+        },
+        {
+          "id": "chk-th-03-k3",
+          "prompt": "EVA-Prinzip: Nach welchem Grundprinzip sollten interaktive Konsolenprogramme mit Scanner gegliedert sein?",
+          "interactionType": "choice",
+          "options": [
+            "EVA-Prinzip: Zuerst Eingabe (Scanner), danach Verarbeitung (Rechnen), zuletzt Ausgabe (println)",
+            "AVE-Prinzip: Zuerst Ausgabe (println), danach Verarbeitung (Rechnen), zuletzt Eingabe (Scanner)",
+            "VEA-Prinzip: Zuerst Verarbeitung (Rechnen), danach Eingabe (Scanner), zuletzt Ausgabe (println)",
+            "EAE-Prinzip: Zuerst Eingabe (Scanner), danach Ausgabe (println), zuletzt erneute Eingabe (Scanner)"
+          ],
+          "correctAnswers": [
+            "EVA-Prinzip: Zuerst Eingabe (Scanner), danach Verarbeitung (Rechnen), zuletzt Ausgabe (println)"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "EVA steht für die drei nacheinander folgenden Phasen: Eingabe, Verarbeitung, Ausgabe.",
+          "sampleSolution": "EVA-Prinzip: Zuerst Eingabe (Scanner), danach Verarbeitung (Berechnungen), zuletzt Ausgabe (Ergebnisse anzeigen)."
+        },
+        {
+          "id": "chk-th-04-k4",
+          "prompt": "Fehlersuche: Ein Programm liest „12,5“ ein und ruft Double.parseDouble(\"12,5\") auf. Welche Fehlermeldung meldet Java zur Laufzeit?",
+          "interactionType": "choice",
+          "options": [
+            "NullPointerException",
+            "IndexOutOfBoundsException",
+            "NumberFormatException",
+            "NoSuchElementException"
+          ],
+          "correctAnswers": [
+            "NumberFormatException"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Java erwartet bei Fließkommazahlen das englische Dezimaltrennzeichen (Punkt statt Komma).",
+          "sampleSolution": "NumberFormatException (Das Komma ist kein gültiges Fließkommazeichensymbol für parseDouble)."
+        },
+        {
+          "id": "chk-th-05-k5",
+          "prompt": "String-Vergleich: Warum muss man zwei Strings in Java mit text1.equals(text2) vergleichen statt mit dem Operator == ?",
+          "interactionType": "choice",
+          "options": [
+            "Weil == nur die Referenzadresse im Speicher prüft, während equals() den eigentlichen Text vergleicht",
+            "Weil der Operator == in Java nur für Schleifen und Bedingungen mit Zahlenwerten zugelassen ist",
+            "Weil equals() vor dem Zeichenvergleich automatisch alle Buchstaben in Großbuchstaben umwandelt",
+            "Weil der Operator == bei längeren Texten sofort einen unzulässigen Rechenüberlauf auslösen würde"
+          ],
+          "correctAnswers": [
+            "Weil == nur die Referenzadresse im Speicher prüft, während equals() den eigentlichen Text vergleicht"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Denke an den Unterschied zwischen primitiven Datentypen und Objektreferenzen im Speicher.",
+          "sampleSolution": "Weil == nur die Referenzadresse prüft (ob beide Objekte denselben Speicherplatz belegen), während equals() den tatsächlichen Zeicheninhalt vergleicht."
+        },
+        {
+          "id": "chk-th-06-k6",
+          "prompt": "Fall-Through: Was passiert in einer switch-Anweisung, wenn am Ende eines case-Zweigs das Schlüsselwort „break;“ vergessen wird?",
+          "interactionType": "choice",
+          "options": [
+            "Das Programm bricht sofort mit einem schweren Syntaxfehler ab",
+            "Die Ausführung läuft automatisch in den nächsten case-Block weiter",
+            "Die switch-Anweisung startet unverzüglich wieder von ganz vorne",
+            "Die Konsole wird bereinigt und alle Variablenwerte werden gelöscht"
+          ],
+          "correctAnswers": [
+            "Die Ausführung läuft automatisch in den nächsten case-Block weiter"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "break beendet die switch-Verzweigung – ohne break „fällt“ die Ausführung nach unten durch.",
+          "sampleSolution": "Ohne break kommt es zum sogenannten Fall-Through: Java führt die Anweisungen der nachfolgenden case-Blöcke ebenfalls aus."
+        },
+        {
+          "id": "chk-th-07-k8",
+          "prompt": "Code-Tracer: Wie oft wird der Text „Durchlauf“ bei folgendem Schleifencode auf der Konsole ausgegeben?\n\nint i = 1;\nwhile (i < 4) {\n    System.out.println(\"Durchlauf\");\n    i++;\n}",
+          "interactionType": "choice",
+          "options": [
+            "Genau 2 Mal (nur für die Werte i = 1 und i = 2)",
+            "Genau 3 Mal (für die Zählerwerte i = 1, i = 2 und i = 3)",
+            "Genau 4 Mal (für die Zählerwerte i = 1, i = 2, i = 3 und i = 4)",
+            "Unendlich oft (weil der Zähler i niemals den Wert 4 erreichen kann)"
+          ],
+          "correctAnswers": [
+            "Genau 3 Mal (für die Zählerwerte i = 1, i = 2 und i = 3)"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Die Schleife läuft solange i < 4 wahr ist. Setze die Werte für i nacheinander ein.",
+          "sampleSolution": "Genau 3 Mal (für i = 1, i = 2 und i = 3). Sobald i = 4 erreicht, ist 4 < 4 falsch und die Schleife bricht ab."
+        }
+      ]
+    },
+    {
+      "id": "informatik-m2-kapitel-1-bis-4",
+      "topicSlug": "java-m2-kapitel-1-bis-4",
+      "date": "02.01.2026",
+      "title": "Java-Vertiefung: First Steps, Variablen, Scanner & Rechnen (K1 bis K4)",
+      "subject": "Informatik",
+      "topic": "Java-1: K1 bis K4",
+      "dateBadge": "K1 – K4 Aufgaben",
+      "description": "Die offiziellen Übungsaufgaben zum Java-Grundlagentraining: Steckbrief, Visitenkarte mit Rahmen, Personendaten, Kassenbon, Scanner-Begrüßung und Fahrtkostenrechner mit Live-Ausführung.",
+      "type": "input",
+      "inputQuestions": [
+        {
+          "id": "k1a-steckbrief",
+          "prompt": "1a. Mein Steckbrief [leicht] – K1a_Steckbrief.java",
+          "context": "Schreibe ein Programm, das drei Zeilen über dich ausgibt: Name, Schule und Lieblingsfach. Verwende dafür drei Mal System.out.println(). Dateiname: K1a_Steckbrief.java",
+          "interactionType": "code",
+          "language": "java",
+          "initialCode": "public class K1a_Steckbrief {\n    public static void main(String[] args) {\n        // Gib Name, Schule und Lieblingsfach mit drei System.out.println()-Befehlen aus:\n        \n    }\n}",
+          "expectedOutput": "Name: Lena Berger\nSchule: Julius-Springer-Schule\nLieblingsfach: Wirtschaftsinformatik",
+          "correctAnswers": [
+            "Name: Lena Berger\nSchule: Julius-Springer-Schule\nLieblingsfach: Wirtschaftsinformatik"
+          ],
+          "hint": "Nutze für jede der drei Zeilen einen eigenen System.out.println()-Befehl mit dem gewünschten Text.",
+          "sampleSolution": "public class K1a_Steckbrief {\n    public static void main(String[] args) {\n        System.out.println(\"Name: Lena Berger\");\n        System.out.println(\"Schule: Julius-Springer-Schule\");\n        System.out.println(\"Lieblingsfach: Wirtschaftsinformatik\");\n    }\n}"
+        },
+        {
+          "id": "k1b-visitenkarte",
+          "prompt": "1b. Visitenkarte mit Rahmen [schwerer] – K1b_Visitenkarte.java",
+          "context": "Gib eine Visitenkarte mit einem Rahmen aus Sternchen aus. Erzeuge eine Leerzeile mit System.out.println(); ohne Inhalt. Setze den Schlusssatz aus drei Ausgabebefehlen zusammen, davon zwei mit print. Dateiname: K1b_Visitenkarte.java",
+          "interactionType": "code",
+          "language": "java",
+          "initialCode": "public class K1b_Visitenkarte {\n    public static void main(String[] args) {\n        // 1. Visitenkarte mit Rahmen:\n        System.out.println(\"****************************\");\n        System.out.println(\"*                          *\");\n        System.out.println(\"*   Lena Berger            *\");\n        System.out.println(\"*   Auszubildende          *\");\n        System.out.println(\"*   lena@example.com       *\");\n        System.out.println(\"*                          *\");\n        System.out.println(\"****************************\");\n        \n        // 2. Erzeuge eine Leerzeile mit System.out.println():\n        \n\n        // 3. Setze den Satz \"Erstellt von Lena.\" aus zwei print und einem println zusammen:\n        \n    }\n}",
+          "expectedOutput": "****************************\n*                          *\n*   Lena Berger            *\n*   Auszubildende          *\n*   lena@example.com       *\n*                          *\n****************************\n\nErstellt von Lena.",
+          "correctAnswers": [
+            "****************************\n*                          *\n*   Lena Berger            *\n*   Auszubildende          *\n*   lena@example.com       *\n*                          *\n****************************\n\nErstellt von Lena."
+          ],
+          "hint": "print() bricht die Zeile nicht um, während println() am Ende in die nächste Zeile springt.",
+          "sampleSolution": "public class K1b_Visitenkarte {\n    public static void main(String[] args) {\n        System.out.println(\"****************************\");\n        System.out.println(\"*                          *\");\n        System.out.println(\"*   Lena Berger            *\");\n        System.out.println(\"*   Auszubildende          *\");\n        System.out.println(\"*   lena@example.com       *\");\n        System.out.println(\"*                          *\");\n        System.out.println(\"****************************\");\n        System.out.println();\n        System.out.print(\"Erstellt \");\n        System.out.print(\"von \");\n        System.out.println(\"Lena.\");\n    }\n}"
+        },
+        {
+          "id": "k2a-personendaten",
+          "prompt": "2a. Personendaten [leicht] – K2a_Personendaten.java",
+          "context": "Lege vier Variablen an – eine je Datentyp: Name (String), Alter (int), Körpergröße in Metern (double) und ob die Person Schüler/in ist (boolean). Gib alle vier Werte mit beschreibendem Text aus. Dateiname: K2a_Personendaten.java",
+          "interactionType": "code",
+          "language": "java",
+          "initialCode": "public class K2a_Personendaten {\n    public static void main(String[] args) {\n        // 1. Lege vier Variablen mit passendem Datentyp an:\n        // - String name (z. B. \"Lena Berger\")\n        // - int alter (z. B. 17)\n        // - double groesse (z. B. 1.68)\n        // - boolean istSchueler (z. B. true)\n        \n\n        // 2. Gib alle vier Werte mit beschreibendem Text aus (z. B. \"Name: \" + name):\n        \n    }\n}",
+          "expectedOutput": "Name: Lena Berger\nAlter: 17\nGröße: 1.68 m\nSchüler/in: true",
+          "correctAnswers": [
+            "Name: Lena Berger\nAlter: 17\nGröße: 1.68 m\nSchüler/in: true"
+          ],
+          "hint": "Verknüpfe Beschriftungstexte und Variablen mit dem Pluszeichen (+). Achte auf das Leerzeichen vor Maßeinheiten.",
+          "sampleSolution": "public class K2a_Personendaten {\n    public static void main(String[] args) {\n        String name = \"Lena Berger\";\n        int alter = 17;\n        double groesse = 1.68;\n        boolean istSchueler = true;\n\n        System.out.println(\"Name: \" + name);\n        System.out.println(\"Alter: \" + alter);\n        System.out.println(\"Größe: \" + groesse + \" m\");\n        System.out.println(\"Schüler/in: \" + istSchueler);\n    }\n}"
+        },
+        {
+          "id": "k2b-kassenbon",
+          "prompt": "2b. Kassenbon [schwerer] – K2b_Kassenbon.java",
+          "context": "Lege Variablen für Artikelname, Stückpreis und Menge an und berechne den Gesamtpreis. Gib den Bon aus. Senke anschließend den Stückpreis, berechne neu und gib erneut aus. Beim Überschreiben wird der Datentyp NICHT noch einmal angegeben! Dateiname: K2b_Kassenbon.java",
+          "interactionType": "code",
+          "language": "java",
+          "initialCode": "public class K2b_Kassenbon {\n    public static void main(String[] args) {\n        // 1. Anfangszustand:\n        String artikel = \"USB-Stick\";\n        double stueckpreis = 8.99;\n        int menge = 3;\n        double gesamtpreis = menge * stueckpreis;\n\n        System.out.println(\"--- Kassenbon ---\");\n        System.out.println(menge + \" x \" + artikel + \" zu je \" + stueckpreis + \" Euro\");\n        System.out.println(\"Gesamtpreis: \" + gesamtpreis + \" Euro\");\n\n        // 2. Preissenkung: Überschreibe stueckpreis mit 7.49 (ohne erneutes 'double'!)\n        // und berechne gesamtpreis neu:\n        \n\n        // 3. Gib den Bon nach der Preissenkung aus:\n        System.out.println(\"--- Nach der Preissenkung ---\");\n        \n    }\n}",
+          "expectedOutput": "--- Kassenbon ---\n3 x USB-Stick zu je 8.99 Euro\nGesamtpreis: 26.97 Euro\n--- Nach der Preissenkung ---\n3 x USB-Stick zu je 7.49 Euro\nGesamtpreis: 22.47 Euro",
+          "correctAnswers": [
+            "--- Kassenbon ---\n3 x USB-Stick zu je 8.99 Euro\nGesamtpreis: 26.97 Euro\n--- Nach der Preissenkung ---\n3 x USB-Stick zu je 7.49 Euro\nGesamtpreis: 22.47 Euro"
+          ],
+          "hint": "Eine bereits deklarierte Variable weist du mit name = neuerWert; neu zu, ohne den Typ erneut zu nennen.",
+          "sampleSolution": "public class K2b_Kassenbon {\n    public static void main(String[] args) {\n        String artikel = \"USB-Stick\";\n        double stueckpreis = 8.99;\n        int menge = 3;\n        double gesamtpreis = menge * stueckpreis;\n\n        System.out.println(\"--- Kassenbon ---\");\n        System.out.println(menge + \" x \" + artikel + \" zu je \" + stueckpreis + \" Euro\");\n        System.out.println(\"Gesamtpreis: \" + gesamtpreis + \" Euro\");\n\n        stueckpreis = 7.49;\n        gesamtpreis = menge * stueckpreis;\n\n        System.out.println(\"--- Nach der Preissenkung ---\");\n        System.out.println(menge + \" x \" + artikel + \" zu je \" + stueckpreis + \" Euro\");\n        System.out.println(\"Gesamtpreis: \" + gesamtpreis + \" Euro\");\n    }\n}"
+        },
+        {
+          "id": "k3a-begruessung",
+          "prompt": "3a. Begrüßung mit Scanner [leicht] – K3a_Begruessung.java",
+          "context": "Lies Vorname und Nachname per Scanner ein und begrüße die Person. Denke an den Import java.util.Scanner, das Leerzeichen und daran, den Scanner am Ende zu schließen. Dateiname: K3a_Begruessung.java",
+          "interactionType": "code",
+          "language": "java",
+          "stdin": "Lena\nBerger\n",
+          "initialCode": "import java.util.Scanner;\n\npublic class K3a_Begruessung {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        // 1. Frage nach Vorname (\"Vorname: \") und lies ihn mit scanner.nextLine() ein:\n        \n\n        // 2. Frage nach Nachname (\"Nachname: \") und lies ihn ein:\n        \n\n        // 3. Begrüße die Person (\"Hallo \" + vorname + \" \" + nachname + \"!\"):\n        \n\n        scanner.close();\n    }\n}",
+          "expectedOutput": "Hallo Lena Berger!",
+          "correctAnswers": [
+            "Hallo Lena Berger!",
+            "Vorname: Nachname: Hallo Lena Berger!",
+            "Vorname: Lena\nNachname: Berger\nHallo Lena Berger!"
+          ],
+          "hint": "Verwende scanner.nextLine() zum Einlesen einer Zeile und schließe mit scanner.close(); ab.",
+          "sampleSolution": "import java.util.Scanner;\n\npublic class K3a_Begruessung {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        System.out.print(\"Vorname: \");\n        String vorname = scanner.nextLine();\n\n        System.out.print(\"Nachname: \");\n        String nachname = scanner.nextLine();\n\n        System.out.println(\"Hallo \" + vorname + \" \" + nachname + \"!\");\n\n        scanner.close();\n    }\n}"
+        },
+        {
+          "id": "k3b-steckbrief",
+          "prompt": "3b. Steckbrief-Formular [schwerer] – K3b_Steckbrief.java",
+          "context": "Frage vier Angaben per Scanner ab: Vorname, Wohnort, Ausbildungsberuf und Hobby. Gib anschließend den formatierten Steckbrief und einen Schlusssatz aus. Dateiname: K3b_Steckbrief.java",
+          "interactionType": "code",
+          "language": "java",
+          "stdin": "Lena\nHeidelberg\nKauffrau\nKlettern\n",
+          "initialCode": "import java.util.Scanner;\n\npublic class K3b_Steckbrief {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        // 1. Vier Angaben per Scanner abfragen:\n        System.out.print(\"Vorname: \");\n        String vorname = scanner.nextLine();\n\n        // Frage Wohnort, Ausbildungsberuf und Hobby ab:\n        \n\n        // 2. Gib Leerzeile, Überschrift === Steckbrief === und die formatierten Zeilen aus:\n        \n\n        scanner.close();\n    }\n}",
+          "expectedOutput": "=== Steckbrief ===\nLena aus Heidelberg\nBeruf: Kauffrau\nHobby: Klettern\nLena wohnt in Heidelberg und mag Klettern.",
+          "correctAnswers": [
+            "=== Steckbrief ===\nLena aus Heidelberg\nBeruf: Kauffrau\nHobby: Klettern\nLena wohnt in Heidelberg und mag Klettern."
+          ],
+          "hint": "Verwende print() für die Fragen, damit der Cursor in derselben Zeile bleibt, und println() für die formatierten Zeilen des Steckbriefs.",
+          "sampleSolution": "import java.util.Scanner;\n\npublic class K3b_Steckbrief {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        System.out.print(\"Vorname: \");\n        String vorname = scanner.nextLine();\n\n        System.out.print(\"Wohnort: \");\n        String wohnort = scanner.nextLine();\n\n        System.out.print(\"Ausbildungsberuf: \");\n        String beruf = scanner.nextLine();\n\n        System.out.print(\"Hobby: \");\n        String hobby = scanner.nextLine();\n\n        System.out.println();\n        System.out.println(\"=== Steckbrief ===\");\n        System.out.println(vorname + \" aus \" + wohnort);\n        System.out.println(\"Beruf: \" + beruf);\n        System.out.println(\"Hobby: \" + hobby);\n        System.out.println(vorname + \" wohnt in \" + wohnort + \" und mag \" + hobby + \".\");\n\n        scanner.close();\n    }\n}"
+        },
+        {
+          "id": "k4a-summe",
+          "prompt": "4a. Summe zweier Zahlen mit parseDouble [leicht] – K4a_Summe.java",
+          "context": "Lies zwei Zahlen mit nextLine() ein und wandle sie mit Double.parseDouble() in double um. Gib die Summe aus. Dezimaltrennzeichen ist der Punkt. Dateiname: K4a_Summe.java",
+          "interactionType": "code",
+          "language": "java",
+          "stdin": "2.5\n3\n",
+          "initialCode": "import java.util.Scanner;\n\npublic class K4a_Summe {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        // 1. Lies zwei Zahlen als Text mit nextLine() ein und wandle sie mit Double.parseDouble() um:\n        System.out.print(\"Erste Zahl: \");\n        \n\n        System.out.print(\"Zweite Zahl: \");\n        \n\n        // 2. Summe berechnen und auf der Konsole ausgeben (\"Summe: \" + summe):\n        \n\n        scanner.close();\n    }\n}",
+          "expectedOutput": "Summe: 5.5",
+          "correctAnswers": [
+            "Summe: 5.5",
+            "Erste Zahl: Zweite Zahl: Summe: 5.5",
+            "5.5"
+          ],
+          "hint": "Wandle die eingelesenen Text-Strings mit Double.parseDouble(string) in echte Zahlen um, bevor du addierst.",
+          "sampleSolution": "import java.util.Scanner;\n\npublic class K4a_Summe {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        System.out.print(\"Erste Zahl: \");\n        double zahl1 = Double.parseDouble(scanner.nextLine());\n\n        System.out.print(\"Zweite Zahl: \");\n        double zahl2 = Double.parseDouble(scanner.nextLine());\n\n        double summe = zahl1 + zahl2;\n        System.out.println(\"Summe: \" + summe);\n\n        scanner.close();\n    }\n}"
+        },
+        {
+          "id": "k4b-fahrtkosten",
+          "prompt": "4b. Fahrtkosten teilen [schwerer] – K4b_Fahrtkosten.java",
+          "context": "Lies vier Werte ein: Strecke in km (double), Verbrauch in l/100km (double), Spritpreis pro Liter (double) und Personen (int). Berechne den Sprit, die Gesamtkosten und Kosten pro Person (gerundet mit Math.round(wert * 100) / 100.0). Dateiname: K4b_Fahrtkosten.java",
+          "interactionType": "code",
+          "language": "java",
+          "stdin": "250\n6.5\n1.75\n4\n",
+          "initialCode": "import java.util.Scanner;\n\npublic class K4b_Fahrtkosten {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        System.out.print(\"Strecke in km: \");\n        double strecke = Double.parseDouble(scanner.nextLine());\n\n        System.out.print(\"Verbrauch in Liter pro 100 km: \");\n        double verbrauchPro100 = Double.parseDouble(scanner.nextLine());\n\n        System.out.print(\"Spritpreis pro Liter in Euro: \");\n        double spritpreis = Double.parseDouble(scanner.nextLine());\n\n        System.out.print(\"Anzahl der Mitfahrer (inkl. Fahrer): \");\n        int personen = Integer.parseInt(scanner.nextLine());\n\n        // 1. Berechne:\n        // - benoetigterSprit = (strecke / 100.0) * verbrauchPro100\n        // - gesamtKosten = benoetigterSprit * spritpreis\n        // - proPerson = gesamtKosten / personen\n        \n\n        // 2. Runde auf 2 Nachkommastellen (Math.round(wert * 100.0) / 100.0):\n        \n\n        // 3. Gib die drei Zeilen aus:\n        \n\n        scanner.close();\n    }\n}",
+          "expectedOutput": "Benötigter Sprit: 16.25 Liter\nKosten gesamt: 28.44 Euro\nPro Person: 7.11 Euro",
+          "correctAnswers": [
+            "Benötigter Sprit: 16.25 Liter\nKosten gesamt: 28.44 Euro\nPro Person: 7.11 Euro"
+          ],
+          "hint": "Spritverbrauch = (strecke / 100) * verbrauch. Runden auf 2 Dezimalstellen: Math.round(x * 100.0) / 100.0.",
+          "sampleSolution": "import java.util.Scanner;\n\npublic class K4b_Fahrtkosten {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        System.out.print(\"Strecke in km: \");\n        double strecke = Double.parseDouble(scanner.nextLine());\n\n        System.out.print(\"Verbrauch in Liter pro 100 km: \");\n        double verbrauch = Double.parseDouble(scanner.nextLine());\n\n        System.out.print(\"Spritpreis pro Liter in Euro: \");\n        double preis = Double.parseDouble(scanner.nextLine());\n\n        System.out.print(\"Anzahl der Mitfahrer (inkl. Fahrer): \");\n        int mitfahrer = Integer.parseInt(scanner.nextLine());\n\n        double sprit = (strecke / 100.0) * verbrauch;\n        double kostenGesamt = Math.round((sprit * preis) * 100.0) / 100.0;\n        double proPerson = Math.round((kostenGesamt / mitfahrer) * 100.0) / 100.0;\n\n        System.out.println(\"Benötigter Sprit: \" + sprit + \" Liter\");\n        System.out.println(\"Kosten gesamt: \" + kostenGesamt + \" Euro\");\n        System.out.println(\"Pro Person: \" + proPerson + \" Euro\");\n\n        scanner.close();\n    }\n}"
+        }
+      ]
+    },
+    {
+      "id": "informatik-m2-kapitel-5-bis-8",
+      "topicSlug": "java-m2-kapitel-5-bis-8",
+      "date": "02.01.2026",
+      "title": "Java-Vertiefung: Verzweigungen (if/else), switch & while (K5, K6 & K8)",
+      "subject": "Informatik",
+      "topic": "Java-1: K5, K6 & K8",
+      "dateBadge": "K5 – K8 Aufgaben",
+      "description": "Die anspruchsvolleren Programmieraufgaben zum Java-Grundlagentraining: Vorzeichenprüfung, Versetzung mit &&, Monatsabfrage per switch, Taschenrechner, Countdown und Warenkorb mit Akkumulator.",
+      "type": "input",
+      "inputQuestions": [
+        {
+          "id": "k5a-vorzeichen",
+          "prompt": "5a. Positiv, negativ oder null? [leicht] – K5a_Vorzeichen.java",
+          "context": "Lies eine ganze Zahl ein. Gib aus, ob sie positiv, negativ oder null ist – mit if, else if und else. Dateiname: K5a_Vorzeichen.java",
+          "interactionType": "code",
+          "language": "java",
+          "stdin": "-5\n",
+          "initialCode": "import java.util.Scanner;\n\npublic class K5a_Vorzeichen {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        System.out.print(\"Gib eine ganze Zahl ein: \");\n        int zahl = Integer.parseInt(scanner.nextLine());\n\n        // Prüfe mit if, else if und else, ob zahl positiv, negativ oder null ist:\n        \n\n        scanner.close();\n    }\n}",
+          "expectedOutput": "Die Zahl ist negativ.",
+          "correctAnswers": [
+            "Die Zahl ist negativ.",
+            "negativ"
+          ],
+          "hint": "Strukturiere die Prüfung mit if (zahl > 0), else if (zahl < 0) und else für den verbleibenden Fall 0.",
+          "sampleSolution": "import java.util.Scanner;\n\npublic class K5a_Vorzeichen {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        System.out.print(\"Gib eine ganze Zahl ein: \");\n        int zahl = Integer.parseInt(scanner.nextLine());\n\n        if (zahl > 0) {\n            System.out.println(\"Die Zahl ist positiv.\");\n        } else if (zahl < 0) {\n            System.out.println(\"Die Zahl ist negativ.\");\n        } else {\n            System.out.println(\"Die Zahl ist null.\");\n        }\n\n        scanner.close();\n    }\n}"
+        },
+        {
+          "id": "k5b-versetzung",
+          "prompt": "5b. Versetzung prüfen [schwerer] – K5b_Versetzung.java",
+          "context": "Lies zwei Noten ein (Deutsch und Mathe) und berechne den Durchschnitt. Versetzt ist, wer einen Schnitt von 4.0 oder besser hat und in keinem Fach eine 6 geschrieben hat. Formuliere die Bedingung mit &&. Dateiname: K5b_Versetzung.java",
+          "interactionType": "code",
+          "language": "java",
+          "stdin": "3\n5\n",
+          "initialCode": "import java.util.Scanner;\n\npublic class K5b_Versetzung {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        System.out.print(\"Note in Deutsch: \");\n        int noteDeutsch = Integer.parseInt(scanner.nextLine());\n\n        System.out.print(\"Note in Mathe: \");\n        int noteMathe = Integer.parseInt(scanner.nextLine());\n\n        // 1. Berechne den Notendurchschnitt (Achtung: durch 2.0 teilen für Kommastellen!):\n        \n\n        // 2. Prüfe mit &&: Schnitt <= 4.0 und kein Fach Note 6\n        \n\n        scanner.close();\n    }\n}",
+          "expectedOutput": "Durchschnitt: 4.0\nVersetzung: bestanden",
+          "correctAnswers": [
+            "Durchschnitt: 4.0\nVersetzung: bestanden",
+            "Versetzung: bestanden"
+          ],
+          "hint": "Teile die Summe der Noten durch 2.0 (damit Kommastellen erhalten bleiben) und verknüpfe alle 3 Kriterien mit &&.",
+          "sampleSolution": "import java.util.Scanner;\n\npublic class K5b_Versetzung {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        System.out.print(\"Note in Deutsch: \");\n        int deutsch = Integer.parseInt(scanner.nextLine());\n\n        System.out.print(\"Note in Mathe: \");\n        int mathe = Integer.parseInt(scanner.nextLine());\n\n        double schnitt = (deutsch + mathe) / 2.0;\n        System.out.println(\"Durchschnitt: \" + schnitt);\n\n        if (schnitt <= 4.0 && deutsch != 6 && mathe != 6) {\n            System.out.println(\"Versetzung: bestanden\");\n        } else {\n            System.out.println(\"Versetzung: nicht bestanden\");\n        }\n\n        scanner.close();\n    }\n}"
+        },
+        {
+          "id": "k6a-jahreszeit",
+          "prompt": "6a. Jahreszeit bestimmen mit switch [leicht] – K6a_Jahreszeit.java",
+          "context": "Lies einen Monat als Zahl von 1 bis 12 ein. Gib die zugehörige Jahreszeit mit einem switch aus. Fasse jeweils drei Monate in einem case zusammen und fange ungültige Zahlen mit default ab. Dateiname: K6a_Jahreszeit.java",
+          "interactionType": "code",
+          "language": "java",
+          "stdin": "4\n",
+          "initialCode": "import java.util.Scanner;\n\npublic class K6a_Jahreszeit {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        System.out.print(\"Monat als Zahl (1-12): \");\n        int monat = Integer.parseInt(scanner.nextLine());\n\n        // Werte monat mit switch aus (12, 1, 2 = Winter | 3, 4, 5 = Frühling | ...):\n        \n\n        scanner.close();\n    }\n}",
+          "expectedOutput": "Frühling",
+          "correctAnswers": [
+            "Frühling",
+            "Monat als Zahl (1-12): Frühling"
+          ],
+          "hint": "In modernen Java-Versionen kannst du mehrere Fälle mit Komma trennen: case 3, 4, 5:. Vergiss default nicht.",
+          "sampleSolution": "import java.util.Scanner;\n\npublic class K6a_Jahreszeit {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        System.out.print(\"Monat als Zahl (1-12): \");\n        int monat = Integer.parseInt(scanner.nextLine());\n\n        switch (monat) {\n            case 12, 1, 2:\n                System.out.println(\"Winter\");\n                break;\n            case 3, 4, 5:\n                System.out.println(\"Frühling\");\n                break;\n            case 6, 7, 8:\n                System.out.println(\"Sommer\");\n                break;\n            case 9, 10, 11:\n                System.out.println(\"Herbst\");\n                break;\n            default:\n                System.out.println(\"Ungültiger Monat!\");\n                break;\n        }\n\n        scanner.close();\n    }\n}"
+        },
+        {
+          "id": "k6b-taschenrechner",
+          "prompt": "6b. Taschenrechner mit switch [schwerer] – K6b_Taschenrechner.java",
+          "context": "Lies zwei Zahlen und ein Rechenzeichen (+, -, *, /) ein. Werte das Rechenzeichen mit einem switch aus. Bei Division: Prüfe mit if, ob die zweite Zahl 0 ist! Dateiname: K6b_Taschenrechner.java",
+          "interactionType": "code",
+          "language": "java",
+          "stdin": "7\n*\n3\n",
+          "initialCode": "import java.util.Scanner;\n\npublic class K6b_Taschenrechner {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        System.out.print(\"Erste Zahl: \");\n        double zahl1 = Double.parseDouble(scanner.nextLine());\n\n        System.out.print(\"Rechenzeichen (+ - * /): \");\n        String op = scanner.nextLine();\n\n        System.out.print(\"Zweite Zahl: \");\n        double zahl2 = Double.parseDouble(scanner.nextLine());\n\n        // Werte op mit einem switch aus (\"+\", \"-\", \"*\", \"/\").\n        // Achte bei \"/\" auf die Prüfung: if (zahl2 == 0)\n        \n\n        scanner.close();\n    }\n}",
+          "expectedOutput": "Ergebnis: 21.0",
+          "correctAnswers": [
+            "Ergebnis: 21.0",
+            "21.0",
+            "21"
+          ],
+          "hint": "Strings können im switch direkt als case \"+\" verglichen werden. Schütze die Division mit if (zahl2 == 0).",
+          "sampleSolution": "import java.util.Scanner;\n\npublic class K6b_Taschenrechner {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        System.out.print(\"Erste Zahl: \");\n        double z1 = Double.parseDouble(scanner.nextLine());\n\n        System.out.print(\"Rechenzeichen (+ - * /): \");\n        String op = scanner.nextLine();\n\n        System.out.print(\"Zweite Zahl: \");\n        double z2 = Double.parseDouble(scanner.nextLine());\n\n        switch (op) {\n            case \"+\":\n                System.out.println(\"Ergebnis: \" + (z1 + z2));\n                break;\n            case \"-\":\n                System.out.println(\"Ergebnis: \" + (z1 - z2));\n                break;\n            case \"*\":\n                System.out.println(\"Ergebnis: \" + (z1 * z2));\n                break;\n            case \"/\":\n                if (z2 == 0) {\n                    System.out.println(\"Fehler: Division durch 0 nicht möglich!\");\n                } else {\n                    System.out.println(\"Ergebnis: \" + (z1 / z2));\n                }\n                break;\n            default:\n                System.out.println(\"Unbekanntes Rechenzeichen: \" + op);\n                break;\n        }\n\n        scanner.close();\n    }\n}"
+        },
+        {
+          "id": "k8a-countdown",
+          "prompt": "8a. Countdown mit while [leicht] – K8a_Countdown.java",
+          "context": "Lies einen Startwert ein. Zähle mit einer while-Schleife rückwärts bis 1 und gib am Ende „Start!“ aus. Denke an die Veränderung im Schleifenrumpf! Dateiname: K8a_Countdown.java",
+          "interactionType": "code",
+          "language": "java",
+          "stdin": "3\n",
+          "initialCode": "import java.util.Scanner;\n\npublic class K8a_Countdown {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        System.out.print(\"Startwert: \");\n        int startwert = Integer.parseInt(scanner.nextLine());\n\n        // Zähle mit while rückwärts bis 1 und gib am Ende \"Start!\" aus:\n        \n\n        scanner.close();\n    }\n}",
+          "expectedOutput": "3\n2\n1\nStart!",
+          "correctAnswers": [
+            "3\n2\n1\nStart!",
+            "Startwert: 3\n2\n1\nStart!"
+          ],
+          "hint": "Die Schleife läuft solange startwert >= 1 gilt. In jedem Schritt verringerst du den Zähler mit startwert--;.",
+          "sampleSolution": "import java.util.Scanner;\n\npublic class K8a_Countdown {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        System.out.print(\"Startwert: \");\n        int z = Integer.parseInt(scanner.nextLine());\n\n        while (z >= 1) {\n            System.out.println(z);\n            z--;\n        }\n\n        System.out.println(\"Start!\");\n\n        scanner.close();\n    }\n}"
+        },
+        {
+          "id": "k8b-warenkorb",
+          "prompt": "8b. Warenkorb mit Akkumulator [schwerer] – K8b_Warenkorb.java",
+          "context": "Lies so lange Preise ein, bis jemand 0 eingibt. Zähle die Artikel mit und summiere die Preise auf. Gib am Ende Artikel, Summe und Durchschnittspreis aus. Die 0 selbst darf nicht mitgezählt werden! Dateiname: K8b_Warenkorb.java",
+          "interactionType": "code",
+          "language": "java",
+          "stdin": "2.50\n3.20\n0\n",
+          "initialCode": "import java.util.Scanner;\n\npublic class K8b_Warenkorb {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        System.out.println(\"Preise eingeben, 0 beendet die Erfassung.\");\n\n        int artikelAnzahl = 0;\n        double summe = 0.0;\n\n        System.out.print(\"Preis: \");\n        double eingabe = Double.parseDouble(scanner.nextLine());\n\n        // Solange eingabe != 0:\n        // 1. Zähler artikelAnzahl erhöhen\n        // 2. eingabe zur summe addieren\n        // 3. nächsten Preis einlesen\n        \n\n        // Am Ende Artikel, Summe und Durchschnittspreis ausgeben:\n        \n\n        scanner.close();\n    }\n}",
+          "expectedOutput": "Artikel: 2\nSumme: 5.7 Euro\nDurchschnittspreis: 2.85 Euro",
+          "correctAnswers": [
+            "Artikel: 2\nSumme: 5.7 Euro\nDurchschnittspreis: 2.85 Euro",
+            "Preise eingeben, 0 beendet die Erfassung.\nPreis: Preis: Preis: Artikel: 2\nSumme: 5.7 Euro\nDurchschnittspreis: 2.85 Euro"
+          ],
+          "hint": "Lies den ersten Preis vor der Schleife ein. In der Schleife addierst du den Preis zur Summe, erhöhst den Zähler und liest den nächsten Preis ein.",
+          "sampleSolution": "import java.util.Scanner;\n\npublic class K8b_Warenkorb {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        System.out.println(\"Preise eingeben, 0 beendet die Erfassung.\");\n        int anzahl = 0;\n        double summe = 0.0;\n\n        System.out.print(\"Preis: \");\n        double preis = Double.parseDouble(scanner.nextLine());\n\n        while (preis != 0) {\n            anzahl++;\n            summe += preis;\n            System.out.print(\"Preis: \");\n            preis = Double.parseDouble(scanner.nextLine());\n        }\n\n        System.out.println(\"Artikel: \" + anzahl);\n        System.out.println(\"Summe: \" + summe + \" Euro\");\n\n        if (anzahl > 0) {\n            double schnitt = Math.round((summe / anzahl) * 100.0) / 100.0;\n            System.out.println(\"Durchschnittspreis: \" + schnitt + \" Euro\");\n        }\n\n        scanner.close();\n    }\n}"
+        }
+      ]
+    },
+    {
+      "id": "informatik-m2-praxis-check",
+      "topicSlug": "java-m2-praxis-check",
+      "date": "02.01.2026",
+      "title": "Java-Vertiefung: Praxis-Check (Die 5 Kern-Aufgaben ohne Nachschlagen)",
+      "subject": "Informatik",
+      "topic": "Java-Vertiefung: Praxis-Check",
+      "dateBadge": "Praxis-Check",
+      "description": "Der ultimative Praxistest aus der Checkliste: 5 Programmieraufgaben, die du im Praxistest ohne Nachschlagen beherrschen musst.",
+      "type": "input",
+      "inputQuestions": [
+        {
+          "id": "pc-01",
+          "prompt": "Praxis-Check 1: Zwei Zahlen einlesen, addieren und das Ergebnis ausgeben.",
+          "context": "Lies zwei Ganzzahlen per Scanner ein, berechne die Summe und gib „Ergebnis: <Summe>“ aus.",
+          "interactionType": "code",
+          "language": "java",
+          "stdin": "12\n8\n",
+          "initialCode": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        // 1. Zwei ganze Zahlen per Scanner einlesen:\n        \n\n        // 2. Addieren und Ergebnis (\"Ergebnis: \" + summe) ausgeben:\n        \n\n        scanner.close();\n    }\n}",
+          "expectedOutput": "Ergebnis: 20",
+          "correctAnswers": [
+            "Ergebnis: 20",
+            "20"
+          ],
+          "hint": "Lies mit Integer.parseInt(scanner.nextLine()) ein und berechne summe = z1 + z2.",
+          "sampleSolution": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        int z1 = Integer.parseInt(scanner.nextLine());\n        int z2 = Integer.parseInt(scanner.nextLine());\n        System.out.println(\"Ergebnis: \" + (z1 + z2));\n        scanner.close();\n    }\n}"
+        },
+        {
+          "id": "pc-02",
+          "prompt": "Praxis-Check 2: Eine eingelesene Zahl einem von vier Bereichen zuordnen.",
+          "context": "Lies eine Zahl ein: < 0 („Bereich: Negativ“), 0 bis 50 („Bereich: Niedrig“), 51 bis 100 („Bereich: Mittel“), > 100 („Bereich: Hoch“).",
+          "interactionType": "code",
+          "language": "java",
+          "stdin": "75\n",
+          "initialCode": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        int zahl = Integer.parseInt(scanner.nextLine());\n\n        // Ordne zahl den 4 Bereichen mit if - else if - else zu:\n        // < 0 (\"Bereich: Negativ\"), <= 50 (\"Bereich: Niedrig\"), <= 100 (\"Bereich: Mittel\"), sonst (\"Bereich: Hoch\")\n        \n\n        scanner.close();\n    }\n}",
+          "expectedOutput": "Bereich: Mittel",
+          "correctAnswers": [
+            "Bereich: Mittel",
+            "Mittel"
+          ],
+          "hint": "Nutze eine gestaffelte if - else if - else Kette mit den Schwellenwerten 0, 50 und 100.",
+          "sampleSolution": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        int zahl = Integer.parseInt(scanner.nextLine());\n\n        if (zahl < 0) {\n            System.out.println(\"Bereich: Negativ\");\n        } else if (zahl <= 50) {\n            System.out.println(\"Bereich: Niedrig\");\n        } else if (zahl <= 100) {\n            System.out.println(\"Bereich: Mittel\");\n        } else {\n            System.out.println(\"Bereich: Hoch\");\n        }\n        scanner.close();\n    }\n}"
+        },
+        {
+          "id": "pc-03",
+          "prompt": "Praxis-Check 3: Eintrittsprüfung mit zwei verknüpften Bedingungen (&&).",
+          "context": "Lies das Alter (int) und den Ticketstatus (boolean) ein. Wenn alter >= 16 UND hatTicket wahr ist, gib „Eintritt gewährt: true“ aus, andernfalls „Eintritt gewährt: false“.",
+          "interactionType": "code",
+          "language": "java",
+          "stdin": "17\ntrue\n",
+          "initialCode": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        int alter = Integer.parseInt(scanner.nextLine());\n        boolean hatTicket = Boolean.parseBoolean(scanner.nextLine());\n\n        // Prüfe mit if (alter >= 16 && hatTicket) und gib \"Eintritt gewährt: true/false\" aus:\n        \n\n        scanner.close();\n    }\n}",
+          "expectedOutput": "Eintritt gewährt: true",
+          "correctAnswers": [
+            "Eintritt gewährt: true",
+            "true"
+          ],
+          "hint": "Kombiniere die beiden Bedingungen mit dem logischen UND-Operator: alter >= 16 && hatTicket.",
+          "sampleSolution": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        int alter = Integer.parseInt(scanner.nextLine());\n        boolean hatTicket = Boolean.parseBoolean(scanner.nextLine());\n\n        if (alter >= 16 && hatTicket) {\n            System.out.println(\"Eintritt gewährt: true\");\n        } else {\n            System.out.println(\"Eintritt gewährt: false\");\n        }\n        scanner.close();\n    }\n}"
+        },
+        {
+          "id": "pc-04",
+          "prompt": "Praxis-Check 4: Schulnote 1 bis 5 per switch in Klartext ausgeben.",
+          "context": "Lies eine Zahl von 1 bis 5 ein und gib per switch den Text aus: 1 = „Sehr gut“, 2 = „Gut“, 3 = „Befriedigend“, 4 = „Ausreichend“, 5 = „Mangelhaft“. Vor dem Text steht „Note im Klartext: “.",
+          "interactionType": "code",
+          "language": "java",
+          "stdin": "2\n",
+          "initialCode": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        int note = Integer.parseInt(scanner.nextLine());\n\n        // Gib per switch (1 bis 5) den Klartext aus (\"Note im Klartext: Sehr gut\" etc.):\n        \n\n        scanner.close();\n    }\n}",
+          "expectedOutput": "Note im Klartext: Gut",
+          "correctAnswers": [
+            "Note im Klartext: Gut",
+            "Gut"
+          ],
+          "hint": "Baue ein switch (note) mit den Fällen case 1: bis case 5: und schließe jeden Fall mit break; ab.",
+          "sampleSolution": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        int note = Integer.parseInt(scanner.nextLine());\n\n        switch (note) {\n            case 1:\n                System.out.println(\"Note im Klartext: Sehr gut\");\n                break;\n            case 2:\n                System.out.println(\"Note im Klartext: Gut\");\n                break;\n            case 3:\n                System.out.println(\"Note im Klartext: Befriedigend\");\n                break;\n            case 4:\n                System.out.println(\"Note im Klartext: Ausreichend\");\n                break;\n            case 5:\n                System.out.println(\"Note im Klartext: Mangelhaft\");\n                break;\n            default:\n                System.out.println(\"Ungültige Note\");\n                break;\n        }\n        scanner.close();\n    }\n}"
+        },
+        {
+          "id": "pc-05",
+          "prompt": "Praxis-Check 5: Validierungsschleife für Zahl zwischen 1 und 10 mit while.",
+          "context": "Lies eine Zahl ein und wiederhole die Eingabe in einer while-Schleife solange, wie die Zahl kleiner als 1 oder größer als 10 ist. Gib am Ende „Gültige Zahl eingegeben: <Zahl>“ aus.",
+          "interactionType": "code",
+          "language": "java",
+          "stdin": "15\n-2\n7\n",
+          "initialCode": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n\n        int zahl = Integer.parseInt(scanner.nextLine());\n\n        // Solange die Zahl ungültig ist (< 1 oder > 10), wiederhole das Einlesen:\n        \n\n        // Gib am Ende die gültige Zahl aus (\"Gültige Zahl eingegeben: \" + zahl):\n        \n\n        scanner.close();\n    }\n}",
+          "expectedOutput": "Gültige Zahl eingegeben: 7",
+          "correctAnswers": [
+            "Gültige Zahl eingegeben: 7",
+            "7"
+          ],
+          "hint": "Die Schleife muss laufen, solange zahl < 1 || zahl > 10 wahr ist.",
+          "sampleSolution": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        int zahl = Integer.parseInt(scanner.nextLine());\n\n        while (zahl < 1 || zahl > 10) {\n            zahl = Integer.parseInt(scanner.nextLine());\n        }\n\n        System.out.println(\"Gültige Zahl eingegeben: \" + zahl);\n        scanner.close();\n    }\n}"
+        }
+      ]
+    }
+  ]
+}

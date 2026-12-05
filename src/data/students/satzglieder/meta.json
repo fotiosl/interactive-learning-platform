@@ -1,0 +1,13 @@
+{
+  "slug": "deutsch-satzglieder",
+  "name": "Deutsch: Satzglieder, Adverbiale & 4 Fälle",
+  "grade": "Unter- & Mittelstufe • Satzanalyse",
+  "schoolType": "Grammatik & Satzglieder",
+  "subject": "Deutsch",
+  "avatarLetter": "S",
+  "notesForTeacher": "Didaktischer Schwerpunkt: Umstellprobe, Satzgliedgrenzen, einteilige und zweiteilige Prädikate (Prädikatsklammer), alle 4 adverbialen Bestimmungen (Ort, Zeit, Art und Weise, Grund) sowie Subjekt und Objekte in den vier Fällen (Nominativ, Genitiv, Dativ, Akkusativ).",
+  "units": [
+    "unit-01-01-2026.json",
+    "unit-02-01-2026.json"
+  ]
+}

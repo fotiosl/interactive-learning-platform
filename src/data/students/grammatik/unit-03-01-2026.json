@@ -1,0 +1,1322 @@
+{
+  "id": "grammatik-modul-3",
+  "date": "03.01.2026",
+  "title": "Modul 3: Sprachkunde – Verben, Vorsilben, Aufforderungssätze & Wortarten",
+  "description": "Umfassendes Sprachkunde-Training zu Personalformen und Vergangenheitsformen, trennbaren und untrennbaren Vorsilben, Aufforderungssätzen, Nomenbildung, Adjektivsteigerung sowie Pronomen.",
+  "tasks": [
+    {
+      "id": "grammatik-sk-verben-zeitformen",
+      "topicSlug": "verben-gegenwart-vergangenheit",
+      "date": "03.01.2026",
+      "title": "Verben: Personalformen, Gegenwart, 1. & 2. Vergangenheit",
+      "subject": "Deutsch",
+      "topic": "Zeitformen & Personalformen",
+      "dateBadge": "Thema 1",
+      "description": "Bestimme Personalformen sicher, finde die Grundform und bilde Verben in der Gegenwart, der 1. Vergangenheit (Präteritum) und der 2. Vergangenheit (Perfekt).",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Personalformen, Gegenwart, 1. & 2. Vergangenheit",
+        "content": "Verben passen sich an die Person und an die Zeit an:\n\n1. Grundform (Infinitiv) & die 6 Personalformen:\n   • 1. Person Einzahl: ich fahre • 2. Person Einzahl: du fährst • 3. Person Einzahl: er, sie, es fährt\n   • 1. Person Mehrzahl: wir fahren • 2. Person Mehrzahl: ihr fahrt • 3. Person Mehrzahl: sie fahren\n   • Aufpassen bei „nehmen“: du nimmst, er nimmt (mit Doppel-m!).\n\n2. Gegenwart (Präsens) — passiert jetzt / heute:\n   • es gibt • es dient • sie tragen • sie schätzen • sie lernen\n\n3. 1. Vergangenheit (Präteritum) — geschah früher (Erzählzeit!):\n   • Regelmäßige Verben bekommen -te (oder -ten): er baute, man verwendete, es diente, sie lernten.\n   • Starke Verben ändern den Selbstlaut: er erfand, es fuhr, es gab, sie trugen, sie fielen, es war, er stieß ab.\n\n4. 2. Vergangenheit (Perfekt) — besteht immer aus ZWEI Teilen!\n   • Hilfsverb (haben oder sein) + Mittelwort am Ende:\n     er hat erfunden • er hat gelebt • sie sind gefahren • es hat gegeben • sie haben gezogen • sie haben getragen • sie haben konstruiert"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-sk-vz-1",
+          "text": "Ich kenne alle sechs Personalformen (1., 2. und 3. Person in Einzahl und Mehrzahl).",
+          "category": "Personalformen"
+        },
+        {
+          "id": "chk-sk-vz-2",
+          "text": "Ich kann zwischen Gegenwart und 1. Vergangenheit wechseln und sicher die Grundform finden.",
+          "category": "1. Vergangenheit"
+        },
+        {
+          "id": "chk-sk-vz-3",
+          "text": "Ich bilde die 2. Vergangenheit (Perfekt) richtig mit haben oder sein und dem zweiten Verbteil.",
+          "category": "2. Vergangenheit"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-sk-vz-01",
+          "prompt": "In welchem Satz steht das Verb in der 1. Vergangenheit (Präteritum)?",
+          "context": "Lies alle vier Sätze aufmerksam durch und prüfe die Zeitform.",
+          "interactionType": "choice",
+          "options": [
+            "Viele Kinder fahren heute gerne Rad.",
+            "Die Erfindung hilft vielen Menschen.",
+            "Karl von Drais baute das erste Rad.",
+            "Der neue Helm schützt jeden Fahrer."
+          ],
+          "correctAnswers": [
+            "Karl von Drais baute das erste Rad."
+          ],
+          "hint": "Frage dich bei jedem Satz: Passiert es heute oder geschah es früher?",
+          "placeholder": "Wähle den Satz in der Vergangenheit...",
+          "sampleSolution": "Karl von Drais baute das erste Rad. (baute = 1. Vergangenheit von bauen)"
+        },
+        {
+          "id": "lg-sk-vz-02",
+          "prompt": "Wie heißt die Grundform (Infinitiv) von „er erfand“?",
+          "context": "Notiere nur die Grundform des Verbs.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "erfinden"
+          ],
+          "hint": "Setze das Verb in die wir-Form der Gegenwart, dann hast du die Grundform.",
+          "placeholder": "Grundform eingeben...",
+          "sampleSolution": "erfinden"
+        },
+        {
+          "id": "lg-sk-vz-03",
+          "prompt": "Klicke auf das Verb in diesem Satz aus der 1. Vergangenheit:",
+          "context": "Welches Wort zeigt, was früher geschah?",
+          "interactionType": "word_select",
+          "words": [
+            "Er",
+            "nannte",
+            "seine",
+            "neue",
+            "Erfindung",
+            "einfach",
+            "Laufmaschine."
+          ],
+          "correctAnswers": [
+            "nannte"
+          ],
+          "hint": "Suche das Wort, das zeigt, was die Person früher getan hat.",
+          "sampleSolution": "nannte (Grundform: nennen)"
+        },
+        {
+          "id": "lg-sk-vz-04",
+          "prompt": "Wie heißt die richtige Form in der 1. Vergangenheit zu „sie tragen“?",
+          "context": "Wähle die passende Vergangenheitsform aus.",
+          "interactionType": "choice",
+          "options": [
+            "sie trugen",
+            "sie tragten",
+            "sie trügen",
+            "sie triegen"
+          ],
+          "correctAnswers": [
+            "sie trugen"
+          ],
+          "hint": "Dieses starke Verb ändert in der Vergangenheit seinen Selbstlaut ganz deutlich.",
+          "placeholder": "Wähle die richtige Form...",
+          "sampleSolution": "sie trugen"
+        },
+        {
+          "id": "lg-sk-vz-05",
+          "prompt": "Setze in die 1. Vergangenheit: „es gibt“ → „es ...“",
+          "context": "Ergänze das fehlende Verb in der 1. Vergangenheit.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "gab",
+            "es gab"
+          ],
+          "hint": "Überlege, wie du erzählst, dass früher viele verschiedene Fahrräder vorhanden waren.",
+          "placeholder": "1. Vergangenheit eingeben...",
+          "sampleSolution": "es gab"
+        },
+        {
+          "id": "lg-sk-vz-06",
+          "prompt": "Wie heißt die Grundform zu der Vergangenheitsform „sie fielen“?",
+          "context": "Schreibe die reine Grundform auf.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "fallen"
+          ],
+          "hint": "Stelle dir vor, was Menschen heute tun, wenn sie plötzlich das Gleichgewicht verlieren.",
+          "placeholder": "Grundform eingeben...",
+          "sampleSolution": "fallen"
+        },
+        {
+          "id": "lg-sk-vz-07",
+          "prompt": "Welches Paar gehört zu den regelmäßigen Verben, die in der 1. Vergangenheit auf -te enden?",
+          "context": "Vergleiche alle vier Verbpaare ganz genau.",
+          "interactionType": "choice",
+          "options": [
+            "fahren – er fuhr",
+            "sein – es war",
+            "heben – sie hob",
+            "dienen – es diente"
+          ],
+          "correctAnswers": [
+            "dienen – es diente"
+          ],
+          "hint": "Prüfe bei allen Paaren, wo der Wortstamm gleich bleibt und nur eine Endung dazukommt.",
+          "placeholder": "Wähle das regelmäßige Verb...",
+          "sampleSolution": "dienen – es diente"
+        },
+        {
+          "id": "lg-sk-vz-08",
+          "prompt": "Setze das Verb in die 1. Vergangenheit: „Viele Kinder lernen das Fahren.“ → „Viele Kinder ... das Fahren.“",
+          "context": "Trage nur das passende Verb in der 1. Vergangenheit ein.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "lernten",
+            "sie lernten"
+          ],
+          "hint": "Bei diesem regelmäßigen Verb bleibt der Stamm gleich und du hängst die Vergangenheits-Endung für die Mehrzahl an.",
+          "placeholder": "Verb in der 1. Vergangenheit...",
+          "sampleSolution": "lernten"
+        },
+        {
+          "id": "lg-sk-vz-09",
+          "prompt": "Bilde aus den Bausteinen einen richtigen Satz in der 1. Vergangenheit:",
+          "context": "Ordne alle Kacheln zu einem sinnvollen Satz.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "mit kurbel und pedal",
+            "das erste hochrad",
+            "fuhr",
+            "über die straße"
+          ],
+          "correctAnswers": [
+            "das erste hochrad fuhr mit kurbel und pedal über die straße",
+            "das erste hochrad fuhr über die straße mit kurbel und pedal",
+            "mit kurbel und pedal fuhr das erste hochrad über die straße",
+            "über die straße fuhr das erste hochrad mit kurbel und pedal"
+          ],
+          "hint": "Setze das gebeugte Verb der Vergangenheit an die zweite Stelle im Satz.",
+          "placeholder": "Ordne die Satzbausteine...",
+          "sampleSolution": "Das erste Hochrad fuhr mit Kurbel und Pedal über die Straße."
+        },
+        {
+          "id": "lg-sk-vz-10",
+          "prompt": "Welches Paar aus Gegenwart und 1. Vergangenheit ist komplett richtig?",
+          "context": "Achte genau auf Umlaute und Verbendungen.",
+          "interactionType": "choice",
+          "options": [
+            "sie schätzen – sie schatzen",
+            "man verwendet – man verwendete",
+            "er stößt ab – er stoßte ab",
+            "sie springen – sie springten"
+          ],
+          "correctAnswers": [
+            "man verwendet – man verwendete"
+          ],
+          "hint": "Prüfe bei jedem Paar, ob der Umlaut stimmt und ob das Verb regelmäßig oder stark ist.",
+          "placeholder": "Wähle das richtige Paar...",
+          "sampleSolution": "man verwendet – man verwendete"
+        },
+        {
+          "id": "lg-sk-vz-11",
+          "prompt": "Welche Bezeichnung passt genau zu der Personalform „ihr plant“?",
+          "context": "Zähle die Personen in Einzahl und Mehrzahl sauber durch.",
+          "interactionType": "choice",
+          "options": [
+            "1. Person Einzahl",
+            "3. Person Einzahl",
+            "2. Person Mehrzahl",
+            "1. Person Mehrzahl"
+          ],
+          "correctAnswers": [
+            "2. Person Mehrzahl"
+          ],
+          "hint": "Überlege zuerst: Ist es eine Person oder sind es mehrere? Und wen sprichst du mit „ihr“ an?",
+          "placeholder": "Wähle die Personalform...",
+          "sampleSolution": "2. Person Mehrzahl (wir = 1., ihr = 2., sie = 3. Person Mehrzahl)"
+        },
+        {
+          "id": "lg-sk-vz-12",
+          "prompt": "Setze „erfinden“ in die 2. Vergangenheit (Perfekt): „Vor langer Zeit ... ein Mensch das Rad ...“",
+          "context": "Schreibe beide Verbteile zusammen auf (Hilfsverb + zweites Verb).",
+          "interactionType": "input",
+          "correctAnswers": [
+            "hat erfunden",
+            "er hat erfunden"
+          ],
+          "hint": "Die 2. Vergangenheit besteht aus zwei Teilen: einem passenden Hilfsverb aus „haben“ und dem zweiten Verbteil ohne „ge-“.",
+          "placeholder": "Beide Verbteile im Perfekt...",
+          "sampleSolution": "hat erfunden (Vor langer Zeit hat ein Mensch das Rad erfunden.)"
+        }
+      ]
+    },
+    {
+      "id": "grammatik-sk-verben-vorsilben",
+      "topicSlug": "verben-mit-vorsilben",
+      "date": "03.01.2026",
+      "title": "Verben mit Vorsilben: Trennbare & untrennbare Vorsilben",
+      "subject": "Deutsch",
+      "topic": "Verben mit Vorsilben",
+      "dateBadge": "Thema 2",
+      "description": "Entdecke, wie Vorsilben die Bedeutung eines Verbs verändern, und unterscheide trennbare Vorsilben am Satzende von festen, untrennbaren Vorsilben.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Verben mit Vorsilben leicht gemerkt",
+        "content": "Mit einer Vorsilbe machst du aus einem Grundverb viele neue Verben mit ganz eigener Bedeutung:\n• fahren → abfahren (losfahren), mitfahren (zusammen fahren), verfahren (falsch abbiegen), erfahren (etwas Neues hören)\n\nEs gibt zwei Arten von Vorsilben:\n\n1. Trennbare Vorsilben (wandern im Satz ans Ende!):\n   • Typische Vorsilben: ab-, an-, auf-, aus-, ein-, los-, mit-, vor-, zu-, zurück-, hinaus-\n   • In der Grundform stehen sie zusammen: aufstehen, abstoßen, einpacken, vorlesen, losrasen, einhalten.\n   • Im Satz teilt sich das Verb in eine Klammer: „Der Fahrer stieß sich vom Boden ab.“ / „Sie macht das Fenster auf.“\n   • Merk-Trick: Du betonst die Vorsilbe laut (AUF-räumen, AB-fahren).\n\n2. Untrennbare Vorsilben (bleiben immer fest am Verb!):\n   • Typische Vorsilben: be-, emp-, ent-, er-, ge-, miss-, ver-, zer-\n   • Im Satz bleiben sie immer zusammen: erfinden → „Er erfand das Zweirad.“ • verteilen → „Ein Kind verteilt einen Stock.“ • zerplatzen → „Der Ballon zerplatzt.“\n   • Merk-Trick: Du betonst den Wortstamm dahinter (er-FIN-den, zer-PLAT-zen)."
+      },
+      "checklistItems": [
+        {
+          "id": "chk-sk-vv-1",
+          "text": "Ich weiß, wie eine passende Vorsilbe die Bedeutung eines Verbs verändert.",
+          "category": "Bedeutung"
+        },
+        {
+          "id": "chk-sk-vv-2",
+          "text": "Ich finde im Satz beide Teile eines getrennten Verbs und kann daraus die Grundform bilden.",
+          "category": "Trennbar"
+        },
+        {
+          "id": "chk-sk-vv-3",
+          "text": "Ich erkenne untrennbare Vorsilben (be-, er-, ver-, zer- ...), die immer fest am Verb bleiben.",
+          "category": "Untrennbar"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-sk-vv-01",
+          "prompt": "Welches Verb mit Vorsilbe bedeutet, dass man falsch abgebogen ist und sich verirrt hat?",
+          "context": "Achte genau auf die Bedeutung der vier Vorsilben.",
+          "interactionType": "choice",
+          "options": [
+            "mitfahren",
+            "verfahren",
+            "abfahren",
+            "ausfahren"
+          ],
+          "correctAnswers": [
+            "verfahren"
+          ],
+          "hint": "Überlege bei jeder Vorsilbe, welche davon oft für „etwas falsch machen“ steht.",
+          "placeholder": "Wähle das passende Verb...",
+          "sampleSolution": "verfahren (wie auch: verschreiben, verrechnen)"
+        },
+        {
+          "id": "lg-sk-vv-02",
+          "prompt": "Hier ist ein Verb mit trennbarer Vorsilbe geteilt. Klicke auf beide Teile des Verbs:",
+          "context": "Beide Teile zusammen bilden das ganze Verb.",
+          "interactionType": "word_select",
+          "words": [
+            "Der",
+            "Fahrer",
+            "stieß",
+            "sich",
+            "mit",
+            "den",
+            "Füßen",
+            "ab."
+          ],
+          "correctAnswers": [
+            "stieß ab"
+          ],
+          "hint": "Ein Teil steht an zweiter Stelle im Satz, die abgetrennte Vorsilbe steht ganz am Schluss.",
+          "sampleSolution": "stieß ... ab (Grundform: abstoßen)"
+        },
+        {
+          "id": "lg-sk-vv-03",
+          "prompt": "Im Satz „Mia packt ihren Rucksack ein.“ ist das Verb getrennt. Wie heißt die Grundform?",
+          "context": "Setze Vorsilbe und Verb wieder zu einem Wort zusammen.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "einpacken"
+          ],
+          "hint": "Hol die Vorsilbe vom Satzende wieder nach ganz vorn vor die Grundform.",
+          "placeholder": "Grundform mit Vorsilbe...",
+          "sampleSolution": "einpacken"
+        },
+        {
+          "id": "lg-sk-vv-04",
+          "prompt": "Bei welchem Verb bleibt die Vorsilbe im Satz IMMER fest am Verb kleben?",
+          "context": "Finde das untrennbare Verb.",
+          "interactionType": "choice",
+          "options": [
+            "aufstehen",
+            "mitkommen",
+            "vorlesen",
+            "erfinden"
+          ],
+          "correctAnswers": [
+            "erfinden"
+          ],
+          "hint": "Sprich jedes Verb im Satz mit „er ...“ laut vor und prüfe, wo die Vorsilbe nicht ans Ende wandert.",
+          "placeholder": "Wähle das untrennbare Verb...",
+          "sampleSolution": "erfinden (er erfindet / er erfand – untrennbar!)"
+        },
+        {
+          "id": "lg-sk-vv-05",
+          "prompt": "Ergänze die passende Vorsilbe: „Der Zug fährt pünktlich um acht Uhr ...“",
+          "context": "Es soll bedeuten, dass der Zug den Bahnhof verlässt.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "ab"
+          ],
+          "hint": "Wie heißt das ganze Verb, wenn ein Zug am Bahnhof losfährt? Nimm davon nur die kurze Vorsilbe.",
+          "placeholder": "Passende Vorsilbe...",
+          "sampleSolution": "ab (Grundform: abfahren)"
+        },
+        {
+          "id": "lg-sk-vv-06",
+          "prompt": "Klicke auf beide Teile des getrennten Verbs in diesem Satz:",
+          "context": "Markiere das gebeugte Verb und seine abgetrennte Vorsilbe.",
+          "interactionType": "word_select",
+          "words": [
+            "Ben",
+            "liest",
+            "seiner",
+            "Schwester",
+            "eine",
+            "lustige",
+            "Geschichte",
+            "vor."
+          ],
+          "correctAnswers": [
+            "liest vor"
+          ],
+          "hint": "Finde das Verb vorn an zweiter Stelle und die passende kleine Vorsilbe ganz am Ende.",
+          "sampleSolution": "liest ... vor (Grundform: vorlesen)"
+        },
+        {
+          "id": "lg-sk-vv-07",
+          "prompt": "Welcher Satz verwendet das trennbare Verb „aufmachen“ richtig?",
+          "context": "Achte genau auf die Stellung der Vorsilbe im Satz.",
+          "interactionType": "choice",
+          "options": [
+            "Lea macht morgens das Fenster auf.",
+            "Lea aufmacht morgens das Fenster.",
+            "Lea macht auf morgens das Fenster.",
+            "Auf macht Lea morgens das Fenster."
+          ],
+          "correctAnswers": [
+            "Lea macht morgens das Fenster auf."
+          ],
+          "hint": "Bei trennbaren Verben wandert die Vorsilbe in einem Aussagesatz ganz nach hinten.",
+          "placeholder": "Wähle den richtigen Satz...",
+          "sampleSolution": "Lea macht morgens das Fenster auf."
+        },
+        {
+          "id": "lg-sk-vv-08",
+          "prompt": "Im Satz „Am Sonntag schlafen wir lange aus.“ steckt ein trennbares Verb. Wie heißt die Grundform?",
+          "context": "Schreibe die zusammengesetzte Grundform auf.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "ausschlafen"
+          ],
+          "hint": "Nimm die Vorsilbe vom Satzende wieder nach vorn und verbinde sie mit dem Verb.",
+          "placeholder": "Grundform eingeben...",
+          "sampleSolution": "ausschlafen"
+        },
+        {
+          "id": "lg-sk-vv-09",
+          "prompt": "Setze die Bausteine zu einem richtigen Satz mit einem trennbaren Verb zusammen:",
+          "context": "Denke an die richtige Stelle für Verb und Vorsilbe.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "sein zimmer",
+            "am samstag",
+            "auf",
+            "räumt",
+            "tom"
+          ],
+          "correctAnswers": [
+            "am samstag räumt tom sein zimmer auf",
+            "tom räumt am samstag sein zimmer auf",
+            "tom räumt sein zimmer am samstag auf",
+            "sein zimmer räumt tom am samstag auf"
+          ],
+          "hint": "Das gebeugte Verb kommt an die zweite Stelle, die abgetrennte Vorsilbe ganz ans Ende.",
+          "placeholder": "Ordne die Satzbausteine...",
+          "sampleSolution": "Am Samstag räumt Tom sein Zimmer auf."
+        },
+        {
+          "id": "lg-sk-vv-10",
+          "prompt": "In welchem Satz steckt ein Verb mit einer untrennbaren Vorsilbe?",
+          "context": "Vergleiche alle vier Verben ganz genau.",
+          "interactionType": "choice",
+          "options": [
+            "Emma schaltet die kleine Lampe ein.",
+            "Luca zieht seine warme Jacke an.",
+            "Hannah beschreibt das bunte Bild.",
+            "Ben bringt seinen neuen Ball mit."
+          ],
+          "correctAnswers": [
+            "Hannah beschreibt das bunte Bild."
+          ],
+          "hint": "Prüfe, bei welchem Satz am Ende keine einzelne Vorsilbe abgetrennt steht.",
+          "placeholder": "Wähle den Satz mit untrennbarem Verb...",
+          "sampleSolution": "Hannah beschreibt das bunte Bild. (beschreiben – untrennbar!)"
+        }
+      ]
+    },
+    {
+      "id": "grammatik-sk-aufforderungssaetze",
+      "topicSlug": "aufforderungssaetze-bilden",
+      "date": "03.01.2026",
+      "title": "Aufforderungssätze bilden: Fahrradregeln, Baderegeln & Alltag",
+      "subject": "Deutsch",
+      "topic": "Satzarten & Aufforderungssätze",
+      "dateBadge": "Thema 3",
+      "description": "Verwandle Regeln in echte Aufforderungssätze für eine Person oder mehrere Personen – inklusive starker Formen (Hilf!) und trennbarer Verben.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: So baust du jeden Aufforderungssatz richtig",
+        "content": "Mit einem Aufforderungssatz (Imperativ) bittest du jemanden um etwas oder gibst eine klare Regel vor:\n\n1. Drei feste Merkmale:\n   • Das gebeugte Verb steht GANZ VORN (1. Stelle im Satz).\n   • Das Personalpronomen „du“ oder „ihr“ wird WEGGELASSEN!\n   • Ganz am Ende steht ein Ausrufezeichen (!).\n\n2. Eine Person (du) vs. mehrere Personen (ihr):\n   • Einzahl: Bremse rechtzeitig! • Springe nur in tiefes Wasser! • Beachte die Vorfahrt!\n   • Mehrzahl: Bremst rechtzeitig! • Schaut nach vorne! • Beachtet die Baderegeln!\n\n3. Besondere Formen & trennbare Verben:\n   • Bei starken Verben ändert sich in der Einzahl oft der Selbstlaut (ohne -e!): helfen → Hilf den Fahranfängern! (Mehrzahl: Helft!) • vergessen → Vergiss den Helm nicht!\n   • Trennbare Verben teilen sich: Ordne dich richtig ein! (Mehrzahl: Ordnet euch richtig ein!) • Räume dein Zimmer auf! • Schwimme nicht zu weit hinaus!"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-sk-af-1",
+          "text": "Ich stelle das Verb beim Aufforderungssatz ganz an den Anfang und lasse „du“ oder „ihr“ weg.",
+          "category": "Satzbau"
+        },
+        {
+          "id": "chk-sk-af-2",
+          "text": "Ich kann Einzahl (Hilf! / Ordne dich ein!) und Mehrzahl (Helft! / Ordnet euch ein!) sicher unterscheiden.",
+          "category": "Einzahl & Mehrzahl"
+        },
+        {
+          "id": "chk-sk-af-3",
+          "text": "Ich setze immer ein Ausrufezeichen (!) und schiebe trennbare Vorsilben ans Satzende.",
+          "category": "Satzzeichen & Vorsilben"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-sk-af-01",
+          "prompt": "Woran erkennst du einen echten Aufforderungssatz sofort?",
+          "context": "Prüfe Wortstellung und Satzzeichen genau.",
+          "interactionType": "choice",
+          "options": [
+            "Das Nomen steht vorn und am Ende ein Punkt",
+            "Ein Fragewort steht vorn und am Ende ein Punkt",
+            "Das Verb steht vorn und am Ende ein Ausrufezeichen",
+            "Das Pronomen steht vorn und am Ende ein Fragezeichen"
+          ],
+          "correctAnswers": [
+            "Das Verb steht vorn und am Ende ein Ausrufezeichen"
+          ],
+          "hint": "Schau auf die erste Stelle im Satz und auf das Satzzeichen ganz am Schluss.",
+          "placeholder": "Wähle das richtige Merkmal...",
+          "sampleSolution": "Das Verb steht vorn und am Ende steht ein Ausrufezeichen."
+        },
+        {
+          "id": "lg-sk-af-02",
+          "prompt": "Mache aus dieser Baderegel einen richtigen Aufforderungssatz: „das Wasser und seine Umgebung sauber halten“",
+          "context": "Bringe die Bausteine in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "sauber",
+            "das wasser",
+            "halte",
+            "und seine umgebung"
+          ],
+          "correctAnswers": [
+            "halte das wasser und seine umgebung sauber"
+          ],
+          "hint": "Stelle das gebeugte Verb für eine Person ohne Pronomen ganz an den Anfang.",
+          "placeholder": "Ordne die Satzbausteine...",
+          "sampleSolution": "Halte das Wasser und seine Umgebung sauber!"
+        },
+        {
+          "id": "lg-sk-af-03",
+          "prompt": "Verwandle die Regel in einen Aufforderungssatz (Einzahl): „nicht bei Gewitter ins Wasser gehen“",
+          "context": "Schreibe den ganzen Satz mit dem richtigen Satzzeichen am Ende.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Gehe nicht bei Gewitter ins Wasser!",
+            "Geh nicht bei Gewitter ins Wasser!",
+            "Gehe nicht bei Gewitter ins Wasser",
+            "Geh nicht bei Gewitter ins Wasser"
+          ],
+          "hint": "Ziehe das Verb nach ganz vorn, lass „du“ weg und vergiss das Satzzeichen nicht.",
+          "placeholder": "Aufforderungssatz eingeben...",
+          "sampleSolution": "Gehe nicht bei Gewitter ins Wasser!"
+        },
+        {
+          "id": "lg-sk-af-04",
+          "prompt": "Wie lautet der richtige Aufforderungssatz für die Regel „nicht ohne Sonnenschutz in der Sonne liegen“?",
+          "context": "Achte darauf, ob ein Pronomen stehen darf und wo das Verb steht.",
+          "interactionType": "choice",
+          "options": [
+            "Liege nicht ohne Sonnenschutz in der Sonne!",
+            "Du liegst nicht ohne Sonnenschutz in der Sonne!",
+            "Nicht ohne Sonnenschutz in der Sonne liegen!",
+            "Liegst du nicht ohne Sonnenschutz in der Sonne?"
+          ],
+          "correctAnswers": [
+            "Liege nicht ohne Sonnenschutz in der Sonne!"
+          ],
+          "hint": "Bei einem echten Aufforderungssatz fällt das Pronomen weg und das gebeugte Verb steht an erster Stelle.",
+          "placeholder": "Wähle den richtigen Aufforderungssatz...",
+          "sampleSolution": "Liege nicht ohne Sonnenschutz in der Sonne!"
+        },
+        {
+          "id": "lg-sk-af-05",
+          "prompt": "Achtung, trennbares Verb! Bilde den Aufforderungssatz aus „nicht zu weit alleine hinausschwimmen“:",
+          "context": "Achte genau darauf, wo die Vorsilbe landet.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "hinaus",
+            "nicht zu weit",
+            "schwimme",
+            "alleine"
+          ],
+          "correctAnswers": [
+            "schwimme nicht zu weit alleine hinaus",
+            "schwimme alleine nicht zu weit hinaus"
+          ],
+          "hint": "Der erste Teil des Verbs steht ganz vorn, die abgetrennte Vorsilbe wandert ans Satzende.",
+          "placeholder": "Ordne die Satzbausteine...",
+          "sampleSolution": "Schwimme nicht zu weit alleine hinaus!"
+        },
+        {
+          "id": "lg-sk-af-06",
+          "prompt": "Du sprichst mehrere Kinder an (Mehrzahl). Bilde den Aufforderungssatz: „die Baderegeln beachten“",
+          "context": "Schreibe den kurzen Satz mit dem passenden Satzzeichen.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Beachtet die Baderegeln!",
+            "Beachtet die Baderegeln"
+          ],
+          "hint": "Überlege, welche Verbform zu „ihr“ passt, und stelle sie ganz an den Anfang.",
+          "placeholder": "Aufforderungssatz eingeben...",
+          "sampleSolution": "Beachtet die Baderegeln!"
+        },
+        {
+          "id": "lg-sk-af-07",
+          "prompt": "Welcher dieser vier Sätze aus dem Alltag ist ein Aufforderungssatz?",
+          "context": "Unterscheide sicher zwischen Aussage, Frage und Aufforderung.",
+          "interactionType": "choice",
+          "options": [
+            "Wann räumst du dein Zimmer auf?",
+            "Mia räumt heute ihr Zimmer auf.",
+            "Dein Zimmer sieht ordentlich aus.",
+            "Räume bitte dein Zimmer auf!"
+          ],
+          "correctAnswers": [
+            "Räume bitte dein Zimmer auf!"
+          ],
+          "hint": "Achte darauf, welcher Satz direkt jemanden bittet oder anweist, etwas zu tun.",
+          "placeholder": "Wähle den Aufforderungssatz...",
+          "sampleSolution": "Räume bitte dein Zimmer auf!"
+        },
+        {
+          "id": "lg-sk-af-08",
+          "prompt": "Klicke auf beide Teile des Verbs in diesem Aufforderungssatz:",
+          "context": "Vorsicht: Das Verb hat eine trennbare Vorsilbe!",
+          "interactionType": "word_select",
+          "words": [
+            "Ziehe",
+            "vor",
+            "dem",
+            "Spielen",
+            "deine",
+            "Gummistiefel",
+            "an!"
+          ],
+          "correctAnswers": [
+            "Ziehe an"
+          ],
+          "hint": "Ein Teil steht ganz vorn am Satzanfang, die abgetrennte Vorsilbe ganz am Ende.",
+          "sampleSolution": "Ziehe ... an! (Grundform: anziehen)"
+        },
+        {
+          "id": "lg-sk-af-09",
+          "prompt": "Wie heißt der richtige Aufforderungssatz zu „nicht dort baden, wo Schiffe und Boote fahren“?",
+          "context": "Prüfe alle vier Möglichkeiten genau.",
+          "interactionType": "choice",
+          "options": [
+            "Dort nicht baden, wo Schiffe und Boote fahren!",
+            "Bade nicht dort, wo Schiffe und Boote fahren!",
+            "Du badest nicht dort, wo Schiffe und Boote fahren!",
+            "Fahren dort Schiffe und Boote, wo du nicht badest?"
+          ],
+          "correctAnswers": [
+            "Bade nicht dort, wo Schiffe und Boote fahren!"
+          ],
+          "hint": "Suche den Satz, bei dem die Befehlsform des ersten Verbs ohne Pronomen ganz vorn steht.",
+          "placeholder": "Wähle den passenden Satz...",
+          "sampleSolution": "Bade nicht dort, wo Schiffe und Boote fahren!"
+        },
+        {
+          "id": "lg-sk-af-10",
+          "prompt": "Du rufst einem einzelnen Kind diese Fahrradregel zu: „den Fahranfängern helfen“. Schreibe den Aufforderungssatz:",
+          "context": "Vorsicht: Bei „helfen“ ändert sich in der Einzahl der Selbstlaut!",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Hilf den Fahranfängern!",
+            "Hilf den Fahranfängern"
+          ],
+          "hint": "Denke an „du hilfst“ – streiche „du“ und das „-st“ weg und stelle das Verb nach vorn.",
+          "placeholder": "Aufforderungssatz eingeben...",
+          "sampleSolution": "Hilf den Fahranfängern!"
+        },
+        {
+          "id": "lg-sk-af-11",
+          "prompt": "Du rufst einer ganzen Gruppe von Kindern zu: „sich richtig einordnen“. Welcher Aufforderungssatz stimmt?",
+          "context": "Achte auf Mehrzahl, Pronomen und die trennbare Vorsilbe.",
+          "interactionType": "choice",
+          "options": [
+            "Ordnet euch richtig ein!",
+            "Ordne dich richtig ein!",
+            "Einordnet euch richtig!",
+            "Ihr ordnet euch richtig ein!"
+          ],
+          "correctAnswers": [
+            "Ordnet euch richtig ein!"
+          ],
+          "hint": "Bei mehreren Kindern brauchst du die ihr-Form ohne das Wort „ihr“, das passende Rückbezugs-Pronomen und die Vorsilbe am Ende.",
+          "placeholder": "Wähle die richtige Mehrzahl...",
+          "sampleSolution": "Ordnet euch richtig ein!"
+        }
+      ]
+    },
+    {
+      "id": "grammatik-sk-nomen",
+      "topicSlug": "nomen-sicher-beherrschen",
+      "date": "03.01.2026",
+      "title": "Nomen: Mehrzahl, Wörter verzaubern & Zusammensetzungen",
+      "subject": "Deutsch",
+      "topic": "Nomen & Wörter verzaubern",
+      "dateBadge": "Thema 4",
+      "description": "Erkenne Nomen sicher, schreibe Nomen mit Endungen (-heit, -keit, -ung, -nis) und nach Signalwörtern immer groß und setze Wörter aus verschiedenen Wortarten richtig zusammen.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Nomen, Nachsilben, Signalwörter & Zusammensetzungen",
+        "content": "Mit diesen 4 Regeln bist du bei Nomen (Namenwörtern) komplett sicher:\n\n1. Nomen erkennen & Einzahl/Mehrzahl:\n   • Artikelprobe: Passt der, die, das oder ein, eine davor? Dann ist es ein Nomen und wird GROSSGESCHRIEBEN!\n   • Einzahl → Mehrzahl: das Fahrrad → die Fahrräder • der Gedanke → die Gedanken • das Geheimnis → die Geheimnisse (mit Doppel-s!).\n\n2. Nomen-Endungen (Wörter verzaubern → IMMER GROSS!):\n   • Endungen -heit, -keit, -ung, -nis machen Wörter zu Nomen:\n     sicher → die Sicherheit • sauber → die Sauberkeit • erfinden → die Erfindung • erlauben → die Erlaubnis • finster → die Finsternis • müde → die Müdigkeit.\n\n3. Signalwörter verzaubern Verben & Adjektive zu Nomen (GROSS!):\n   • Nach viel, wenig, etwas (vor Adjektiven): viel Leckeres • etwas Spannendes\n   • Nach zum, beim, vom, das (vor Verben): zum Schwimmen • zum Turnen • beim Spielen\n\n4. Zusammengesetzte Nomen (auch aus Verb/Adjektiv + Nomen!):\n   • Nomen + Nomen: die Sonne + der Schutz → der Sonnenschutz\n   • Verb + Nomen: kleben + Stoff → der Klebstoff • lesen + Buch → das Lesebuch\n   • Adjektiv + Nomen: bunt + Papier → das Buntpapier • schnell + Zug → der Schnellzug\n   • Immer das HINTERE Wort bestimmt den Artikel!"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-sk-no-1",
+          "text": "Ich nutze die Artikelprobe und schreibe alle Nomen – auch mit -heit, -keit, -ung, -nis – immer groß.",
+          "category": "Großschreibung"
+        },
+        {
+          "id": "chk-sk-no-2",
+          "text": "Ich erkenne Signalwörter (viel, etwas, zum, beim, vom), nach denen Verben und Adjektive großgeschrieben werden.",
+          "category": "Signalwörter"
+        },
+        {
+          "id": "chk-sk-no-3",
+          "text": "Ich kann zusammengesetzte Nomen aus Nomen, Verben und Adjektiven bilden und ihren Artikel bestimmen.",
+          "category": "Zusammensetzungen"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-sk-no-01",
+          "prompt": "Welches Wort ist ein Nomen, obwohl man es nicht anfassen kann?",
+          "context": "Prüfe alle vier Wörter mit der Artikelprobe.",
+          "interactionType": "choice",
+          "options": [
+            "freundlich",
+            "schwimmen",
+            "aufmerksam",
+            "Sicherheit"
+          ],
+          "correctAnswers": [
+            "Sicherheit"
+          ],
+          "hint": "Mache die Artikelprobe und schau auf eine typische Nomen-Nachsilbe.",
+          "placeholder": "Wähle das Nomen...",
+          "sampleSolution": "Sicherheit (die Sicherheit – Nachsilbe -heit!)"
+        },
+        {
+          "id": "lg-sk-no-02",
+          "prompt": "Klicke auf alle drei Nomen in diesem Satz:",
+          "context": "Lass dich von der Großschreibung am Satzanfang nicht austricksen!",
+          "interactionType": "word_select",
+          "words": [
+            "Viele",
+            "Kinder",
+            "tragen",
+            "heute",
+            "einen",
+            "bunten",
+            "Helm",
+            "beim",
+            "Sport."
+          ],
+          "correctAnswers": [
+            "Kinder Helm Sport"
+          ],
+          "hint": "Teste, vor welche Wörter „der“, „die“ oder „das“ passt, und prüfe das erste Wort besonders genau.",
+          "sampleSolution": "Kinder, Helm, Sport"
+        },
+        {
+          "id": "lg-sk-no-03",
+          "prompt": "Bilde aus dem Verb „erfinden“ ein passendes Nomen mit der Nachsilbe -ung:",
+          "context": "Denke an die Großschreibung.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Erfindung",
+            "die Erfindung",
+            "eine Erfindung"
+          ],
+          "hint": "Nimm den Wortstamm des Verbs und hänge die gewünschte Nomen-Nachsilbe an.",
+          "placeholder": "Nomen eingeben...",
+          "sampleSolution": "die Erfindung"
+        },
+        {
+          "id": "lg-sk-no-04",
+          "prompt": "Wie heißt die richtige Mehrzahl von „das Fahrrad“?",
+          "context": "Achte genau auf Umlaut und Endung.",
+          "interactionType": "choice",
+          "options": [
+            "die Fahrraden",
+            "die Fahrräder",
+            "die Fahrrads",
+            "die Fahrrader"
+          ],
+          "correctAnswers": [
+            "die Fahrräder"
+          ],
+          "hint": "Denke an die Mehrzahl von „das Rad“ und vergiss die Umlaut-Pünktchen nicht.",
+          "placeholder": "Wähle die richtige Mehrzahl...",
+          "sampleSolution": "die Fahrräder"
+        },
+        {
+          "id": "lg-sk-no-05",
+          "prompt": "Setze aus „die Sonne“ und „der Schutz“ ein zusammengesetztes Nomen mit dem richtigen Artikel zusammen:",
+          "context": "Achte genau darauf, welches Wort den Artikel vorgibt.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "der Sonnenschutz",
+            "Sonnenschutz"
+          ],
+          "hint": "Bei zusammengesetzten Nomen gibt immer das hintere Grundwort den Artikel vor.",
+          "placeholder": "Artikel + Nomen eingeben...",
+          "sampleSolution": "der Sonnenschutz (weil es der Schutz heißt)"
+        },
+        {
+          "id": "lg-sk-no-06",
+          "prompt": "Wie heißt die Mehrzahl von „das Geheimnis“?",
+          "context": "Achte auf die genaue Schreibweise am Wortende.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Geheimnisse",
+            "die Geheimnisse"
+          ],
+          "hint": "Wenn du Nomen auf -nis in die Mehrzahl setzt, verdoppelt sich ein Buchstabe vor dem -e.",
+          "placeholder": "Mehrzahl eingeben...",
+          "sampleSolution": "die Geheimnisse"
+        },
+        {
+          "id": "lg-sk-no-07",
+          "prompt": "Welcher Artikel passt zu dem zusammengesetzten Nomen „... Fahrradkette“?",
+          "context": "Prüfe die Regel für zusammengesetzte Nomen.",
+          "interactionType": "choice",
+          "options": [
+            "die, weil es die Kette heißt",
+            "das, weil es das Rad heißt",
+            "der, weil es der Fahrer heißt",
+            "ein, weil zwei Nomen drin sind"
+          ],
+          "correctAnswers": [
+            "die, weil es die Kette heißt"
+          ],
+          "hint": "Schau bei zusammengesetzten Nomen immer auf das hintere Wort.",
+          "placeholder": "Wähle die richtige Begründung...",
+          "sampleSolution": "die Fahrradkette (das hintere Grundwort „die Kette“ bestimmt den Artikel)"
+        },
+        {
+          "id": "lg-sk-no-08",
+          "prompt": "Verzaubere das Adjektiv „schnell“ mit einer passenden Nachsilbe (-heit oder -keit) in ein Nomen:",
+          "context": "Denke an die richtige Großschreibung.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Schnelligkeit",
+            "die Schnelligkeit"
+          ],
+          "hint": "Sprich das Wort laut mit „die ...“ aus – zwischen Stamm und -keit steht noch ein kleines „ig“.",
+          "placeholder": "Nomen eingeben...",
+          "sampleSolution": "die Schnelligkeit"
+        },
+        {
+          "id": "lg-sk-no-09",
+          "prompt": "In welcher Wortgruppe stehen wirklich NUR Nomen?",
+          "context": "Prüfe jedes einzelne Wort in den vier Gruppen.",
+          "interactionType": "choice",
+          "options": [
+            "Freude, laufen, Gewitter, Boot",
+            "Holz, Pedal, mutig, Bewegung",
+            "Höhe, Freiheit, Schiff, Lenker",
+            "Reise, schnell, Kette, Fahrer"
+          ],
+          "correctAnswers": [
+            "Höhe, Freiheit, Schiff, Lenker"
+          ],
+          "hint": "Mache bei jedem Wort die Artikelprobe und sortiere Verben und Adjektive aus.",
+          "placeholder": "Wähle die reine Nomen-Gruppe...",
+          "sampleSolution": "Höhe, Freiheit, Schiff, Lenker"
+        },
+        {
+          "id": "lg-sk-no-10",
+          "prompt": "Achtung, Signalwort! In welchem Satz wird das verzauberte Wort richtig großgeschrieben?",
+          "context": "Prüfe, welches kleine Signalwort direkt vor der Lücke steht.",
+          "interactionType": "choice",
+          "options": [
+            "Die Kinder Spielen gerne auf dem Hof.",
+            "Zum Schwimmen nehme ich eine Brille mit.",
+            "Der Film im Kino war gestern sehr Spannend.",
+            "Gemeinsam Turnen wir heute in der Halle."
+          ],
+          "correctAnswers": [
+            "Zum Schwimmen nehme ich eine Brille mit."
+          ],
+          "hint": "Suche ein Signalwort wie „zum“, „beim“, „vom“ oder „viel“ direkt vor dem Verb oder Adjektiv.",
+          "placeholder": "Wähle den richtigen Satz...",
+          "sampleSolution": "Zum Schwimmen nehme ich eine Brille mit. (Signalwort „Zum“ macht das Verb zum Nomen!)"
+        },
+        {
+          "id": "lg-sk-no-11",
+          "prompt": "Setze das Verb „lesen“ und das Nomen „Buch“ zu einem zusammengesetzten Nomen zusammen:",
+          "context": "Achte auf den gekürzten Verbstamm und die Großschreibung.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Lesebuch",
+            "das Lesebuch",
+            "ein Lesebuch"
+          ],
+          "hint": "Bei „lesen“ fällt das „-n“ am Ende weg, bevor du das zweite Wort direkt anhängst.",
+          "placeholder": "Zusammengesetztes Nomen...",
+          "sampleSolution": "das Lesebuch"
+        }
+      ]
+    },
+    {
+      "id": "grammatik-sk-adjektive",
+      "topicSlug": "adjektive-erkennen-steigern",
+      "date": "03.01.2026",
+      "title": "Adjektive: Wie-Wörter, Endungen & Steigern",
+      "subject": "Deutsch",
+      "topic": "Adjektive",
+      "dateBadge": "Thema 5",
+      "description": "Finde Adjektive sicher im Satz, verzaubere Wörter mit Adjektiv-Endungen, steigere in Grundstufe, Höherstufe und Höchststufe und vergleiche richtig mit „wie“ und „als“.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Adjektive, Endungen & die 3 Steigerungsstufen",
+        "content": "Adjektive beschreiben, wie Menschen, Tiere oder Dinge sind:\n\n1. Erkennen & Kleinschreibung:\n   • Frage: „Wie ist etwas?“ → tiefes Wasser, große Höhe, umweltfreundliches Fahrrad.\n   • Adjektive schreibt man klein (außer am Satzanfang oder nach Signalwörtern wie „viel Leckeres“).\n\n2. Adjektiv-Endungen (Wörter zu Adjektiven verzaubern):\n   • Typische Endungen: -ig, -lich, -haft, -los, -bar, -voll\n   • Beispiele: Durst → durstig • Sinn → sinnvoll, sinnlos • wundern → wunderbar • hören → hörbar • Traum → traumhaft • Mut → mutig, mutlos.\n\n3. Steigern in drei Stufen (Grundstufe – Höherstufe – Höchststufe):\n   • Normal: hell – heller – am hellsten • mutig – mutiger – am mutigsten • schlau – schlauer – am schlausten\n   • Mit Umlaut: kalt – kälter – am kältesten • nass – nässer – am nässesten • groß – größer – am größten\n   • Besondere Formen (Merken!):\n     gut – besser – am besten (mit einfachem s!)\n     hoch – höher – am höchsten\n     viel – mehr – am meisten\n   • Wichtig: Bei der Höchststufe das kleine Wort „am“ nicht vergessen!\n\n4. Vergleichen mit „wie“ und „als“:\n   • Gleichheit (Grundstufe): so schnell WIE • Unterschied (Höherstufe): leichter ALS."
+      },
+      "checklistItems": [
+        {
+          "id": "chk-sk-ad-1",
+          "text": "Ich erkenne Adjektive im Satz und kann mit -ig, -lich, -haft, -los, -bar, -voll neue Adjektive bilden.",
+          "category": "Erkennen & Endungen"
+        },
+        {
+          "id": "chk-sk-ad-2",
+          "text": "Ich steigere Adjektive sicher in Grundstufe, Höherstufe und Höchststufe (immer mit „am“).",
+          "category": "Steigern"
+        },
+        {
+          "id": "chk-sk-ad-3",
+          "text": "Ich weiß genau, wann ich „wie“ (gleich) und wann ich „als“ (unterschiedlich) benutze.",
+          "category": "Vergleichen"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-sk-ad-01",
+          "prompt": "Welche Frage hilft dir am besten, um ein Adjektiv im Satz zu finden?",
+          "context": "Wähle die typische Frage für diese Wortart.",
+          "interactionType": "choice",
+          "options": [
+            "Wer oder was tut etwas?",
+            "Wie ist jemand oder etwas?",
+            "Was passiert im Satz?",
+            "Wann geschah das genau?"
+          ],
+          "correctAnswers": [
+            "Wie ist jemand oder etwas?"
+          ],
+          "hint": "Adjektive nennt man auch Wie-Wörter, weil sie Eigenschaften beschreiben.",
+          "placeholder": "Wähle die richtige Frage...",
+          "sampleSolution": "Wie ist jemand oder etwas?"
+        },
+        {
+          "id": "lg-sk-ad-02",
+          "prompt": "Klicke auf beide Adjektive in diesem Satz:",
+          "context": "Schau genau zwischen Artikel und Nomen!",
+          "interactionType": "word_select",
+          "words": [
+            "Das",
+            "große",
+            "Vorderrad",
+            "drehte",
+            "sich",
+            "auf",
+            "der",
+            "nassen",
+            "Straße."
+          ],
+          "correctAnswers": [
+            "große nassen"
+          ],
+          "hint": "Frage dich: Wie war das Vorderrad und wie war die Straße?",
+          "sampleSolution": "große, nassen"
+        },
+        {
+          "id": "lg-sk-ad-03",
+          "prompt": "Wie heißt die Höherstufe (1. Vergleichsstufe) von „kalt“?",
+          "context": "Schreibe die gesteigerte Form mit -er auf.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "kälter"
+          ],
+          "hint": "Bei diesem kurzen Wort bekommt der Selbstlaut beim Steigern zwei Pünktchen.",
+          "placeholder": "Höherstufe eingeben...",
+          "sampleSolution": "kälter"
+        },
+        {
+          "id": "lg-sk-ad-04",
+          "prompt": "Wie steigerst du das Adjektiv „gut“ in Grundstufe, Höherstufe und Höchststufe richtig?",
+          "context": "Achte auch auf die genaue Schreibweise am Ende!",
+          "interactionType": "choice",
+          "options": [
+            "gut – guter – am gutsten",
+            "gut – besser – am bessten",
+            "gut – besser – am besten",
+            "gut – mehr – am meisten"
+          ],
+          "correctAnswers": [
+            "gut – besser – am besten"
+          ],
+          "hint": "Achte bei diesem besonderen Wort darauf, dass in der Höchststufe nur ein einzelnes „s“ steht.",
+          "placeholder": "Wähle die richtige Steigerung...",
+          "sampleSolution": "gut – besser – am besten"
+        },
+        {
+          "id": "lg-sk-ad-05",
+          "prompt": "Wie heißt die Höchststufe (2. Vergleichsstufe) von „hoch“?",
+          "context": "Schreibe die Form mit „am ...“ auf.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "am höchsten",
+            "höchsten"
+          ],
+          "hint": "In der Höherstufe fällt das „c“ kurz weg, in der Höchststufe ist das „ch“ mit Umlaut wieder da.",
+          "placeholder": "Höchststufe eingeben...",
+          "sampleSolution": "am höchsten (hoch – höher – am höchsten)"
+        },
+        {
+          "id": "lg-sk-ad-06",
+          "prompt": "Ergänze das richtige Vergleichswort („wie“ oder „als“): „Ein Rennrad ist leichter ... ein Hollandrad.“",
+          "context": "Entscheide zwischen Gleichheit und Unterschied.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "als"
+          ],
+          "hint": "Prüfe zuerst: Sind die beiden Räder gleich leicht oder gibt es einen Unterschied?",
+          "placeholder": "Vergleichswort eingeben...",
+          "sampleSolution": "als (Unterschied bei Höherstufe: leichter als)"
+        },
+        {
+          "id": "lg-sk-ad-07",
+          "prompt": "Welches Gegenteil wird richtig mit der Vorsilbe „un-“ gebildet?",
+          "context": "Prüfe alle vier Gegenteil-Paare genau.",
+          "interactionType": "choice",
+          "options": [
+            "tief – untief",
+            "groß – ungroß",
+            "leise – unleise",
+            "sicher – unsicher"
+          ],
+          "correctAnswers": [
+            "sicher – unsicher"
+          ],
+          "hint": "Sprich alle vier Paare laut vor und prüfe, welches Gegenteil man im Alltag wirklich benutzt.",
+          "placeholder": "Wähle das richtige Paar...",
+          "sampleSolution": "sicher – unsicher"
+        },
+        {
+          "id": "lg-sk-ad-08",
+          "prompt": "Ordne die Bausteine zu einem richtigen Vergleichssatz:",
+          "context": "Setze alle vier Kacheln in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "als ein laufrad",
+            "schneller",
+            "fährt",
+            "ein rennrad"
+          ],
+          "correctAnswers": [
+            "ein rennrad fährt schneller als ein laufrad",
+            "schneller als ein laufrad fährt ein rennrad"
+          ],
+          "hint": "Stelle das gebeugte Verb an die zweite Stelle und achte auf die richtige Reihenfolge beim Vergleichen.",
+          "placeholder": "Ordne die Satzbausteine...",
+          "sampleSolution": "Ein Rennrad fährt schneller als ein Laufrad."
+        },
+        {
+          "id": "lg-sk-ad-09",
+          "prompt": "Wie heißt die richtige Steigerung von „viel“?",
+          "context": "Wähle die passende unregelmäßige Reihe.",
+          "interactionType": "choice",
+          "options": [
+            "viel – mehr – am meisten",
+            "viel – vieler – am vielsten",
+            "viel – meister – am mehrsten",
+            "viel – besser – am besten"
+          ],
+          "correctAnswers": [
+            "viel – mehr – am meisten"
+          ],
+          "hint": "Auch dieses Wort steigert man ganz unregelmäßig – probiere es in einem Satz über Bonbons aus.",
+          "placeholder": "Wähle die richtige Steigerung...",
+          "sampleSolution": "viel – mehr – am meisten"
+        },
+        {
+          "id": "lg-sk-ad-10",
+          "prompt": "Mit welcher Adjektiv-Endung verzauberst du „Durst“ in ein richtiges Adjektiv?",
+          "context": "Wähle das passende kleingeschriebene Wie-Wort.",
+          "interactionType": "choice",
+          "options": [
+            "durstbar",
+            "durstlich",
+            "durstig",
+            "durstvoll"
+          ],
+          "correctAnswers": [
+            "durstig"
+          ],
+          "hint": "Frage dich: Wie bist du nach dem Sport, wenn du dringend Wasser trinken willst?",
+          "placeholder": "Wähle das Adjektiv...",
+          "sampleSolution": "durstig (Endung -ig)"
+        },
+        {
+          "id": "lg-sk-ad-11",
+          "prompt": "Wie heißt die Höchststufe von „mutig“? Vergiss das kleine Wort davor nicht!",
+          "context": "Schreibe die vollständige Höchststufe auf.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "am mutigsten"
+          ],
+          "hint": "Schreibe vor das gesteigerte Wort das kleine Begleitwort der Höchststufe und hänge -sten an.",
+          "placeholder": "Höchststufe eingeben...",
+          "sampleSolution": "am mutigsten (mutig – mutiger – am mutigsten)"
+        }
+      ]
+    },
+    {
+      "id": "grammatik-sk-pronomen-wortarten",
+      "topicSlug": "pronomen-und-wortarten-mix",
+      "date": "03.01.2026",
+      "title": "Pronomen (Fürwörter) & gemischter Wortarten-Check",
+      "subject": "Deutsch",
+      "topic": "Pronomen & Wortarten",
+      "dateBadge": "Thema 6",
+      "description": "Nutze Personal-, Besitz- und Rückbezugs-Pronomen sicher im Satz und unterscheide alle vier Wortarten fehlerfrei.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Alle Pronomen-Arten & die 4 Wortarten im Mix",
+        "content": "Pronomen heißen auf Deutsch „Fürwörter“, weil sie FÜR ein Nomen stehen oder es begleiten:\n\n1. Personalpronomen (persönliche Fürwörter):\n   • ich, du, er, sie, es, wir, ihr, sie (auch Formen wie mir, dir, ihn, ihm, ihr, uns, euch)\n   • Beispiel: „Das Laufrad war aus Holz. Es hatte keine Pedale.“\n\n2. Besitzanzeigende Pronomen (Possessivpronomen):\n   • Ich putze meine Zähne • Du putzt deine • Er putzt seine • Sie putzt ihre • Wir putzen unsere • Ihr putzt eure • Sie putzen ihre Zähne.\n\n3. Rückbezügliche Pronomen (Reflexivpronomen):\n   • Ich ärgere mich • Du ärgerst dich • Er/Sie ärgert sich • Wir ärgern uns • Ihr ärgert euch • Sie ärgern sich.\n\n4. Stolperfallen beim Wortarten-Bestimmen:\n   • Am Satzanfang ist JEDES Wort groß – in „Sie fuhren schnell.“ ist „Sie“ ein Pronomen, KEIN Nomen!\n   • Auch „unser“ ist ein Pronomen, KEIN Adjektiv."
+      },
+      "checklistItems": [
+        {
+          "id": "chk-sk-pr-1",
+          "text": "Ich kann Nomen durch passende Personalpronomen ersetzen, damit Texte besser klingen.",
+          "category": "Personalpronomen"
+        },
+        {
+          "id": "chk-sk-pr-2",
+          "text": "Ich beherrsche die Reihen meine/deine/seine/ihre/unsere/eure und mich/dich/sich/uns/euch/sich.",
+          "category": "Besitz & Rückbezug"
+        },
+        {
+          "id": "chk-sk-pr-3",
+          "text": "Ich kann Nomen, Verben, Adjektive und Pronomen im gemischten Satz sicher auseinanderhalten.",
+          "category": "Wortarten-Mix"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-sk-pr-01",
+          "prompt": "Welche Aufgabe haben Pronomen (Fürwörter) in einem Text?",
+          "context": "Wähle die passende Erklärung aus.",
+          "interactionType": "choice",
+          "options": [
+            "Sie beschreiben, wie ein Tier oder Ding aussieht.",
+            "Sie zeigen genau, was eine Person gerade macht.",
+            "Sie ersetzen Nomen, damit man sie nicht wiederholt.",
+            "Sie stehen immer ganz am Ende von einem Satz."
+          ],
+          "correctAnswers": [
+            "Sie ersetzen Nomen, damit man sie nicht wiederholt."
+          ],
+          "hint": "Überlege, warum Pronomen auf Deutsch auch „Fürwörter“ heißen.",
+          "placeholder": "Wähle die passende Aufgabe...",
+          "sampleSolution": "Sie ersetzen Nomen, damit man sie nicht wiederholt."
+        },
+        {
+          "id": "lg-sk-pr-02",
+          "prompt": "Ersetze das Nomen durch ein passendes Personalpronomen: „Das alte Laufrad war aus Holz. ... hatte keine Kette.“",
+          "context": "Achte auf die Großschreibung am Satzanfang.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Es",
+            "es"
+          ],
+          "hint": "Schau auf den Artikel von „das Laufrad“, dann findest du sofort das passende kurze Fürwort.",
+          "placeholder": "Passendes Pronomen...",
+          "sampleSolution": "Es (ersetzt „das alte Laufrad“)"
+        },
+        {
+          "id": "lg-sk-pr-03",
+          "prompt": "Klicke auf das besitzanzeigende Pronomen (Possessivpronomen) in diesem Satz:",
+          "context": "Welches Wort zeigt, wem etwas gehört?",
+          "interactionType": "word_select",
+          "words": [
+            "Bitte",
+            "halte",
+            "das",
+            "Wasser",
+            "und",
+            "seine",
+            "Umgebung",
+            "immer",
+            "sauber!"
+          ],
+          "correctAnswers": [
+            "seine"
+          ],
+          "hint": "Suche das kleine Wort, das zeigt, zu wem die Umgebung gehört.",
+          "sampleSolution": "seine"
+        },
+        {
+          "id": "lg-sk-pr-04",
+          "prompt": "Welches Personalpronomen ersetzt „die vielen Hochradfahrer“ richtig?",
+          "context": "Achte auf Einzahl und Mehrzahl.",
+          "interactionType": "choice",
+          "options": [
+            "sie in der Mehrzahl",
+            "er in der Einzahl",
+            "es für eine Sache",
+            "du in der Anrede"
+          ],
+          "correctAnswers": [
+            "sie in der Mehrzahl"
+          ],
+          "hint": "Überlege, ob es um eine einzelne Person geht oder um mehrere Menschen gleichzeitig.",
+          "placeholder": "Wähle das passende Pronomen...",
+          "sampleSolution": "sie in der Mehrzahl"
+        },
+        {
+          "id": "lg-sk-pr-05",
+          "prompt": "Setze das passende Pronomen ein: „Ben und ich trainieren heute. ... wollen die Regeln üben.“",
+          "context": "Ergänze das fehlende Personalpronomen am Satzanfang.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Wir",
+            "wir"
+          ],
+          "hint": "Wenn du selbst mit einer anderen Person zusammen gemeint bist, welches Personalpronomen nutzt du?",
+          "placeholder": "Personalpronomen eingeben...",
+          "sampleSolution": "Wir"
+        },
+        {
+          "id": "lg-sk-pr-06",
+          "prompt": "Wortarten-Check! Klicke auf das Pronomen in diesem Satz:",
+          "context": "Lies jedes Wort genau durch.",
+          "interactionType": "word_select",
+          "words": [
+            "Gestern",
+            "schenkte",
+            "ihm",
+            "der",
+            "nette",
+            "Onkel",
+            "einen",
+            "neuen",
+            "Helm."
+          ],
+          "correctAnswers": [
+            "ihm"
+          ],
+          "hint": "Suche das kurze Wort, das stellvertretend für einen Jungen steht.",
+          "sampleSolution": "ihm"
+        },
+        {
+          "id": "lg-sk-pr-07",
+          "prompt": "Im Satz „Sie fuhren über die alte Brücke.“ ist „Sie“ großgeschrieben. Welche Wortart ist es trotzdem?",
+          "context": "Lass dich von der Großschreibung nicht täuschen!",
+          "interactionType": "choice",
+          "options": [
+            "Es ist sicher ein Nomen",
+            "Es ist sicher ein Verb",
+            "Es ist sicher ein Adjektiv",
+            "Es ist sicher ein Pronomen"
+          ],
+          "correctAnswers": [
+            "Es ist sicher ein Pronomen"
+          ],
+          "hint": "Denke daran: Am Satzanfang wird jedes erste Wort großgeschrieben, auch wenn es nur für Menschen steht.",
+          "placeholder": "Wähle die richtige Wortart...",
+          "sampleSolution": "Es ist sicher ein Pronomen (Personalpronomen am Satzanfang)."
+        },
+        {
+          "id": "lg-sk-pr-08",
+          "prompt": "Zu welcher Wortart gehört das Wort „umweltfreundlich“ im Satz „Das Fahrrad ist umweltfreundlich“?",
+          "context": "Nenne die passende Wortart.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Adjektiv",
+            "ein Adjektiv",
+            "Wie-Wort",
+            "Wiewort"
+          ],
+          "hint": "Teste die Frage: Wie ist das Fahrrad?",
+          "placeholder": "Wortart eingeben...",
+          "sampleSolution": "Adjektiv (Wie-Wort)"
+        },
+        {
+          "id": "lg-sk-pr-09",
+          "prompt": "Setze die Bausteine zu einem richtigen Satz mit einem Pronomen und einem trennbaren Verb zusammen:",
+          "context": "Ordne alle fünf Kacheln sinnvoll an.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "ihren bunten helm",
+            "auf",
+            "setzt",
+            "sie",
+            "vor der fahrt"
+          ],
+          "correctAnswers": [
+            "sie setzt vor der fahrt ihren bunten helm auf",
+            "sie setzt ihren bunten helm vor der fahrt auf",
+            "vor der fahrt setzt sie ihren bunten helm auf",
+            "ihren bunten helm setzt sie vor der fahrt auf"
+          ],
+          "hint": "Stelle das gebeugte Verb an die zweite Stelle und die abgetrennte Vorsilbe ganz ans Ende.",
+          "placeholder": "Ordne die Satzbausteine...",
+          "sampleSolution": "Sie setzt vor der Fahrt ihren bunten Helm auf."
+        },
+        {
+          "id": "lg-sk-pr-10",
+          "prompt": "Welche Reihenfolge der Wortarten passt genau zu den vier Wörtern „Er – baut – schnelle – Räder“?",
+          "context": "Prüfe Wort für Wort von links nach rechts.",
+          "interactionType": "choice",
+          "options": [
+            "Nomen – Verb – Adjektiv – Nomen",
+            "Pronomen – Verb – Adjektiv – Nomen",
+            "Pronomen – Nomen – Verb – Adjektiv",
+            "Adjektiv – Verb – Pronomen – Nomen"
+          ],
+          "correctAnswers": [
+            "Pronomen – Verb – Adjektiv – Nomen"
+          ],
+          "hint": "Bestimme zuerst das erste Wort und das letzte Wort, dann streiche unpassende Reihenfolgen aus.",
+          "placeholder": "Wähle die richtige Reihenfolge...",
+          "sampleSolution": "Pronomen (Er) – Verb (baut) – Adjektiv (schnelle) – Nomen (Räder)"
+        },
+        {
+          "id": "lg-sk-pr-11",
+          "prompt": "Ergänze das passende Pronomen in der Reihe: „Ich ärgere mich. Du ärgerst dich. Wir ärgern ...“",
+          "context": "Trage nur das fehlende kurze Wort ein.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "uns"
+          ],
+          "hint": "Überlege, wie du sagst, dass du und deine Freunde gemeinsam über etwas verärgert seid.",
+          "placeholder": "Pronomen eingeben...",
+          "sampleSolution": "uns (Wir ärgern uns.)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "id": "brueche-modul-2",
+  "date": "02.01.2026",
+  "title": "Modul 2: Brüche in Dezimalbrüche umwandeln, Erweitern, Kürzen & Ordnen",
+  "description": "Strukturierte Rechenaufgaben (rechnung): Brüche durch Erweitern oder Kürzen auf Zehnerbrüche bringen, Kombi-Strategie (erst kürzen, dann erweitern), schriftliche Division, Perioden erkennen und Brüche ordnen.",
+  "tasks": [
+    {
+      "id": "brueche-16-11-t1",
+      "topicSlug": "umwandeln-methoden-und-perioden",
+      "date": "02.01.2026",
+      "dateBadge": "Themenbereich 1: Lesen & Verstehen",
+      "title": "Brüche umwandeln: Zehnerbrüche, Division & Perioden",
+      "subject": "Mathematik",
+      "topic": "Methoden & periodische Dezimalbrüche",
+      "description": "Lerne die zwei Wege kennen, wie du jeden Bruch in einen Dezimalbruch verwandelst – und was endliche, reinperiodische und gemischtperiodische Dezimalbrüche unterscheidet.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Brüche in Dezimalbrüche umwandeln",
+        "content": "Es gibt zwei Wege, wie du einen Bruch als Kommazahl (Dezimalbruch) schreiben kannst:\n\n1. Weg: Auf einen Zehnerbruch erweitern oder kürzen\n• Ein Zehnerbruch hat im Nenner eine Stufenzahl wie 10, 100, 1000 usw.\n• Manchmal reicht Erweitern (Zähler und Nenner mal dieselbe Zahl nehmen).\n• Manchmal reicht Kürzen (Zähler und Nenner durch dieselbe Zahl teilen).\n• Manchmal nutzt du beides nacheinander: erst kürzen (so wird der Nenner handlicher) und dann auf 10, 100 oder 1000 erweitern.\n• Praktische Paare zum Merken: 2 · 5 = 10, 4 · 25 = 100, 20 · 5 = 100, 50 · 2 = 100 und 8 · 125 = 1000.\n\n2. Weg: Schriftlich teilen (Zähler : Nenner)\n• Jeden Bruchstrich kannst du als Geteiltzeichen deuten.\n• Du darfst beim Dividenden nach dem Komma beliebig viele Nullen ergänzen, weil Endnullen den Wert nicht verändern (1 = 1,00).\n• Sobald du beim Teilen das Komma überschreitest, setzt du im Ergebnis ein Komma.\n\nEndlich, reinperiodisch oder gemischtperiodisch?\n• Endlich: Die Teilung geht mit Rest 0 auf (Beispiel: 1 : 4 = 0,25).\n• Reinperiodisch: Direkt ab der ersten Stelle nach dem Komma wiederholt sich ständig eine Ziffer oder Ziffernfolge (Beispiel: 2 : 9 = 0,222… = 0,2̄ → „Null Komma Periode 2“).\n• Gemischtperiodisch: Nach dem Komma stehen zuerst eine oder mehrere Ziffern, die nicht zur Periode gehören, und erst dahinter beginnt die Wiederholung (Beispiel: 5 : 6 = 0,8333… = 0,83̄ → „Null Komma 8 Periode 3“)."
+      },
+      "inputQuestions": [
+        {
+          "id": "brueche-umw-q1",
+          "interactionType": "choice",
+          "prompt": "Was nennt man in der Mathematik genau einen ‚Zehnerbruch‘?",
+          "options": [
+            "Einen Bruch, bei dem der Zähler genau zehnmal so groß ist wie der Nenner.",
+            "Einen Bruch, bei dem Zähler und Nenner durch die Zahl zehn teilbar sind.",
+            "Einen Bruch, bei dem im Nenner eine Stufenzahl wie 10, 100 oder 1000 steht.",
+            "Einen Bruch, bei dem vor dem Bruchstrich zehn ganze Einheiten geschrieben sind."
+          ],
+          "correctAnswers": [
+            "Einen Bruch, bei dem im Nenner eine Stufenzahl wie 10, 100 oder 1000 steht."
+          ],
+          "hint": "Schau auf die untere Zahl eines Bruchs bei Beispielen wie 3/10, 25/100 oder 7/1000.",
+          "sampleSolution": "Ein Zehnerbruch ist ein Bruch, bei dem im Nenner 10, 100, 1000 usw. steht."
+        },
+        {
+          "id": "brueche-umw-q2",
+          "interactionType": "choice",
+          "prompt": "Warum darf man beim schriftlichen Teilen von 1 : 4 einfach 1,00 : 4 schreiben?",
+          "options": [
+            "Weil Nullen ganz hinten nach dem Komma den Wert der Zahl nicht ändern.",
+            "Weil man jede Zahl beim schriftlichen Teilen immer mal hundert rechnet.",
+            "Weil man vor dem Teilen zuerst den Zähler auf die nächste Zehnerzahl rundet.",
+            "Weil aus einer ganzen Zahl mit Komma automatisch ein unechter Bruch wird."
+          ],
+          "correctAnswers": [
+            "Weil Nullen ganz hinten nach dem Komma den Wert der Zahl nicht ändern."
+          ],
+          "hint": "Erinnere dich an die Endnullen-Regel: Hat 1,00 genau denselben Wert wie 1?",
+          "sampleSolution": "Du kannst nach dem Komma unendlich viele Nullen ergänzen, ohne den Wert des Dividenden zu verändern (1 = 1,00)."
+        },
+        {
+          "id": "brueche-umw-q3",
+          "interactionType": "choice",
+          "prompt": "Woran erkennst du einen reinperiodischen Dezimalbruch wie 0,444… sofort?",
+          "options": [
+            "Die Division bricht schon nach höchstens zwei Nachkommastellen mit Rest null ab.",
+            "Vor dem Komma stehen mindestens zwei gleiche Ziffern und dahinter nur Nullen.",
+            "Direkt nach dem Komma steht zuerst eine andere Ziffer vor der Wiederholung.",
+            "Direkt ab der ersten Stelle nach dem Komma wiederholt sich dieselbe Ziffernfolge."
+          ],
+          "correctAnswers": [
+            "Direkt ab der ersten Stelle nach dem Komma wiederholt sich dieselbe Ziffernfolge."
+          ],
+          "hint": "Achte darauf, ob sofort nach dem Komma die Wiederholung beginnt oder erst noch eine andere Ziffer dazwischensteht.",
+          "sampleSolution": "Bei einem reinperiodischen Dezimalbruch wiederholt sich eine Ziffer oder Ziffernfolge direkt nach dem Komma ständig."
+        },
+        {
+          "id": "brueche-umw-q4",
+          "interactionType": "choice",
+          "prompt": "Wie spricht man den periodischen Dezimalbruch 0,7222… (mit Periodenstrich nur über der 2) richtig aus?",
+          "options": [
+            "Null Komma zweiundsiebzig Periode.",
+            "Null Komma sieben Periode zwei.",
+            "Null Komma sieben zwei Perioden.",
+            "Null Komma Periode sieben zwei."
+          ],
+          "correctAnswers": [
+            "Null Komma sieben Periode zwei."
+          ],
+          "hint": "Der Strich steht nur über der 2. Lies die Ziffern nach dem Komma einzeln und sage das Wort ‚Periode‘ genau vor der Ziffer mit dem Strich.",
+          "sampleSolution": "Da der Strich nur über der 2 steht, spricht man: Null Komma sieben Periode zwei."
+        },
+        {
+          "id": "brueche-umw-q5",
+          "interactionType": "word_select",
+          "prompt": "Klicke im Satz genau auf das Fachwort für einen Dezimalbruch, bei dem nach dem Komma erst noch mindestens eine Ziffer vor der Periode steht.",
+          "words": [
+            "Bei",
+            "einem",
+            "Bruch",
+            "wie",
+            "0,5888...",
+            "entsteht",
+            "ein",
+            "gemischtperiodischer",
+            "und",
+            "kein",
+            "endlicher",
+            "Dezimalbruch"
+          ],
+          "correctAnswers": [
+            "gemischtperiodischer"
+          ],
+          "placeholder": "Fachwort auswählen",
+          "hint": "Hier kommen nach dem Komma sowohl eine nicht wiederholte Ziffer als auch eine Periode zusammen.",
+          "sampleSolution": "Das passende Fachwort lautet gemischtperiodischer."
+        },
+        {
+          "id": "brueche-umw-q6",
+          "interactionType": "sentence_builder",
+          "prompt": "Bringe die Satzteile in die richtige Reihenfolge: Wann setzt du bei der schriftlichen Division das Komma?",
+          "hint": "Starte mit der Bedingung, wann beim Teilen das Komma überschritten wird.",
+          "tiles": [
+            "setzt du im ergebnis",
+            "sobald du beim teilen",
+            "sofort ein komma",
+            "das komma überschreitest,"
+          ],
+          "correctAnswers": [
+            "sobald du beim teilen das komma überschreitest, setzt du im ergebnis sofort ein komma"
+          ],
+          "sampleSolution": "Sobald du beim Teilen das Komma überschreitest, setzt du im Ergebnis sofort ein Komma."
+        },
+        {
+          "id": "brueche-umw-q7",
+          "interactionType": "rechnung",
+          "prompt": "Deute den Bruchstrich als Geteiltzeichen und berechne 3/8 durch schriftliche Division (3 : 8) als Dezimalbruch.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,375",
+            "0.375"
+          ],
+          "hint": "Schreibe 3 als 3,000 und teile Schritt für Schritt durch 8. Sobald du das Komma bei 3,0 überschreitest, setzt du im Ergebnis das Komma.",
+          "sampleSolution": "3 : 8 = 3,000 : 8 = 0,375\n0, weil 8 nicht in 3 passt.\nKommaüberschreitung → Komma im Ergebnis setzen.\n30 : 8 = 3 (Rest 6)\n60 : 8 = 7 (Rest 4)\n40 : 8 = 5 (Rest 0)\nErgebnis: 3/8 = 0,375."
+        },
+        {
+          "id": "brueche-umw-q8",
+          "interactionType": "choice",
+          "prompt": "Welche Art von Dezimalbruch entsteht, wenn du 1/3 schriftlich als 1 : 3 teilst?",
+          "options": [
+            "Ein endlicher Dezimalbruch nach zwei Stellen.",
+            "Ein gemischtperiodischer Dezimalbruch mit Null vorweg.",
+            "Ein reinperiodischer Dezimalbruch mit Periode drei.",
+            "Eine ganze Zahl ohne Stellen nach dem Komma."
+          ],
+          "correctAnswers": [
+            "Ein reinperiodischer Dezimalbruch mit Periode drei."
+          ],
+          "hint": "Rechne im Kopf 1,000 : 3. Welcher Rest bleibt bei jedem Schritt wieder übrig, und ab welcher Nachkommastelle wiederholt sich die Ziffer?",
+          "sampleSolution": "1 : 3 = 0,333… = 0,3̄. Weil sich direkt nach dem Komma die 3 immer wiederholt, ist der Dezimalbruch reinperiodisch."
+        }
+      ]
+    },
+    {
+      "id": "brueche-16-11-t2",
+      "topicSlug": "erweitern-auf-zehnerbruch",
+      "date": "02.01.2026",
+      "dateBadge": "Themenbereich 2: Erweitern",
+      "title": "Auf einen Zehnerbruch erweitern",
+      "subject": "Mathematik",
+      "topic": "Erweitern auf Zehnerbrüche (10, 100, 1000)",
+      "description": "Erweitere jeden Bruch zuerst im Notizfeld auf einen Zehnerbruch (Nenner 10, 100 oder 1000) und gib dann den fertigen Dezimalbruch ein.",
+      "type": "rechnung",
+      "hideSampleSolution": true,
+      "inputQuestions": [
+        {
+          "id": "brueche-erw-q1",
+          "interactionType": "rechnung",
+          "prompt": "Erweitere den Bruch 1/2 auf einen Zehnerbruch und schreibe ihn als Dezimalbruch.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,5",
+            "0.5"
+          ],
+          "hint": "Mit welcher Zahl musst du den Nenner 2 malnehmen, damit im Nenner 10 steht? Nimm auch den Zähler mit derselben Zahl mal.",
+          "sampleSolution": "Erweitern mit 5:\n1/2 = (1 · 5)/(2 · 5) = 5/10\nAls Dezimalbruch: 5 Zehntel = 0,5."
+        },
+        {
+          "id": "brueche-erw-q2",
+          "interactionType": "rechnung",
+          "prompt": "Erweitere den Bruch 1/5 auf einen Zehnerbruch und schreibe ihn als Dezimalbruch.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,2",
+            "0.2"
+          ],
+          "hint": "Wie oft passt 5 in 10? Erweitere Zähler und Nenner genau mit dieser Zahl.",
+          "sampleSolution": "Erweitern mit 2:\n1/5 = (1 · 2)/(5 · 2) = 2/10\nAls Dezimalbruch: 2 Zehntel = 0,2."
+        },
+        {
+          "id": "brueche-erw-q3",
+          "interactionType": "rechnung",
+          "prompt": "Erweitere den Bruch 3/4 auf einen Zehnerbruch und schreibe ihn als Dezimalbruch.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,75",
+            "0.75"
+          ],
+          "hint": "4 passt nicht glatt in 10, aber gut in 100. Mit welcher Zahl wird aus der 4 eine 100?",
+          "sampleSolution": "Erweitern mit 25:\n3/4 = (3 · 25)/(4 · 25) = 75/100\nAls Dezimalbruch: 75 Hundertstel = 0,75."
+        },
+        {
+          "id": "brueche-erw-q4",
+          "interactionType": "rechnung",
+          "prompt": "Erweitere den Bruch 19/50 auf einen Zehnerbruch und schreibe ihn als Dezimalbruch.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,38",
+            "0.38"
+          ],
+          "hint": "Welche Zahl mal 50 ergibt 100? Nimm den Zähler 19 mit derselben Zahl mal.",
+          "sampleSolution": "Erweitern mit 2:\n19/50 = (19 · 2)/(50 · 2) = 38/100\nAls Dezimalbruch: 38 Hundertstel = 0,38."
+        },
+        {
+          "id": "brueche-erw-q5",
+          "interactionType": "rechnung",
+          "prompt": "Erweitere den Bruch 7/20 auf einen Zehnerbruch und schreibe ihn als Dezimalbruch.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,35",
+            "0.35"
+          ],
+          "hint": "Wie oft steckt die 20 in 100? Erweitere Zähler und Nenner mit dieser Zahl.",
+          "sampleSolution": "Erweitern mit 5:\n7/20 = (7 · 5)/(20 · 5) = 35/100\nAls Dezimalbruch: 35 Hundertstel = 0,35."
+        },
+        {
+          "id": "brueche-erw-q6",
+          "interactionType": "rechnung",
+          "prompt": "Erweitere den Bruch 13/25 auf einen Zehnerbruch und schreibe ihn als Dezimalbruch.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,52",
+            "0.52"
+          ],
+          "hint": "Überlege, wie viele 25er-Schritte zusammen 100 ergeben. Nimm dann auch 13 mit dieser Zahl mal.",
+          "sampleSolution": "Erweitern mit 4:\n13/25 = (13 · 4)/(25 · 4) = 52/100\nAls Dezimalbruch: 52 Hundertstel = 0,52."
+        },
+        {
+          "id": "brueche-erw-q7",
+          "interactionType": "rechnung",
+          "prompt": "Erweitere den Bruch 37/500 auf einen Zehnerbruch und schreibe ihn als Dezimalbruch.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,074",
+            "0.074"
+          ],
+          "hint": "Die nächste Stufenzahl über 500 ist 1000. Weil Tausendstel drei Stellen nach dem Komma brauchen, dein Zähler aber nur zweistellig ist, musst du nach dem Komma eine Null als Platzhalter setzen.",
+          "sampleSolution": "Erweitern mit 2:\n37/500 = (37 · 2)/(500 · 2) = 74/1000\nDa Tausendstel drei Nachkommastellen brauchen, steht an der Zehntelstelle eine 0: 0,074."
+        },
+        {
+          "id": "brueche-erw-q8",
+          "interactionType": "rechnung",
+          "prompt": "Erweitere den Bruch 9/250 auf einen Zehnerbruch und schreibe ihn als Dezimalbruch.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,036",
+            "0.036"
+          ],
+          "hint": "Erweitere den Nenner 250 auf 1000. Denke bei Tausendsteln genau an drei Stellen nach dem Komma und vergiss die Null direkt nach dem Komma nicht.",
+          "sampleSolution": "Erweitern mit 4:\n9/250 = (9 · 4)/(250 · 4) = 36/1000\nDrei Stellen nach dem Komma (0 Zehntel, 3 Hundertstel, 6 Tausendstel) ergeben 0,036."
+        }
+      ]
+    },
+    {
+      "id": "brueche-16-11-t3",
+      "topicSlug": "kuerzen-auf-zehnerbruch",
+      "date": "02.01.2026",
+      "dateBadge": "Themenbereich 3: Kürzen",
+      "title": "Auf einen Zehnerbruch kürzen",
+      "subject": "Mathematik",
+      "topic": "Kürzen auf Zehnerbrüche (10, 100)",
+      "description": "Kürze jeden Bruch zuerst im Notizfeld auf einen Zehnerbruch mit Nenner 10 oder 100 und trage anschließend den Dezimalbruch ein.",
+      "type": "rechnung",
+      "hideSampleSolution": true,
+      "inputQuestions": [
+        {
+          "id": "brueche-kur-q1",
+          "interactionType": "rechnung",
+          "prompt": "Kürze den Bruch 14/20 auf einen Zehnerbruch und schreibe ihn als Dezimalbruch.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,7",
+            "0.7"
+          ],
+          "hint": "Durch welche Zahl musst du den Nenner 20 teilen, um 10 zu erhalten? Teile auch den Zähler 14 durch diese Zahl.",
+          "sampleSolution": "Kürzen mit 2:\n14/20 = (14 : 2)/(20 : 2) = 7/10\nAls Dezimalbruch: 7 Zehntel = 0,7."
+        },
+        {
+          "id": "brueche-kur-q2",
+          "interactionType": "rechnung",
+          "prompt": "Kürze den Bruch 21/70 auf einen Zehnerbruch und schreibe ihn als Dezimalbruch.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,3",
+            "0.3"
+          ],
+          "hint": "Durch welche Zahl teilst du 70, damit im Nenner 10 steht? Prüfe, ob sich auch 21 durch genau diese Zahl teilen lässt.",
+          "sampleSolution": "Kürzen mit 7:\n21/70 = (21 : 7)/(70 : 7) = 3/10\nAls Dezimalbruch: 3 Zehntel = 0,3."
+        },
+        {
+          "id": "brueche-kur-q3",
+          "interactionType": "rechnung",
+          "prompt": "Kürze den Bruch 27/30 auf einen Zehnerbruch und schreibe ihn als Dezimalbruch.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,9",
+            "0.9"
+          ],
+          "hint": "Überlege, durch welche Zahl der Nenner 30 auf 10 gekürzt wird, und teile auch 27 dadurch.",
+          "sampleSolution": "Kürzen mit 3:\n27/30 = (27 : 3)/(30 : 3) = 9/10\nAls Dezimalbruch: 9 Zehntel = 0,9."
+        },
+        {
+          "id": "brueche-kur-q4",
+          "interactionType": "rechnung",
+          "prompt": "Kürze den Bruch 9/90 auf einen Zehnerbruch und schreibe ihn als Dezimalbruch.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,1",
+            "0.1"
+          ],
+          "hint": "Teile Zähler und Nenner durch dieselbe Zahl, sodass im Nenner 10 herauskommt.",
+          "sampleSolution": "Kürzen mit 9:\n9/90 = (9 : 9)/(90 : 9) = 1/10\nAls Dezimalbruch: 1 Zehntel = 0,1."
+        },
+        {
+          "id": "brueche-kur-q5",
+          "interactionType": "rechnung",
+          "prompt": "Kürze den Bruch 36/60 auf einen Zehnerbruch und schreibe ihn als Dezimalbruch.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,6",
+            "0.6"
+          ],
+          "hint": "Mit welcher Kürzungszahl wird aus dem Nenner 60 die 10? Teile 36 durch genau diese Zahl.",
+          "sampleSolution": "Kürzen mit 6:\n36/60 = (36 : 6)/(60 : 6) = 6/10\nAls Dezimalbruch: 6 Zehntel = 0,6."
+        },
+        {
+          "id": "brueche-kur-q6",
+          "interactionType": "rechnung",
+          "prompt": "Kürze den Bruch 28/400 auf einen Zehnerbruch und schreibe ihn als Dezimalbruch.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,07",
+            "0.07"
+          ],
+          "hint": "Hier passt 100 als Ziel-Nenner: Durch welche Zahl teilst du 400, um 100 zu bekommen? Achte am Ende darauf, dass Hundertstel zwei Stellen nach dem Komma haben.",
+          "sampleSolution": "Kürzen mit 4:\n28/400 = (28 : 4)/(400 : 4) = 7/100\nDa Hundertstel zwei Nachkommastellen brauchen, steht an der Zehntelstelle eine 0: 0,07."
+        },
+        {
+          "id": "brueche-kur-q7",
+          "interactionType": "rechnung",
+          "prompt": "Kürze den Bruch 99/300 auf einen Zehnerbruch und schreibe ihn als Dezimalbruch.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,33",
+            "0.33"
+          ],
+          "hint": "Teile 300 und 99 durch dieselbe Zahl, damit im Nenner 100 steht.",
+          "sampleSolution": "Kürzen mit 3:\n99/300 = (99 : 3)/(300 : 3) = 33/100\nAls Dezimalbruch: 33 Hundertstel = 0,33."
+        },
+        {
+          "id": "brueche-kur-q8",
+          "interactionType": "rechnung",
+          "prompt": "Kürze den Bruch 114/200 auf einen Zehnerbruch und schreibe ihn als Dezimalbruch.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,57",
+            "0.57"
+          ],
+          "hint": "Halbiere Zähler und Nenner (kürze also mit 2), damit du den Nenner 100 erhältst.",
+          "sampleSolution": "Kürzen mit 2:\n114/200 = (114 : 2)/(200 : 2) = 57/100\nAls Dezimalbruch: 57 Hundertstel = 0,57."
+        }
+      ]
+    },
+    {
+      "id": "brueche-16-11-t4",
+      "topicSlug": "kuerzen-und-erweitern",
+      "date": "02.01.2026",
+      "dateBadge": "Themenbereich 4: Kürzen & Erweitern",
+      "title": "Erst kürzen, dann auf einen Zehnerbruch erweitern",
+      "subject": "Mathematik",
+      "topic": "Kombi-Trick: Kürzen und Erweitern",
+      "description": "Manche Nenner lassen sich nicht direkt auf 10, 100 oder 1000 bringen. Kürze sie zuerst schlau herunter, erweitere dann auf einen Zehnerbruch und gib den Dezimalbruch ein.",
+      "type": "rechnung",
+      "hideSampleSolution": true,
+      "inputQuestions": [
+        {
+          "id": "brueche-ke-q1",
+          "interactionType": "rechnung",
+          "prompt": "Kürze 7/14 zuerst, erweitere dann auf einen Zehnerbruch und schreibe als Dezimalbruch.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,5",
+            "0.5"
+          ],
+          "hint": "Schau dir Zähler und Nenner genau an: Beide stecken in der 7er-Reihe. Kürze zuerst durch 7 und erweitere danach auf 10 im Nenner.",
+          "sampleSolution": "1. Kürzen mit 7: 7/14 = 1/2\n2. Erweitern mit 5: 1/2 = 5/10\n3. Als Dezimalbruch: 0,5."
+        },
+        {
+          "id": "brueche-ke-q2",
+          "interactionType": "rechnung",
+          "prompt": "Kürze 14/35 zuerst, erweitere dann auf einen Zehnerbruch und schreibe als Dezimalbruch.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,4",
+            "0.4"
+          ],
+          "hint": "Suche den gemeinsamen Teiler von 14 und 35 in der 7er-Reihe. Nach dem Kürzen lässt sich der neue Nenner ganz leicht auf 10 erweitern.",
+          "sampleSolution": "1. Kürzen mit 7: 14/35 = 2/5\n2. Erweitern mit 2: 2/5 = 4/10\n3. Als Dezimalbruch: 0,4."
+        },
+        {
+          "id": "brueche-ke-q3",
+          "interactionType": "rechnung",
+          "prompt": "Kürze 4/80 zuerst, erweitere dann auf einen Zehnerbruch und schreibe als Dezimalbruch.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,05",
+            "0.05"
+          ],
+          "hint": "Kürze Zähler und Nenner zuerst mit 4. Danach kannst du auf 100 erweitern – vergiss beim Ergebnis die Null direkt nach dem Komma nicht.",
+          "sampleSolution": "1. Kürzen mit 4: 4/80 = 1/20\n2. Erweitern mit 5: 1/20 = 5/100\n3. Als Dezimalbruch: 5 Hundertstel = 0,05."
+        },
+        {
+          "id": "brueche-ke-q4",
+          "interactionType": "rechnung",
+          "prompt": "Kürze 33/60 zuerst, erweitere dann auf einen Zehnerbruch und schreibe als Dezimalbruch.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,55",
+            "0.55"
+          ],
+          "hint": "Durch welche Zahl lassen sich sowohl 33 als auch 60 teilen? Kürze zuerst mit dieser Zahl und erweitere den neuen Nenner danach auf 100.",
+          "sampleSolution": "1. Kürzen mit 3: 33/60 = 11/20\n2. Erweitern mit 5: 11/20 = 55/100\n3. Als Dezimalbruch: 0,55."
+        },
+        {
+          "id": "brueche-ke-q5",
+          "interactionType": "rechnung",
+          "prompt": "Kürze 12/75 zuerst, erweitere dann auf einen Zehnerbruch und schreibe als Dezimalbruch.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,16",
+            "0.16"
+          ],
+          "hint": "Sowohl 12 als auch 75 sind durch 3 teilbar. Nach dem Kürzen entsteht im Nenner eine Zahl, die viermal in 100 passt.",
+          "sampleSolution": "1. Kürzen mit 3: 12/75 = 4/25\n2. Erweitern mit 4: 4/25 = 16/100\n3. Als Dezimalbruch: 0,16."
+        },
+        {
+          "id": "brueche-ke-q6",
+          "interactionType": "rechnung",
+          "prompt": "Kürze 42/150 zuerst, erweitere dann auf einen Zehnerbruch und schreibe als Dezimalbruch.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,28",
+            "0.28"
+          ],
+          "hint": "Kürze zuerst durch 3 (dann steht unten 50) oder direkt durch 6 (dann steht unten 25). Erweitere anschließend auf 100 im Nenner.",
+          "sampleSolution": "1. Kürzen mit 6: 42/150 = 7/25 (oder mit 3 auf 14/50)\n2. Erweitern mit 4 (bzw. 2): 28/100\n3. Als Dezimalbruch: 0,28."
+        },
+        {
+          "id": "brueche-ke-q7",
+          "interactionType": "rechnung",
+          "prompt": "Kürze 30/48 zuerst, erweitere dann auf einen Zehnerbruch und schreibe als Dezimalbruch.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,625",
+            "0.625"
+          ],
+          "hint": "Finde den größten gemeinsamen Teiler von 30 und 48 (kürze mit 6). Den neuen Nenner 8 kannst du mit 125 auf die Stufenzahl 1000 erweitern.",
+          "sampleSolution": "1. Kürzen mit 6: 30/48 = 5/8\n2. Erweitern mit 125: 5/8 = 625/1000\n3. Als Dezimalbruch: 0,625."
+        },
+        {
+          "id": "brueche-ke-q8",
+          "interactionType": "rechnung",
+          "prompt": "Kürze 56/64 zuerst, erweitere dann auf einen Zehnerbruch und schreibe als Dezimalbruch.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,875",
+            "0.875"
+          ],
+          "hint": "Beide Zahlen gehören zur 8er-Reihe. Kürze zuerst durch 8 und erweitere danach den Nenner 8 auf 1000.",
+          "sampleSolution": "1. Kürzen mit 8: 56/64 = 7/8\n2. Erweitern mit 125: 7/8 = 875/1000\n3. Als Dezimalbruch: 0,875."
+        }
+      ]
+    },
+    {
+      "id": "brueche-16-11-t5",
+      "topicSlug": "dezimalbrueche-verwandeln-und-ordnen",
+      "date": "02.01.2026",
+      "dateBadge": "Themenbereich 5: Verwandeln & Ordnen",
+      "title": "Brüche umwandeln und der Größe nach ordnen",
+      "subject": "Mathematik",
+      "topic": "Dezimalbrüche vergleichen & ordnen",
+      "description": "Verwandle die Brüche zuerst in Dezimalbrüche und sortiere sie anschließend vom kleinsten bis zum größten Bruch.",
+      "type": "rechnung",
+      "hideSampleSolution": true,
+      "inputQuestions": [
+        {
+          "id": "brueche-ord-q1",
+          "interactionType": "rechnung",
+          "prompt": "Wandle den Bruch 1/8 in einen Dezimalbruch um.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,125",
+            "0.125"
+          ],
+          "hint": "Den Nenner 8 kannst du auf die Stufenzahl 1000 erweitern (überlege, wie oft 8 in 1000 passt).",
+          "sampleSolution": "Erweitern mit 125:\n1/8 = 125/1000 = 0,125."
+        },
+        {
+          "id": "brueche-ord-q2",
+          "interactionType": "rechnung",
+          "prompt": "Wandle den Bruch 4/5 in einen Dezimalbruch um.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,8",
+            "0.8"
+          ],
+          "hint": "Erweitere den Nenner 5 auf 10 und passe den Zähler mit derselben Zahl an.",
+          "sampleSolution": "Erweitern mit 2:\n4/5 = 8/10 = 0,8."
+        },
+        {
+          "id": "brueche-ord-q3",
+          "interactionType": "rechnung",
+          "prompt": "Wandle den Bruch 2/5 in einen Dezimalbruch um.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,4",
+            "0.4"
+          ],
+          "hint": "Erweitere Zähler und Nenner mit 2, sodass im Nenner 10 steht.",
+          "sampleSolution": "Erweitern mit 2:\n2/5 = 4/10 = 0,4."
+        },
+        {
+          "id": "brueche-ord-q4",
+          "interactionType": "sentence_builder",
+          "prompt": "Ordne diese sechs Brüche der Größe nach vom kleinsten (links) zum größten (rechts): 1/4, 1/8, 3/4, 4/5, 1/2, 2/5.",
+          "hint": "Wandle zuerst alle sechs Brüche in Dezimalbrüche um (erweitere auf 10, 100 oder 1000) und ergänze gedanklich Endnullen auf drei Nachkommastellen, damit du sie Stelle für Stelle sicher vergleichen kannst.",
+          "tiles": [
+            "1/4",
+            "1/8",
+            "3/4",
+            "4/5",
+            "1/2",
+            "2/5"
+          ],
+          "correctAnswers": [
+            "1/8 1/4 2/5 1/2 3/4 4/5"
+          ],
+          "sampleSolution": "Als Dezimalbrüche:\n1/8 = 0,125\n1/4 = 0,250\n2/5 = 0,400\n1/2 = 0,500\n3/4 = 0,750\n4/5 = 0,800\nReihenfolge: 1/8 < 1/4 < 2/5 < 1/2 < 3/4 < 4/5."
+        },
+        {
+          "id": "brueche-ord-q5",
+          "interactionType": "rechnung",
+          "prompt": "Wandle den Bruch 3/50 in einen Dezimalbruch um.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,06",
+            "0.06"
+          ],
+          "hint": "Erweitere den Nenner 50 auf 100. Achte genau darauf, dass einstellige Hundertstel eine Null an der Zehntelstelle brauchen!",
+          "sampleSolution": "Erweitern mit 2:\n3/50 = 6/100 = 0,06."
+        },
+        {
+          "id": "brueche-ord-q6",
+          "interactionType": "rechnung",
+          "prompt": "Wandle den Bruch 3/20 in einen Dezimalbruch um.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,15",
+            "0.15"
+          ],
+          "hint": "Mit welcher Zahl wird aus dem Nenner 20 die Stufenzahl 100? Erweitere Zähler und Nenner genau damit.",
+          "sampleSolution": "Erweitern mit 5:\n3/20 = 15/100 = 0,15."
+        },
+        {
+          "id": "brueche-ord-q7",
+          "interactionType": "rechnung",
+          "prompt": "Wandle den Bruch 17/25 in einen Dezimalbruch um.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,68",
+            "0.68"
+          ],
+          "hint": "25 passt viermal in 100. Nimm auch 17 mal 4.",
+          "sampleSolution": "Erweitern mit 4:\n17/25 = 68/100 = 0,68."
+        },
+        {
+          "id": "brueche-ord-q8",
+          "interactionType": "rechnung",
+          "prompt": "Wandle den Bruch 3/5 in einen Dezimalbruch um.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,6",
+            "0.6"
+          ],
+          "hint": "Erweitere auf den Zehnerbruch mit Nenner 10.",
+          "sampleSolution": "Erweitern mit 2:\n3/5 = 6/10 = 0,6."
+        },
+        {
+          "id": "brueche-ord-q9",
+          "interactionType": "rechnung",
+          "prompt": "Wandle den Bruch 7/10 in einen Dezimalbruch um.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,7",
+            "0.7"
+          ],
+          "hint": "7/10 ist schon ein Zehnerbruch – eine Null im Nenner bedeutet eine Stelle nach dem Komma.",
+          "sampleSolution": "7 Zehntel = 0,7."
+        },
+        {
+          "id": "brueche-ord-q10",
+          "interactionType": "rechnung",
+          "prompt": "Wandle den Bruch 7/8 in einen Dezimalbruch um.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,875",
+            "0.875"
+          ],
+          "hint": "Erweitere den Nenner 8 mit 125 auf 1000.",
+          "sampleSolution": "Erweitern mit 125:\n7/8 = 875/1000 = 0,875."
+        },
+        {
+          "id": "brueche-ord-q11",
+          "interactionType": "sentence_builder",
+          "prompt": "Ordne diese sechs Brüche der Größe nach vom kleinsten (links) zum größten (rechts): 3/20, 17/25, 3/50, 7/10, 3/5, 7/8.",
+          "hint": "Vergleiche deine umgewandelten Dezimalbrüche Stelle für Stelle. Denke bei knappen Werten an gedankliche Endnullen auf drei Nachkommastellen.",
+          "tiles": [
+            "3/20",
+            "17/25",
+            "3/50",
+            "7/10",
+            "3/5",
+            "7/8"
+          ],
+          "correctAnswers": [
+            "3/50 3/20 3/5 17/25 7/10 7/8"
+          ],
+          "sampleSolution": "Als Dezimalbrüche:\n3/50 = 0,060\n3/20 = 0,150\n3/5 = 0,600\n17/25 = 0,680\n7/10 = 0,700\n7/8 = 0,875\nReihenfolge: 3/50 < 3/20 < 3/5 < 17/25 < 7/10 < 7/8."
+        },
+        {
+          "id": "brueche-ord-q12",
+          "interactionType": "choice",
+          "prompt": "Warum ist bei Brüchen mit gleichem Zähler wie 3/50 und 3/5 der Bruch mit dem größeren Nenner kleiner?",
+          "options": [
+            "Weil bei größerem Nenner der Zähler automatisch durch zehn geteilt wird.",
+            "Weil dasselbe Ganze in mehr Stücke geteilt wird und jedes Stück kleiner ist.",
+            "Weil größere Zahlen im Nenner immer ein Minuszeichen vor den Bruch setzen.",
+            "Weil man nur den Nenner vergleicht und der Zähler dabei keine Rolle spielt."
+          ],
+          "correctAnswers": [
+            "Weil dasselbe Ganze in mehr Stücke geteilt wird und jedes Stück kleiner ist."
+          ],
+          "hint": "Stell dir eine Pizza vor, die du in 50 statt in 5 gleich große Stücke schneidest: Wann ist ein Stück kleiner?",
+          "sampleSolution": "Je größer der Nenner bei gleichem Zähler ist, desto feiner wird das Ganze zerteilt – jedes einzelne Stück wird also kleiner."
+        }
+      ]
+    }
+  ]
+}

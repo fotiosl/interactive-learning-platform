@@ -1,0 +1,441 @@
+{
+  "id": "englisch-grammatik-modul-1",
+  "date": "01.01.2026",
+  "title": "Modul 1: Textverstehen (Reading Comprehension) & Wortschatz im Kontext",
+  "description": "Gezieltes Lesetraining zu englischen Sachtexten: Fakten gezielt scannen und in Tabellen übertragen, vollständige englische Antwortsätze formulieren sowie Kontextvokabeln aus dem Text erschließen.",
+  "tasks": [
+    {
+      "id": "enggram-eng-reading-details-tabelle",
+      "topicSlug": "textverstehen-details-tabelle",
+      "date": "01.01.2026",
+      "title": "Englisch: Textverstehen – Fakten finden & Tabelle ausfüllen",
+      "subject": "Englisch",
+      "topic": "Textverstehen – Details & Tabelle",
+      "dateBadge": "Textverstehen – Details & Tabelle",
+      "description": "Lies den englischen Text über eine spannende Woche an der Plymstock School aufmerksam durch, finde gezielt Orte, Tage und Tätigkeiten für Tabelleneinträge heraus und prüfe Aussagen am Text.",
+      "type": "input",
+      "readingText": {
+        "title": "Reading Text: A Busy Week at Plymstock School",
+        "content": "Next week is going to be very exciting at Plymstock School in Plymouth. On Monday afternoon, the drama club is rehearsing the new school musical in the school hall. Lucy plays the main role, and she has to learn a long dialogue with twenty lines before the show starts at 5 p.m. on Friday.\n\nSam is not in the musical because he loves sports. Every Tuesday at 4 p.m., he trains with the basketball team in the sports hall. Last Friday, his team won an important match against a school from Exeter, so they are happier than ever!\n\nMaya prefers quiet afternoons with animals. On Wednesday, she is helping at a small animal shelter near the park. She usually feeds the rabbits and cleans their cages. Sometimes she also talks about the animals in class.\n\nJustin is crazy about movies and technology. On Thursday afternoon, he is meeting the film club in Room 14. Last week, they watched an exciting adventure film together. This Thursday, they are going to film a short video about school clubs for the school website. Their English teacher, Mrs Bell, thinks that school clubs are a great way to make new friends.\n\n--- Lesestrategie für dein Textverstehen ---\n1. Lies zuerst die Frage genau: Wird nach einer Person (Who?), einem Ort (Where?), einer Zeit (When?) oder einem Grund (Why?) gefragt?\n2. Suche den Namen aus der Frage im Text (Scanning) – oft findest du die Antwort genau in diesem Absatz.\n3. Für eine Tabelle genügen kurze, genaue Stichworte aus dem Text (z. B. Tag, Raum, Ort). Bei ganzen Sätzen prüfe Subjekt, Verb und Zeitform!",
+        "source": "English Reading Comprehension • School Life in Plymouth"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-erd-1",
+          "text": "Ich lese zuerst das Fragewort (Who, Where, When, Why), bevor ich im Text nach der Antwort suche.",
+          "category": "Lesestrategie"
+        },
+        {
+          "id": "chk-erd-2",
+          "text": "Ich kann genaue Fakten wie Orte, Wochentage, Uhrzeiten und Raumnummern sicher aus einem Text für eine Tabelle herauslesen.",
+          "category": "Tabellen-Details"
+        },
+        {
+          "id": "chk-erd-3",
+          "text": "Ich überprüfe Aussagen direkt im passenden Absatz und rate nicht einfach aus dem Bauch heraus.",
+          "category": "Textbelege"
+        },
+        {
+          "id": "chk-erd-4",
+          "text": "Ich erkenne wichtige englische Wörter wie dialogue, rehearse oder animal shelter direkt aus dem Zusammenhang.",
+          "category": "Wortschatz im Kontext"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "enggram-erd-01",
+          "prompt": "Tabellen-Eintrag (Ort): Wo probt der Drama Club am Montagnachmittag das neue Schulmusical? Antworte auf Englisch.",
+          "context": "Suche im ersten Absatz nach der genauen Ortsangabe für die Probe des Musicals.",
+          "interactionType": "input",
+          "placeholder": "Englischen Ort eintragen...",
+          "correctAnswers": [
+            "in the school hall",
+            "the school hall",
+            "school hall"
+          ],
+          "hint": "Schau im ersten Absatz nach, an welchem Ort in der Schule am Montagnachmittag geprobt wird.",
+          "sampleSolution": "in the school hall (Im Text steht: „the drama club is rehearsing the new school musical in the school hall.“)"
+        },
+        {
+          "id": "enggram-erd-02",
+          "prompt": "Welche Aufgabe muss Lucy laut dem Text noch vor der Aufführung am Freitag erledigen?",
+          "context": "Lies den letzten Satz des ersten Absatzes genau durch.",
+          "interactionType": "choice",
+          "options": [
+            "Sie muss alle Bühnenbilder für das Stück neu malen",
+            "Sie muss die Eintrittskarten an ihre Freunde verteilen",
+            "Sie muss einen langen Dialog mit zwanzig Zeilen lernen",
+            "Sie muss ein kurzes Video für die Schulwebsite drehen"
+          ],
+          "correctAnswers": [
+            "Sie muss einen langen Dialog mit zwanzig Zeilen lernen"
+          ],
+          "placeholder": "Wähle die passende Antwort...",
+          "hint": "Achte im ersten Absatz auf die Formulierung „she has to learn ...“.",
+          "sampleSolution": "Sie muss einen langen Dialog mit zwanzig Zeilen lernen („she has to learn a long dialogue with twenty lines“)."
+        },
+        {
+          "id": "enggram-erd-03",
+          "prompt": "Tabellen-Eintrag (Wochentag): An welchem Wochentag trainiert Sam jede Woche mit dem Basketballteam? Antworte auf Englisch.",
+          "context": "Suche im zweiten Absatz nach dem regelmäßigen Trainingstag.",
+          "interactionType": "input",
+          "placeholder": "Englischen Wochentag eintragen...",
+          "correctAnswers": [
+            "Tuesday",
+            "on Tuesday",
+            "every Tuesday",
+            "Tuesdays",
+            "on Tuesdays"
+          ],
+          "hint": "Lies im zweiten Absatz nach, an welchem Tag Sam jede Woche um 16 Uhr mit seinem Team trainiert.",
+          "sampleSolution": "Tuesday (Im Text steht: „Every Tuesday at 4 p.m., he trains with the basketball team in the sports hall.“)"
+        },
+        {
+          "id": "enggram-erd-04",
+          "prompt": "Klicke im Satz auf den Ortsnamen der Schule, gegen die Sams Team letzten Freitag gewonnen hat:",
+          "context": "Finde die genaue Stadt im zweiten Absatz des Textes.",
+          "interactionType": "word_select",
+          "words": [
+            "Last",
+            "Friday,",
+            "his",
+            "team",
+            "won",
+            "an",
+            "important",
+            "match",
+            "against",
+            "a",
+            "school",
+            "from",
+            "Exeter."
+          ],
+          "correctAnswers": [
+            "Exeter"
+          ],
+          "placeholder": "Klicke auf den Ortsnamen...",
+          "hint": "Suche den großgeschriebenen Städtenamen ganz am Ende des Satzes hinter „from“.",
+          "sampleSolution": "Exeter (Sams Team hat gegen eine Schule aus Exeter gewonnen)."
+        },
+        {
+          "id": "enggram-erd-05",
+          "prompt": "Welche Aussage über Maya stimmt laut dem dritten Absatz genau?",
+          "context": "Prüfe jede Aussage sorgfältig mit dem Text über Maya.",
+          "interactionType": "choice",
+          "options": [
+            "Sie füttert am Mittwoch Kaninchen in einem Tierheim",
+            "Sie trainiert am Mittwoch in der großen Sporthalle",
+            "Sie probt am Mittwoch die Hauptrolle für ein Musical",
+            "Sie dreht am Mittwoch einen Abenteuerfilm im Park"
+          ],
+          "correctAnswers": [
+            "Sie füttert am Mittwoch Kaninchen in einem Tierheim"
+          ],
+          "placeholder": "Wähle die richtige Aussage...",
+          "hint": "Schau im dritten Absatz nach den Begriffen „animal shelter“ und „rabbits“.",
+          "sampleSolution": "Sie füttert am Mittwoch Kaninchen in einem Tierheim („she is helping at a small animal shelter ... She usually feeds the rabbits“)."
+        },
+        {
+          "id": "enggram-erd-06",
+          "prompt": "Tabellen-Eintrag (Raum): In welchem Raum trifft sich der Filmclub am Donnerstagnachmittag? Antworte auf Englisch.",
+          "context": "Suche im vierten Absatz nach der genauen Raumbezeichnung mit Nummer.",
+          "interactionType": "input",
+          "placeholder": "Englische Raumangabe eintragen...",
+          "correctAnswers": [
+            "Room 14",
+            "in Room 14",
+            "14"
+          ],
+          "hint": "Lies den zweiten Satz im vierten Absatz genau – dort steht der Raum für Justins Treffen.",
+          "sampleSolution": "Room 14 (Im Text steht: „On Thursday afternoon, he is meeting the film club in Room 14.“)"
+        },
+        {
+          "id": "enggram-erd-07",
+          "prompt": "Ordne die Bausteine zu einer vollständigen englischen Antwort auf die Frage: „What is the film club going to do this Thursday?“",
+          "context": "Formuliere eine zusammenhängende Antwort genau nach dem vierten Absatz.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "a short video",
+            "they are going to film",
+            "about school clubs"
+          ],
+          "correctAnswers": [
+            "they are going to film a short video about school clubs"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle zuerst das Subjekt mit dem geplanten Verb nach vorn, dann das Video und zum Schluss das Thema.",
+          "sampleSolution": "They are going to film a short video about school clubs."
+        },
+        {
+          "id": "enggram-erd-08",
+          "prompt": "Warum findet die Englischlehrerin Mrs Bell Schulclubs laut dem Text gut?",
+          "context": "Lies den allerletzten Satz des Textes genau durch.",
+          "interactionType": "choice",
+          "options": [
+            "Weil alle Schülerinnen und Schüler weniger Hausaufgaben haben",
+            "Weil die Schule damit besonders viele Sportpokale gewinnt",
+            "Weil der reguläre Unterricht dann jeden Nachmittag ausfällt",
+            "Weil man dort gut neue Freundinnen und Freunde findet"
+          ],
+          "correctAnswers": [
+            "Weil man dort gut neue Freundinnen und Freunde findet"
+          ],
+          "placeholder": "Wähle den passenden Grund...",
+          "hint": "Achte im letzten Satz auf die englische Wendung „to make new friends“.",
+          "sampleSolution": "Weil man dort gut neue Freundinnen und Freunde findet („school clubs are a great way to make new friends“)."
+        },
+        {
+          "id": "enggram-erd-09",
+          "prompt": "Lückentext zum Text: Welches englische Wort aus dem ersten Absatz bedeutet „Gespräch / Textwechsel zwischen Figuren“? Ergänze: „Lucy has to learn a long ... with twenty lines.“",
+          "context": "Übernimm das passende englische Nomen buchstabengenau aus dem ersten Absatz.",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "dialogue",
+            "a dialogue"
+          ],
+          "hint": "Schau im letzten Satz des ersten Absatzes direkt vor „with twenty lines“ nach – achte auf die Schreibung am Wortende.",
+          "sampleSolution": "dialogue (Im Text: „she has to learn a long dialogue with twenty lines“)."
+        },
+        {
+          "id": "enggram-erd-10",
+          "prompt": "Wann genau beginnt laut dem Text die Aufführung des Schulmusicals?",
+          "context": "Prüfe Tag und Uhrzeit im ersten Absatz.",
+          "interactionType": "choice",
+          "options": [
+            "Am Montagnachmittag um vier Uhr",
+            "Am Freitagnachmittag um fünf Uhr",
+            "Am Dienstagnachmittag um vier Uhr",
+            "Am Donnerstagnachmittag um fünf Uhr"
+          ],
+          "correctAnswers": [
+            "Am Freitagnachmittag um fünf Uhr"
+          ],
+          "placeholder": "Wähle den richtigen Zeitpunkt...",
+          "hint": "Suche im ersten Absatz die Stelle „before the show starts ...“ – 5 p.m. bedeutet 17 Uhr am Nachmittag.",
+          "sampleSolution": "Am Freitagnachmittag um fünf Uhr („before the show starts at 5 p.m. on Friday“)."
+        }
+      ]
+    },
+    {
+      "id": "enggram-eng-reading-saetze-vokabeln",
+      "topicSlug": "textverstehen-saetze-vokabeln",
+      "date": "01.01.2026",
+      "title": "Englisch: Textverstehen – Ganze Sätze schreiben & Vokabeln im Kontext",
+      "subject": "Englisch",
+      "topic": "Textverstehen – Ganze Sätze & Vokabeln",
+      "dateBadge": "Textverstehen – Ganze Sätze & Vokabeln",
+      "description": "Trainiere das Beantworten von Fragen in ganzen, zusammenhängenden englischen Sätzen und das Verstehen von Vokabeln ohne deutsche Vorgabe anhand einer E-Mail über einen Ausflug nach Plymouth und Dartmoor.",
+      "type": "input",
+      "readingText": {
+        "title": "Reading Text: Ben's Email – Our Weekend Trip to Plymouth",
+        "content": "From: ben.miller@schoolmail.uk\nSubject: Great news about our weekend!\n\nHi Tom,\n\nHow are you? I am writing to tell you about our busy weekend in Plymouth.\n\nYesterday morning, my sister Emma and I visited the National Marine Aquarium with our parents. The big shark tank was much larger than I expected, and watching the sea turtles was more exciting than watching a film on TV! Emma took twenty photos, but she accidentally dropped her camera on the floor. Luckily, it did not break.\n\nAfter lunch, we walked through the old harbour. My dad bought us warm fish and chips at a small café near the water. While we were sitting outside, a cheeky seagull stole one of my chips right out of my hand! Everyone laughed.\n\nTomorrow morning, we are taking the early train to Dartmoor at 8:30 a.m. We are going to go on a long hike over the hills, so I have to pack my waterproof jacket and strong boots tonight. On Tuesday, I am returning to school and I am looking forward to telling my class about our trip.\n\nWrite back soon!\nBest wishes,\nBen\n\n--- Tipp für ganze englische Antwortsätze ---\n• Übernimm immer die Zeitform aus der Frage! Fragt die Frage mit „did“ (Vergangenheit), antworte im Simple Past.\n• Ein vollständiger englischer Satz hat immer mindestens: Subjekt (Wer?) + Verb (Was passiert?) + Rest.\n• Nutze Wörter aus der Frage für deinen Satzanfang – das spart Zeit und vermeidet Fehler!",
+        "source": "English Reading Comprehension • Email & Travel Story"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-ers-1",
+          "text": "Ich beantworte Fragen zum Text in vollständigen englischen Sätzen (mit Subjekt, Verb und Rest) statt nur mit einzelnen Wörtern.",
+          "category": "Ganze Sätze"
+        },
+        {
+          "id": "chk-ers-2",
+          "text": "Ich achte darauf, dass die Zeitform meiner Antwort (Simple Past, Present oder Zukunft) genau zur Frage passt.",
+          "category": "Zeitform beachten"
+        },
+        {
+          "id": "chk-ers-3",
+          "text": "Ich erschließe englische Wörter wie waterproof, harbour oder seagull aus dem Zusammenhang ohne deutsche Übersetzung.",
+          "category": "Vokabeln im Kontext"
+        },
+        {
+          "id": "chk-ers-4",
+          "text": "Ich überprüfe am Ende meine eigenen Antwortsätze mit der Musterlösung auf Inhalt und Grammatik.",
+          "category": "Selbstkontrolle"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "enggram-ers-01",
+          "prompt": "Lies Bens E-Mail genau. Welche vollständige englische Antwort passt zur Frage: „Who visited the National Marine Aquarium yesterday morning?“",
+          "context": "Prüfe im zweiten Absatz genau, welche Personen zusammen im Aquarium waren.",
+          "interactionType": "choice",
+          "options": [
+            "Ben and Tom visited the National Marine Aquarium yesterday.",
+            "Ben, his sister Emma and their parents visited the aquarium.",
+            "Only Emma and her school friends visited the aquarium.",
+            "Ben visited the National Marine Aquarium with his teacher."
+          ],
+          "correctAnswers": [
+            "Ben, his sister Emma and their parents visited the aquarium."
+          ],
+          "placeholder": "Wähle die richtige vollständige Antwort...",
+          "hint": "Achte darauf, an wen die E-Mail geschrieben ist (Tom war nicht dabei!) und wen Ben im zweiten Absatz aufzählt.",
+          "sampleSolution": "Ben, his sister Emma and their parents visited the aquarium. (Im Text: „my sister Emma and I visited the National Marine Aquarium with our parents.“)"
+        },
+        {
+          "id": "enggram-ers-02",
+          "prompt": "Ordne die Bausteine zu einem vollständigen englischen Antwortsatz auf die Frage: „What did Ben think about watching the sea turtles?“",
+          "context": "Nutze den Vergleich aus dem zweiten Absatz der E-Mail.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "than watching a film on tv",
+            "was more exciting",
+            "watching the sea turtles"
+          ],
+          "correctAnswers": [
+            "watching the sea turtles was more exciting than watching a film on tv"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle zuerst das Beobachten der Meeresschildkröten nach vorn, dann den Vergleich mit „more exciting“ und zuletzt den Fernsehfilm.",
+          "sampleSolution": "Watching the sea turtles was more exciting than watching a film on TV."
+        },
+        {
+          "id": "enggram-ers-03",
+          "prompt": "Lückentext ohne deutsche Vorgabe: Welches englische Wort aus Bens E-Mail passt in diese Lücke? „Emma took twenty photos, but she accidentally dropped her ... on the floor.“",
+          "context": "Finde das fehlende englische Nomen direkt im zweiten Absatz der E-Mail.",
+          "interactionType": "input",
+          "placeholder": "Englisches Wort eintragen...",
+          "correctAnswers": [
+            "camera",
+            "her camera"
+          ],
+          "hint": "Überlege, womit Emma zwanzig Fotos gemacht hat, und schau im zweiten Absatz nach dem passenden englischen Wort.",
+          "sampleSolution": "camera (Im Text: „she accidentally dropped her camera on the floor.“)"
+        },
+        {
+          "id": "enggram-ers-04",
+          "prompt": "Welche vollständige englische Antwort beantwortet diese Frage genau nach dem Text: „What happened while the family was sitting outside the café?“",
+          "context": "Schau im dritten Absatz nach dem lustigen Erlebnis mit dem Essen.",
+          "interactionType": "choice",
+          "options": [
+            "A friendly dog jumped onto the table near the harbour.",
+            "The waiter dropped warm fish and chips on the ground.",
+            "A sudden rain shower forced them to go back inside.",
+            "A cheeky seagull stole one of Ben's chips from his hand."
+          ],
+          "correctAnswers": [
+            "A cheeky seagull stole one of Ben's chips from his hand."
+          ],
+          "placeholder": "Wähle die passende Antwort...",
+          "hint": "Lies im dritten Absatz nach, welches Tier Ben etwas aus der Hand gestohlen hat.",
+          "sampleSolution": "A cheeky seagull stole one of Ben's chips from his hand. („a cheeky seagull stole one of my chips right out of my hand!“)"
+        },
+        {
+          "id": "enggram-ers-05",
+          "prompt": "Klicke im Satz auf das englische Wort für das Verkehrsmittel, mit dem die Familie morgen früh nach Dartmoor fährt:",
+          "context": "Lies den Satz aus dem vierten Absatz genau durch.",
+          "interactionType": "word_select",
+          "words": [
+            "Tomorrow",
+            "morning,",
+            "we",
+            "are",
+            "taking",
+            "the",
+            "early",
+            "train",
+            "to",
+            "Dartmoor",
+            "at",
+            "8:30",
+            "a.m."
+          ],
+          "correctAnswers": [
+            "train"
+          ],
+          "placeholder": "Klicke auf das Verkehrsmittel...",
+          "hint": "Suche das englische Nomen direkt hinter „early“.",
+          "sampleSolution": "train (die Familie fährt morgen früh mit dem Zug nach Dartmoor)."
+        },
+        {
+          "id": "enggram-ers-06",
+          "prompt": "Tabellen-Eintrag (Uhrzeit): Um wie viel Uhr startet die Familie morgen früh nach Dartmoor? Gib die genaue Uhrzeit aus dem Text an.",
+          "context": "Lies die Zeitangabe am Ende des ersten Satzes im vierten Absatz ab.",
+          "interactionType": "input",
+          "placeholder": "Uhrzeit eintragen...",
+          "correctAnswers": [
+            "8:30 a.m.",
+            "8:30 am",
+            "8:30",
+            "at 8:30 a.m.",
+            "at 8:30 am",
+            "at 8:30"
+          ],
+          "hint": "Schau im ersten Satz des vierten Absatzes nach der genauen Abfahrtszeit am Morgen.",
+          "sampleSolution": "8:30 a.m. (Im Text: „we are taking the early train to Dartmoor at 8:30 a.m.“)"
+        },
+        {
+          "id": "enggram-ers-07",
+          "prompt": "Ordne die Bausteine zu einem vollständigen englischen Antwortsatz auf die Frage: „Why does Ben have to pack a waterproof jacket and strong boots?“",
+          "context": "Achte auf die Begründung mit „because“ aus dem vierten Absatz.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "because they are going to",
+            "he has to pack them",
+            "go on a long hike"
+          ],
+          "correctAnswers": [
+            "he has to pack them because they are going to go on a long hike"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst, dass er sie einpacken muss, verbinde dann den Grund mit „because“ und stelle die Wanderung ans Ende.",
+          "sampleSolution": "He has to pack them because they are going to go on a long hike."
+        },
+        {
+          "id": "enggram-ers-08",
+          "prompt": "Vokabelverständnis ohne deutsche Übersetzung: Was bedeutet das englische Wort „waterproof“ bei Bens Jacke im vierten Absatz?",
+          "context": "Überlege aus dem Zusammenhang (Wanderung über Hügel in England), welche Eigenschaft die Jacke hat.",
+          "interactionType": "choice",
+          "options": [
+            "It keeps the rain out so you stay dry outside",
+            "It makes your backpack lighter on a long walk",
+            "It protects your camera from falling down",
+            "It helps you walk faster over steep hills"
+          ],
+          "correctAnswers": [
+            "It keeps the rain out so you stay dry outside"
+          ],
+          "placeholder": "Wähle die passende englische Erklärung...",
+          "hint": "Zerlege das Wort in „water“ (Wasser) und „proof“ (geschützt/dicht) – wovor schützt so eine Jacke beim Wandern?",
+          "sampleSolution": "It keeps the rain out so you stay dry outside (waterproof = wasserdicht / regenfest)."
+        },
+        {
+          "id": "enggram-ers-09",
+          "prompt": "Lückentext ohne deutsche Vorgabe: Welches englische Wort aus der E-Mail passt in die Lücke? „After lunch, we walked through the old ... near the water.“",
+          "context": "Suche im dritten Absatz das englische Wort für den Ort am Wasser, an dem Schiffe liegen.",
+          "interactionType": "input",
+          "placeholder": "Englisches Wort eintragen...",
+          "correctAnswers": [
+            "harbour",
+            "harbor",
+            "old harbour",
+            "old harbor"
+          ],
+          "hint": "Lies den ersten Satz des dritten Absatzes genau und übernimm das englische Nomen hinter „old“.",
+          "sampleSolution": "harbour (Im Text: „After lunch, we walked through the old harbour.“)"
+        },
+        {
+          "id": "enggram-ers-10",
+          "prompt": "Freies Schreiben in ganzen Sätzen: Beantworte die Frage auf Englisch in 1–2 vollständigen Sätzen: „What happened to Emma's camera at the aquarium, and did it break?“",
+          "context": "Nutze die Infos aus dem zweiten Absatz und schreibe im Simple Past. Vergleiche deinen Satz danach mit der Musterlösung.",
+          "interactionType": "input",
+          "isOpenEnded": true,
+          "placeholder": "Vollständige englische Antwort schreiben...",
+          "hint": "Beschreibe zuerst, was Emma mit der Kamera passiert ist (dropped ...), und erkläre danach mit „but“ oder „Luckily“, dass sie nicht kaputt ging.",
+          "sampleSolution": "Emma accidentally dropped her camera on the floor, but luckily it did not break."
+        },
+        {
+          "id": "enggram-ers-11",
+          "prompt": "Freies Schreiben in ganzen Sätzen: Beantworte die Frage auf Englisch in 1–2 vollständigen Sätzen: „What is Ben looking forward to on Tuesday?“",
+          "context": "Schau in den letzten Satz des vierten Absatzes und formuliere einen ganzen englischen Satz mit Subjekt und Verb.",
+          "interactionType": "input",
+          "isOpenEnded": true,
+          "placeholder": "Vollständige englische Antwort schreiben...",
+          "hint": "Nenne Ben als Subjekt (Ben / He) und übernimm die Wendung „is looking forward to ...“ aus dem letzten Absatz.",
+          "sampleSolution": "On Tuesday, Ben is returning to school and he is looking forward to telling his class about his weekend trip."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1237 @@
+{
+  "id": "englisch-grammatik-modul-2",
+  "date": "02.01.2026",
+  "title": "Modul 2: Subject & Object Questions, Zeiten, going-to future & Komparativ",
+  "description": "Sechs abwechslungsreiche Grammatik-Stationen (inklusive zweiter Übungsrunde): Subject & Object Questions im Present & Past, Simple Present, Simple Past, Present Progressive, going-to future sowie Komparativ.",
+  "tasks": [
+    {
+      "id": "enggram-eng-subject-object-questions-vertiefung",
+      "topicSlug": "subject-und-object-questions",
+      "date": "02.01.2026",
+      "title": "Englisch: Subject & Object Questions – Present, Past & Präpositionen",
+      "subject": "Englisch",
+      "topic": "Subject & Object Questions",
+      "dateBadge": "Subject & Object Questions",
+      "description": "Trainiere sicher die Unterscheidung zwischen Subjekt- und Objektfragen im Simple Present und Simple Past – mit besonderem Blick auf does vs. did, die Grundform nach Hilfsverben, Präpositionen am Satzende und vollständige Satzglieder.",
+      "type": "input",
+      "readingText": {
+        "title": "Wissensbox: Die 3-Schritte-Regel für Subject & Object Questions",
+        "content": "Wenn ein Satzteil hervorgehoben ist und du danach fragen sollst, helfen dir genau 3 Schritte:\n\n1. Subjektfrage (Der hervorgehobene Teil steht GANZ VORN und handelt selbst):\n   • Du ersetzt das Subjekt direkt durch „Who“ (Person) oder „What“ (Sache).\n   • KEIN Hilfsverb (kein do, kein does, kein did)!\n   • Beispiele:\n     – [Lucy] sings in the school choir. -> Who sings in the school choir?\n     – [The school musical] starts next Monday. -> What starts next Monday?\n     – [A famous actor] visited the school. -> Who visited the school?\n   • ACHTUNG FALLE im Simple Present: „Who“ zählt als Subjekt immer als Einzahl (wie he/she/it)!\n     – [Lucy and Sam] go to school by bus. -> Who goes to school by bus?\n   • Kein wichtiges Wort vergessen:\n     – [Justin's parents] bought him a new bike. -> Who bought him a new bike?\n\n2. Objektfrage (Der hervorgehobene Teil steht HINTEN – nach dem Verb):\n   • Hier BRAUCHST du ein Hilfsverb, und das Vollverb steht danach IMMER in der Grundform (Infinitiv)!\n   • Im Simple Present: Fragewort + do / does + Subjekt + Grundform (OHNE -s!)\n     – Justin watches [films]. -> What does Justin watch?\n   • Im Simple Past (yesterday, last week, met, invited, found ...): Fragewort + did + Subjekt + Grundform (OHNE -ed und NICHT die 2. Verbform!)\n     – Lucy met [Maya] yesterday. -> Who did Lucy meet yesterday? (NICHT: does ... met!)\n     – Sam invited [three friends]. -> Who did Sam invite? (NICHT: does ... invited!)\n     – Justin found [his book]. -> What did Justin find? (found -> find!)\n\n3. Präpositionen und Häufigkeitswörter mitnehmen!\n   • Steht vor dem Objekt eine Präposition (about, with, for, to, at), bleibt sie am Ende der Frage stehen!\n   • Wörter wie „often“ oder „always“ bleiben vor dem Vollverb:\n     – Maya often talks about [animals]. -> What does Maya often talk about?",
+        "source": "English Grammar • Subject & Object Questions"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-eso-1",
+          "text": "Ich prüfe zuerst, ob das Satzglied ganz vorn handelt (Subjektfrage ohne do/does/did) oder hinten steht (Objektfrage mit do/does/did).",
+          "category": "Unterscheidung"
+        },
+        {
+          "id": "chk-eso-2",
+          "text": "Ich verwechsle bei Objektfragen niemals does (Gegenwart) und did (Vergangenheit) und setze das Vollverb danach immer in die Grundform.",
+          "category": "Hilfsverb & Grundform"
+        },
+        {
+          "id": "chk-eso-3",
+          "text": "Ich lasse bei Fragen mit Präposition (about, with, for, to) die Präposition am Satzende und vergesse keine Wörter wie often oder him.",
+          "category": "Präpositionen & Vollständigkeit"
+        },
+        {
+          "id": "chk-eso-4",
+          "text": "Ich denke bei Subjektfragen im Simple Present daran, dass Who immer in der Einzahl steht (Who goes ...?).",
+          "category": "Sonderfall Who"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "enggram-eso-01",
+          "prompt": "Bilde die richtige Frage nach dem hervorgehobenen Teil: „Maya often talks about [animals].“",
+          "context": "Achte auf das richtige Hilfsverb im Simple Present, die Grundform ohne -s, das Wort often und die Präposition am Satzende.",
+          "interactionType": "choice",
+          "options": [
+            "What does Maya often talks about?",
+            "What did Maya often talk about?",
+            "What does Maya often talk about?",
+            "What talks Maya often about now?"
+          ],
+          "correctAnswers": [
+            "What does Maya often talk about?"
+          ],
+          "placeholder": "Wähle die richtige Frage...",
+          "hint": "Im Simple Present nutzt eine Objektfrage bei Maya das Hilfsverb does plus Grundform ohne -s; die Präposition steht ganz am Ende.",
+          "sampleSolution": "What does Maya often talk about? (Nach does verliert talk das -s, often bleibt vor dem Verb und about wandert ans Satzende.)"
+        },
+        {
+          "id": "enggram-eso-02",
+          "prompt": "Bilde die richtige Frage nach dem hervorgehobenen Teil: „Lucy met [Maya] in the school hall yesterday.“",
+          "context": "Das Signalwort yesterday und das Verb met zeigen Simple Past. Achte auf Hilfsverb und Grundform!",
+          "interactionType": "choice",
+          "options": [
+            "Who did Lucy meet in the school hall yesterday?",
+            "Who does Lucy met in the school hall yesterday?",
+            "Who did Lucy met in the school hall yesterday?",
+            "Who met Lucy in the school hall yesterday?"
+          ],
+          "correctAnswers": [
+            "Who did Lucy meet in the school hall yesterday?"
+          ],
+          "placeholder": "Wähle die richtige Frage...",
+          "hint": "In der Vergangenheit brauchst du für eine Objektfrage das Hilfsverb für Past zusammen mit der Grundform von met.",
+          "sampleSolution": "Who did Lucy meet in the school hall yesterday? (Bei Objektfragen im Simple Past immer did + Grundform meet – niemals does und niemals met.)"
+        },
+        {
+          "id": "enggram-eso-03",
+          "prompt": "Bilde die vollständige Frage nach dem hervorgehobenen Subjekt: „[The school musical] starts next Monday.“",
+          "context": "Hier ist eine Sache das handelnde Subjekt ganz am Satzanfang. Du brauchst kein Hilfsverb.",
+          "interactionType": "input",
+          "placeholder": "Vollständige englische Frage eingeben...",
+          "correctAnswers": [
+            "What starts next Monday?",
+            "What starts next Monday"
+          ],
+          "hint": "Ersetze das Subjekt am Satzanfang durch das englische Fragewort für Sachen und übernimm den Rest des Satzes genau so.",
+          "sampleSolution": "What starts next Monday? (Subjektfrage nach einer Sache: What + Verb direkt ohne does.)"
+        },
+        {
+          "id": "enggram-eso-04",
+          "prompt": "Ordne die Bausteine zur richtigen Objektfrage im Simple Past für den Satz: „Sam invited [three friends] to his birthday party.“",
+          "context": "Nach dem Hilfsverb in der Vergangenheit steht das Verb wieder in der Grundform (ohne -ed).",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "to his birthday party",
+            "did sam invite",
+            "who"
+          ],
+          "correctAnswers": [
+            "who did sam invite to his birthday party"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle das Fragewort für Personen nach vorn, dann Hilfsverb mit Subjekt und Grundform und zum Schluss den Anlass.",
+          "sampleSolution": "Who did Sam invite to his birthday party?"
+        },
+        {
+          "id": "enggram-eso-05",
+          "prompt": "Bilde die vollständige Frage nach dem hervorgehobenen Objekt: „Justin found [his English book] under his bed.“",
+          "context": "found ist die unregelmäßige Vergangenheitsform von find. Denke bei der Objektfrage im Simple Past an die Grundform!",
+          "interactionType": "input",
+          "placeholder": "Vollständige englische Frage eingeben...",
+          "correctAnswers": [
+            "What did Justin find under his bed?",
+            "What did Justin find under his bed"
+          ],
+          "hint": "Frage nach einer Sache in der Vergangenheit mit Fragewort, Hilfsverb für Past, Subjekt, Grundform des Verbs und Ortsangabe.",
+          "sampleSolution": "What did Justin find under his bed? (Nach did wird aus der Vergangenheitsform found wieder die Grundform find.)"
+        },
+        {
+          "id": "enggram-eso-06",
+          "prompt": "Welche Frage passt genau zu diesem Satz: „[Justin's parents] bought him a new bike last week.“?",
+          "context": "Es wird nach dem Subjekt gefragt. Achte darauf, dass kein wichtiges Satzglied wie him verloren geht.",
+          "interactionType": "choice",
+          "options": [
+            "Who did buy him a new bike last week?",
+            "Who did bought him a new bike last week?",
+            "Who bought a new bike last week to him?",
+            "Who bought him a new bike last week?"
+          ],
+          "correctAnswers": [
+            "Who bought him a new bike last week?"
+          ],
+          "placeholder": "Wähle die richtige Frage...",
+          "hint": "Bei einer Subjektfrage brauchst du kein Hilfsverb, das Verb bleibt in der Vergangenheit und him bleibt direkt hinter dem Verb.",
+          "sampleSolution": "Who bought him a new bike last week? (Subjektfrage ohne did; him bleibt erhalten, damit der Satz vollständig bleibt.)"
+        },
+        {
+          "id": "enggram-eso-07",
+          "prompt": "Welche Frage ist grammatikalisch richtig für den Satz: „[Lucy and Sam] go to school by bus.“?",
+          "context": "Achtung Falle: Das Fragewort Who steht bei einer Subjektfrage im Simple Present immer in der Einzahl!",
+          "interactionType": "choice",
+          "options": [
+            "Who do go to school by bus?",
+            "Who goes to school by bus?",
+            "Who does go to school by bus?",
+            "Who going to school by bus?"
+          ],
+          "correctAnswers": [
+            "Who goes to school by bus?"
+          ],
+          "placeholder": "Wähle die richtige Frage...",
+          "hint": "Bei einer Subjektfrage gibt es kein Hilfsverb, aber im Simple Present bekommt das Verb nach Who die 3.-Person-Einzahl-Endung.",
+          "sampleSolution": "Who goes to school by bus? (Who als Subjekt wird im Englischen wie he/she/it behandelt -> goes.)"
+        },
+        {
+          "id": "enggram-eso-08",
+          "prompt": "Klicke in der fertigen Objektfrage auf das Vollverb in der Grundform (Infinitiv):",
+          "context": "Ausgangssatz: „Maya visited [her grandparents] last weekend.“ Nach did steht die Grundform ohne -ed.",
+          "interactionType": "word_select",
+          "words": [
+            "Who",
+            "did",
+            "Maya",
+            "visit",
+            "last",
+            "weekend?"
+          ],
+          "correctAnswers": [
+            "visit"
+          ],
+          "placeholder": "Klicke auf die Grundform des Verbs...",
+          "hint": "Suche das Tunwort direkt hinter dem Namen Maya.",
+          "sampleSolution": "visit (nach dem Hilfsverb did fällt die Endung -ed von visited wieder weg)."
+        },
+        {
+          "id": "enggram-eso-09",
+          "prompt": "Ordne die Bausteine zur richtigen Frage für den Satz: „The film club watched [an exciting adventure film] yesterday.“",
+          "context": "Es wird nach einer Sache als Objekt in der Vergangenheit gefragt.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "yesterday",
+            "did the film club watch",
+            "what"
+          ],
+          "correctAnswers": [
+            "what did the film club watch yesterday"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Ordne nach dem Muster: Fragewort für Sachen, dann Hilfsverb mit Subjekt und Grundform, zuletzt die Zeitangabe.",
+          "sampleSolution": "What did the film club watch yesterday?"
+        },
+        {
+          "id": "enggram-eso-10",
+          "prompt": "Bilde die vollständige Frage nach dem hervorgehobenen Subjekt: „[A famous actor] visited Plymstock School last year.“",
+          "context": "Die Person ganz am Satzanfang handelt selbst (Subjektfrage im Simple Past).",
+          "interactionType": "input",
+          "placeholder": "Vollständige englische Frage eingeben...",
+          "correctAnswers": [
+            "Who visited Plymstock School last year?",
+            "Who visited Plymstock School last year"
+          ],
+          "hint": "Ersetze die Person am Satzanfang durch das Fragewort für Personen; das Verb bleibt ohne Hilfsverb in der Vergangenheitsform.",
+          "sampleSolution": "Who visited Plymstock School last year? (Subjektfrage im Simple Past: kein did, visited bleibt unverändert.)"
+        }
+      ]
+    },
+    {
+      "id": "enggram-eng-tenses-and-future",
+      "topicSlug": "zeiten-und-zukunft",
+      "date": "02.01.2026",
+      "title": "Englisch: Zeiten & Zukunft – Simple Present, Simple Past, Present Progressive & going-to future",
+      "subject": "Englisch",
+      "topic": "Zeiten & Zukunft",
+      "dateBadge": "Zeiten & Zukunft",
+      "description": "Unterscheide alle fünf wichtigen Zeit-Verwendungen sicher an ihren Signalwörtern: Gewohnheit, Handlung gerade jetzt, fester Termin in der Zukunft, Zukunftsplan mit going to und abgeschlossene Vergangenheit.",
+      "type": "input",
+      "readingText": {
+        "title": "Wissensbox: Die 5 wichtigsten Zeitformen auf einen Blick",
+        "content": "Schau bei jeder Lücke zuerst auf das Signalwort und die Situation:\n\n1. Simple Present (Gewohnheiten, Regeln, allgemeine Meinungen):\n   • Signalwörter: always, often, usually, never, every Tuesday\n   • Bildung: Grundform (bei he/she/it mit -s!)\n   • Beispiel: Mrs Bell thinks that school clubs are great.\n\n2. Present Progressive – JETZT (Handlung läuft genau im Moment):\n   • Signalwörter: now, at the moment, Look!, Listen!\n   • Bildung: am / is / are + Verb mit -ing\n   • Beispiel: Listen! The school choir is singing a new song.\n\n3. Present Progressive – ZUKUNFT (feste Termine & Verabredungen):\n   • Verwendung: Etwas ist schon fest abgemacht, gebucht oder steht im Kalender (oft mit genauer Uhrzeit oder Tag).\n   • Signalwörter: tomorrow at 4 p.m., next Friday, on Saturday morning\n   • Bildung: am / is / are + Verb mit -ing (stummes -e fällt weg: take -> taking)\n   • Beispiel: Tomorrow at 4 p.m., Lucy is meeting her drama teacher.\n\n4. going-to future – ZUKUNFT (Pläne, Absichten & sichtbare Anzeichen):\n   • Verwendung: Etwas, das man sich für die Zukunft vorgenommen hat (Plan).\n   • Bildung: am / is / are + going to + Grundform\n   • Beispiel: Next weekend, Sam is going to visit his uncle.\n\n5. Simple Past (abgeschlossene Vergangenheit):\n   • Signalwörter: yesterday, last week, last Friday, in 2024\n   • Bildung: regelmäßig + -ed (talk -> talked), unregelmäßig 2. Form (win -> won, find -> found)\n   • Verneinung: didn't + Grundform! (Beispiel: They didn't want to join.)",
+        "source": "English Grammar • Tenses & Future Forms"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-etf-1",
+          "text": "Ich kann regelmäßige Verben im Simple Past (+ -ed) und Verneinungen mit didn't + Grundform fehlerfrei bilden.",
+          "category": "Simple Past"
+        },
+        {
+          "id": "chk-etf-2",
+          "text": "Ich verwende das Present Progressive (am/is/are + -ing) sowohl für Handlungen gerade jetzt als auch für feste Termine in der Zukunft.",
+          "category": "Present Progressive"
+        },
+        {
+          "id": "chk-etf-3",
+          "text": "Ich bilde das going-to future vollständig mit am/is/are + going to + Grundform für Pläne und Absichten.",
+          "category": "going-to future"
+        },
+        {
+          "id": "chk-etf-4",
+          "text": "Ich erkenne an Signalwörtern wie Listen!, every day, yesterday oder next Monday sofort die passende Zeitform.",
+          "category": "Signalwörter"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "enggram-etf-01",
+          "prompt": "Setze das regelmäßige Verb in die richtige Zeitform: „Yesterday, the four friends ... (talk) about their plans during the lunch break.“",
+          "context": "Das Signalwort am Satzanfang zeigt eine abgeschlossene Handlung in der Vergangenheit.",
+          "interactionType": "input",
+          "placeholder": "Verbform im Simple Past eingeben...",
+          "correctAnswers": [
+            "talked"
+          ],
+          "hint": "Bei regelmäßigen Verben im Simple Past hängst du einfach die typische Vergangenheitsendung aus zwei Buchstaben an das Verb aus der Klammer an.",
+          "sampleSolution": "talked (yesterday verlangt Simple Past; talk ist ein regelmäßiges Verb -> talked)."
+        },
+        {
+          "id": "enggram-etf-02",
+          "prompt": "Welche verneinte Form passt in die Vergangenheit: „Last week, the boys ... (not want) to join the same club.“?",
+          "context": "Last week verlangt das Simple Past. Denke an das richtige verneinte Hilfsverb plus Grundform.",
+          "interactionType": "choice",
+          "options": [
+            "Die richtige Form lautet don't want",
+            "Die richtige Form lautet didn't want",
+            "Die richtige Form lautet didn't wanted",
+            "Die richtige Form lautet weren't want"
+          ],
+          "correctAnswers": [
+            "Die richtige Form lautet didn't want"
+          ],
+          "placeholder": "Wähle die passende Verneinung...",
+          "hint": "Für die Verneinung im Simple Past verbindest du die verneinte Vergangenheitsform von do mit der unveränderten Grundform.",
+          "sampleSolution": "didn't want (Verneinung im Simple Past: didn't + Infinitiv want, niemals mit -ed)."
+        },
+        {
+          "id": "enggram-etf-03",
+          "prompt": "Welche Verbform drückt diesen fest vereinbarten Termin in der Zukunft richtig aus: „Tomorrow afternoon at 4 p.m., Lucy ... (meet) her drama teacher in the hall.“?",
+          "context": "Für bereits fest abgemachte Termine in der Zukunft mit Uhrzeit nutzt man das Present Progressive.",
+          "interactionType": "choice",
+          "options": [
+            "Die richtige Form lautet meets",
+            "Die richtige Form lautet met",
+            "Die richtige Form lautet are meeting",
+            "Die richtige Form lautet is meeting"
+          ],
+          "correctAnswers": [
+            "Die richtige Form lautet is meeting"
+          ],
+          "placeholder": "Wähle die passende Verbform...",
+          "hint": "Verbinde die passende Einzahlform von be für Lucy (she) mit der -ing-Form des Verbs.",
+          "sampleSolution": "is meeting (fester Termin in der Zukunft -> Present Progressive: is + meeting)."
+        },
+        {
+          "id": "enggram-etf-04",
+          "prompt": "Bilde das going-to future für diesen Zukunftsplan: „Next weekend, Sam ... (visit) his uncle in London.“",
+          "context": "Verwende das Schema: passende Form von be + going to + Grundform des Verbs.",
+          "interactionType": "input",
+          "placeholder": "going-to-Form mit Verb eingeben...",
+          "correctAnswers": [
+            "is going to visit",
+            "'s going to visit"
+          ],
+          "hint": "Sam steht in der Einzahl (he). Verbinde die passende Gegenwartsform von be mit going to und dem unveränderten Verb aus der Klammer.",
+          "sampleSolution": "is going to visit (Sam = he -> is going to + Infinitiv visit)."
+        },
+        {
+          "id": "enggram-etf-05",
+          "prompt": "Ordne die Bausteine zu einem vollständigen englischen Satz über einen Zukunftsplan:",
+          "context": "Bilde einen Satz im going-to future mit dem Subjekt we.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "a funny video",
+            "next week",
+            "we are going to film"
+          ],
+          "correctAnswers": [
+            "we are going to film a funny video next week",
+            "next week we are going to film a funny video"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle das Subjekt mit der Zukunftsform nach vorn, dann das Video und die Zeitangabe – oder die Zeitangabe ganz an den Anfang.",
+          "sampleSolution": "We are going to film a funny video next week."
+        },
+        {
+          "id": "enggram-etf-06",
+          "prompt": "Welche Form passt für eine Handlung genau im Moment: „Listen! The school choir ... (sing) a brand-new song in the music room.“?",
+          "context": "Das Signalwort Listen! zeigt, dass der Chor genau jetzt singt (Present Progressive).",
+          "interactionType": "choice",
+          "options": [
+            "Die passende Form lautet is singing",
+            "Die passende Form lautet sings",
+            "Die passende Form lautet sang",
+            "Die passende Form lautet are singing"
+          ],
+          "correctAnswers": [
+            "Die passende Form lautet is singing"
+          ],
+          "placeholder": "Wähle die passende Form...",
+          "hint": "The school choir ist eine Gruppe in der Einzahl (it). Nutze die Verlaufsform der Gegenwart.",
+          "sampleSolution": "is singing (Listen! verlangt Present Progressive; the school choir ist Einzahl -> is singing)."
+        },
+        {
+          "id": "enggram-etf-07",
+          "prompt": "Setze das Verb ins Present Progressive für einen fest gebuchten Termin: „On Saturday morning, we ... (take) the train to Exeter at 9 o'clock.“",
+          "context": "Achte beim Anhängen von -ing auf das stumme -e am Ende von take.",
+          "interactionType": "input",
+          "placeholder": "Present-Progressive-Form eingeben...",
+          "correctAnswers": [
+            "are taking",
+            "'re taking"
+          ],
+          "hint": "Wähle die passende Pluralform von be für das Subjekt we und hänge -ing an das Verb an (das stumme e am Wortende fällt dabei weg).",
+          "sampleSolution": "are taking (feste Abfahrtszeit in der Zukunft -> Present Progressive: are + taking, das stumme e entfällt)."
+        },
+        {
+          "id": "enggram-etf-08",
+          "prompt": "Welche Verbform passt für diese allgemeine Meinung: „Mrs Bell ... (think) that school clubs are a great way to make friends.“?",
+          "context": "Allgemeine Tatsachen und Meinungen stehen immer im Simple Present.",
+          "interactionType": "choice",
+          "options": [
+            "Die richtige Form lautet is thinking",
+            "Die richtige Form lautet thought",
+            "Die richtige Form lautet thinks",
+            "Die richtige Form lautet think"
+          ],
+          "correctAnswers": [
+            "Die richtige Form lautet thinks"
+          ],
+          "placeholder": "Wähle die richtige Form...",
+          "hint": "Mrs Bell entspricht she – denke an die feste Regel für die 3. Person Einzahl im Simple Present.",
+          "sampleSolution": "thinks (allgemeine Meinung im Simple Present; bei she wird ein -s angehängt)."
+        },
+        {
+          "id": "enggram-etf-09",
+          "prompt": "Klicke im Satz auf die beiden Wörter, die zeigen, dass dieser Satz im Present Progressive über die Zukunft spricht:",
+          "context": "Im Englischen macht erst die Zeitangabe klar, dass eine Present-Progressive-Form einen künftigen Termin meint.",
+          "interactionType": "word_select",
+          "words": [
+            "Maya",
+            "is",
+            "helping",
+            "at",
+            "the",
+            "animal",
+            "shelter",
+            "next",
+            "Wednesday."
+          ],
+          "correctAnswers": [
+            "next Wednesday"
+          ],
+          "placeholder": "Klicke auf die beiden Wörter...",
+          "hint": "Suche die beiden letzten Wörter am Satzende, die den künftigen Wochentag nennen.",
+          "sampleSolution": "next Wednesday (zeigt eindeutig, dass is helping hier ein fest geplantes Ereignis in der Zukunft beschreibt)."
+        },
+        {
+          "id": "enggram-etf-10",
+          "prompt": "Wann verwendest du im Englischen das going-to future (am/is/are + going to + Verb)?",
+          "context": "Überlege den Unterschied zwischen Plänen, Gewohnheiten, Gegenwart und Vergangenheit.",
+          "interactionType": "choice",
+          "options": [
+            "Für regelmäßige Gewohnheiten im Schulalltag",
+            "Für eigene Pläne und Absichten in der Zukunft",
+            "Für abgeschlossene Erlebnisse aus der Vergangenheit",
+            "Für Handlungen, die genau in dieser Sekunde ablaufen"
+          ],
+          "correctAnswers": [
+            "Für eigene Pläne und Absichten in der Zukunft"
+          ],
+          "placeholder": "Wähle die passende Erklärung...",
+          "hint": "Überlege, was du ausdrückst, wenn du dir etwas für das Wochenende oder die nächsten Ferien vorgenommen hast.",
+          "sampleSolution": "Für eigene Pläne und Absichten in der Zukunft (z. B. I am going to learn for my test)."
+        }
+      ]
+    },
+    {
+      "id": "enggram-eng-comparative-mixed-bag",
+      "topicSlug": "komparativ-und-mixed-bag",
+      "date": "02.01.2026",
+      "title": "Englisch: Komparativ (Steigerung) & Mixed Bag Prüfungstraining",
+      "subject": "Englisch",
+      "topic": "Komparativ & Mixed Bag",
+      "dateBadge": "Komparativ & Mixed Bag",
+      "description": "Steigere englische Adjektive sicher im Komparativ (kurze, lange, auf -y und unregelmäßige Formen mit than) und löse anschließend gemischte Mixed-Bag-Aufgaben zu allen Grammatikthemen.",
+      "type": "input",
+      "readingText": {
+        "title": "Wissensbox: Komparativ (Comparative) & Mixed-Bag-Check",
+        "content": "Mit dem Komparativ (Comparative) vergleichst du zwei Dinge oder Personen miteinander.\n\n1. Kurze Adjektive (1 Silbe) -> + -er:\n   • fast -> faster, tall -> taller, old -> older\n   • Achtung Verdopplung (kurzer Vokal + 1 Konsonant am Ende):\n     big -> bigger, hot -> hotter, thin -> thinner\n\n2. Adjektive auf Konsonant + -y (1–2 Silben) -> -y wird zu -ier:\n   • easy -> easier, happy -> happier, funny -> funnier\n\n3. Lange Adjektive (ab 2/3 Silben, nicht auf -y) -> more + Adjektiv:\n   • exciting -> more exciting\n   • interesting -> more interesting\n   • difficult -> more difficult\n\n4. Unregelmäßige Steigerung (Auswendiglernen!):\n   • good -> better (gut -> besser)\n   • bad -> worse (schlecht -> schlechter)\n\n5. Das Vergleichswort „als“ heißt IMMER „than“ (mit a!):\n   • English is easier than Maths. (NIEMALS „then“!)\n\n--- Mixed-Bag-Strategie für gemischte Lückentexte ---\nPrüfe bei jeder Lücke kurz das Signalwort:\n• Steht „than“ dahinter? -> Komparativ!\n• Steht „yesterday / last ...“? -> Simple Past!\n• Steht „every ... / always / often“? -> Simple Present!\n• Steht „now / Look! / tomorrow at ...“? -> Present Progressive!\n• Geht es um einen Plan oder ein klares Anzeichen (dark clouds)? -> going-to future!",
+        "source": "English Grammar • Comparative & Mixed Bag"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-ecm-1",
+          "text": "Ich steigere kurze Adjektive mit -er (und verdopple bei big -> bigger), Adjektive auf -y mit -ier und lange Adjektive mit more.",
+          "category": "Komparativ-Regeln"
+        },
+        {
+          "id": "chk-ecm-2",
+          "text": "Ich kenne die unregelmäßigen Steigerungsformen good -> better und bad -> worse.",
+          "category": "Unregelmäßige Formen"
+        },
+        {
+          "id": "chk-ecm-3",
+          "text": "Ich nutze bei Vergleichen immer „than“ (mit a) und verwechsle es nicht mit „then“.",
+          "category": "Vergleichswort than"
+        },
+        {
+          "id": "chk-ecm-4",
+          "text": "Ich erkenne in gemischten Mixed-Bag-Aufgaben schnell am Signalwort, ob Zeitform oder Komparativ gefragt ist.",
+          "category": "Mixed-Bag-Strategie"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "enggram-ecm-01",
+          "prompt": "Setze das Adjektiv in den Komparativ (Steigerungsform): „The shark tank in Plymouth is ... (big) than our classroom.“",
+          "context": "Achte bei diesem kurzen Adjektiv auf den kurzen Vokal vor dem letzten Buchstaben.",
+          "interactionType": "input",
+          "placeholder": "Komparativ eingeben...",
+          "correctAnswers": [
+            "bigger"
+          ],
+          "hint": "Bei einem kurzen Vokal gefolgt von einem einzigen Konsonanten wird dieser Endbuchstabe vor -er verdoppelt.",
+          "sampleSolution": "bigger (big hat einen kurzen Vokal + einen Konsonanten g -> Verdopplung: bigger)."
+        },
+        {
+          "id": "enggram-ecm-02",
+          "prompt": "Welche Steigerung mit dem richtigen Vergleichswort passt in den Satz: „English is ... (easy) Maths for Lucy.“?",
+          "context": "Achte auf die Endung -y beim Steigern und auf die richtige Schreibung des englischen Wortes für „als“.",
+          "interactionType": "choice",
+          "options": [
+            "Die richtige Form lautet easyer than",
+            "Die richtige Form lautet more easy than",
+            "Die richtige Form lautet easier than",
+            "Die richtige Form lautet easier then"
+          ],
+          "correctAnswers": [
+            "Die richtige Form lautet easier than"
+          ],
+          "placeholder": "Wähle die passende Form...",
+          "hint": "Ein y nach einem Konsonanten verwandelt sich vor -er zu einem i, und das Vergleichswort für „als“ schreibt man mit a.",
+          "sampleSolution": "easier than (easy -> easier, und das Vergleichswort bei Vergleichen lautet immer than)."
+        },
+        {
+          "id": "enggram-ecm-03",
+          "prompt": "Setze das lange Adjektiv in den Komparativ: „The adventure film was ... (exciting) than the documentary.“",
+          "context": "Lange englische Adjektive mit mehreren Silben steigert man nicht mit der Endung -er.",
+          "interactionType": "input",
+          "placeholder": "Komparativ aus zwei Wörtern eingeben...",
+          "correctAnswers": [
+            "more exciting"
+          ],
+          "hint": "Stelle das englische Wort für „mehr“ direkt vor das unveränderte Adjektiv aus der Klammer.",
+          "sampleSolution": "more exciting (mehrsilbige Adjektive werden mit more + Grundform gesteigert)."
+        },
+        {
+          "id": "enggram-ecm-04",
+          "prompt": "Welcher unregelmäßige Komparativ ergänzt den Satz richtig: „Today's weather is much ... (good) than yesterday's rain.“?",
+          "context": "Das Adjektiv good besitzt im Englischen eine eigene unregelmäßige Steigerungsform.",
+          "interactionType": "choice",
+          "options": [
+            "Die richtige Form lautet better",
+            "Die richtige Form lautet gooder",
+            "Die richtige Form lautet more good",
+            "Die richtige Form lautet best"
+          ],
+          "correctAnswers": [
+            "Die richtige Form lautet better"
+          ],
+          "placeholder": "Wähle die passende Steigerungsform...",
+          "hint": "Im Deutschen steigert man gut zu besser – suche das passende englische Gegenstück für den Vergleich von zwei Dingen.",
+          "sampleSolution": "better (good -> better ist unregelmäßig; best wäre erst die höchste Stufe)."
+        },
+        {
+          "id": "enggram-ecm-05",
+          "prompt": "Ordne die Bausteine zu einem vollständigen englischen Vergleichssatz im Komparativ:",
+          "context": "Vergleiche das Basketballteam mit dem letzten Jahr.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "than last year",
+            "is faster",
+            "our basketball team"
+          ],
+          "correctAnswers": [
+            "our basketball team is faster than last year"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst die Mannschaft als Subjekt, dann das Verb mit dem gesteigerten Adjektiv und zum Schluss den Vergleich.",
+          "sampleSolution": "Our basketball team is faster than last year."
+        },
+        {
+          "id": "enggram-ecm-06",
+          "prompt": "Mixed Bag – setze die richtige Form ein: „Last Friday, our school team ... (win) an exciting basketball match.“",
+          "context": "Prüfe zuerst das Signalwort am Satzanfang und überlege dann die passende Vergangenheitsform.",
+          "interactionType": "choice",
+          "options": [
+            "Die richtige Form lautet wins",
+            "Die richtige Form lautet winned",
+            "Die richtige Form lautet is winning",
+            "Die richtige Form lautet won"
+          ],
+          "correctAnswers": [
+            "Die richtige Form lautet won"
+          ],
+          "placeholder": "Wähle die richtige Form...",
+          "hint": "Last Friday verlangt das Simple Past. Das Verb in der Klammer ist unregelmäßig und hat nur drei Buchstaben.",
+          "sampleSolution": "won (unregelmäßiges Simple Past: win -> won)."
+        },
+        {
+          "id": "enggram-ecm-07",
+          "prompt": "Mixed Bag – setze das Wort in die richtige Form: „My new book is ... (funny) than the story we read last month.“",
+          "context": "Das Wort than nach der Lücke zeigt dir sofort, welche Grammatikregel hier gilt.",
+          "interactionType": "input",
+          "placeholder": "Passende Form eingeben...",
+          "correctAnswers": [
+            "funnier"
+          ],
+          "hint": "Steigere das Adjektiv aus der Klammer im Komparativ und denke an die Rechtschreibregel für Wörter auf -y.",
+          "sampleSolution": "funnier (than verlangt den Komparativ; funny -> funnier)."
+        },
+        {
+          "id": "enggram-ecm-08",
+          "prompt": "Mixed Bag – welche Form passt zu dieser Vorhersage mit deutlichen Anzeichen: „Look at these dark clouds! I think it ... (rain) soon.“?",
+          "context": "Wenn man schon klare Anzeichen für etwas Zukünftiges sieht, nutzt man das going-to future.",
+          "interactionType": "choice",
+          "options": [
+            "Die passende Form lautet rained",
+            "Die passende Form lautet is going to rain",
+            "Die passende Form lautet rains",
+            "Die passende Form lautet going to rain"
+          ],
+          "correctAnswers": [
+            "Die passende Form lautet is going to rain"
+          ],
+          "placeholder": "Wähle die passende Form...",
+          "hint": "Nutze die Zukunftsform mit be + going to + Grundform – vergiss dabei die passende Form von be für it nicht.",
+          "sampleSolution": "is going to rain (bei sichtbaren Anzeichen oder Plänen steht am/is/are + going to + Infinitiv)."
+        },
+        {
+          "id": "enggram-ecm-09",
+          "prompt": "Klicke im Satz auf das englische Vergleichswort, das dir in einer Mixed-Bag-Aufgabe sofort zeigt, dass du den Komparativ brauchst:",
+          "context": "Dieses kurze Wort steht direkt hinter dem gesteigerten Adjektiv.",
+          "interactionType": "word_select",
+          "words": [
+            "The",
+            "new",
+            "school",
+            "musical",
+            "is",
+            "more",
+            "interesting",
+            "than",
+            "the",
+            "old",
+            "play."
+          ],
+          "correctAnswers": [
+            "than"
+          ],
+          "placeholder": "Klicke auf das Vergleichswort...",
+          "hint": "Suche das kurze Wort mit vier Buchstaben direkt nach interesting.",
+          "sampleSolution": "than (bedeutet „als“ bei Vergleichen und ist das wichtigste Signalwort für den Komparativ)."
+        },
+        {
+          "id": "enggram-ecm-10",
+          "prompt": "Mixed Bag – setze das Verb in die richtige Zeitform: „Every Tuesday afternoon, Sam ... (play) basketball in the sports hall.“",
+          "context": "Achte auf das Signalwort für eine regelmäßige Gewohnheit und auf das Subjekt Sam.",
+          "interactionType": "input",
+          "placeholder": "Verbform eingeben...",
+          "correctAnswers": [
+            "plays"
+          ],
+          "hint": "Every Tuesday verlangt das Simple Present – denke bei Sam (he) an die passende Endung am Verb.",
+          "sampleSolution": "plays (every Tuesday -> Simple Present; bei he/she/it hängt man ein -s an)."
+        }
+      ]
+    },
+    {
+      "id": "enggram-eng-questions-runde2",
+      "topicSlug": "subject-und-object-questions-praxis",
+      "date": "02.01.2026",
+      "title": "Englisch (Runde 2): Subject & Object Questions – Frische Übungen",
+      "subject": "Englisch",
+      "topic": "Subject & Object Questions (Runde 2)",
+      "dateBadge": "Runde 2",
+      "description": "Zweite frische Trainingsrunde zu Subjekt- und Objektfragen: Präpositionen (for, to) mitnehmen, Simple Past mit did + Grundform sicher bilden, Who in der Einzahl nutzen und kein Satzglied vergessen.",
+      "type": "input",
+      "readingText": {
+        "title": "Kurz-Check: Subject & Object Questions (Runde 2)",
+        "content": "Denke vor jeder Frage kurz an diese 3 Punkte:\n\n1. Subjektfrage (vorn handeln): Who / What + Verb direkt (kein do/does/did!). Bei Who im Simple Present bekommt das Verb das Einzahl-s (Who plays...?). Keine Objekte hinten weglassen (z. B. him, her).\n2. Objektfrage im Present: Fragewort + do / does + Subjekt + Grundform.\n3. Objektfrage im Past: Fragewort + did + Subjekt + Grundform (wrote -> write, bought -> buy, invited -> invite!). Präpositionen (for, to, about) wandern ans Ende."
+      },
+      "checklistItems": [
+        {
+          "id": "chk-eq2-1",
+          "text": "Ich lasse bei Objektfragen im Simple Past did + Grundform stehen (nie does + Past).",
+          "category": "Simple Past"
+        },
+        {
+          "id": "chk-eq2-2",
+          "text": "Ich vergesse keine Präposition am Satzende und keine Wörter wie him oder her.",
+          "category": "Vollständigkeit"
+        },
+        {
+          "id": "chk-eq2-3",
+          "text": "Ich beachte die Einzahl-Regel nach Who bei Subjektfragen im Simple Present.",
+          "category": "Subjektfragen"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "enggram-eq2-01",
+          "prompt": "Bilde die richtige Frage nach dem hervorgehobenen Objekt mit Präposition: „Tom usually waits for [his sister] after school.“",
+          "context": "Achte auf das Hilfsverb im Simple Present, die Grundform, das Häufigkeitswort und die Präposition.",
+          "interactionType": "choice",
+          "options": [
+            "Who does Tom usually waits for after school?",
+            "Who did Tom usually wait for after school?",
+            "Who does Tom usually wait for after school?",
+            "Who waits Tom usually for after school?"
+          ],
+          "correctAnswers": [
+            "Who does Tom usually wait for after school?"
+          ],
+          "placeholder": "Wähle die richtige Frage...",
+          "hint": "Im Simple Present steht nach dem Hilfsverb für Tom die unveränderte Grundform; das Häufigkeitswort und die Präposition bleiben erhalten.",
+          "sampleSolution": "Who does Tom usually wait for after school?"
+        },
+        {
+          "id": "enggram-eq2-02",
+          "prompt": "Bilde die richtige Frage im Simple Past nach dem Objekt: „Mia bought [a cool skateboard] in town yesterday.“",
+          "context": "yesterday und bought zeigen Vergangenheit. Denke an Hilfsverb und Grundform!",
+          "interactionType": "choice",
+          "options": [
+            "What did Mia buy in town yesterday?",
+            "What does Mia bought in town yesterday?",
+            "What did Mia bought in town yesterday?",
+            "What bought Mia in town yesterday?"
+          ],
+          "correctAnswers": [
+            "What did Mia buy in town yesterday?"
+          ],
+          "placeholder": "Wähle die richtige Frage...",
+          "hint": "Das Verb in der Vergangenheit verlangt das Past-Hilfsverb und setzt bought wieder zurück in seine Grundform.",
+          "sampleSolution": "What did Mia buy in town yesterday? (Nach did steht die Grundform buy.)"
+        },
+        {
+          "id": "enggram-eq2-03",
+          "prompt": "Bilde die vollständige Frage nach dem hervorgehobenen Subjekt: „[The basketball team] won the competition last Friday.“",
+          "context": "Das handelnde Subjekt steht ganz vorn (Subjektfrage ohne Hilfsverb).",
+          "interactionType": "input",
+          "placeholder": "Vollständige englische Frage eingeben...",
+          "correctAnswers": [
+            "Who won the competition last Friday?",
+            "Who won the competition last Friday",
+            "What won the competition last Friday?",
+            "What won the competition last Friday",
+            "Which team won the competition last Friday?",
+            "Which team won the competition last Friday"
+          ],
+          "hint": "Das Team handelt selbst am Satzanfang — ersetze die Gruppe durch das Fragewort für Personen und lasse das Verb genau so stehen.",
+          "sampleSolution": "Who won the competition last Friday?"
+        },
+        {
+          "id": "enggram-eq2-04",
+          "prompt": "Ordne die Bausteine zur richtigen Objektfrage mit Präposition: „Leon is listening to [his favourite podcast] right now.“",
+          "context": "Die Präposition to bleibt direkt hinter listening.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "leon",
+            "right now",
+            "what",
+            "listening to",
+            "is"
+          ],
+          "correctAnswers": [
+            "what is leon listening to right now"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Beginne mit dem Fragewort für Sachen, ziehe das Hilfsverb is vor den Namen und lasse die Präposition hinter listening stehen.",
+          "sampleSolution": "What is Leon listening to right now?"
+        },
+        {
+          "id": "enggram-eq2-05",
+          "prompt": "Bilde die vollständige Objektfrage im Simple Past: „Hannah wrote [three postcards] to her friends last summer.“",
+          "context": "wrote ist die Vergangenheitsform von write.",
+          "interactionType": "input",
+          "placeholder": "Vollständige englische Frage eingeben...",
+          "correctAnswers": [
+            "What did Hannah write to her friends last summer?",
+            "What did Hannah write to her friends last summer"
+          ],
+          "hint": "Nutze das Fragewort für Sachen, das Hilfsverb für die Vergangenheit und die Grundform von wrote.",
+          "sampleSolution": "What did Hannah write to her friends last summer?"
+        },
+        {
+          "id": "enggram-eq2-06",
+          "prompt": "Welche Subjektfrage gehört genau zum Satz: „[Lisa's brother] gave her a nice present on Saturday.“?",
+          "context": "Lass bei Subjektfragen kein wichtiges Objekt wie her weg!",
+          "interactionType": "choice",
+          "options": [
+            "Who did give her a nice present on Saturday?",
+            "Who gave a nice present on Saturday to she?",
+            "Who did gave her a nice present on Saturday?",
+            "Who gave her a nice present on Saturday?"
+          ],
+          "correctAnswers": [
+            "Who gave her a nice present on Saturday?"
+          ],
+          "placeholder": "Wähle die richtige Frage...",
+          "hint": "Bei einer Subjektfrage brauchst du kein Hilfsverb, und das kleine Wort her darf nicht verloren gehen.",
+          "sampleSolution": "Who gave her a nice present on Saturday?"
+        },
+        {
+          "id": "enggram-eq2-07",
+          "prompt": "Welche Subjektfrage im Simple Present ist grammatikalisch richtig: „[Ben and Noah] play chess every Friday.“?",
+          "context": "Who verlangt als Subjekt im Simple Present immer die Einzahlform!",
+          "interactionType": "choice",
+          "options": [
+            "Who do play chess every Friday?",
+            "Who plays chess every Friday?",
+            "Who does play chess every Friday?",
+            "Who playing chess every Friday?"
+          ],
+          "correctAnswers": [
+            "Who plays chess every Friday?"
+          ],
+          "placeholder": "Wähle die richtige Frage...",
+          "hint": "Ohne Hilfsverb zählt Who im Simple Present als Einzahl — denke an die passende Verbendung.",
+          "sampleSolution": "Who plays chess every Friday?"
+        },
+        {
+          "id": "enggram-eq2-08",
+          "prompt": "Klicke in der fertigen Objektfrage auf die Präposition, die nach dem Verb ans Ende gewandert ist:",
+          "context": "Ausgangssatz: „Tim always talks to [his coach] before the match.“",
+          "interactionType": "word_select",
+          "words": [
+            "Who",
+            "does",
+            "Tim",
+            "always",
+            "talk",
+            "to",
+            "before",
+            "the",
+            "match?"
+          ],
+          "correctAnswers": [
+            "to"
+          ],
+          "placeholder": "Klicke auf die Präposition...",
+          "hint": "Suche das kurze Verbindungswort aus zwei Buchstaben direkt hinter talk.",
+          "sampleSolution": "to (Who does Tim always talk to before the match?)"
+        },
+        {
+          "id": "enggram-eq2-09",
+          "prompt": "Bilde die vollständige Objektfrage im Simple Past: „Emma invited [her cousin] to the concert yesterday.“",
+          "context": "Achte auf das richtige Past-Hilfsverb und die Grundform ohne -ed!",
+          "interactionType": "input",
+          "placeholder": "Vollständige englische Frage eingeben...",
+          "correctAnswers": [
+            "Who did Emma invite to the concert yesterday?",
+            "Who did Emma invite to the concert yesterday"
+          ],
+          "hint": "Frage nach einer Person im Simple Past mit dem Past-Hilfsverb und der Grundform ohne -ed.",
+          "sampleSolution": "Who did Emma invite to the concert yesterday?"
+        },
+        {
+          "id": "enggram-eq2-10",
+          "prompt": "Ordne die Bausteine zur richtigen Objektfrage im Simple Past: „Max brought [his guitar] to the music club.“",
+          "context": "brought wird nach did wieder zu bring.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "to the music club",
+            "what",
+            "max bring",
+            "did"
+          ],
+          "correctAnswers": [
+            "what did max bring to the music club"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle das Fragewort nach vorn, dann did mit Subjekt und Grundform, und zuletzt den Ort.",
+          "sampleSolution": "What did Max bring to the music club?"
+        }
+      ]
+    },
+    {
+      "id": "enggram-eng-tenses-future-runde2",
+      "topicSlug": "zeiten-und-zukunft-praxis",
+      "date": "02.01.2026",
+      "title": "Englisch (Runde 2): Zeiten & Zukunft – Frische Übungen",
+      "subject": "Englisch",
+      "topic": "Zeiten & Zukunft (Runde 2)",
+      "dateBadge": "Runde 2",
+      "description": "Zweite Trainingsrunde zu Simple Present, Simple Past (inkl. Verneinung im Kontext), Present Progressive für Gegenwart und feste Termine sowie going-to future für Pläne.",
+      "type": "input",
+      "readingText": {
+        "title": "Kurz-Check: Signalwörter & Zeitformen (Runde 2)",
+        "content": "• Simple Present (Gewohnheit: always, every Monday): Grundform (+ -s / -es bei he, she, it).\n• Simple Past (Vergangenheit: yesterday, two days ago): 2. Form / + -ed (study -> studied); Verneinung immer didn't + Grundform!\n• Present Progressive (JETZT: Look!, now): am/is/are + -ing (run -> running).\n• Present Progressive (FESTER TERMIN in der Zukunft: at 5 p.m., next Friday): am/is/are + -ing (leave -> leaving).\n• going-to future (PLAN: during the holidays): am/is/are + going to + Grundform."
+      },
+      "checklistItems": [
+        {
+          "id": "chk-et2-1",
+          "text": "Ich bleibe bei Geschichten von gestern konsequent im Simple Past (auch bei Verneinungen mit didn't).",
+          "category": "Simple Past"
+        },
+        {
+          "id": "chk-et2-2",
+          "text": "Ich beherrsche Rechtschreibregeln wie watches, studied, running und leaving.",
+          "category": "Schreibregeln"
+        },
+        {
+          "id": "chk-et2-3",
+          "text": "Ich trenne feste Termine (Present Progressive) sauber von Zukunfts-Plänen (going-to future).",
+          "category": "Zukunft"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "enggram-et2-01",
+          "prompt": "Die Geschichte spielt in der Vergangenheit. Welche verneinte Form passt in den zweiten Satz: „Yesterday, Sam missed the bus. He ... (not reach) the station in time.“?",
+          "context": "Der erste Satz steht schon im Simple Past — bleibe auch in der Verneinung in der Vergangenheit.",
+          "interactionType": "choice",
+          "options": [
+            "Die richtige Form lautet doesn't reach",
+            "Die richtige Form lautet didn't reach",
+            "Die richtige Form lautet didn't reached",
+            "Die richtige Form lautet don't reach"
+          ],
+          "correctAnswers": [
+            "Die richtige Form lautet didn't reach"
+          ],
+          "placeholder": "Wähle die passende Verneinung...",
+          "hint": "Beide Sätze gehören zur Geschichte von gestern — verneine im Simple Past ohne eine Vergangenheitsendung am Vollverb.",
+          "sampleSolution": "didn't reach (Past-Verneinung: didn't + Infinitiv reach)."
+        },
+        {
+          "id": "enggram-et2-02",
+          "prompt": "Setze das Verb ins Simple Present: „Mia always ... (watch) short science videos after finishing her homework.“",
+          "context": "Achte auf die besondere Endung nach -ch in der 3. Person Einzahl.",
+          "interactionType": "input",
+          "placeholder": "Verbform eingeben...",
+          "correctAnswers": [
+            "watches"
+          ],
+          "hint": "Mia steht in der 3. Person Einzahl, und bei Verben auf -ch hängt man zwei Buchstaben als Endung an.",
+          "sampleSolution": "watches (nach Zischlaut -ch hängt man -es an)."
+        },
+        {
+          "id": "enggram-et2-03",
+          "prompt": "Welcher Satz beschreibt eine Handlung, die genau in diesem Moment passiert?",
+          "context": "Das Signalwort Look! verlangt das Present Progressive.",
+          "interactionType": "choice",
+          "options": [
+            "Look! The puppy runs across the garden now.",
+            "Look! The puppy ran across the garden now.",
+            "Look! The puppy is going to run right now.",
+            "Look! The puppy is running across the garden."
+          ],
+          "correctAnswers": [
+            "Look! The puppy is running across the garden."
+          ],
+          "placeholder": "Wähle den passenden Satz...",
+          "hint": "Nach einem Ausruf wie Look! nutzt man be + -ing, und bei kurzem Vokal vor einem Konsonanten wird dieser verdoppelt.",
+          "sampleSolution": "Look! The puppy is running across the garden."
+        },
+        {
+          "id": "enggram-et2-04",
+          "prompt": "Fester Termin in der Zukunft – setze ins Present Progressive: „Next Friday at 5 p.m., our class ... (leave) for the school trip.“",
+          "context": "Denke bei leave an das stumme -e am Ende.",
+          "interactionType": "input",
+          "placeholder": "Present-Progressive-Form eingeben...",
+          "correctAnswers": [
+            "is leaving",
+            "'s leaving"
+          ],
+          "hint": "Our class steht als Gruppe in der Einzahl. Beim Anhängen von -ing verschwindet das stumme e am Wortende.",
+          "sampleSolution": "is leaving"
+        },
+        {
+          "id": "enggram-et2-05",
+          "prompt": "Wofür steht die Verbform in diesem Satz: „We are meeting Mr Green in Room 8 tomorrow at 10 a.m.“?",
+          "context": "Achte auf die Zeitangabe am Satzende.",
+          "interactionType": "choice",
+          "options": [
+            "Für einen fest abgemachten Termin in der Zukunft",
+            "Für eine tägliche Gewohnheit im Schulalltag",
+            "Für eine schon beendete Sache von letzter Woche",
+            "Für ein Ereignis genau jetzt in dieser Sekunde"
+          ],
+          "correctAnswers": [
+            "Für einen fest abgemachten Termin in der Zukunft"
+          ],
+          "placeholder": "Wähle die passende Bedeutung...",
+          "hint": "Schau auf die genaue Uhrzeit am Ende — das Treffen steht schon fest im Kalender.",
+          "sampleSolution": "Für einen fest abgemachten Termin in der Zukunft."
+        },
+        {
+          "id": "enggram-et2-06",
+          "prompt": "Bilde das going-to future für diesen Plan: „During the holidays, my cousins ... (travel) to Scotland by train.“",
+          "context": "Achte darauf, ob das Subjekt Einzahl oder Mehrzahl ist.",
+          "interactionType": "input",
+          "placeholder": "going-to-Form eingeben...",
+          "correctAnswers": [
+            "are going to travel",
+            "'re going to travel"
+          ],
+          "hint": "My cousins ist Mehrzahl — wähle die passende Pluralform von be vor going to und dem unveränderten Verb.",
+          "sampleSolution": "are going to travel"
+        },
+        {
+          "id": "enggram-et2-07",
+          "prompt": "Ordne die Bausteine zu einem verneinten Satz im going-to future über Tom:",
+          "context": "Setze alle Bausteine zu einem richtigen Satz zusammen.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "today",
+            "forget",
+            "his sports bag",
+            "isn't going to",
+            "tom"
+          ],
+          "correctAnswers": [
+            "tom isn't going to forget his sports bag today",
+            "today tom isn't going to forget his sports bag"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle den Namen an den Anfang, dann das verneinte going-to future mit Grundform, danach den Gegenstand und die Zeit.",
+          "sampleSolution": "Tom isn't going to forget his sports bag today."
+        },
+        {
+          "id": "enggram-et2-08",
+          "prompt": "Welche Vergangenheitsform passt richtig in den Satz: „Two days ago, Ben ... (study) two hours for his English test.“?",
+          "context": "Achte bei study auf das -y am Wortende.",
+          "interactionType": "choice",
+          "options": [
+            "Die richtige Form lautet studyed",
+            "Die richtige Form lautet studies",
+            "Die richtige Form lautet studied",
+            "Die richtige Form lautet studying"
+          ],
+          "correctAnswers": [
+            "Die richtige Form lautet studied"
+          ],
+          "placeholder": "Wähle die richtige Vergangenheitsform...",
+          "hint": "Nach einem Konsonanten verwandelt sich das y am Wortende vor -ed in ein i.",
+          "sampleSolution": "studied (Konsonant + y -> ied im Simple Past)."
+        },
+        {
+          "id": "enggram-et2-09",
+          "prompt": "Klicke im Satz auf die beiden Wörter, die ein Signalwort für das Simple Present (Gewohnheit) sind:",
+          "context": "Sie zeigen, dass die Handlung regelmäßig wiederkehrt.",
+          "interactionType": "word_select",
+          "words": [
+            "Every",
+            "Monday,",
+            "Lisa",
+            "takes",
+            "her",
+            "violin",
+            "to",
+            "music",
+            "practice."
+          ],
+          "correctAnswers": [
+            "Every Monday"
+          ],
+          "placeholder": "Klicke auf die beiden Signalwörter...",
+          "hint": "Suche die regelmäßige Zeitangabe ganz am Anfang des Satzes.",
+          "sampleSolution": "Every Monday"
+        },
+        {
+          "id": "enggram-et2-10",
+          "prompt": "Welche Zukunftsform ergänzt diesen festen Termin richtig: „I ... (see) the dentist at 3 o'clock this afternoon.“?",
+          "context": "Das Subjekt ist I und der Termin steht heute Nachmittag fest.",
+          "interactionType": "choice",
+          "options": [
+            "Die richtige Form lautet see",
+            "Die richtige Form lautet am seeing",
+            "Die richtige Form lautet saw",
+            "Die richtige Form lautet is seeing"
+          ],
+          "correctAnswers": [
+            "Die richtige Form lautet am seeing"
+          ],
+          "placeholder": "Wähle die richtige Form...",
+          "hint": "Bei I nutzt du am plus die -ing-Form des Verbs.",
+          "sampleSolution": "am seeing"
+        }
+      ]
+    },
+    {
+      "id": "enggram-eng-komparativ-mixed-bag-runde2",
+      "topicSlug": "komparativ-und-mixed-bag-praxis",
+      "date": "02.01.2026",
+      "title": "Englisch (Runde 2): Komparativ & Mixed Bag – Frische Übungen",
+      "subject": "Englisch",
+      "topic": "Komparativ & Mixed Bag (Runde 2)",
+      "dateBadge": "Runde 2",
+      "description": "Zweite Trainingsrunde zum Komparativ (hotter, heavier, more difficult, worse) sowie gemischte Mixed-Bag-Aufgaben inklusive früherer Grundlagen (some/any, much/many, unregelmäßige Past-Formen).",
+      "type": "input",
+      "readingText": {
+        "title": "Kurz-Check: Komparativ & Grundlagen-Mix (Runde 2)",
+        "content": "• Komparativ: kurz (+ -er, hot -> hotter), Konsonant + y (-> -ier, heavy -> heavier), lang (more difficult), unregelmäßig (good -> better, bad -> worse). Vergleichswort: than!\n• Grundlagen-Check für Mixed Bags:\n  – some (Aussagen) vs. any (Fragen & Verneinungen)\n  – much (unzählbar: water, time) vs. many (zählbare Mehrzahl: books, friends)\n  – unregelmäßige Simple-Past-Formen (go -> went, give -> gave)"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-em2-1",
+          "text": "Ich beherrsche Verdopplung (hotter), -ier (heavier), more und bad -> worse im Komparativ.",
+          "category": "Komparativ"
+        },
+        {
+          "id": "chk-em2-2",
+          "text": "Ich unterscheide some/any und much/many auch in gemischten Mixed-Bag-Aufgaben sicher.",
+          "category": "Grundlagen"
+        },
+        {
+          "id": "chk-em2-3",
+          "text": "Ich erkenne in Mixed-Bag-Sätzen sofort am Signalwort die richtige Zeit- oder Steigerungsform.",
+          "category": "Mixed Bag"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "enggram-em2-01",
+          "prompt": "Setze das Adjektiv in den Komparativ: „This summer in Spain was much ... (hot) than last summer in Wales.“",
+          "context": "Schau dir den kurzen Vokal und den einzelnen Endbuchstaben von hot an.",
+          "interactionType": "input",
+          "placeholder": "Komparativ eingeben...",
+          "correctAnswers": [
+            "hotter"
+          ],
+          "hint": "Kurzer Vokal plus einzelner Konsonant am Ende — denke daran, diesen Konsonanten vor -er zu verdoppeln.",
+          "sampleSolution": "hotter"
+        },
+        {
+          "id": "enggram-em2-02",
+          "prompt": "Welche Steigerung ergänzt den Vergleich richtig: „This grammar exercise is ... (difficult) the first one.“?",
+          "context": "Achte sowohl auf die Steigerungsform von difficult als auch auf das richtige Wort für „als“.",
+          "interactionType": "choice",
+          "options": [
+            "Die richtige Form lautet difficulter than",
+            "Die richtige Form lautet more difficult then",
+            "Die richtige Form lautet more difficult than",
+            "Die richtige Form lautet most difficult than"
+          ],
+          "correctAnswers": [
+            "Die richtige Form lautet more difficult than"
+          ],
+          "placeholder": "Wähle die passende Form...",
+          "hint": "Das lange Adjektiv steigert man mit more davor, und das Vergleichswort für als wird mit a geschrieben.",
+          "sampleSolution": "more difficult than"
+        },
+        {
+          "id": "enggram-em2-03",
+          "prompt": "Welcher unregelmäßige Komparativ von „bad“ passt hier: „Today's traffic is even ... (bad) than yesterday.“?",
+          "context": "bad wird im Englischen völlig unregelmäßig gesteigert.",
+          "interactionType": "input",
+          "placeholder": "Unregelmäßiger Komparativ...",
+          "correctAnswers": [
+            "worse"
+          ],
+          "hint": "Dieses Wort hat eine komplett eigene Form mit w am Anfang, die nicht von bad abgeleitet aussieht.",
+          "sampleSolution": "worse (bad -> worse)"
+        },
+        {
+          "id": "enggram-em2-04",
+          "prompt": "Setze das Wort auf -y in den Komparativ: „My school bag feels ... (heavy) today than on Monday.“",
+          "context": "Denke an die Schreibregel bei Konsonant + y.",
+          "interactionType": "choice",
+          "options": [
+            "Die richtige Form lautet heavier",
+            "Die richtige Form lautet heavyer",
+            "Die richtige Form lautet more heavy",
+            "Die richtige Form lautet heaviest"
+          ],
+          "correctAnswers": [
+            "Die richtige Form lautet heavier"
+          ],
+          "placeholder": "Wähle die passende Form...",
+          "hint": "Bei Konsonant plus y wird das y vor -er zuerst zu i.",
+          "sampleSolution": "heavier"
+        },
+        {
+          "id": "enggram-em2-05",
+          "prompt": "Ordne die Bausteine zu einem richtigen Vergleichssatz mit dem unregelmäßigen Komparativ von „good“:",
+          "context": "Setze alle Satzbausteine sinnvoll zusammen.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "this term",
+            "is better",
+            "than last year",
+            "my english"
+          ],
+          "correctAnswers": [
+            "my english is better this term than last year",
+            "my english is better than last year this term",
+            "this term my english is better than last year"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle das Schulfach nach vorn, dann Verb mit Steigerung und vergleiche beide Zeiträume.",
+          "sampleSolution": "My English is better this term than last year."
+        },
+        {
+          "id": "enggram-em2-06",
+          "prompt": "Mixed Bag – wähle das passende Begleitwort: „Have we got ... milk left in the fridge for breakfast?“",
+          "context": "Achte darauf, dass dieser Satz eine Frage über ein unzählbares Nomen ist.",
+          "interactionType": "choice",
+          "options": [
+            "Das passende Wort lautet a",
+            "Das passende Wort lautet many",
+            "Das passende Wort lautet some",
+            "Das passende Wort lautet any"
+          ],
+          "correctAnswers": [
+            "Das passende Wort lautet any"
+          ],
+          "placeholder": "Wähle das passende Begleitwort...",
+          "hint": "In normalen Fragen und Verneinungen nutzt man für unzählbare Dinge nicht some, sondern das Gegenstück mit a.",
+          "sampleSolution": "any (in Fragen und Verneinungen steht any statt some)."
+        },
+        {
+          "id": "enggram-em2-07",
+          "prompt": "Mixed Bag – setze die richtige Zeitform ein: „Last Saturday, our family ... (go) to a museum in Munich.“",
+          "context": "Prüfe zuerst das Signalwort am Satzanfang.",
+          "interactionType": "input",
+          "placeholder": "Verbform im Simple Past...",
+          "correctAnswers": [
+            "went"
+          ],
+          "hint": "Last Saturday verlangt das Simple Past; das Verb in der Klammer hat eine bekannte unregelmäßige Vergangenheitsform.",
+          "sampleSolution": "went (unregelmäßiges Simple Past: go -> went)."
+        },
+        {
+          "id": "enggram-em2-08",
+          "prompt": "Mixed Bag – welche Form passt zu der großen Menge in dieser Frage: „How ... English books did you read this year?“?",
+          "context": "Überlege, ob man English books zählen kann.",
+          "interactionType": "choice",
+          "options": [
+            "Das passende Wort lautet much",
+            "Das passende Wort lautet many",
+            "Das passende Wort lautet some",
+            "Das passende Wort lautet more"
+          ],
+          "correctAnswers": [
+            "Das passende Wort lautet many"
+          ],
+          "placeholder": "Wähle das passende Wort...",
+          "hint": "Bücher stehen in der Mehrzahl und man kann sie einzeln zählen.",
+          "sampleSolution": "many (How many steht vor zählbaren Nomen in der Mehrzahl)."
+        },
+        {
+          "id": "enggram-em2-09",
+          "prompt": "Mixed Bag – klicke im Satz auf das unregelmäßige Verb im Simple Past:",
+          "context": "Suche die Vergangenheitsform von give.",
+          "interactionType": "word_select",
+          "words": [
+            "Two",
+            "weeks",
+            "ago,",
+            "my",
+            "uncle",
+            "gave",
+            "me",
+            "a",
+            "brand-new",
+            "helmet."
+          ],
+          "correctAnswers": [
+            "gave"
+          ],
+          "placeholder": "Klicke auf das Verb...",
+          "hint": "Suche das Tunwort direkt hinter uncle.",
+          "sampleSolution": "gave (Simple Past von give)."
+        },
+        {
+          "id": "enggram-em2-10",
+          "prompt": "Mixed Bag – verneine richtig im Simple Present: „Noah ... (not like) rainy days when he wants to ride his bike.“",
+          "context": "Denke bei Noah an die richtige verneinte Form von do in der 3. Person Einzahl.",
+          "interactionType": "input",
+          "placeholder": "Verneinung eingeben...",
+          "correctAnswers": [
+            "doesn't like",
+            "does not like"
+          ],
+          "hint": "Noah steht in der 3. Person Einzahl — wähle das passende verneinte Hilfsverb plus Grundform.",
+          "sampleSolution": "doesn't like (Noah = he -> doesn't + Infinitiv like)."
+        }
+      ]
+    }
+  ]
+}

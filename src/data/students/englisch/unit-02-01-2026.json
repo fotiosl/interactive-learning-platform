@@ -1,0 +1,880 @@
+{
+  "id": "englisch-modul-2",
+  "date": "02.01.2026",
+  "title": "Modul 2: US High School Life, Electives & School Comparison (Speaking Lab)",
+  "description": "Themenwortschatz rund um den amerikanischen Schulalltag (Regeln, Wahlfächer, Stundenplan) kombiniert mit einem strukturierten Speaking Lab zum Vergleichen von Schulsystemen.",
+  "tasks": [
+    {
+      "id": "englisch-school-life-regulations",
+      "topicSlug": "school-life-regulations",
+      "date": "02.01.2026",
+      "title": "School Life & Regulations: Security, Hallways & Rules",
+      "subject": "Englisch",
+      "topic": "School Rules & Daily Routines",
+      "dateBadge": "School Life & Security",
+      "description": "Sicherheitsvorkehrungen, Schulregeln und Räume an einer High School: Metalldetektoren, Flure, Treffpunkte, Hausregeln und Sanktionen.",
+      "type": "input",
+      "inputQuestions": [
+        {
+          "id": "jsl-01",
+          "prompt": "Am Haupteingang mancher amerikanischer High Schools müssen alle Personen durch einen Sicherheitsrahmen gehen: 'Noah had to walk through a ... at the school entrance.' Welcher englische Begriff aus zwei Wörtern für Metalldetektor fehlt hier?",
+          "interactionType": "input",
+          "placeholder": "Englischen Begriff eintragen...",
+          "correctAnswers": [
+            "metal detector",
+            "a metal detector"
+          ],
+          "hint": "Setze die englischen Bezeichnungen für Metall und Detektor zusammen.",
+          "sampleSolution": "metal detector"
+        },
+        {
+          "id": "jsl-02",
+          "prompt": "Welcher Raum dient vor der ersten Stunde als zentraler Treffpunkt mit der Lehrkraft für organisatorische Ankündigungen?",
+          "interactionType": "choice",
+          "options": [
+            "The science laboratory",
+            "The homeroom",
+            "The cafeteria terrace",
+            "The sports locker"
+          ],
+          "correctAnswers": [
+            "The homeroom"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Überlege, welcher Raum das englische Wort für Zuhause im Namen trägt.",
+          "sampleSolution": "The homeroom"
+        },
+        {
+          "id": "jsl-03",
+          "prompt": "Bringe die Satzbausteine über Noahs Weg durch das Schulgebäude in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "to find his classroom",
+            "walked down",
+            "then he",
+            "the hallway"
+          ],
+          "correctAnswers": [
+            "Then he walked down the hallway to find his classroom."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst das Zeitwort („danach“) und beschreibe dann, welchen Weg er durch den Flur ging.",
+          "sampleSolution": "Then he walked down the hallway to find his classroom."
+        },
+        {
+          "id": "jsl-04",
+          "prompt": "Klicke auf das Wort im Satz, das die Person meint, die eine Begrüßung moderiert oder leitet:",
+          "interactionType": "word_select",
+          "words": [
+            "The",
+            "friendly",
+            "host",
+            "welcomed",
+            "all",
+            "freshmen",
+            "at",
+            "the",
+            "main",
+            "stage."
+          ],
+          "correctAnswers": [
+            "host"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Gesucht ist das Nomen für Gastgeber.",
+          "sampleSolution": "host"
+        },
+        {
+          "id": "jsl-05",
+          "prompt": "Welche Strafe droht Schülerinnen und Schülern, wenn sie wiederholt gegen Schulregeln verstoßen?",
+          "interactionType": "choice",
+          "options": [
+            "An official detention after school hours",
+            "A written compliment from the teacher",
+            "A weekend trip to a sports tournament",
+            "An invitation to the science workshop"
+          ],
+          "correctAnswers": [
+            "An official detention after school hours"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Denke an das englische Wort für Nachsitzen.",
+          "sampleSolution": "An official detention after school hours"
+        },
+        {
+          "id": "jsl-06",
+          "prompt": "Welcher englische Ausdruck aus zwei Wörtern meint die Regeln für erlaubte Kleidung an einer Schule?",
+          "interactionType": "input",
+          "placeholder": "Englischen Begriff eintragen...",
+          "correctAnswers": [
+            "dress code",
+            "the dress code"
+          ],
+          "hint": "Kombiniere das englische Wort für Kleidung oder Kleid mit dem Wort für Kodex oder Regeln.",
+          "sampleSolution": "dress code"
+        },
+        {
+          "id": "jsl-07",
+          "prompt": "Stell dir ein großes, verziertes Eingangsportal einer Schule vor. Welcher Begriff passt zu diesem stattlichen Torbogen?",
+          "interactionType": "choice",
+          "options": [
+            "A decorative portal",
+            "A modern auditorium",
+            "A wooden bookshelf",
+            "A school playground"
+          ],
+          "correctAnswers": [
+            "A decorative portal"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Gesucht ist der lateinischstämmige Begriff für ein monumentales Tor.",
+          "sampleSolution": "A decorative portal"
+        },
+        {
+          "id": "jsl-08",
+          "prompt": "Klicke auf das Wort im Satz, das die Website oder Online-Plattform für Schulregeln meint:",
+          "interactionType": "word_select",
+          "words": [
+            "All",
+            "pupils",
+            "can",
+            "consult",
+            "the",
+            "online",
+            "portal",
+            "for",
+            "updated",
+            "guidelines."
+          ],
+          "correctAnswers": [
+            "portal"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche das Nomen, das direkt nach dem Adjektiv online steht.",
+          "sampleSolution": "portal"
+        },
+        {
+          "id": "jsl-09",
+          "prompt": "Vokabel-Rätsel: Ergänze die fehlenden Vokale im englischen Wort für den Schulflur bzw. Korridor: 'h _ llw _ y'.",
+          "interactionType": "input",
+          "placeholder": "Vollständiges Wort eintragen...",
+          "correctAnswers": [
+            "hallway"
+          ],
+          "hint": "Setze zweimal denselben ersten Vokal des Alphabets in die Lücken ein.",
+          "sampleSolution": "hallway"
+        },
+        {
+          "id": "jsl-10",
+          "prompt": "Bringe die Satzbausteine über die Pflicht zur Einhaltung der Kleiderordnung in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "must respect",
+            "at school",
+            "all students",
+            "the dress code"
+          ],
+          "correctAnswers": [
+            "All students must respect the dress code at school.",
+            "At school all students must respect the dress code."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle die Schülerinnen und Schüler nach vorn und hänge dann an, woran sie sich halten müssen.",
+          "sampleSolution": "All students must respect the dress code at school."
+        },
+        {
+          "id": "jsl-11",
+          "prompt": "Aus welchem Grund passieren Personen am Haupteingang mancher großer High Schools ein elektronisches Prüfgerät?",
+          "interactionType": "choice",
+          "options": [
+            "To borrow printed novels from the central library",
+            "To prevent forbidden metal objects from entering",
+            "To register the daily work schedule of teachers",
+            "To choose warm lunch meals for the cafeteria"
+          ],
+          "correctAnswers": [
+            "To prevent forbidden metal objects from entering"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Überlege, welcher Zweck dem Schutz und der Sicherheit im Gebäude dient.",
+          "sampleSolution": "To prevent forbidden metal objects from entering"
+        },
+        {
+          "id": "jsl-12",
+          "prompt": "Vokabel-Rätsel: Ergänze die fehlenden Vokale im englischen Begriff für das Klassenzimmer der Morgenbegrüßung: 'h _ m _ r _ _ m'.",
+          "interactionType": "input",
+          "placeholder": "Vollständiges Wort eintragen...",
+          "correctAnswers": [
+            "homeroom"
+          ],
+          "hint": "Der Begriff setzt sich aus den Wörtern für Zuhause und Zimmer zusammen.",
+          "sampleSolution": "homeroom"
+        },
+        {
+          "id": "jsl-13",
+          "prompt": "Klicke auf das Wort im Satz, das die verhängte Bestrafung für das wiederholte Zuspätkommen nennt.",
+          "interactionType": "word_select",
+          "words": [
+            "Julian",
+            "received",
+            "a",
+            "Friday",
+            "detention",
+            "for",
+            "missing",
+            "his",
+            "first",
+            "lesson."
+          ],
+          "correctAnswers": [
+            "detention"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche das Substantiv nach dem Wochentag.",
+          "sampleSolution": "detention"
+        },
+        {
+          "id": "jsl-14",
+          "prompt": "Welche Hauptaufgabe übernimmt ein 'host' bei einer Orientierungsfeier für neue Schülerinnen und Schüler?",
+          "interactionType": "choice",
+          "options": [
+            "Cleaning the chemical equipment after science experiments",
+            "Marking handwritten test papers for advanced classes",
+            "Welcoming the guests and guiding them through the event",
+            "Repairing defective student lockers in the sports gym"
+          ],
+          "correctAnswers": [
+            "Welcoming the guests and guiding them through the event"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Achte auf die Rolle als gastgebende und leitende Person.",
+          "sampleSolution": "Welcoming the guests and guiding them through the event"
+        },
+        {
+          "id": "jsl-15",
+          "prompt": "Bringe die Satzbausteine über das Nachlesen von Richtlinien im Internet in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "in the online portal",
+            "the school rules",
+            "you can read"
+          ],
+          "correctAnswers": [
+            "You can read the school rules in the online portal.",
+            "In the online portal you can read the school rules."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle „Du kannst“ mit dem Vollverb voran und hänge danach an, was man wo nachlesen kann.",
+          "sampleSolution": "You can read the school rules in the online portal."
+        },
+        {
+          "id": "jsl-16",
+          "prompt": "Vokabel-Rätsel: Welche zwei Wörter ergeben das vollständige Gerät zur Einlasskontrolle, wenn du die Vokale einfügst: 'm _ t _ l d _ t _ ct _ r'?",
+          "interactionType": "input",
+          "placeholder": "Beide Wörter eintragen...",
+          "correctAnswers": [
+            "metal detector"
+          ],
+          "hint": "Das erste Wort hat fünf Buchstaben und das zweite acht Buchstaben.",
+          "sampleSolution": "metal detector"
+        },
+        {
+          "id": "jsl-17",
+          "prompt": "Wo bewahren Schülerinnen und Schüler an amerikanischen Schulen ihre schweren Bücher und Jacken während des Tages auf?",
+          "interactionType": "choice",
+          "options": [
+            "Inside personal lockers along the hallway",
+            "In open plastic baskets underneath chairs",
+            "In the main office of the school principal",
+            "In wooden boxes behind the outdoor cafeteria"
+          ],
+          "correctAnswers": [
+            "Inside personal lockers along the hallway"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Denke an die metallenen Spinde in den Gängen.",
+          "sampleSolution": "Inside personal lockers along the hallway"
+        },
+        {
+          "id": "jsl-18",
+          "prompt": "Vokabel-Rätsel: Welches kurze Nomen mit vier Buchstaben entsteht, wenn du den passenden Vokal in 'h _ st' einsetzt?",
+          "interactionType": "input",
+          "placeholder": "Wort eintragen...",
+          "correctAnswers": [
+            "host",
+            "a host"
+          ],
+          "hint": "Gesucht ist der Begriff für Gastgeber oder Moderator.",
+          "sampleSolution": "host"
+        }
+      ]
+    },
+    {
+      "id": "englisch-madison-high-electives",
+      "topicSlug": "madison-high-electives",
+      "date": "02.01.2026",
+      "title": "Madison High: Electives, Daily Schedule & Allegiance",
+      "subject": "Englisch",
+      "topic": "American High School Life",
+      "dateBadge": "Madison High & Electives",
+      "description": "Schulalltag an der Madison High School: Fächerwahl (electives), Stundenplan, kreative Schreibprojekte, Filmproduktion und der Treueeid.",
+      "type": "input",
+      "inputQuestions": [
+        {
+          "id": "jmh-01",
+          "prompt": "In vielen amerikanischen Schulen sprechen alle Klassen morgens gemeinsam ein feierliches Treueversprechen auf die Nationalflagge: 'The whole class stands for the ... at the beginning of the day.' Wie heißt dieses Gelöbnis auf Englisch?",
+          "interactionType": "input",
+          "placeholder": "Englische Bezeichnung eintragen...",
+          "correctAnswers": [
+            "Pledge of Allegiance",
+            "the Pledge of Allegiance",
+            "pledge of allegiance"
+          ],
+          "hint": "Das erste Wort bedeutet Gelöbnis oder Pfand, gefolgt von der Präposition 'of' und dem Begriff für Treue.",
+          "sampleSolution": "Pledge of Allegiance"
+        },
+        {
+          "id": "jmh-02",
+          "prompt": "Alex wirft morgens einen Blick auf seine Stundenübersicht, um das erste Schulfach zu erfahren. Welcher Begriff bezeichnet im amerikanischen Englisch den Stundenplan?",
+          "interactionType": "choice",
+          "options": [
+            "A daily schedule",
+            "A classroom portfolio",
+            "A weekly notebook",
+            "A term evaluation"
+          ],
+          "correctAnswers": [
+            "A daily schedule"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Das gesuchte Wort bezeichnet einen täglichen Zeitplan.",
+          "sampleSolution": "A daily schedule"
+        },
+        {
+          "id": "jmh-03",
+          "prompt": "Bringe die Satzbausteine über die morgendliche Versammlung in der Sporthalle in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "for the pledge",
+            "in the gym",
+            "stand together",
+            "all students"
+          ],
+          "correctAnswers": [
+            "All students stand together in the gym for the pledge.",
+            "All students stand together for the pledge in the gym.",
+            "In the gym all students stand together for the pledge."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst die Schülerinnen und Schüler, danach was sie tun, wo und wofür.",
+          "sampleSolution": "All students stand together in the gym for the pledge."
+        },
+        {
+          "id": "jmh-04",
+          "prompt": "Klicke auf das Schulfach mit Zahlen und Gleichungen im folgenden Satz.",
+          "interactionType": "word_select",
+          "words": [
+            "Alex",
+            "checked",
+            "the",
+            "clock",
+            "because",
+            "his",
+            "math",
+            "test",
+            "started",
+            "at",
+            "noon."
+          ],
+          "correctAnswers": [
+            "math"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Gesucht ist die vierbuchstabige amerikanische Kurzform für Mathematik.",
+          "sampleSolution": "math"
+        },
+        {
+          "id": "jmh-05",
+          "prompt": "Welche Bezeichnung tragen Fächer an einer High School, die Schülerinnen und Schüler nach ihren eigenen Neigungen frei wählen können?",
+          "interactionType": "choice",
+          "options": [
+            "Standard examinations",
+            "Optional electives",
+            "Mandatory penalties",
+            "Academic diplomas"
+          ],
+          "correctAnswers": [
+            "Optional electives"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Denke an den Begriff, der mit dem englischen Verb für wählen verwandt ist.",
+          "sampleSolution": "Optional electives"
+        },
+        {
+          "id": "jmh-06",
+          "prompt": "In der Übung über Madison High schreibt ein Schüler eine Abenteuergeschichte: „... an adventure story about a scientist who finds ... of a big dinosaur.“ Welches englische Wort (Mehrzahl) meint diese versteinerten Überreste?",
+          "interactionType": "input",
+          "placeholder": "Englisches Wort eintragen...",
+          "correctAnswers": [
+            "fossils",
+            "fossil"
+          ],
+          "hint": "Das englische Wort ähnelt dem deutschen Begriff Fossilien sehr stark.",
+          "sampleSolution": "fossils"
+        },
+        {
+          "id": "jmh-07",
+          "prompt": "Bringe die Satzbausteine über die Teilnahme an einem Filmprojekt in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "to join",
+            "in may",
+            "a film production",
+            "he wants"
+          ],
+          "correctAnswers": [
+            "He wants to join a film production in May.",
+            "In May he wants to join a film production."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle zuerst Subjekt und Verb nach vorn, dann das Filmprojekt und die Monatsangabe.",
+          "sampleSolution": "He wants to join a film production in May."
+        },
+        {
+          "id": "jmh-08",
+          "prompt": "Welches kreative Wahlfach beschäftigt sich mit dem Formen von Ton und dem Brennen von Keramikgefäßen?",
+          "interactionType": "choice",
+          "options": [
+            "Robotics",
+            "Geology",
+            "Pottery",
+            "Debating"
+          ],
+          "correctAnswers": [
+            "Pottery"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Der Begriff leitet sich vom englischen Wort pot ab.",
+          "sampleSolution": "Pottery"
+        },
+        {
+          "id": "jmh-09",
+          "prompt": "Klicke auf das Wort im Satz, das die kreative Tätigkeit des Verfassens von Erzählungen und Texten benennt.",
+          "interactionType": "word_select",
+          "words": [
+            "Pupils",
+            "enjoy",
+            "creative",
+            "writing",
+            "during",
+            "their",
+            "weekly",
+            "afternoon",
+            "workshops."
+          ],
+          "correctAnswers": [
+            "writing"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche das Gerundium direkt nach dem Adjektiv creative.",
+          "sampleSolution": "writing"
+        },
+        {
+          "id": "jmh-10",
+          "prompt": "Im Bericht von Madison High vergaß ein Schüler, seine Kopfbedeckung im Schulgebäude abzunehmen: '... because I forgot to take off my baseball ...'. Welches Wort ergänzt diese Kopfbedeckung?",
+          "interactionType": "input",
+          "placeholder": "Englisches Wort eintragen...",
+          "correctAnswers": [
+            "cap",
+            "baseball cap"
+          ],
+          "hint": "Gesucht ist das kurze englische Wort mit drei Buchstaben für Schirmmütze oder Kappe.",
+          "sampleSolution": "cap"
+        },
+        {
+          "id": "jmh-11",
+          "prompt": "Welchen großen Vorteil haben die Wahlfächer („electives“) an amerikanischen Schulen?",
+          "interactionType": "choice",
+          "options": [
+            "They replace all foreign language courses completely",
+            "They take place exclusively during the summer vacation",
+            "They are evaluated without any official grading scales",
+            "They allow students to explore personal talents and skills"
+          ],
+          "correctAnswers": [
+            "They allow students to explore personal talents and skills"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Überlege, wie individuelle Stärken gefördert werden.",
+          "sampleSolution": "They allow students to explore personal talents and skills"
+        },
+        {
+          "id": "jmh-12",
+          "prompt": "Bringe die Satzbausteine über das breite Angebot an Wahlfächern in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "creative electives",
+            "at our school",
+            "we can choose",
+            "many"
+          ],
+          "correctAnswers": [
+            "We can choose many creative electives at our school.",
+            "At our school we can choose many creative electives."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst, wer wählen darf, dann was sie wählen können und wo.",
+          "sampleSolution": "We can choose many creative electives at our school."
+        },
+        {
+          "id": "jmh-13",
+          "prompt": "Klicke auf das Nomen im Satz, das das Erstellen eines Films meint:",
+          "interactionType": "word_select",
+          "words": [
+            "The",
+            "drama",
+            "club",
+            "completed",
+            "their",
+            "film",
+            "production",
+            "before",
+            "the",
+            "winter",
+            "break."
+          ],
+          "correctAnswers": [
+            "production"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche das Nomen mit der Endung -tion direkt nach film.",
+          "sampleSolution": "production"
+        },
+        {
+          "id": "jmh-14",
+          "prompt": "Warum empfand der Schüler aus dem Text sein Nachsitzen letztlich als 'not so bad'?",
+          "interactionType": "choice",
+          "options": [
+            "Because the principal distributed free fruit to everyone",
+            "Because his good friend Julie was there with him",
+            "Because all students watched modern comedy films",
+            "Because regular homework was cancelled for tomorrow"
+          ],
+          "correctAnswers": [
+            "Because his good friend Julie was there with him"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Denke an die Gesellschaft einer vertrauten Mitschülerin.",
+          "sampleSolution": "Because his good friend Julie was there with him"
+        },
+        {
+          "id": "jmh-15",
+          "prompt": "Der Schüler geriet in Schwierigkeiten, da er gegen die Bekleidungsregeln verstieß: 'Yesterday I broke the school's ...'. Welche zwei englischen Wörter bilden die Kleiderordnung?",
+          "interactionType": "input",
+          "placeholder": "Beide Wörter eintragen...",
+          "correctAnswers": [
+            "dress code",
+            "the dress code"
+          ],
+          "hint": "Kombiniere die Wörter für Kleidung und Regelwerk.",
+          "sampleSolution": "dress code"
+        },
+        {
+          "id": "jmh-16",
+          "prompt": "Bringe die Satzbausteine über Alex' Vorbereitung auf den Schultag in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "at his schedule",
+            "before the first lesson",
+            "alex looked"
+          ],
+          "correctAnswers": [
+            "Alex looked at his schedule before the first lesson.",
+            "Before the first lesson Alex looked at his schedule."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst Alex, dann worauf er schaut und wann.",
+          "sampleSolution": "Alex looked at his schedule before the first lesson."
+        },
+        {
+          "id": "jmh-17",
+          "prompt": "Welche traditionelle Geste führen Schülerinnen und Schüler beim Sprechen des Treueeids aus?",
+          "interactionType": "choice",
+          "options": [
+            "They bow down towards the entrance door",
+            "They raise both hands above their heads",
+            "They place their right hand over their heart",
+            "They close their eyes in total silence"
+          ],
+          "correctAnswers": [
+            "They place their right hand over their heart"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Achte auf die Handhaltung auf der linken Brustseite.",
+          "sampleSolution": "They place their right hand over their heart"
+        },
+        {
+          "id": "jmh-18",
+          "prompt": "Im britischen Englisch sagt man 'maths'. Welche Schreibweise ohne 's' am Ende verwendet man im amerikanischen Englisch?",
+          "interactionType": "input",
+          "placeholder": "Englisches Wort eintragen...",
+          "correctAnswers": [
+            "math",
+            "Math"
+          ],
+          "hint": "Entferne einfach den letzten Buchstaben des britischen Begriffs.",
+          "sampleSolution": "math"
+        }
+      ]
+    },
+    {
+      "id": "englisch-speaking-school-comparison",
+      "topicSlug": "speaking-school-comparison",
+      "date": "02.01.2026",
+      "title": "Speaking Lab: Comparing School Systems & Active Participation",
+      "subject": "Englisch",
+      "topic": "Oral Fluency & School Comparison",
+      "dateBadge": "Speaking & Comparison",
+      "description": "Mündliche Beteiligung und Diskussionskompetenz: Die 3-Satz-Regel anwenden, amerikanische und eigene Schulerfahrungen vergleichen und Redemittel für den Unterricht festigen.",
+      "type": "input",
+      "inputQuestions": [
+        {
+          "id": "jsc-01",
+          "prompt": "Wie funktioniert die „3-Sentence Rule“, mit der du dich im Unterricht sicher und gut begründet melden kannst?",
+          "interactionType": "choice",
+          "options": [
+            "State your point clearly, give a solid reason, and provide an illustrative example",
+            "Translate the question into German, apologize politely, and wait for feedback",
+            "Name three difficult vocabulary words, look at your notes, and sit back quietly",
+            "Read the paragraph title out loud, close your course book, and raise your hand"
+          ],
+          "correctAnswers": [
+            "State your point clearly, give a solid reason, and provide an illustrative example"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Überlege, welche Dreiteilung aus Standpunkt, Begründung und Beleg besteht.",
+          "sampleSolution": "State your point clearly, give a solid reason, and provide an illustrative example"
+        },
+        {
+          "id": "jsc-02",
+          "prompt": "Welche englische Konjunktion mit sieben Buchstaben bedeutet 'während / wohingegen' und eignet sich besonders gut für Gegenüberstellungen?",
+          "interactionType": "input",
+          "placeholder": "Englisches Bindewort eintragen...",
+          "correctAnswers": [
+            "whereas",
+            "Whereas"
+          ],
+          "hint": "Das Wort setzt sich aus where und as zusammen.",
+          "sampleSolution": "whereas"
+        },
+        {
+          "id": "jsc-03",
+          "prompt": "Bringe die Satzbausteine für einen Vergleich zwischen den Schulen in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "a metal detector",
+            "in our school",
+            "at the entrance",
+            "we do not have"
+          ],
+          "correctAnswers": [
+            "In our school we do not have a metal detector at the entrance.",
+            "We do not have a metal detector at the entrance in our school."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst den Ort oder unsere Schule und dann, was es am Eingang nicht gibt.",
+          "sampleSolution": "In our school we do not have a metal detector at the entrance."
+        },
+        {
+          "id": "jsc-04",
+          "prompt": "Klicke auf die Redewendung im Satz, mit der eine persönliche Einschätzung eingeleitet wird.",
+          "interactionType": "word_select",
+          "words": [
+            "In",
+            "my",
+            "opinion,",
+            "having",
+            "electives",
+            "allows",
+            "students",
+            "to",
+            "develop",
+            "personal",
+            "talents."
+          ],
+          "correctAnswers": [
+            "In my opinion,",
+            "In my opinion"
+          ],
+          "placeholder": "Klicke auf die passende Wendung...",
+          "hint": "Gesucht sind die drei einleitenden Wörter vor dem Komma.",
+          "sampleSolution": "In my opinion,"
+        },
+        {
+          "id": "jsc-05",
+          "prompt": "Welche einleitende Wendung signalisiert der Lehrkraft im Unterricht, dass du nun ein konkretes Beispiel anführst?",
+          "interactionType": "choice",
+          "options": [
+            "For instance, we can choose drama or choir",
+            "Secondly, the school bell rang ten minutes late",
+            "In conclusion, all homework was completed easily",
+            "Above all, the classroom lights were switched off"
+          ],
+          "correctAnswers": [
+            "For instance, we can choose drama or choir"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Suche nach der englischen Entsprechung für zum Beispiel.",
+          "sampleSolution": "For instance, we can choose drama or choir"
+        },
+        {
+          "id": "jsc-06",
+          "prompt": "Wenn du im Gespräch auf einen auffälligen Unterschied hinweisen möchtest: 'One major ... between our schools is the timetable.' Welches Nomen für 'Unterschied' fehlt hier?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "difference",
+            "Difference"
+          ],
+          "hint": "Das Nomen leitet sich vom Adjektiv different ab.",
+          "sampleSolution": "difference"
+        },
+        {
+          "id": "jsc-07",
+          "prompt": "Bringe die Satzbausteine zur Äußerung einer fundierten Meinung in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "pottery",
+            "because it is fun",
+            "as an elective",
+            "i would choose"
+          ],
+          "correctAnswers": [
+            "I would choose pottery as an elective because it is fun.",
+            "Because it is fun I would choose pottery as an elective."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst deine Wahl (Hauptsatz) und hänge danach die Begründung mit „because“ an.",
+          "sampleSolution": "I would choose pottery as an elective because it is fun."
+        },
+        {
+          "id": "jsc-08",
+          "prompt": "Welche Redewendung drückt eine klare Gegenüberstellung im Satz aus ('Im Gegensatz zu...')?",
+          "interactionType": "choice",
+          "options": [
+            "In addition to the daily morning pledge",
+            "In contrast to many American high schools",
+            "In consequence of the recent sports event",
+            "In accordance with the official class book"
+          ],
+          "correctAnswers": [
+            "In contrast to many American high schools"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Das gesuchte Substantiv bedeutet Kontrast.",
+          "sampleSolution": "In contrast to many American high schools"
+        },
+        {
+          "id": "jsc-09",
+          "prompt": "Klicke auf das Bindewort im Satz, das eine Begründung einleitet:",
+          "interactionType": "word_select",
+          "words": [
+            "Many",
+            "pupils",
+            "like",
+            "their",
+            "homeroom",
+            "because",
+            "they",
+            "can",
+            "talk",
+            "to",
+            "friends."
+          ],
+          "correctAnswers": [
+            "because"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche die englische Konjunktion für „weil“.",
+          "sampleSolution": "because"
+        },
+        {
+          "id": "jsc-10",
+          "prompt": "Welche englische Wendung aus zwei Wörtern für 'meiner Meinung nach' beginnt mit 'from': '... my point of view, electives are very useful'?",
+          "interactionType": "input",
+          "placeholder": "Englische Wendung eintragen...",
+          "correctAnswers": [
+            "From my",
+            "from my"
+          ],
+          "hint": "Überlege, welche Präposition und welches Possessivpronomen den persönlichen Blickwinkel einleiten.",
+          "sampleSolution": "From my"
+        },
+        {
+          "id": "jsc-11",
+          "prompt": "Bringe die Satzbausteine über persönliche Fächerpräferenzen in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "is my favourite",
+            "school subject",
+            "without doubt",
+            "creative writing"
+          ],
+          "correctAnswers": [
+            "Creative writing is my favourite school subject without doubt.",
+            "Without doubt creative writing is my favourite school subject."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst dein Lieblingsfach und hänge dann den Ausdruck „ohne Zweifel“ an.",
+          "sampleSolution": "Creative writing is my favourite school subject without doubt."
+        },
+        {
+          "id": "jsc-12",
+          "prompt": "Warum ist das Formulieren einer Begründung ('giving a reason') nach der ersten Aussage so entscheidend für eine gute mündliche Note?",
+          "interactionType": "choice",
+          "options": [
+            "It allows the teacher to drink coffee during long pauses",
+            "It demonstrates deeper thinking and supports your point",
+            "It guarantees that the lesson finishes five minutes early",
+            "It replaces all written vocabulary quizzes of the semester"
+          ],
+          "correctAnswers": [
+            "It demonstrates deeper thinking and supports your point"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Überlege, wie du zeigst, dass deine Aussage wohlüberlegt ist.",
+          "sampleSolution": "It demonstrates deeper thinking and supports your point"
+        },
+        {
+          "id": "jsc-13",
+          "prompt": "Vervollständige die englische Redewendung für 'auf der einen Seite ... auf der anderen Seite': 'On the one hand ..., on the other ...'.",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "hand",
+            "Hand"
+          ],
+          "hint": "Gesucht ist das englische Wort für Hand.",
+          "sampleSolution": "hand"
+        },
+        {
+          "id": "jsc-14",
+          "prompt": "Welche Reaktion ist am souveränsten, wenn du während einer englischen Wortmeldung kurz nach einer passenden Vokabel suchst?",
+          "interactionType": "choice",
+          "options": [
+            "Immediately stop talking and switch to German words",
+            "Put your head down and wait until someone else speaks",
+            "Use a connecting phrase like 'What I mean is...' calmly",
+            "Quickly ask the teacher to grade your written homework"
+          ],
+          "correctAnswers": [
+            "Use a connecting phrase like 'What I mean is...' calmly"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Eine Füllphrase verschafft dir Zeit, den Gedanken im Englischen weiterzuführen.",
+          "sampleSolution": "Use a connecting phrase like 'What I mean is...' calmly"
+        }
+      ]
+    }
+  ]
+}

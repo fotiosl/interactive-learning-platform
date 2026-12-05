@@ -1,0 +1,2265 @@
+{
+  "id": "ki-modul-1",
+  "date": "01.01.2026",
+  "title": "Künstliche Intelligenz: Grundlagen, Entscheidungsbäume, Entropie/Gini & Konfusionsmatrix",
+  "description": "Sieben aufeinander aufbauende KI- und Machine-Learning-Module: Turing-Test & schwache/starke KI, wissensbasierte vs. datenbasierte KI, Entscheidungsbäume, Entropie & Gini-Index, Hyperparameter & Overfitting sowie interaktive Labore für Split-Tabellen, Entscheidungsbaum-Bau und Konfusionsmatrizen.",
+  "tasks": [
+    {
+      "id": "ki-ki-grundlagen",
+      "topicSlug": "ki-grundlagen",
+      "date": "01.01.2026",
+      "title": "Was ist Künstliche Intelligenz? Fähigkeiten, Turing-Test & schwache vs. starke KI",
+      "subject": "Informatik",
+      "topic": "KI-Grundlagen",
+      "dateBadge": "Teil 1: Grundlagen",
+      "description": "Erkenne zuverlässig, welche Alltagsgeräte wirklich Künstliche Intelligenz nutzen, verstehe den Turing-Test sowie John Searles Kritik am chinesischen Zimmer und unterscheide schwache von starker KI.",
+      "type": "input",
+      "readingText": {
+        "title": "Spickzettel: Was ist Künstliche Intelligenz?",
+        "content": "1. DEFINITION VON KÜNSTLICHER INTELLIGENZ (KI / AI)\n   Künstliche Intelligenz beschreibt Computersysteme, die menschliches Denken und Handeln nachahmen bzw. in der Lage sind, rational zu denken, zu lernen und zu handeln sowie Informationen aus einer komplexen Umgebung zu verarbeiten.\n\n2. TYPISCHE KI-FÄHIGKEITEN & ANWENDUNGSGEBIETE\n   • Zentrale Fähigkeiten: Wahrnehmen, Lernen, Schlussfolgern, Planen/Handeln, Interagieren und Autonomie.\n   • Achtung: Bloße Rechengeschwindigkeit allein (wie bei einem Taschenrechner) macht ein Gerät noch NICHT intelligent!\n   • Typische KI-Anwendungen: Autonome Fahrzeuge, Übersetzungs-Software, digitale Sprachassistenten, Navigationssysteme mit Stauprognose, Streaming-Empfehlungen, soziale Medien (Feed-Ranking), Gesichtserkennung, Spam-Filter, moderne kartierende Saugroboter.\n   • KEINE KI (feste Schalt- oder Rechenregeln): Taschenrechner, Küchenmaschine, Digitalwecker, Kühlschrank, Drucker, Geldautomat, Plattenspieler, Toaster, klassisches Tastenhandy, E-Scooter, motorisierter Rollstuhl, digitales Thermometer.\n\n3. TURING-TEST (ALAN TURING, 1950 – „IMITATION GAME“)\n   • Eine Testperson führt schriftliche Gespräche mit zwei unsichtbaren Partnern: einem Menschen und einem Computer.\n   • Kann die Testperson nicht sicher unterscheiden, wer Mensch und wer Computer ist, gilt der Computer im Sinne des Turing-Tests als intelligent.\n   • Gute Testfragen prüfen Alltagskontext, Humor, Ironie, Gefühle oder logische Konsistenz – reine Rechen- oder Faktenfragen sind ungeeignet.\n\n4. DAS CHINESISCHE ZIMMER (JOHN SEARLE)\n   • Kritik am Turing-Test: Ein bestandener Test beweist noch kein echtes Verständnis!\n   • Eine Person im geschlossenen Zimmer spricht kein Chinesisch, hat aber ein perfektes Regelbuch („wenn 你好吗 → dann 我很好“). Nach außen wirkt sie intelligent, manipuliert aber nur Zeichen ohne echtes Bedeutungsverständnis.\n\n5. SCHWACHE VS. STARKE KI\n   • Schwache KI: Auf ein eng begrenztes Spezialgebiet zugeschnitten (z. B. Spam-Filter, Schach, Übersetzung). Alle heutigen realen KI-Systeme sind schwache KIs.\n   • Starke KI: Allgemeine Intelligenz auf menschlichem Niveau (oder darüber), die flexibel beliebige neue Aufgaben versteht und löst – bislang nur Theorie.",
+        "source": "Informatik • Grundlagen der Künstlichen Intelligenz"
+      },
+      "checklistItems": [
+        {
+          "id": "ki-ki-chk-g1",
+          "text": "Ich kann begründen, warum Spam-Filter oder Übersetzer KI nutzen, ein Taschenrechner oder Toaster aber nicht.",
+          "category": "Alltagsbeispiele"
+        },
+        {
+          "id": "ki-ki-chk-g2",
+          "text": "Ich kann den Ablauf des Turing-Tests erklären und sinnvolle von ungeeigneten Testfragen unterscheiden.",
+          "category": "Turing-Test"
+        },
+        {
+          "id": "ki-ki-chk-g3",
+          "text": "Ich verstehe John Searles Gedankenexperiment „Das chinesische Zimmer“ als Kritik am Turing-Test.",
+          "category": "Kritik"
+        },
+        {
+          "id": "ki-ki-chk-g4",
+          "text": "Ich kann schwache und starke KI sauber voneinander abgrenzen.",
+          "category": "Einordnung"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "ki-ki-g-01",
+          "prompt": "Welche dieser Alltagstechnologien nutzt typischerweise Künstliche Intelligenz, statt nur feste Schalt- oder Rechenregeln abzuarbeiten?",
+          "context": "Prüfe, welches Gerät aus Daten lernt und Muster in unbekannten Inhalten erkennt.",
+          "interactionType": "choice",
+          "options": [
+            "Ein einfacher Tisch-Taschenrechner für die Grundrechenarten",
+            "Ein digitaler Küchenwecker mit voreingestellter Alarmzeit",
+            "Ein lernfähiger Spam-Filter für eingehende E-Mail-Nachrichten",
+            "Ein klassischer Toaster mit mechanischer Zeitschaltuhr"
+          ],
+          "correctAnswers": [
+            "Ein lernfähiger Spam-Filter für eingehende E-Mail-Nachrichten"
+          ],
+          "hint": "Überlege, welches System neue, unbekannte Eingaben eigenständig bewerten und einordnen muss.",
+          "placeholder": "Passende Technologie auswählen...",
+          "sampleSolution": "Ein lernfähiger Spam-Filter nutzt KI, weil er aus vielen Beispiel-Mails Muster lernt und auch neuartige Werbe- oder Betrugsnachrichten erkennt."
+        },
+        {
+          "id": "ki-ki-g-02",
+          "prompt": "Warum zählt ein herkömmlicher Taschenrechner trotz extrem hoher Rechengeschwindigkeit NICHT als Künstliche Intelligenz?",
+          "context": "Achte auf den Unterschied zwischen reiner Rechenpower und echtem intelligentem Verhalten.",
+          "interactionType": "choice",
+          "options": [
+            "Er arbeitet nur nach starr vorgegebenen Rechenregeln ohne eigenes Lernen",
+            "Er funktioniert ohne Internetverbindung und ohne eingebaute Sprachausgabe",
+            "Er zeigt seine Ergebnisse nur als Ziffern und niemals als bunte Bilder an",
+            "Er braucht für jede einzelne Rechenaufgabe Strom aus einer kleinen Batterie"
+          ],
+          "correctAnswers": [
+            "Er arbeitet nur nach starr vorgegebenen Rechenregeln ohne eigenes Lernen"
+          ],
+          "hint": "Schnelligkeit allein macht keinen Computer intelligent. Frage dich, ob ein Taschenrechner sich an neue Situationen anpasst.",
+          "placeholder": "Passende Begründung auswählen...",
+          "sampleSolution": "Ein Taschenrechner führt nur fest verdrahtete Rechenbefehle aus. Er nimmt keine komplexe Umgebung wahr, lernt nicht dazu und trifft keine eigenen Entscheidungen."
+        },
+        {
+          "id": "ki-ki-g-03",
+          "prompt": "Welche Aufzählung nennt nur typische Fähigkeiten von Systemen der Künstlichen Intelligenz?",
+          "context": "Trenne echte KI-Fähigkeiten von gewöhnlichen Gerätefunktionen.",
+          "interactionType": "choice",
+          "options": [
+            "Stromsparen, schnelles Tippen, Lautstärke regeln und Seiten drucken",
+            "Wärme erzeugen, Uhrzeit anzeigen, Musik abspielen und Speisen kühlen",
+            "Dateien kopieren, Ordner anlegen, Texte drucken und Speicher leeren",
+            "Wahrnehmen, Lernen, Schlussfolgern, Interagieren und eigenständig handeln"
+          ],
+          "correctAnswers": [
+            "Wahrnehmen, Lernen, Schlussfolgern, Interagieren und eigenständig handeln"
+          ],
+          "hint": "Erinnere dich an die zentralen Kernfähigkeiten, mit denen Computersysteme menschliches Denken und Handeln nachahmen.",
+          "placeholder": "Passende Aufzählung auswählen...",
+          "sampleSolution": "Wahrnehmen, Lernen, Schlussfolgern, Interagieren und Autonomie (eigenständiges Handeln) sind die typischen Fähigkeiten intelligenter Systeme."
+        },
+        {
+          "id": "ki-ki-g-04",
+          "prompt": "Wann gilt ein Computer im Sinne des 1950 von Alan Turing vorgeschlagenen Turing-Tests als intelligent?",
+          "context": "Im ursprünglichen „Imitation Game“ chattet eine Testperson schriftlich mit einem Menschen und einem Computer.",
+          "interactionType": "choice",
+          "options": [
+            "Wenn er Rechenaufgaben schneller löst als jede menschliche Testperson",
+            "Wenn die Testperson ihn im Gespräch nicht vom Menschen unterscheiden kann",
+            "Wenn er alle Vokabeln eines kompletten Lexikons fehlerfrei abspeichern kann",
+            "Wenn er sich mit mechanischen Armen selbstständig durch einen Raum bewegt"
+          ],
+          "correctAnswers": [
+            "Wenn die Testperson ihn im Gespräch nicht vom Menschen unterscheiden kann"
+          ],
+          "hint": "Der Test prüft das schriftliche Gesprächsverhalten im direkten Vergleich zu einem menschlichen Gegenüber.",
+          "placeholder": "Passendes Kriterium auswählen...",
+          "sampleSolution": "Der Computer besteht den Turing-Test, wenn die befragende Testperson anhand der schriftlichen Antworten nicht zuverlässig erkennen kann, welcher Partner Mensch und welcher Computer ist."
+        },
+        {
+          "id": "ki-ki-g-05",
+          "prompt": "Welche Frage eignet sich im Turing-Test besonders gut, um Mensch und Computer voneinander zu unterscheiden?",
+          "context": "Überlege, wo reine Fakten- oder Rechenstärke einem Computer nicht weiterhilft.",
+          "interactionType": "choice",
+          "options": [
+            "Wie lautet das exakte Produkt der beiden Zahlen 487 und 913?",
+            "In welchem Kalenderjahr wurde das Grundgesetz verabschiedet?",
+            "Was war dein peinlichstes Erlebnis und wie hast du dich gefühlt?",
+            "Wie viele Einwohner hat die Hauptstadt von Frankreich genau?"
+          ],
+          "correctAnswers": [
+            "Was war dein peinlichstes Erlebnis und wie hast du dich gefühlt?"
+          ],
+          "hint": "Faktenwissen und Kopfrechnen beherrschen Computer problemlos. Suche nach einer Frage zu echten Erfahrungen, Gefühlen oder Alltagskontext.",
+          "placeholder": "Geeignete Testfrage auswählen...",
+          "sampleSolution": "Fragen nach persönlichen Erlebnissen, Gefühlen, Ironie oder spontanem Alltagskontext sind nützlich, während reine Rechen- und Lexikonfragen ungeeignet sind."
+        },
+        {
+          "id": "ki-ki-g-06",
+          "prompt": "Was möchte der Philosoph John Searle mit seinem Gedankenexperiment „Das chinesische Zimmer“ zeigen?",
+          "context": "Im Zimmer beantwortet eine Person ohne Chinesischkenntnisse chinesische Zettel perfekt mithilfe eines Regelbuchs.",
+          "interactionType": "choice",
+          "options": [
+            "Regelrechtes Antworten beweist noch kein echtes inhaltliches Verstehen",
+            "Computer können ostasiatische Schriftzeichen technisch nicht speichern",
+            "Menschen brauchen immer ein dickes Buch, um fremde Sprachen zu lernen",
+            "Der Turing-Test liefert nur bei Gesprächen auf Englisch gute Ergebnisse"
+          ],
+          "correctAnswers": [
+            "Regelrechtes Antworten beweist noch kein echtes inhaltliches Verstehen"
+          ],
+          "hint": "Vergleiche das reine Nachschlagen von Zeichen-Regeln im Buch mit echtem Sprachverständnis.",
+          "placeholder": "Passende Aussage auswählen...",
+          "sampleSolution": "Searle kritisiert den Turing-Test: Selbst wenn ein System nach außen perfekte Antworten nach festen Regeln liefert, versteht es die Bedeutung der Zeichen nicht wirklich."
+        },
+        {
+          "id": "ki-ki-g-07",
+          "prompt": "Bringe die Bausteine in die richtige Reihenfolge, um die Kernaussage des Gedankenexperiments zusammenzufassen.",
+          "context": "Formuliere einen vollständigen Aussagesatz.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "beweist noch",
+            "ein reines",
+            "echtes",
+            "nach regeln",
+            "verständnis",
+            "antworten",
+            "kein"
+          ],
+          "correctAnswers": [
+            "ein reines antworten nach regeln beweist noch kein echtes verständnis"
+          ],
+          "hint": "Starte mit der Wortgruppe zum mechanischen Antworten und schließe mit dem ab, was dadurch nicht bewiesen wird.",
+          "placeholder": "Bausteine ordnen...",
+          "sampleSolution": "Ein reines Antworten nach Regeln beweist noch kein echtes Verständnis."
+        },
+        {
+          "id": "ki-ki-g-08",
+          "prompt": "Wie nennt man eine KI, die auf ein eng begrenztes Anwendungsgebiet wie Schach, Spracherkennung oder Übersetzung spezialisiert ist?",
+          "context": "Alle heute im Alltag eingesetzten KI-Systeme gehören zu dieser Kategorie.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "schwache KI",
+            "Schwache KI",
+            "eine schwache KI",
+            "schwache künstliche Intelligenz",
+            "Schwache künstliche Intelligenz"
+          ],
+          "hint": "Gesucht ist der Gegenbegriff zur allgemeinen, menschenähnlichen Intelligenz auf dem Kontinuum der KI-Formen.",
+          "placeholder": "Fachbegriff eingeben...",
+          "sampleSolution": "Schwache KI (sie löst gezielt einzelne, abgegrenzte Aufgaben sehr gut, besitzt aber keine allgemeine menschliche Intelligenz)."
+        },
+        {
+          "id": "ki-ki-g-09",
+          "prompt": "Welche Gruppe enthält ausschließlich Geräte, die im Alltag typischerweise KEINE Künstliche Intelligenz besitzen?",
+          "context": "Achte darauf, ob ein Gerät nur feste Abläufe ausführt oder aus Daten lernt.",
+          "interactionType": "choice",
+          "options": [
+            "Autonomes Fahrzeug, Gesichtserkennung, Sprachassistent und Spam-Filter",
+            "Streaming-Plattform, Musik-Streaming, soziale Medien und Übersetzer",
+            "Navigationssystem, Saugroboter, Übersetzungs-Software und Gesichtserkennung",
+            "Drucker, Geldautomat, Plattenspieler, Toaster und digitales Thermometer"
+          ],
+          "correctAnswers": [
+            "Drucker, Geldautomat, Plattenspieler, Toaster und digitales Thermometer"
+          ],
+          "hint": "Suche die Gruppe, in der alle Geräte nur mechanisch oder nach fest programmierten Standardabläufen arbeiten.",
+          "placeholder": "Passende Gerätegruppe auswählen...",
+          "sampleSolution": "Drucker, Geldautomat, Plattenspieler, Toaster und digitales Thermometer arbeiten ohne KI nach festen mechanischen oder elektronischen Abläufen."
+        }
+      ]
+    },
+    {
+      "id": "ki-ki-arten-ml",
+      "topicSlug": "ki-arten-und-ml",
+      "date": "01.01.2026",
+      "title": "Arten von KI: Wissensbasierte Systeme, Tic-Tac-Toe & Maschinelles Lernen",
+      "subject": "Informatik",
+      "topic": "Wissens- & datenbasierte KI",
+      "dateBadge": "Teil 2: KI-Arten & ML",
+      "description": "Unterscheide Deduktion, Abduktion und Induktion, wende feste Spielregeln auf Tic-Tac-Toe an, berechne die Zustandszahl 3⁹ und grenze überwachtes, unüberwachtes und bestärkendes Lernen sicher ab.",
+      "type": "input",
+      "readingText": {
+        "title": "Spickzettel: Wissensbasierte vs. datenbasierte KI",
+        "content": "1. DREI LOGISCHE SCHLUSSVERFAHREN\n   • Deduktion (wissensbasiert): Ursache + Regeln → Wirkung\n     (Aus bekannten Fakten und festen Regeln wird die Folge abgeleitet.)\n   • Abduktion (wissensbasiert): Wirkung + Regeln → Ursache\n     (Aus einer beobachteten Wirkung und Regeln wird auf die Ursache geschlossen, z. B. Diagnose.)\n   • Induktion (datenbasiert): Ursache + Wirkung → Regeln\n     (Aus vielen Beispielen aus Ursache und Wirkung leitet das System selbst Regeln ab.)\n\n2. WISSENSBASIERTE KI (EXPERTENSYSTEME)\n   • Fachleute programmieren Fakten und explizite Wenn-Dann-Regeln direkt ein.\n   • Vorteile: Schnell und transparent nachvollziehbar.\n   • Nachteile: Sehr hoher Pflegeaufwand, kein selbstständiges Lernen aus neuen Daten, unflexibel bei nicht bedachten Fällen und unmöglich bei gigantischen Zustandsräumen (wie Schach).\n   • Strategieregeln bei Tic-Tac-Toe (Computer spielt X):\n     1. Priorität: Kann X mit einem Zug gewinnen? Sofort gewinnen!\n     2. Priorität: Droht O im nächsten Zug zu gewinnen? Sofort blockieren!\n     3. Priorität: Sonst ein strategisch günstiges Feld (Mitte/Ecke) besetzen.\n   • Kombinatorik: Bei 9 Feldern und 3 möglichen Belegungen (X, O oder leer) gibt es höchstens 3⁹ Zustände.\n\n3. DATENBASIERTE KI (MASCHINELLES LERNEN)\n   • Überwachtes Lernen (Supervised Learning): Zu jedem Trainingsdatensatz ist das richtige Ergebnis (Label) bekannt. Das Modell lernt daran und sagt Label oder Werte für neue Daten voraus.\n   • Unüberwachtes Lernen (Unsupervised Learning): Unbeschriftete Daten ohne Label. Das Modell entdeckt selbstständig Strukturen und Gruppen (Clustering).\n   • Bestärkendes Lernen (Reinforcement Learning): Ein Agent probiert in einer Umgebung Aktionen aus (Versuch und Irrtum) und erhält Belohnungen für Erfolge bzw. Bestrafungen für Fehler (z. B. beim Bauernschach „Schlag das Krokodil“).",
+        "source": "Informatik • Ansätze der Künstlichen Intelligenz"
+      },
+      "checklistItems": [
+        {
+          "id": "ki-ki-chk-a1",
+          "text": "Ich kann Deduktion, Abduktion und Induktion anhand von Ursache, Regeln und Wirkung unterscheiden.",
+          "category": "Schlussverfahren"
+        },
+        {
+          "id": "ki-ki-chk-a2",
+          "text": "Ich kenne Stärken und Grenzen von Expertensystemen (inklusive Tic-Tac-Toe vs. Schach).",
+          "category": "Expertensysteme"
+        },
+        {
+          "id": "ki-ki-chk-a3",
+          "text": "Ich kann überwachtes, unüberwachtes und bestärkendes Lernen anhand konkreter Beispiele unterscheiden.",
+          "category": "Maschinelles Lernen"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "ki-ki-a-01",
+          "prompt": "Welches Schlussverfahren leitet aus bekannten Ursachen und fest vorgegebenen Regeln die zu erwartende Wirkung ab?",
+          "context": "Ordne das Schema „Ursache + Regeln → Wirkung“ genau zu.",
+          "interactionType": "choice",
+          "options": [
+            "Induktion (datenbasierte KI)",
+            "Deduktion (wissensbasierte KI)",
+            "Abduktion (wissensbasierte KI)",
+            "Clustering (datenbasierte KI)"
+          ],
+          "correctAnswers": [
+            "Deduktion (wissensbasierte KI)"
+          ],
+          "hint": "Bei diesem wissensbasierten Verfahren kennst du den Auslöser sowie die Regeln und schließt vorwärts auf das Ergebnis.",
+          "placeholder": "Passendes Verfahren wählen...",
+          "sampleSolution": "Deduktion (wissensbasierte KI): Ursache + Regeln → Wirkung."
+        },
+        {
+          "id": "ki-ki-a-02",
+          "prompt": "Ein medizinisches Expertensystem beobachtet Symptome als Wirkung und schließt mithilfe einprogrammierter Regeln auf die wahrscheinliche Krankheit als Ursache. Wie heißt dieses Verfahren?",
+          "context": "Achte auf die Richtung: „Wirkung + Regeln → Ursache“.",
+          "interactionType": "choice",
+          "options": [
+            "Induktion",
+            "Simulation",
+            "Deduktion",
+            "Abduktion"
+          ],
+          "correctAnswers": [
+            "Abduktion"
+          ],
+          "hint": "Hier wird rückwärts von einer beobachteten Folge über bekannte Regeln auf den möglichen Grund geschlossen.",
+          "placeholder": "Passendes Verfahren wählen...",
+          "sampleSolution": "Abduktion: Aus einer beobachteten Wirkung und bekannten Regeln wird auf die Ursache geschlossen."
+        },
+        {
+          "id": "ki-ki-a-03",
+          "prompt": "Wie arbeitet eine datenbasierte KI nach dem Prinzip der Induktion?",
+          "context": "Vergleiche datenbasiertes Lernen mit fest programmierten Expertensystemen.",
+          "interactionType": "choice",
+          "options": [
+            "Sie leitet aus vielen Paaren aus Ursache und Wirkung eigene Regeln ab",
+            "Sie wendet ausschließlich fest programmierte Wenn-Dann-Regeln direkt an",
+            "Sie schlägt jede fertige Antwort unverändert in einer Tabelle direkt nach",
+            "Sie fragt bei jeder neuen Entscheidung zuerst menschliche Fachleute um Rat"
+          ],
+          "correctAnswers": [
+            "Sie leitet aus vielen Paaren aus Ursache und Wirkung eigene Regeln ab"
+          ],
+          "hint": "Überlege, was bei „Ursache + Wirkung → Regeln“ im System erst noch gefunden werden muss.",
+          "placeholder": "Passende Beschreibung wählen...",
+          "sampleSolution": "Bei der Induktion erkennt die datenbasierte KI aus vielen Beispielen (Ursache + Wirkung) eigenständig allgemeine Regeln und Muster."
+        },
+        {
+          "id": "ki-ki-a-04",
+          "prompt": "Tic-Tac-Toe (Spielstand A): Der Computer spielt X und ist am Zug. Oben links steht X, in der Mitte steht O, unten links steht X und unten rechts steht O; alle anderen Felder sind leer. Welcher Zug ist richtig?",
+          "context": "Prüfe zuerst, ob X sofort drei Zeichen in einer Reihe vervollständigen kann.",
+          "interactionType": "choice",
+          "options": [
+            "X setzt auf oben rechts, um eine freie Ecke zu sichern",
+            "X setzt auf oben Mitte, um das obere Feld zu besetzen",
+            "X setzt auf Mitte links und gewinnt das Spiel sofort",
+            "X setzt auf Mitte rechts, um O dort direkt zu blocken"
+          ],
+          "correctAnswers": [
+            "X setzt auf Mitte links und gewinnt das Spiel sofort"
+          ],
+          "hint": "Schau dir die linke Spalte genau an: Zwei Felder sind bereits von X belegt.",
+          "placeholder": "Richtigen Zug auswählen...",
+          "sampleSolution": "In der linken Spalte stehen X oben links und X unten links. Mit einem Zug auf Mitte links hat X drei in einer Reihe und gewinnt sofort."
+        },
+        {
+          "id": "ki-ki-a-05",
+          "prompt": "Tic-Tac-Toe (Spielstand B): Der Computer spielt X und ist am Zug. Oben Mitte steht X, Mitte links steht O, Mitte Mitte steht O und unten links steht X; alle anderen Felder sind leer. Wie reagiert der Computer?",
+          "context": "Wende die Prioritätenregel für Tic-Tac-Toe an.",
+          "interactionType": "choice",
+          "options": [
+            "X setzt auf oben links, um links eine Reihe zu starten",
+            "X setzt auf Mitte rechts, um den Sieg von O zu stoppen",
+            "X setzt auf unten rechts, um eine Ecke zu besetzen",
+            "X setzt auf oben rechts, um den Gegner dort abzulenken"
+          ],
+          "correctAnswers": [
+            "X setzt auf Mitte rechts, um den Sieg von O zu stoppen"
+          ],
+          "hint": "X kann noch nicht sofort gewinnen. Prüfe deshalb die mittlere Zeile, wo der Gegner schon zwei Zeichen nebeneinander hat.",
+          "placeholder": "Richtigen Zug auswählen...",
+          "sampleSolution": "Da X nicht sofort gewinnen kann, gilt Priorität 2: O droht in der mittleren Zeile zu gewinnen, daher muss X auf Mitte rechts blockieren."
+        },
+        {
+          "id": "ki-ki-a-06",
+          "prompt": "Tic-Tac-Toe (Spielstand C): Der Computer spielt X und ist am Zug. Zeile 1: [leer, leer, O], Zeile 2: [X, O, X], Zeile 3: [X, O, leer]. Welches Feld wählt eine kluge Strategie?",
+          "context": "Achtung Falle: Sowohl X als auch O haben bereits zwei Zeichen in einer Spalte!",
+          "interactionType": "choice",
+          "options": [
+            "Oben Mitte, um die mittlere Spalte von O sofort zu blockieren",
+            "Unten rechts, um dem Gegner die letzte freie Ecke wegzunehmen",
+            "Oben Mitte, weil Blockieren immer wichtiger ist als Gewinnen",
+            "Oben links, weil X damit sofort drei Zeichen in einer Spalte hat"
+          ],
+          "correctAnswers": [
+            "Oben links, weil X damit sofort drei Zeichen in einer Spalte hat"
+          ],
+          "hint": "Prüfe immer zuerst, ob X selbst sofort gewinnen kann, bevor du überlegst, wo du O blockieren müsstest.",
+          "placeholder": "Besten Zug auswählen...",
+          "sampleSolution": "In der linken Spalte stehen bereits zwei X (Mitte links und unten links). Setzt X auf oben links, ist das Spiel sofort gewonnen – Blockieren auf oben Mitte wäre verschenkt."
+        },
+        {
+          "id": "ki-ki-a-07",
+          "prompt": "Berechne, wie viele mögliche Brettzustände es bei Tic-Tac-Toe maximal geben kann, wenn jedes der 9 Felder mit einem von 3 Symbolen belegt ist (X, O oder leer).",
+          "context": "Schreibe die Potenz auf und berechne das exakte Ergebnis.",
+          "interactionType": "rechnung",
+          "correctAnswers": [
+            "19683",
+            "19.683",
+            "19 683",
+            "19683 Zustände",
+            "19.683 Zustände"
+          ],
+          "hint": "Für jedes der 9 Felder gibt es genau 3 Möglichkeiten. Multipliziere die Basis 3 neunmal mit sich selbst.",
+          "placeholder": "Anzahl möglicher Zustände eingeben...",
+          "sampleSolution": "Anzahl der Felder: 9\nMöglichkeiten pro Feld: 3 (X, O oder leer)\n\nRechnung:\n3⁹ = 3 · 3 · 3 · 3 · 3 · 3 · 3 · 3 · 3\n3² = 9, 3⁴ = 81, 3⁸ = 6.561\n3⁹ = 6.561 · 3 = 19.683\n\nAntwort: Es gibt maximal 19.683 mögliche Spielstände."
+        },
+        {
+          "id": "ki-ki-a-08",
+          "prompt": "Warum kann es für Schach kein reines Expertensystem geben, das jeden einzelnen möglichen Spielstand und Zug fest als Regel abspeichert?",
+          "context": "Vergleiche ein 3×3-Brett mit einem 8×8-Schachbrett und 12 verschiedenen Figurentypen.",
+          "interactionType": "choice",
+          "options": [
+            "Die Zahl der möglichen Spielstände ist astronomisch groß und unüberschaubar",
+            "Schach hat keine klaren Zugregeln und ändert sein Spielfeld in jeder Partie",
+            "Computer können die 64 Felder eines Schachbretts im Speicher nicht abbilden",
+            "Bei Schach gibt es nur genau zwei verschiedene Figuren auf dem ganzen Brett"
+          ],
+          "correctAnswers": [
+            "Die Zahl der möglichen Spielstände ist astronomisch groß und unüberschaubar"
+          ],
+          "hint": "Schon bei 9 Feldern entstehen fast zwanzigtausend Zustände. Überlege, was bei 64 Feldern und vielen Figuren passiert.",
+          "placeholder": "Passende Erklärung wählen...",
+          "sampleSolution": "Bei Schach gibt es über 10⁴³ legale Stellungen (kombinatorische Explosion). Kein Mensch und kein Speicher kann jeden einzelnen Spielstand als feste Regel vorab programmieren."
+        },
+        {
+          "id": "ki-ki-a-09",
+          "prompt": "Ein KI-System erhält tausende unbeschriftete Fotos von Früchten ohne jegliche Label und sortiert sie selbstständig nach Ähnlichkeit in Gruppen. Welcher Teilbereich des Maschinellen Lernens ist das?",
+          "context": "Achte darauf, ob die Trainingsdaten vorab beschriftet sind oder nicht.",
+          "interactionType": "choice",
+          "options": [
+            "Überwachtes Lernen",
+            "Bestärkendes Lernen",
+            "Unüberwachtes Lernen",
+            "Regelbasiertes Lernen"
+          ],
+          "correctAnswers": [
+            "Unüberwachtes Lernen"
+          ],
+          "hint": "Es gibt keinen Lehrer und keine vorgegebenen Ziel-Label; das System sucht selbst nach verborgenen Strukturen.",
+          "placeholder": "Teilbereich auswählen...",
+          "sampleSolution": "Unüberwachtes Lernen (Unsupervised Learning): Aus unbeschrifteten Daten werden selbstständig Strukturen und Gruppen (Clustering) erkannt."
+        },
+        {
+          "id": "ki-ki-a-10",
+          "prompt": "Beim Bauernschach „Schlag das Krokodil“ spielt der Computer viele Runden gegen Menschen, vermeidet Züge nach Niederlagen und gewinnt immer öfter. Welches Lernprinzip steckt dahinter?",
+          "context": "Beachte, dass der Computer durch eigene Spielrunden und Rückmeldungen dazulernt.",
+          "interactionType": "choice",
+          "options": [
+            "Überwachtes Lernen anhand fertig beschrifteter Bilder mit festen Labels",
+            "Bestärkendes Lernen durch Ausprobieren mit Belohnung und Bestrafung",
+            "Unüberwachtes Lernen durch Gruppieren ähnlicher Spielsteine nach Farbe",
+            "Reines Expertensystem mit starr einprogrammierter Ziehtabelle ohne Lernen"
+          ],
+          "correctAnswers": [
+            "Bestärkendes Lernen durch Ausprobieren mit Belohnung und Bestrafung"
+          ],
+          "hint": "Der Computer handelt als Agent im Spiel und passt seine Strategie nach Sieg oder Niederlage Schritt für Schritt an.",
+          "placeholder": "Passendes Prinzip wählen...",
+          "sampleSolution": "Bestärkendes Lernen (Reinforcement Learning): Der Agent lernt per Versuch und Irrtum aus Belohnung (Sieg) und Bestrafung (Niederlage)."
+        },
+        {
+          "id": "ki-ki-a-11",
+          "prompt": "Welcher Punkt beschreibt einen typischen Nachteil klassischer Expertensysteme?",
+          "context": "Vergleiche handprogrammierte Regelsysteme mit modernem Maschinellem Lernen.",
+          "interactionType": "choice",
+          "options": [
+            "Sie arbeiten bei einfachen Regeln viel langsamer als neuronale Netze",
+            "Sie können ihre eigenen Entscheidungen überhaupt nicht nachvollziehbar begründen",
+            "Sie benötigen immer Millionen unbeschrifteter Bilddaten für das Training",
+            "Sie lernen nicht selbstständig dazu und versagen bei nicht bedachten Fällen"
+          ],
+          "correctAnswers": [
+            "Sie lernen nicht selbstständig dazu und versagen bei nicht bedachten Fällen"
+          ],
+          "hint": "Überlege, was passiert, wenn eine neue Situation auftritt, für die Fachleute vorher keine Regel aufgeschrieben haben.",
+          "placeholder": "Typischen Nachteil wählen...",
+          "sampleSolution": "Expertensysteme sind zwar schnell und gut nachvollziehbar, aber aufwendig zu pflegen, lernen nicht selbstständig dazu und scheitern an Situationen ohne passende Regel."
+        }
+      ]
+    },
+    {
+      "id": "ki-ki-entscheidungsbaeume",
+      "topicSlug": "ki-entscheidungsbaeume",
+      "date": "01.01.2026",
+      "title": "Entscheidungsbäume aufbauen, anwenden & mit der Konfusionsmatrix testen",
+      "subject": "Informatik",
+      "topic": "Entscheidungsbäume & Konfusionsmatrix",
+      "dateBadge": "Teil 3: Entscheidungsbäume",
+      "description": "Baue den Entscheidungsbaum für die Tiefseefische Schritt für Schritt über Fehlklassifikationen und Informationsgewinn auf, klassifiziere neue Fische und berechne sicher die Genauigkeit aus der Konfusionsmatrix.",
+      "type": "input",
+      "readingText": {
+        "title": "Spickzettel: Entscheidungsbäume, Informationsgewinn & Konfusionsmatrix",
+        "content": "1. WIE ENTSTEHT EIN ENTSCHEIDUNGSBAUM?\n   • Entscheidungsbäume gehören zum überwachten Lernen, weil alle Trainingsdaten ein bekanntes Label (z. B. friedlich / feindselig) besitzen.\n   • An jedem Knoten wählst du das Attribut mit dem größten Informationsgewinn:\n     – Fehler vor Aufteilen = Anzahl der selteneren Klasse in der aktuellen Gruppe.\n     – Aufteilen nach einem Attribut → in jeder Teilgruppe die Fehler (selteneres Label) zählen und addieren = Gesamtfehler.\n     – Informationsgewinn = Fehler vor Aufteilen − Gesamtfehler.\n   • Danach wendest du denselben Schritt rekursiv auf den linken und rechten Teilbaum an, bis alle Elemente im Knoten dasselbe Label haben (reines Blatt) oder kein Attribut mehr übrig ist.\n\n2. TESTEN MIT DER KONFUSIONSMATRIX (BESONDERS PRÜFUNGSRELEVANT!)\n   • Nach dem Training prüfst du den Baum mit unbekannten Testdaten.\n   • Aufbau der Konfusionsmatrix:\n     – Zeilen = Tatsächliches Label\n     – Spalten = Berechnetes (vorhergesagtes) Label\n   • Auf der Hauptdiagonale (oben links + unten rechts) stehen alle RICHTIG klassifizierten Daten.\n   • Außerhalb der Hauptdiagonale stehen die FALSCH klassifizierten Daten (Fehlklassifikationen).\n   • Formel für die Genauigkeit (Accuracy):\n     Genauigkeit = (Anzahl richtig klassifizierter Daten) : (Gesamtanzahl aller Testdaten)",
+        "source": "Informatik • Klassifikation mit Entscheidungsbäumen"
+      },
+      "checklistItems": [
+        {
+          "id": "ki-ki-chk-eb1",
+          "text": "Ich kann für jedes Attribut Gesamtfehler und Informationsgewinn sauber berechnen.",
+          "category": "Baumaufbau"
+        },
+        {
+          "id": "ki-ki-chk-eb2",
+          "text": "Ich kann die 4 Schritte des Entscheidungsbaum-Algorithmus in richtiger Reihenfolge anwenden.",
+          "category": "Algorithmus"
+        },
+        {
+          "id": "ki-ki-chk-eb3",
+          "text": "Ich kann neue Datenpunkte ohne Label mithilfe eines Entscheidungsbaums korrekt klassifizieren.",
+          "category": "Anwendung"
+        },
+        {
+          "id": "ki-ki-chk-eb4",
+          "text": "Ich kann eine Konfusionsmatrix ausfüllen und daraus die Genauigkeit in Prozent berechnen.",
+          "category": "Konfusionsmatrix"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "ki-ki-eb-01",
+          "prompt": "Zu welchem der drei Teilbereiche des Maschinellen Lernens gehören Entscheidungsbäume, da für jeden Trainingsdatensatz bereits ein festes Label vorliegt?",
+          "context": "Ergänze den passenden Fachbegriff.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "überwachtes Lernen",
+            "Überwachtes Lernen",
+            "überwachten Lernens",
+            "des überwachten Lernens",
+            "überwachtes",
+            "Supervised Learning"
+          ],
+          "hint": "Es ist genau der Bereich des Maschinellen Lernens, bei dem die richtige Zielantwort im Training bereits vorgegeben ist.",
+          "placeholder": "Lernverfahren eingeben...",
+          "sampleSolution": "Überwachtes Lernen (Supervised Learning), da der Baum anhand bereits gelabelter Trainingsdaten lernt."
+        },
+        {
+          "id": "ki-ki-eb-02",
+          "prompt": "In den 9 Trainingsfischen sind 4 Fische friedlich und 5 Fische feindselig. Wie viele Fehler entstehen vor jeder Aufteilung, wenn du allen 9 Fischen pauschal das häufigere Label zuweist?",
+          "context": "Bestimme den Ausgangswert „Fehler vor Aufteilen der Datenmenge“ an der Wurzel.",
+          "interactionType": "rechnung",
+          "correctAnswers": [
+            "4",
+            "4 Fehler",
+            "4 Fische",
+            "4 Fehlklassifikationen"
+          ],
+          "hint": "Wenn du die Mehrheitsklasse für alle Datensätze vorhersagst, liegen genau alle Fische der kleineren Gruppe falsch.",
+          "placeholder": "Anzahl Fehler eingeben...",
+          "sampleSolution": "Mehrheitslabel: feindselig (5 Fische)\nMinderheitslabel: friedlich (4 Fische)\n\nBei pauschaler Vorhersage „feindselig“ werden genau die 4 friedlichen Fische falsch klassifiziert.\nFehler vor dem Aufteilen = 4."
+        },
+        {
+          "id": "ki-ki-eb-03",
+          "prompt": "Bei den 9 Trainingsfischen liefert eine Aufteilung nach Schuppenfarbe die Teilgruppen blau (3 friedlich, 2 feindselig) und orange (1 friedlich, 3 feindselig). Bei Muster, Bauchfarbe und Flossenfarbe entstehen jeweils 4 Gesamtfehler. Welches Attribut kommt an die Wurzel?",
+          "context": "Wähle das Attribut mit den wenigsten Gesamtfehlern bzw. dem größten Informationsgewinn.",
+          "interactionType": "choice",
+          "options": [
+            "Muster (Punkte oder ohne Punkte)",
+            "Bauchfarbe (schwarz oder weiß)",
+            "Schuppenfarbe (blau oder orange)",
+            "Flossenfarbe (rot oder gelb)"
+          ],
+          "correctAnswers": [
+            "Schuppenfarbe (blau oder orange)"
+          ],
+          "hint": "Addiere die Fehler in den beiden Gruppen blau und orange und vergleiche diese Summe mit den anderen drei Merkmalen.",
+          "placeholder": "Wichtigstes Attribut wählen...",
+          "sampleSolution": "Schuppenfarbe: blau (2 Fehler) + orange (1 Fehler) = 3 Gesamtfehler (Informationsgewinn 1). Alle anderen Attribute bleiben bei 4 Gesamtfehlern (Gewinn 0)."
+        },
+        {
+          "id": "ki-ki-eb-04",
+          "prompt": "Vor der ersten Aufteilung gab es 4 Fehler. Nach der Trennung nach der Farbe der Schuppen entstehen im blauen Zweig 2 Fehler und im orangen Zweig 1 Fehler. Wie groß ist der Informationsgewinn?",
+          "context": "Berechne zuerst den Gesamtfehler nach der Aufteilung und dann die Differenz.",
+          "interactionType": "rechnung",
+          "correctAnswers": [
+            "1",
+            "IG = 1"
+          ],
+          "hint": "Addiere die Fehler der beiden Teilgruppen und ziehe diese Summe von den Fehlern vor dem Aufteilen ab.",
+          "placeholder": "Informationsgewinn eingeben...",
+          "sampleSolution": "Fehler vor Aufteilen = 4\nGesamtfehler nach Aufteilen = 2 + 1 = 3\n\nInformationsgewinn = 4 - 3 = 1."
+        },
+        {
+          "id": "ki-ki-eb-05",
+          "prompt": "Rechter Teilbaum (orange, 4 Trainingsfische): Teilst du nach Bauchfarbe auf, ergeben sich schwarz (1 friedlich, 0 feindselig) und weiß (0 friedlich, 3 feindselig). Bei Muster und Flossenfarbe bleibt jeweils eine Fehlklassifikation übrig. Was gilt für diesen Teilbaum?",
+          "context": "Prüfe, ob nach diesem Split überhaupt noch weitere Verzweigungen nötig sind.",
+          "interactionType": "choice",
+          "options": [
+            "Bauchfarbe trennt alle vier Fische fehlerfrei in zwei reine Blätter",
+            "Muster liefert den größten Gewinn und macht den Baum sofort fertig",
+            "Flossenfarbe ist das einzige Merkmal ohne jegliche Fehlklassifikation",
+            "Kein Attribut hilft weiter, daher bleiben alle vier Fische gemischt"
+          ],
+          "correctAnswers": [
+            "Bauchfarbe trennt alle vier Fische fehlerfrei in zwei reine Blätter"
+          ],
+          "hint": "Zähle, wie viele Fehler in der schwarzen und der weißen Teilgruppe jeweils noch übrig bleiben.",
+          "placeholder": "Passende Schlussfolgerung wählen...",
+          "sampleSolution": "Nach Bauchfarbe entstehen 0 + 0 = 0 Fehler. Beide Knoten sind völlig rein (schwarz → friedlich, weiß → feindselig), sodass der rechte Teilbaum fertig ist."
+        },
+        {
+          "id": "ki-ki-eb-06",
+          "prompt": "Im fertigen Fisch-Entscheidungsbaum gilt im blauen Teilbaum: Nur Fische mit Punkten UND schwarzem Bauch sind feindselig, alle anderen blauen Fische sind friedlich. Wie wird der neue Fisch Neu 1 (blau, Punkte, weißer Bauch, gelbe Flossen) eingeordnet?",
+          "context": "Folge den Entscheidungsregeln Schritt für Schritt.",
+          "interactionType": "choice",
+          "options": [
+            "Als feindselig, weil er weiße Punkte auf den blauen Schuppen trägt",
+            "Als feindselig, weil gelbe Flossen bei blauen Fischen Gefahr zeigen",
+            "Gar nicht, weil das Attribut Flossenfarbe im Baum gar nicht vorkommt",
+            "Als friedlich, weil er einen weißen statt eines schwarzen Bauchs hat"
+          ],
+          "correctAnswers": [
+            "Als friedlich, weil er einen weißen statt eines schwarzen Bauchs hat"
+          ],
+          "hint": "Prüfe beide Bedingungen für feindselige blaue Fische: Hat Neu 1 sowohl Punkte als auch einen schwarzen Bauch?",
+          "placeholder": "Klassifikation auswählen...",
+          "sampleSolution": "Neu 1 hat zwar Punkte, aber einen weißen Bauch. Im blauen Teilbaum wird er daher als friedlich klassifiziert."
+        },
+        {
+          "id": "ki-ki-eb-07",
+          "prompt": "Im orangen Teilbaum gilt die Regel: Bauch schwarz führt zu friedlich, Bauch weiß führt zu feindselig. Wie ordnet der Baum den neuen Fisch Neu 2 (orange, ohne Punkte, schwarzer Bauch, rote Flossen) ein?",
+          "context": "Wende ausschließlich die im Baum gelernte Regel für orange Fische an.",
+          "interactionType": "choice",
+          "options": [
+            "Als feindselig, weil fehlende Punkte bei orangen Fischen zählen",
+            "Als friedlich, weil im orange-Zweig der schwarze Bauch entscheidet",
+            "Als feindselig, weil rote Flossen bei allen Fischen als Warnung gelten",
+            "Als unbestimmbar, weil im Training kein genau gleicher Fisch vorkam"
+          ],
+          "correctAnswers": [
+            "Als friedlich, weil im orange-Zweig der schwarze Bauch entscheidet"
+          ],
+          "hint": "Achte darauf, welches einzige Merkmal im orangen Teilbaum nach der Schuppenfarbe geprüft wird.",
+          "placeholder": "Klassifikation auswählen...",
+          "sampleSolution": "Für orange Fische entscheidet allein die Bauchfarbe. Da Neu 2 einen schwarzen Bauch hat, sagt der Baum friedlich voraus."
+        },
+        {
+          "id": "ki-ki-eb-08",
+          "prompt": "Bringe die Bausteine in die richtige Reihenfolge, um den Kern des Entscheidungsbaum-Algorithmus zusammenzufassen.",
+          "context": "Setze alle Bausteine zu einem klaren Merksatz zusammen.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "auf",
+            "das merkmal",
+            "die daten",
+            "informationsgewinn",
+            "man wählt",
+            "mit dem größten",
+            "rekursiv",
+            "und teilt"
+          ],
+          "correctAnswers": [
+            "man wählt das merkmal mit dem größten informationsgewinn und teilt die daten rekursiv auf"
+          ],
+          "hint": "Beginne mit der Auswahl des besten Merkmals und schließe mit dem wiederholten Aufteilen der Daten.",
+          "placeholder": "Bausteine ordnen...",
+          "sampleSolution": "Man wählt das Merkmal mit dem größten Informationsgewinn und teilt die Daten rekursiv auf."
+        },
+        {
+          "id": "ki-ki-eb-09",
+          "prompt": "In einer Konfusionsmatrix stehen in den Zeilen die tatsächlichen Label und in den Spalten die berechneten Label. Woran erkennst du sofort die richtig klassifizierten Testdaten?",
+          "context": "Stelle dir eine 2×2-Tabelle mit friedlich und feindselig in Zeilen und Spalten vor.",
+          "interactionType": "choice",
+          "options": [
+            "An den Zahlen in der untersten Summenzeile ganz unten in der Tabelle",
+            "An den Einträgen außerhalb der Diagonale oben rechts und unten links",
+            "An den Einträgen auf der Hauptdiagonale von oben links nach unten rechts",
+            "An der Anzahl der Spaltenüberschriften in der obersten Zeile der Matrix"
+          ],
+          "correctAnswers": [
+            "An den Einträgen auf der Hauptdiagonale von oben links nach unten rechts"
+          ],
+          "hint": "Richtig ist eine Vorhersage immer dann, wenn Zeilen-Label und Spalten-Label exakt übereinstimmen.",
+          "placeholder": "Richtige Position wählen...",
+          "sampleSolution": "Immer wenn tatsächliches und berechnetes Label übereinstimmen, liegt das Feld auf der Hauptdiagonale (oben links und unten rechts)."
+        },
+        {
+          "id": "ki-ki-eb-10",
+          "prompt": "Der Entscheidungsbaum prüft die 5 Testfische. Konfusionsmatrix: 3 tatsächlich friedliche Fische werden als friedlich erkannt (0 als feindselig); von 2 tatsächlich feindseligen Fischen wird 1 als feindselig erkannt und 1 fälschlich als friedlich. Berechne die Genauigkeit in Prozent.",
+          "context": "Nutze die Genauigkeitsformel über die Hauptdiagonale und die Gesamtanzahl.",
+          "interactionType": "rechnung",
+          "correctAnswers": [
+            "80%",
+            "80 %",
+            "80",
+            "0,8",
+            "0.8",
+            "4/5",
+            "80 Prozent"
+          ],
+          "hint": "Addiere die beiden richtig erkannten Zahlen auf der Hauptdiagonale und teile durch alle 5 Testfische.",
+          "placeholder": "Genauigkeit in Prozent eingeben...",
+          "sampleSolution": "Richtig klassifiziert: 3 (friedlich → friedlich) + 1 (feindselig → feindselig) = 4\nGesamtanzahl der Testfische: 3 + 0 + 1 + 1 = 5\n\nGenauigkeit = 4 / 5 = 0,8 = 80 %."
+        },
+        {
+          "id": "ki-ki-eb-11",
+          "prompt": "Ein anderer Entscheidungsbaum prüft 20 Test-E-Mails. Ergebnis in der Konfusionsmatrix: 11 echte Spam-Mails wurden als Spam erkannt, 2 echte Spam-Mails wurden als normal übersehen, 1 normale Mail landete fälschlich im Spam und 6 normale Mails wurden richtig als normal erkannt. Berechne die Genauigkeit in Prozent.",
+          "context": "Achte genau darauf, welche beiden Felder zur Hauptdiagonale gehören.",
+          "interactionType": "rechnung",
+          "correctAnswers": [
+            "85%",
+            "85 %",
+            "85",
+            "0,85",
+            "0.85",
+            "17/20",
+            "85 Prozent"
+          ],
+          "hint": "Zähle die richtig erkannten Spam-Mails und die richtig erkannten normalen Mails zusammen und teile durch alle 20 Test-Mails.",
+          "placeholder": "Genauigkeit in Prozent eingeben...",
+          "sampleSolution": "Richtig klassifiziert (Hauptdiagonale): 11 + 6 = 17\nFalsch klassifiziert: 2 + 1 = 3\nGesamtanzahl: 11 + 2 + 1 + 6 = 20\n\nGenauigkeit = 17 / 20 = 0,85 = 85 %."
+        }
+      ]
+    },
+    {
+      "id": "ki-ki-entropie-gini",
+      "topicSlug": "ki-entropie-gini",
+      "date": "01.01.2026",
+      "title": "Entscheidungsbäume optimieren: Entropie & Gini-Index sicher berechnen",
+      "subject": "Informatik",
+      "topic": "Entropie & Gini-Impurity",
+      "dateBadge": "Teil 4: Entropie & Gini",
+      "description": "Trainiere die Berechnung von Entropie H, Gesamtentropie, Gini-Impurity und gewichtetem Gini-Index, vergleiche Attribute zielsicher und vermeide typische Einsetz- und Rundungsfehler.",
+      "type": "rechnung",
+      "readingText": {
+        "title": "Spickzettel: Entropie & Gini-Index ohne Rechenfehler",
+        "content": "Um den Informationsgewinn noch genauer zu messen als durch bloßes Fehlerzählen, nutzt man Entropie oder Gini-Impurity:\n\n1. ENTROPIE H (UNORDNUNG EINER GRUPPE MIT ZWEI LABELS)\n   • H = 0: Alle Daten haben dasselbe Label (völlig rein).\n   • H = 1: Beide Labels kommen exakt gleich oft vor (50 % / 50 %, maximale Unordnung).\n   • Formel für gemischte Gruppen (Anteile p₁ und p₂ mit p₁ + p₂ = 1):\n     H = −[ p₁ · log₂(p₁) + p₂ · log₂(p₂) ]\n   • Gesamtentropie einer Aufteilung (gewichteter Durchschnitt):\n     H_ges = (Daten links / Daten gesamt) · H_links + (Daten rechts / Daten gesamt) · H_rechts\n\n2. SORTEN-UNREINHEIT (GINI-IMPURITY & GINI-INDEX)\n   • Formel für eine Gruppe:\n     Gini = 1 − p₁² − p₂²\n   • Bei 2 Labels liegt Gini zwischen 0 (völlig rein) und maximal 0,5 (50 % / 50 % gemischt).\n   • Gewichteter Gini-Index einer Aufteilung:\n     Gini-Index = (Daten links / Daten gesamt) · Gini_links + (Daten rechts / Daten gesamt) · Gini_rechts\n\n3. ENTSCHEIDUNGSREGEL & FEHLER-CHECK\n   • Je näher Gesamtentropie bzw. Gini-Index an 0 liegen, desto reiner sind die Gruppen und desto größer ist der Informationsgewinn!\n   • Häufige Stolperfallen vermeiden:\n     1) Vor dem Einsetzen immer genau zählen: Wie groß ist die Gruppe (Nenner) und wie viele gehören zu Label 1 bzw. Label 2 (Zähler)?\n     2) Prüfe immer kurz: Ergibt p₁ + p₂ wirklich genau 1?\n     3) Bei gewichteten Gesamtwerten erst am Schluss sauber runden (mindestens 3 Nachkommastellen mitnehmen).",
+        "source": "Informatik • Optimierung von Entscheidungsbäumen"
+      },
+      "checklistItems": [
+        {
+          "id": "ki-ki-chk-eg1",
+          "text": "Ich kenne die Extremwerte für Entropie (0 bis 1) und Gini-Impurity (0 bis 0,5 bei zwei Labels).",
+          "category": "Verständnis"
+        },
+        {
+          "id": "ki-ki-chk-eg2",
+          "text": "Ich kann die Gini-Impurity 1 − p₁² − p₂² mit den exakten Anteilen fehlerfrei berechnen.",
+          "category": "Gini"
+        },
+        {
+          "id": "ki-ki-chk-eg3",
+          "text": "Ich kann die Gesamtentropie und den Gini-Index korrekt nach Gruppengröße gewichten.",
+          "category": "Gewichtung"
+        },
+        {
+          "id": "ki-ki-chk-eg4",
+          "text": "Ich weiß, dass ein Wert näher an 0 das bessere Attribut mit größerem Informationsgewinn anzeigt.",
+          "category": "Vergleich"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "ki-ki-eg-01",
+          "prompt": "Wann hat eine Datengruppe mit zwei möglichen Labels genau die Entropie H = 0 und gleichzeitig den Gini-Wert 0?",
+          "context": "Überlege, was ein Unordnungsmaß von null bedeutet.",
+          "interactionType": "choice",
+          "options": [
+            "Wenn beide Labels in der Gruppe genau gleich oft vorkommen",
+            "Wenn alle Datensätze in der Gruppe genau dasselbe Label haben",
+            "Wenn die Gruppe aus genau zwei verschiedenen Datensätzen besteht",
+            "Wenn genau drei Viertel der Gruppe dasselbe Label besitzen"
+          ],
+          "correctAnswers": [
+            "Wenn alle Datensätze in der Gruppe genau dasselbe Label haben"
+          ],
+          "hint": "Entropie und Gini messen die Unordnung bzw. Unreinheit einer Gruppe. Wann herrscht gar keine Unordnung mehr?",
+          "placeholder": "Passende Bedingung wählen...",
+          "sampleSolution": "H = 0 und Gini = 0 treten genau dann auf, wenn die Gruppe völlig rein ist und alle Datensätze dasselbe Label tragen (p₁ = 1, p₂ = 0)."
+        },
+        {
+          "id": "ki-ki-eg-02",
+          "prompt": "In einer Gruppe mit zwei Labels kommen beide Labels exakt gleich oft vor (50 % und 50 %). Welche Werte gelten dann für Entropie H und Gini-Impurity?",
+          "context": "Achte darauf, dass Entropie und Gini unterschiedliche Maximalwerte haben.",
+          "interactionType": "choice",
+          "options": [
+            "Entropie H = 0 und Gini = 0",
+            "Entropie H = 0,5 und Gini = 1",
+            "Entropie H = 1 und Gini = 1",
+            "Entropie H = 1 und Gini = 0,5"
+          ],
+          "correctAnswers": [
+            "Entropie H = 1 und Gini = 0,5"
+          ],
+          "hint": "Setze für beide Anteile jeweils ein Halb in die Gini-Formel ein und vergleiche mit der maximalen binären Entropie.",
+          "placeholder": "Passendes Wertepaar wählen...",
+          "sampleSolution": "Bei 50 % / 50 % gilt H = −(0,5 · (−1) + 0,5 · (−1)) = 1 und Gini = 1 − 0,5² − 0,5² = 1 − 0,25 − 0,25 = 0,5."
+        },
+        {
+          "id": "ki-ki-eg-03",
+          "prompt": "Du vergleichst zwei Attribute für eine Aufteilung: Attribut A hat den Gini-Index 0,28, Attribut B hat den Gini-Index 0,44. Welches Attribut wählst du für den Entscheidungsbaum?",
+          "context": "Denke an den Zusammenhang zwischen Unreinheit und Informationsgewinn.",
+          "interactionType": "choice",
+          "options": [
+            "Attribut A, weil ein kleinerer Wert näher an 0 eine reinere Trennung zeigt",
+            "Attribut B, weil ein größerer Wert immer einen höheren Gewinn bedeutet",
+            "Attribut B, weil der Gini-Index möglichst nahe an 0,5 liegen sollte",
+            "Beide gleich, weil Werte unter 0,5 keine Unterschiede mehr anzeigen"
+          ],
+          "correctAnswers": [
+            "Attribut A, weil ein kleinerer Wert näher an 0 eine reinere Trennung zeigt"
+          ],
+          "hint": "Je geringer die Unreinheit nach dem Aufteilen ist, desto besser wurden die Labels getrennt.",
+          "placeholder": "Besseres Attribut wählen...",
+          "sampleSolution": "Attribut A ist besser: Je näher Gini-Index oder Gesamtentropie an 0 liegen, desto reiner sind die Teilgruppen und desto größer ist der Informationsgewinn."
+        },
+        {
+          "id": "ki-ki-eg-04",
+          "prompt": "In der blauen Fischgruppe sind 3 von 5 Fischen friedlich und 2 von 5 Fischen feindselig. Berechne die Gini-Impurity dieser Gruppe exakt als Dezimalzahl.",
+          "context": "Nutze die Formel Gini = 1 − p₁² − p₂².",
+          "interactionType": "rechnung",
+          "correctAnswers": [
+            "0,48",
+            "0.48",
+            "12/25"
+          ],
+          "hint": "Schreibe die beiden Anteile 3/5 und 2/5 als Brüche oder Dezimalzahlen, quadriere beide und ziehe sie von 1 ab.",
+          "placeholder": "Gini-Wert eingeben...",
+          "sampleSolution": "Gegeben: p₁ = 3/5 = 0,6 und p₂ = 2/5 = 0,4\n\nGini = 1 − (3/5)² − (2/5)²\nGini = 1 − 9/25 − 4/25\nGini = 1 − 0,36 − 0,16 = 0,48 (bzw. 12/25)."
+        },
+        {
+          "id": "ki-ki-eg-05",
+          "prompt": "In der orangen Fischgruppe ist 1 von 4 Fischen friedlich und 3 von 4 Fischen sind feindselig. Berechne die Gini-Impurity dieser Gruppe exakt als Dezimalzahl.",
+          "context": "Achte ganz genau darauf, welche Brüche du in die Formel einsetzt.",
+          "interactionType": "rechnung",
+          "correctAnswers": [
+            "0,375",
+            "0.375",
+            "3/8",
+            "6/16"
+          ],
+          "hint": "Quadriere die beiden Anteile ein Viertel und drei Viertel sauber getrennt und ziehe beide Quadrate von 1 ab.",
+          "placeholder": "Gini-Wert eingeben...",
+          "sampleSolution": "Gegeben: p₁ = 1/4 = 0,25 und p₂ = 3/4 = 0,75\n\nGini = 1 − (1/4)² − (3/4)²\nGini = 1 − 1/16 − 9/16 = 6/16 = 3/8 = 0,375."
+        },
+        {
+          "id": "ki-ki-eg-06",
+          "prompt": "Ein Attribut teilt 10 Datensätze in zwei Gruppen: Links liegen 6 Daten mit einem Gini-Wert von 0,40, rechts liegen 4 Daten mit einem Gini-Wert von 0,25. Berechne den gewichteten Gini-Index exakt.",
+          "context": "Gewichte jede Gruppe mit ihrem Anteil an allen 10 Datensätzen.",
+          "interactionType": "rechnung",
+          "correctAnswers": [
+            "0,34",
+            "0.34",
+            "0,340",
+            "0.340"
+          ],
+          "hint": "Multipliziere jeden einzelnen Gini-Wert mit dem Gruppenanteil an den 10 Gesamtdaten und addiere beide Produkte.",
+          "placeholder": "Gini-Index eingeben...",
+          "sampleSolution": "Formel: Gini-Index = (n_links / n_gesamt) · Gini_links + (n_rechts / n_gesamt) · Gini_rechts\n\nGini-Index = (6/10) · 0,40 + (4/10) · 0,25\nGini-Index = 0,6 · 0,40 + 0,4 · 0,25\nGini-Index = 0,24 + 0,10 = 0,34."
+        },
+        {
+          "id": "ki-ki-eg-07",
+          "prompt": "In der Fischgruppe mit schwarzem Bauch befinden sich 4 Fische: genau 2 sind friedlich und 2 sind feindselig. Berechne die Entropie H dieser Gruppe.",
+          "context": "Prüfe zuerst die Anteile p₁ und p₂ und wende die Entropie-Regel an.",
+          "interactionType": "rechnung",
+          "correctAnswers": [
+            "1",
+            "1,0",
+            "1.0"
+          ],
+          "hint": "Vergleiche die Häufigkeit beider Labels in dieser Gruppe und erinnere dich an den Sonderfall bei gleicher Aufteilung.",
+          "placeholder": "Entropie H eingeben...",
+          "sampleSolution": "Gegeben: p₁ = 2/4 = 0,5 und p₂ = 2/4 = 0,5\n\nH = −(0,5 · log₂(0,5) + 0,5 · log₂(0,5))\nDa log₂(0,5) = −1:\nH = −(−0,5 − 0,5) = 1.\n\nBei genau gleicher Häufigkeit (50 % / 50 %) ist die Entropie immer 1."
+        },
+        {
+          "id": "ki-ki-eg-08",
+          "prompt": "Fehler-Check: In einer Gruppe aus 4 Fischen ist 1 Fisch friedlich und 3 Fische sind feindselig. Jemand schreibt für die Gini-Impurity: „1 − (2/4)² − (2/4)² = 0,375“. Welcher Fehler steckt in dieser Rechnung?",
+          "context": "Prüfe sowohl die eingesetzten Brüche als auch das Endergebnis.",
+          "interactionType": "choice",
+          "options": [
+            "Die Formel braucht Pluszeichen statt der beiden Minuszeichen",
+            "Die Nenner müssen neun statt vier sein für die ganze Datenmenge",
+            "Die Brüche passen nicht zu eins zu drei, obwohl 0,375 stimmt",
+            "Der Gini-Wert liegt für vier Fische immer deutlich über 0,5"
+          ],
+          "correctAnswers": [
+            "Die Brüche passen nicht zu eins zu drei, obwohl 0,375 stimmt"
+          ],
+          "hint": "Zähle die tatsächlichen Anteile in der Aufgabe und prüfe, was die aufgeschriebenen Brüche eigentlich ergeben würden.",
+          "placeholder": "Rechenfehler auswählen...",
+          "sampleSolution": "Für 1 friedlichen und 3 feindselige Fische müssen die Brüche 1/4 und 3/4 eingesetzt werden (das ergibt 0,375). Mit 2/4 und 2/4 käme eigentlich 0,5 heraus!"
+        },
+        {
+          "id": "ki-ki-eg-09",
+          "prompt": "Ein Merkmal teilt 10 Datensätze auf: Links liegen 6 Datensätze mit einer Entropie von 0,65, rechts liegen 4 Datensätze mit einer Entropie von 1,0. Berechne die gewichtete Gesamtentropie exakt.",
+          "context": "Nutze die Gewichtungsformel für die Gesamtentropie.",
+          "interactionType": "rechnung",
+          "correctAnswers": [
+            "0,79",
+            "0.79",
+            "0,790",
+            "0.790"
+          ],
+          "hint": "Gewichte die linke Entropie mit sechs Zehnteln und die rechte Entropie mit vier Zehnteln und addiere beide Ergebnisse.",
+          "placeholder": "Gesamtentropie eingeben...",
+          "sampleSolution": "Formel: H_ges = (n_links / n_gesamt) · H_links + (n_rechts / n_gesamt) · H_rechts\n\nH_ges = (6/10) · 0,65 + (4/10) · 1,0\nH_ges = 0,6 · 0,65 + 0,4 · 1,0\nH_ges = 0,39 + 0,40 = 0,79."
+        }
+      ]
+    },
+    {
+      "id": "ki-ki-hyperparameter-overfitting-regression",
+      "topicSlug": "ki-hyperparameter-overfitting-regression",
+      "date": "01.01.2026",
+      "title": "Hyperparameter, Overfitting & Underfitting sowie Regression",
+      "subject": "Informatik",
+      "topic": "Hyperparameter, Overfitting & Regression",
+      "dateBadge": "Teil 5: Optimierung & Regression",
+      "description": "Verstehe die Rolle von Hyperparametern und Validierungsdaten, erkenne Underfitting und Overfitting anhand von Trainings- und Testgenauigkeit und grenze Regression klar von Klassifikation ab.",
+      "type": "input",
+      "readingText": {
+        "title": "Spickzettel: Hyperparameter, Overfitting/Underfitting & Regression",
+        "content": "1. HYPERPARAMETER & VALIDIERUNGSDATEN\n   • Hyperparameter sind Einstellungen, die VOR dem eigentlichen Lernprozess festgelegt werden (sie werden nicht aus den Daten gelernt).\n   • Beispiele bei Entscheidungsbäumen:\n     – Maximale Tiefe des Baums\n     – Gewisse Genauigkeit (Reinheit) in einem Knoten erreicht\n     – Minimale Anzahl von Daten in einem Endknoten\n     – Binäre Aufspaltung erzwingen (bei Zahlenwerten z. B. Einteilung in 2 Bereiche)\n   • Um gute Hyperparameter zu finden, teilt man die Daten in drei Teile:\n     1) Trainingsdaten: zum eigentlichen Lernen des Modells.\n     2) Validierungsdaten: zum Ausprobieren und Optimieren der Hyperparameter (nach jeder Änderung muss das Modell neu trainiert werden!).\n     3) Testdaten: zur unabhängigen Schlussbewertung auf komplett ungesehenen Daten.\n\n2. UNDERFITTING VS. OVERFITTING\n   • Underfitting (Unteranpassung):\n     – Das Modell ist zu einfach / zu stark begrenzt (z. B. zu kleine Baumtiefe, zu wenige Daten oder Merkmale) und lernt die Muster nicht genau genug.\n     – Folge: Schon auf den Trainingsdaten UND auf den Testdaten ist die Genauigkeit schlecht.\n   • Overfitting (Überanpassung):\n     – Das Modell ist zu komplex (z. B. extrem tiefer Baum oder irrelevante Einzelmerkmale wie Namen/Ticketnummern) und lernt die Trainingsdaten inklusive Zufallsrauschen auswendig.\n     – Folge: Extrem hohe Genauigkeit (oft nahe 100 %) auf den Trainingsdaten, aber starker Abfall auf neuen Testdaten!\n\n3. KLASSIFIKATION VS. REGRESSION\n   • Klassifikation: Das Modell sagt feste Kategorien / Label voraus (z. B. friedlich vs. feindselig, überlebt vs. nicht überlebt).\n   • Regression: Das Modell sagt kontinuierliche Zahlenwerte voraus (z. B. Tagesumsatz einer Eisdiele in € anhand der Temperatur).",
+        "source": "Informatik • Modellbewertung & Regression"
+      },
+      "checklistItems": [
+        {
+          "id": "ki-ki-chk-ho1",
+          "text": "Ich kann vier typische Hyperparameter eines Entscheidungsbaums nennen.",
+          "category": "Hyperparameter"
+        },
+        {
+          "id": "ki-ki-chk-ho2",
+          "text": "Ich kann erklären, wofür Trainings-, Validierungs- und Testdaten jeweils genutzt werden.",
+          "category": "Datenaufteilung"
+        },
+        {
+          "id": "ki-ki-chk-ho3",
+          "text": "Ich kann Underfitting und Overfitting anhand von Trainings- und Testgenauigkeit unterscheiden.",
+          "category": "Over-/Underfitting"
+        },
+        {
+          "id": "ki-ki-chk-ho4",
+          "text": "Ich kenne den Unterschied zwischen Klassifikation (Label) und Regression (Zahlenwerte).",
+          "category": "Regression"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "ki-ki-ho-01",
+          "prompt": "Was versteht man beim Maschinellen Lernen unter Hyperparametern wie der maximalen Baumtiefe?",
+          "context": "Achte genau auf den Zeitpunkt, zu dem diese Werte festgelegt werden.",
+          "interactionType": "choice",
+          "options": [
+            "Die endgültigen Vorhersage-Label für komplett neue Testdaten",
+            "Die Messwerte, die das Modell selbstständig beim Training lernt",
+            "Einstellungen, die vor dem eigentlichen Lernprozess festgelegt werden",
+            "Die falsch klassifizierten Einträge in der fertigen Konfusionsmatrix"
+          ],
+          "correctAnswers": [
+            "Einstellungen, die vor dem eigentlichen Lernprozess festgelegt werden"
+          ],
+          "hint": "Überlege, ob der Mensch diese Rahmenbedingungen vorab einstellt oder ob der Algorithmus sie aus den Trainingsdaten berechnet.",
+          "placeholder": "Passende Definition wählen...",
+          "sampleSolution": "Hyperparameter sind Vorgaben (wie maximale Baumtiefe oder Mindestanzahl im Endknoten), die vor dem eigentlichen Training festgelegt werden."
+        },
+        {
+          "id": "ki-ki-ho-02",
+          "prompt": "Wie heißt der dritte Datensatz neben Trainings- und Testdaten, mit dem du verschiedene Hyperparameter-Werte ausprobierst und optimal einstellst?",
+          "context": "Notiere den genauen Fachbegriff aus der Datenaufteilung.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Validierungsdaten",
+            "die Validierungsdaten",
+            "Validierungsdatensatz",
+            "Validierungsmenge"
+          ],
+          "hint": "Der Begriff leitet sich vom Prüfen und Bestätigen guter Modell-Einstellungen ab, bevor die endgültigen Testdaten genutzt werden.",
+          "placeholder": "Fachbegriff eingeben...",
+          "sampleSolution": "Validierungsdaten (mit ihnen werden die Hyperparameter optimiert, sodass die eigentlichen Testdaten für die Endprüfung unberührt bleiben)."
+        },
+        {
+          "id": "ki-ki-ho-03",
+          "prompt": "Welcher dieser vier Punkte ist KEIN typischer Hyperparameter eines Entscheidungsbaums?",
+          "context": "Prüfe, welche Größe zu den Daten selbst gehört und nicht zu den Einstellungen des Baums.",
+          "interactionType": "choice",
+          "options": [
+            "Maximale Tiefe des Entscheidungsbaums",
+            "Minimale Anzahl von Daten in einem Endknoten",
+            "Binäre Aufspaltung bei Zahlenwerten erzwingen",
+            "Tatsächliches Label der einzelnen Testdaten"
+          ],
+          "correctAnswers": [
+            "Tatsächliches Label der einzelnen Testdaten"
+          ],
+          "hint": "Drei der Optionen steuern die Struktur des Baums vor dem Training; eine Option beschreibt lediglich eine Eigenschaft der Daten.",
+          "placeholder": "Nicht passenden Punkt wählen...",
+          "sampleSolution": "Das tatsächliche Label der Testdaten ist Teil des Datensatzes, kein einstellbarer Hyperparameter des Baums."
+        },
+        {
+          "id": "ki-ki-ho-04",
+          "prompt": "Ein Entscheidungsbaum darf maximal die Tiefe 1 haben. Er erreicht nur 58 % Genauigkeit auf den Trainingsdaten und 55 % auf den Testdaten. Welches Problem liegt vor?",
+          "context": "Beachte, dass beide Genauigkeitswerte deutlich zu niedrig sind.",
+          "interactionType": "choice",
+          "options": [
+            "Overfitting, weil der Baum die Trainingsdaten auswendig lernt",
+            "Underfitting, weil der Baum zu grob ist und Muster nicht erfasst",
+            "Perfekte Anpassung, weil beide Werte fast gleich groß ausfallen",
+            "Regression, weil statt ganzer Zahlen nur Prozentwerte herauskommen"
+          ],
+          "correctAnswers": [
+            "Underfitting, weil der Baum zu grob ist und Muster nicht erfasst"
+          ],
+          "hint": "Wenn ein Modell zu stark begrenzt wird, kann es nicht einmal die Trainingsdaten vernünftig abbilden.",
+          "placeholder": "Passendes Problem wählen...",
+          "sampleSolution": "Underfitting: Der Baum ist zu stark begrenzt, lernt die Zusammenhänge nicht genau genug und schneidet sowohl bei Trainings- als auch bei Testdaten schwach ab."
+        },
+        {
+          "id": "ki-ki-ho-05",
+          "prompt": "Für einen Passagier-Datensatz wird ein extrem tiefer Entscheidungsbaum ohne Tiefenbegrenzung trainiert. Er erreicht 99 % Genauigkeit auf den Trainingsdaten, fällt aber auf den Testdaten auf 66 % ab. Was ist passiert?",
+          "context": "Vergleiche den großen Unterschied zwischen Trainings- und Testgenauigkeit.",
+          "interactionType": "choice",
+          "options": [
+            "Overfitting: Das Modell lernt Zufallsdetails der Trainingsdaten auswendig",
+            "Underfitting: Das Modell hat zu wenige Verzweigungen für die Datenmenge",
+            "Datenfehler: Trainings- und Testdaten dürfen niemals verschiedene Werte haben",
+            "Abduktion: Der Baum leitet aus bekannten Wirkungen falsche Ursachen ab"
+          ],
+          "correctAnswers": [
+            "Overfitting: Das Modell lernt Zufallsdetails der Trainingsdaten auswendig"
+          ],
+          "hint": "Ein fast perfektes Trainingsergebnis bei gleichzeitig schlechten Testwerten ist das klassische Warnzeichen für Überanpassung.",
+          "placeholder": "Passende Diagnose wählen...",
+          "sampleSolution": "Overfitting (Überanpassung): Der unbegrenzte Baum lernt sogar Zufallsrauschen und Einzelheiten der Trainingsdaten auswendig und verallgemeinert schlecht auf neue Testdaten."
+        },
+        {
+          "id": "ki-ki-ho-06",
+          "prompt": "Was ist notwendig, sobald du einen Hyperparameter wie die maximale Baumtiefe geändert hast?",
+          "context": "Überlege, wie sich die neue Vorgabe auf das bestehende Modell auswirkt.",
+          "interactionType": "choice",
+          "options": [
+            "Die alten Testdaten direkt als neue Trainingsdaten verwenden",
+            "Gar nichts, denn der bestehende Baum passt sich von selbst an",
+            "Eine erneute Lernphase starten und das Modell neu trainieren",
+            "Alle Trainingsdaten löschen und auf unüberwachtes Lernen wechseln"
+          ],
+          "correctAnswers": [
+            "Eine erneute Lernphase starten und das Modell neu trainieren"
+          ],
+          "hint": "Hyperparameter legen die Regeln für den Bau des Baums fest – ein schon gebauter Baum ändert sich dadurch nicht automatisch.",
+          "placeholder": "Notwendigen Schritt wählen...",
+          "sampleSolution": "Nach jeder Anpassung der Hyperparameter ist eine erneute Lernphase (neues Training) nötig, um den neuen Baum zu erstellen und zu bewerten."
+        },
+        {
+          "id": "ki-ki-ho-07",
+          "prompt": "Eine Eisdiele möchte anhand der Tagestemperatur den erwarteten Tagesumsatz in Euro vorhersagen. Welche Art von Lernaufgabe liegt vor?",
+          "context": "Prüfe, ob feste Kategorien oder fortlaufende Zahlenwerte vorhergesagt werden.",
+          "interactionType": "choice",
+          "options": [
+            "Unüberwachtes Clustering",
+            "Wissensbasierte Deduktion",
+            "Binäre Klassifikation",
+            "Numerische Regression"
+          ],
+          "correctAnswers": [
+            "Numerische Regression"
+          ],
+          "hint": "Immer wenn keine festen Klassen-Label, sondern stufenlose Zahlenwerte prognostiziert werden, hat das Verfahren einen eigenen Namen.",
+          "placeholder": "Lernaufgabe auswählen...",
+          "sampleSolution": "Regression: Wenn keine festen Kategorien (Label), sondern kontinuierliche Zahlenwerte wie ein Umsatz in Euro vorhergesagt werden, spricht man von Regression."
+        },
+        {
+          "id": "ki-ki-ho-08",
+          "prompt": "Woran erkennst du bei einer Umsatzprognose mit einem Regressionsbaum, dass eine zu große Baumtiefe zu starker Überanpassung führt?",
+          "context": "Vergleiche die Vorhersagekurve an den bekannten Trainingstagen mit neuen Testtagen.",
+          "interactionType": "choice",
+          "options": [
+            "Die Prognose weicht schon auf den Trainingsdaten überall sehr stark ab",
+            "Sie trifft Trainingstage exakt, liegt aber bei neuen Testtagen daneben",
+            "Sie gibt für jede beliebige Temperatur denselben Durchschnittswert aus",
+            "Sie kann gar keine Euro-Beträge mehr ausgeben, sondern nur noch Label"
+          ],
+          "correctAnswers": [
+            "Sie trifft Trainingstage exakt, liegt aber bei neuen Testtagen daneben"
+          ],
+          "hint": "Überlege, was passiert, wenn der Baum für fast jeden einzelnen Trainingstag eine eigene Stufe bildet.",
+          "placeholder": "Passendes Merkmal wählen...",
+          "sampleSolution": "Bei zu großer Baumtiefe bildet der Regressionsbaum jeden einzelnen Trainingstag zackig nach, verfehlt aber die allgemeine Tendenz bei neuen Testdaten."
+        },
+        {
+          "id": "ki-ki-ho-09",
+          "prompt": "Bringe die Bausteine in die richtige Reihenfolge, um das Kernproblem von Overfitting bei Entscheidungsbäumen zusammenzufassen.",
+          "context": "Formuliere einen vollständigen Aussagesatz.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "auswendig",
+            "baum",
+            "bei neuen",
+            "die trainingsdaten",
+            "ein zu tiefer",
+            "lernt",
+            "testdaten",
+            "und versagt"
+          ],
+          "correctAnswers": [
+            "ein zu tiefer baum lernt die trainingsdaten auswendig und versagt bei neuen testdaten"
+          ],
+          "hint": "Starte mit dem zu tiefen Baum als Satzanfang und beschreibe zuerst das Auswendiglernen und danach die Folge für neue Daten.",
+          "placeholder": "Bausteine ordnen...",
+          "sampleSolution": "Ein zu tiefer Baum lernt die Trainingsdaten auswendig und versagt bei neuen Testdaten."
+        }
+      ]
+    },
+    {
+      "id": "ki-ki-entscheidungsbaum-labor",
+      "topicSlug": "ki-entscheidungsbaum-labor",
+      "date": "01.01.2026",
+      "title": "Entscheidungsbaum-Labor: Interaktiv eigene Bäume bauen (App-Sicherheitscheck)",
+      "subject": "Informatik",
+      "topic": "Entscheidungsbaum-Labor",
+      "dateBadge": "Teil 6: Interaktives Baum-Labor",
+      "description": "Statt nur anzukreuzen baust du hier echte Entscheidungsbäume selbst zusammen: Zähle Teilgruppen direkt in interaktiven Informationsgewinn-Tabellen aus und konstruiere anschließend komplette Bäume für das neue Beispiel „App-Sicherheitscheck“, ein Outdoor-Turnier und den Fisch-Datensatz.",
+      "type": "input",
+      "readingText": {
+        "title": "Spickzettel: Vom Datensatz zum eigenen Entscheidungsbaum",
+        "content": "So gehst du bei jedem neuen Datensatz Schritt für Schritt vor:\n\n1. TABELLE FÜR JEDES ATTRIBUT AUSFÜLLEN\n   • Zähle zuerst die Fehler VOR dem Aufteilen (Anzahl der kleineren Klasse im gesamten Datensatz).\n   • Teile die Daten nach einem Attribut in seine zwei Zweige auf.\n   • Zähle in jedem Zweig, wie viele Daten zu Label 1 und zu Label 2 gehören.\n   • Fehler im Zweig = immer die kleinere der beiden Zahlen!\n   • Gesamtfehler = Fehler Zweig 1 + Fehler Zweig 2.\n   • Informationsgewinn = Fehler vorher − Gesamtfehler.\n\n2. BAUM INTERAKTIV ZUSAMMENBAUEN\n   • An die Wurzel kommt das Attribut mit dem größten Informationsgewinn (kleinster Gesamtfehler).\n   • Danach schaust du dir jeden Zweig getrennt an:\n     – Haben alle Daten im Zweig dasselbe Label? → Sofort ein BLATT setzen!\n     – Sind noch beide Labels gemischt? → Nächstes bestes Attribut wählen und weiter aufteilen!\n\n3. IRRELEVANTE ATTRIBUTE ERKENNEN\n   • Ein Merkmal wie „Speichergröße“ bei Apps oder „Flossenfarbe“ bei Fischen liefert oft Informationsgewinn 0 – es taucht im fertigen Baum gar nicht auf!",
+        "source": "Informatik • Interaktives Entscheidungsbaum-Labor"
+      },
+      "checklistItems": [
+        {
+          "id": "ki-ki-chk-ebl1",
+          "text": "Ich kann zu einem neuen Datensatz die komplette Informationsgewinn-Tabelle fehlerfrei ausfüllen.",
+          "category": "Split-Tabellen"
+        },
+        {
+          "id": "ki-ki-chk-ebl2",
+          "text": "Ich kann das beste Wurzelattribut direkt aus mehreren Split-Tabellen herausfinden.",
+          "category": "Wurzelwahl"
+        },
+        {
+          "id": "ki-ki-chk-ebl3",
+          "text": "Ich kann im Baukasten einen kompletten mehrstufigen Entscheidungsbaum bis zu allen reinen Blättern aufbauen.",
+          "category": "Baum-Baukasten"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "ki-ki-ebl-01",
+          "prompt": "Eigenes Beispiel App-Sicherheitscheck (10 Apps): Fülle die interaktive Informationsgewinn-Tabelle für das Attribut „Quelle“ (Store vs. Web) vollständig aus.",
+          "context": "Hake beim Auszählen jede App in der Tabelle oben ab, damit du dich nicht verzählst.",
+          "interactionType": "split_table",
+          "splitTable": {
+            "attributeName": "Quelle",
+            "labels": [
+              "sicher",
+              "verdächtig"
+            ],
+            "branchValues": [
+              "Store",
+              "Web"
+            ],
+            "dataset": {
+              "title": "Trainingsdaten: App-Sicherheitscheck (10 Apps)",
+              "headers": [
+                "App",
+                "Quelle",
+                "Berechtigungen",
+                "Bewertungen",
+                "Speichergröße",
+                "Label"
+              ],
+              "rows": [
+                [
+                  "App 1",
+                  "Store",
+                  "wenige",
+                  "echt",
+                  "klein",
+                  "sicher"
+                ],
+                [
+                  "App 2",
+                  "Store",
+                  "wenige",
+                  "auffällig",
+                  "groß",
+                  "sicher"
+                ],
+                [
+                  "App 3",
+                  "Store",
+                  "wenige",
+                  "echt",
+                  "klein",
+                  "sicher"
+                ],
+                [
+                  "App 4",
+                  "Store",
+                  "wenige",
+                  "auffällig",
+                  "groß",
+                  "sicher"
+                ],
+                [
+                  "App 5",
+                  "Store",
+                  "alle",
+                  "echt",
+                  "klein",
+                  "verdächtig"
+                ],
+                [
+                  "App 6",
+                  "Web",
+                  "alle",
+                  "echt",
+                  "groß",
+                  "sicher"
+                ],
+                [
+                  "App 7",
+                  "Web",
+                  "wenige",
+                  "auffällig",
+                  "klein",
+                  "verdächtig"
+                ],
+                [
+                  "App 8",
+                  "Web",
+                  "alle",
+                  "auffällig",
+                  "groß",
+                  "verdächtig"
+                ],
+                [
+                  "App 9",
+                  "Web",
+                  "wenige",
+                  "auffällig",
+                  "groß",
+                  "verdächtig"
+                ],
+                [
+                  "App 10",
+                  "Web",
+                  "alle",
+                  "auffällig",
+                  "groß",
+                  "verdächtig"
+                ]
+              ]
+            }
+          },
+          "correctAnswers": [
+            "before=5; r1=4/1/1; r2=1/4/1; gesamt=2; ig=3"
+          ],
+          "hint": "Zähle zuerst alle sicheren und verdächtigen Apps im Gesamtdatensatz. Teile dann in die fünf Store-Apps und die fünf Web-Apps auf und nimm in jeder Zeile die kleinere Zahl als Fehler.",
+          "sampleSolution": "Gesamt (10 Apps): 5 sicher, 5 verdächtig → Fehler vor Aufteilen = 5.\n• Store (Apps 1–5): 4 sicher, 1 verdächtig → Fehler = 1\n• Web (Apps 6–10): 1 sicher, 4 verdächtig → Fehler = 1\nGesamtfehler = 1 + 1 = 2\nInformationsgewinn = 5 − 2 = 3."
+        },
+        {
+          "id": "ki-ki-ebl-02",
+          "prompt": "Vergleichs-Tabelle am App-Datensatz: Fülle jetzt die Informationsgewinn-Tabelle für das Attribut „Berechtigungen“ (wenige vs. alle) aus.",
+          "context": "So siehst du direkt, ob dieses Merkmal besser oder schlechter trennt als die Herkunft.",
+          "interactionType": "split_table",
+          "splitTable": {
+            "attributeName": "Berechtigungen",
+            "labels": [
+              "sicher",
+              "verdächtig"
+            ],
+            "branchValues": [
+              "wenige",
+              "alle"
+            ],
+            "dataset": {
+              "title": "Trainingsdaten: App-Sicherheitscheck (10 Apps)",
+              "headers": [
+                "App",
+                "Quelle",
+                "Berechtigungen",
+                "Bewertungen",
+                "Speichergröße",
+                "Label"
+              ],
+              "rows": [
+                [
+                  "App 1",
+                  "Store",
+                  "wenige",
+                  "echt",
+                  "klein",
+                  "sicher"
+                ],
+                [
+                  "App 2",
+                  "Store",
+                  "wenige",
+                  "auffällig",
+                  "groß",
+                  "sicher"
+                ],
+                [
+                  "App 3",
+                  "Store",
+                  "wenige",
+                  "echt",
+                  "klein",
+                  "sicher"
+                ],
+                [
+                  "App 4",
+                  "Store",
+                  "wenige",
+                  "auffällig",
+                  "groß",
+                  "sicher"
+                ],
+                [
+                  "App 5",
+                  "Store",
+                  "alle",
+                  "echt",
+                  "klein",
+                  "verdächtig"
+                ],
+                [
+                  "App 6",
+                  "Web",
+                  "alle",
+                  "echt",
+                  "groß",
+                  "sicher"
+                ],
+                [
+                  "App 7",
+                  "Web",
+                  "wenige",
+                  "auffällig",
+                  "klein",
+                  "verdächtig"
+                ],
+                [
+                  "App 8",
+                  "Web",
+                  "alle",
+                  "auffällig",
+                  "groß",
+                  "verdächtig"
+                ],
+                [
+                  "App 9",
+                  "Web",
+                  "wenige",
+                  "auffällig",
+                  "groß",
+                  "verdächtig"
+                ],
+                [
+                  "App 10",
+                  "Web",
+                  "alle",
+                  "auffällig",
+                  "groß",
+                  "verdächtig"
+                ]
+              ]
+            }
+          },
+          "correctAnswers": [
+            "before=5; r1=4/2/2; r2=1/3/1; gesamt=3; ig=2"
+          ],
+          "hint": "Zähle alle Apps mit wenigen Zugriffen getrennt von denen mit allen Zugriffen. Vergiss bei „wenige“ die beiden Web-Apps nicht!",
+          "sampleSolution": "Fehler vor Aufteilen = 5.\n• wenige (Apps 1, 2, 3, 4, 7, 9): 4 sicher, 2 verdächtig → Fehler = 2\n• alle (Apps 5, 6, 8, 10): 1 sicher, 3 verdächtig → Fehler = 1\nGesamtfehler = 2 + 1 = 3\nInformationsgewinn = 5 − 3 = 2."
+        },
+        {
+          "id": "ki-ki-ebl-03",
+          "prompt": "Rausch-Attribut testen: Fülle die Informationsgewinn-Tabelle für das Merkmal „Speichergröße“ (klein vs. groß) aus und prüfe, ob es überhaupt beim Trennen hilft.",
+          "context": "Achte genau darauf, wie sich sichere und verdächtige Apps auf klein und groß verteilen.",
+          "interactionType": "split_table",
+          "splitTable": {
+            "attributeName": "Speichergröße",
+            "labels": [
+              "sicher",
+              "verdächtig"
+            ],
+            "branchValues": [
+              "klein",
+              "groß"
+            ],
+            "dataset": {
+              "title": "Trainingsdaten: App-Sicherheitscheck (10 Apps)",
+              "headers": [
+                "App",
+                "Quelle",
+                "Berechtigungen",
+                "Bewertungen",
+                "Speichergröße",
+                "Label"
+              ],
+              "rows": [
+                [
+                  "App 1",
+                  "Store",
+                  "wenige",
+                  "echt",
+                  "klein",
+                  "sicher"
+                ],
+                [
+                  "App 2",
+                  "Store",
+                  "wenige",
+                  "auffällig",
+                  "groß",
+                  "sicher"
+                ],
+                [
+                  "App 3",
+                  "Store",
+                  "wenige",
+                  "echt",
+                  "klein",
+                  "sicher"
+                ],
+                [
+                  "App 4",
+                  "Store",
+                  "wenige",
+                  "auffällig",
+                  "groß",
+                  "sicher"
+                ],
+                [
+                  "App 5",
+                  "Store",
+                  "alle",
+                  "echt",
+                  "klein",
+                  "verdächtig"
+                ],
+                [
+                  "App 6",
+                  "Web",
+                  "alle",
+                  "echt",
+                  "groß",
+                  "sicher"
+                ],
+                [
+                  "App 7",
+                  "Web",
+                  "wenige",
+                  "auffällig",
+                  "klein",
+                  "verdächtig"
+                ],
+                [
+                  "App 8",
+                  "Web",
+                  "alle",
+                  "auffällig",
+                  "groß",
+                  "verdächtig"
+                ],
+                [
+                  "App 9",
+                  "Web",
+                  "wenige",
+                  "auffällig",
+                  "groß",
+                  "verdächtig"
+                ],
+                [
+                  "App 10",
+                  "Web",
+                  "alle",
+                  "auffällig",
+                  "groß",
+                  "verdächtig"
+                ]
+              ]
+            }
+          },
+          "correctAnswers": [
+            "before=5; r1=2/2/2; r2=3/3/3; gesamt=5; ig=0"
+          ],
+          "hint": "Wenn in beiden Teilgruppen genau gleich viele sichere wie verdächtige Apps liegen, sinkt die Fehlerzahl überhaupt nicht.",
+          "sampleSolution": "Fehler vor Aufteilen = 5.\n• klein (Apps 1, 3, 5, 7): 2 sicher, 2 verdächtig → Fehler = 2\n• groß (Apps 2, 4, 6, 8, 9, 10): 3 sicher, 3 verdächtig → Fehler = 3\nGesamtfehler = 2 + 3 = 5\nInformationsgewinn = 5 − 5 = 0 (völlig nutzloses Merkmal!)."
+        },
+        {
+          "id": "ki-ki-ebl-04",
+          "prompt": "Interaktiver Baum-Baukasten (App-Sicherheitscheck): Baue jetzt den kompletten optimalen Entscheidungsbaum für die 10 Trainings-Apps selbst zusammen!",
+          "context": "Klicke auf einen Knoten, wähle das beste Attribut zum Aufteilen und setze reine Blatt-Label, sobald eine Teilgruppe fehlerfrei getrennt ist.",
+          "interactionType": "decision_tree",
+          "decisionTree": {
+            "attributes": [
+              {
+                "name": "Quelle",
+                "branches": [
+                  "Store",
+                  "Web"
+                ]
+              },
+              {
+                "name": "Berechtigungen",
+                "branches": [
+                  "wenige",
+                  "alle"
+                ]
+              },
+              {
+                "name": "Bewertungen",
+                "branches": [
+                  "echt",
+                  "auffällig"
+                ]
+              },
+              {
+                "name": "Speichergröße",
+                "branches": [
+                  "klein",
+                  "groß"
+                ]
+              }
+            ],
+            "labels": [
+              "sicher",
+              "verdächtig"
+            ],
+            "maxDepth": 3,
+            "dataset": {
+              "title": "Trainingsdaten: App-Sicherheitscheck (10 Apps)",
+              "headers": [
+                "App",
+                "Quelle",
+                "Berechtigungen",
+                "Bewertungen",
+                "Speichergröße",
+                "Label"
+              ],
+              "rows": [
+                [
+                  "App 1",
+                  "Store",
+                  "wenige",
+                  "echt",
+                  "klein",
+                  "sicher"
+                ],
+                [
+                  "App 2",
+                  "Store",
+                  "wenige",
+                  "auffällig",
+                  "groß",
+                  "sicher"
+                ],
+                [
+                  "App 3",
+                  "Store",
+                  "wenige",
+                  "echt",
+                  "klein",
+                  "sicher"
+                ],
+                [
+                  "App 4",
+                  "Store",
+                  "wenige",
+                  "auffällig",
+                  "groß",
+                  "sicher"
+                ],
+                [
+                  "App 5",
+                  "Store",
+                  "alle",
+                  "echt",
+                  "klein",
+                  "verdächtig"
+                ],
+                [
+                  "App 6",
+                  "Web",
+                  "alle",
+                  "echt",
+                  "groß",
+                  "sicher"
+                ],
+                [
+                  "App 7",
+                  "Web",
+                  "wenige",
+                  "auffällig",
+                  "klein",
+                  "verdächtig"
+                ],
+                [
+                  "App 8",
+                  "Web",
+                  "alle",
+                  "auffällig",
+                  "groß",
+                  "verdächtig"
+                ],
+                [
+                  "App 9",
+                  "Web",
+                  "wenige",
+                  "auffällig",
+                  "groß",
+                  "verdächtig"
+                ],
+                [
+                  "App 10",
+                  "Web",
+                  "alle",
+                  "auffällig",
+                  "groß",
+                  "verdächtig"
+                ]
+              ]
+            }
+          },
+          "correctAnswers": [
+            "Quelle(Store -> Berechtigungen(wenige -> sicher | alle -> verdächtig) | Web -> Bewertungen(echt -> sicher | auffällig -> verdächtig))"
+          ],
+          "hint": "Wähle als Wurzel das Attribut mit dem größten Informationsgewinn. Prüfe dann für die fünf Store-Apps und für die fünf Web-Apps jeweils getrennt, welches Merkmal sofort fehlerfrei trennt.",
+          "sampleSolution": "Optimaler Entscheidungsbaum:\n• Wurzel: Quelle (IG = 3)\n  – Store (Apps 1–5) → Attribut Berechtigungen (0 Fehler):\n    • wenige → sicher (Apps 1–4)\n    • alle → verdächtig (App 5)\n  – Web (Apps 6–10) → Attribut Bewertungen (0 Fehler):\n    • echt → sicher (App 6)\n    • auffällig → verdächtig (Apps 7–10)"
+        },
+        {
+          "id": "ki-ki-ebl-05",
+          "prompt": "Zweites eigenes Beispiel (Outdoor-Turnier, 8 Spieltage): Baue den optimalen Entscheidungsbaum, der vorhersagt, ob ein Spieltag „gespielt“ oder „abgesagt“ wird.",
+          "context": "Achtung: Ein Zweig an der Wurzel ist sofort komplett rein und braucht keine weitere Verzweigung!",
+          "interactionType": "decision_tree",
+          "decisionTree": {
+            "attributes": [
+              {
+                "name": "Wetter",
+                "branches": [
+                  "sonnig",
+                  "Regen"
+                ]
+              },
+              {
+                "name": "Wind",
+                "branches": [
+                  "ruhig",
+                  "Sturm"
+                ]
+              },
+              {
+                "name": "Platz",
+                "branches": [
+                  "trocken",
+                  "nass"
+                ]
+              }
+            ],
+            "labels": [
+              "gespielt",
+              "abgesagt"
+            ],
+            "maxDepth": 3,
+            "dataset": {
+              "title": "Trainingsdaten: Outdoor-Turnier (8 Spieltage)",
+              "headers": [
+                "Tag",
+                "Wetter",
+                "Wind",
+                "Platz",
+                "Label"
+              ],
+              "rows": [
+                [
+                  "Tag 1",
+                  "sonnig",
+                  "ruhig",
+                  "trocken",
+                  "gespielt"
+                ],
+                [
+                  "Tag 2",
+                  "sonnig",
+                  "Sturm",
+                  "nass",
+                  "gespielt"
+                ],
+                [
+                  "Tag 3",
+                  "sonnig",
+                  "ruhig",
+                  "nass",
+                  "gespielt"
+                ],
+                [
+                  "Tag 4",
+                  "sonnig",
+                  "Sturm",
+                  "trocken",
+                  "gespielt"
+                ],
+                [
+                  "Tag 5",
+                  "Regen",
+                  "ruhig",
+                  "trocken",
+                  "gespielt"
+                ],
+                [
+                  "Tag 6",
+                  "Regen",
+                  "Sturm",
+                  "nass",
+                  "abgesagt"
+                ],
+                [
+                  "Tag 7",
+                  "Regen",
+                  "ruhig",
+                  "nass",
+                  "abgesagt"
+                ],
+                [
+                  "Tag 8",
+                  "Regen",
+                  "Sturm",
+                  "nass",
+                  "abgesagt"
+                ]
+              ]
+            }
+          },
+          "correctAnswers": [
+            "Wetter(sonnig -> gespielt | Regen -> Platz(trocken -> gespielt | nass -> abgesagt))"
+          ],
+          "hint": "Vergleiche zuerst die Fehlerzahlen für die drei Merkmale an der Wurzel. Sobald alle Tage eines Zweigs dasselbe Ergebnis haben, setze direkt das Blatt-Label statt weiter aufzuteilen.",
+          "sampleSolution": "Optimaler Entscheidungsbaum (Tiefe 2):\n• Wurzel: Wetter (Fehler vor Aufteilen = 3 → nach Aufteilen = 1, IG = 2)\n  – sonnig (Tage 1–4): alle 4 gespielt → sofort reines Blatt „gespielt“\n  – Regen (Tage 5–8): Attribut Platz trennt fehlerfrei:\n    • trocken → gespielt (Tag 5)\n    • nass → abgesagt (Tage 6–8)"
+        },
+        {
+          "id": "ki-ki-ebl-06",
+          "prompt": "Meisterprüfung im Baum-Baukasten (9 Tiefseefische): Baue den vollständigen Entscheidungsbaum für alle 9 Trainingsfische jetzt selbstständig interaktiv zusammen!",
+          "context": "Im blauen Zweig gibt es zwei gleichwertige Reihenfolgen – der Baukasten erkennt beide als richtig.",
+          "interactionType": "decision_tree",
+          "decisionTree": {
+            "attributes": [
+              {
+                "name": "Schuppenfarbe",
+                "branches": [
+                  "blau",
+                  "orange"
+                ]
+              },
+              {
+                "name": "Muster",
+                "branches": [
+                  "Punkte",
+                  "ohne Punkte"
+                ]
+              },
+              {
+                "name": "Bauchfarbe",
+                "branches": [
+                  "schwarz",
+                  "weiß"
+                ]
+              },
+              {
+                "name": "Flossenfarbe",
+                "branches": [
+                  "rot",
+                  "gelb"
+                ]
+              }
+            ],
+            "labels": [
+              "friedlich",
+              "feindselig"
+            ],
+            "maxDepth": 3,
+            "dataset": {
+              "title": "Trainingsdaten: Tiefseefische (9 Fische)",
+              "headers": [
+                "Fisch",
+                "Schuppenfarbe",
+                "Muster",
+                "Bauchfarbe",
+                "Flossenfarbe",
+                "Label"
+              ],
+              "rows": [
+                [
+                  "T1",
+                  "orange",
+                  "ohne Punkte",
+                  "weiß",
+                  "gelb",
+                  "feindselig"
+                ],
+                [
+                  "T2",
+                  "orange",
+                  "ohne Punkte",
+                  "weiß",
+                  "rot",
+                  "feindselig"
+                ],
+                [
+                  "T3",
+                  "blau",
+                  "Punkte",
+                  "schwarz",
+                  "gelb",
+                  "feindselig"
+                ],
+                [
+                  "T4",
+                  "orange",
+                  "Punkte",
+                  "weiß",
+                  "gelb",
+                  "feindselig"
+                ],
+                [
+                  "T5",
+                  "blau",
+                  "Punkte",
+                  "schwarz",
+                  "rot",
+                  "feindselig"
+                ],
+                [
+                  "T6",
+                  "blau",
+                  "Punkte",
+                  "weiß",
+                  "rot",
+                  "friedlich"
+                ],
+                [
+                  "T7",
+                  "blau",
+                  "ohne Punkte",
+                  "schwarz",
+                  "gelb",
+                  "friedlich"
+                ],
+                [
+                  "T8",
+                  "orange",
+                  "Punkte",
+                  "schwarz",
+                  "rot",
+                  "friedlich"
+                ],
+                [
+                  "T9",
+                  "blau",
+                  "ohne Punkte",
+                  "weiß",
+                  "gelb",
+                  "friedlich"
+                ]
+              ]
+            }
+          },
+          "correctAnswers": [
+            "Schuppenfarbe(blau -> Muster(Punkte -> Bauchfarbe(schwarz -> feindselig | weiß -> friedlich) | ohne Punkte -> friedlich) | orange -> Bauchfarbe(schwarz -> friedlich | weiß -> feindselig))",
+            "Schuppenfarbe(blau -> Bauchfarbe(schwarz -> Muster(Punkte -> feindselig | ohne Punkte -> friedlich) | weiß -> friedlich) | orange -> Bauchfarbe(schwarz -> friedlich | weiß -> feindselig))"
+          ],
+          "hint": "Starte mit dem einzigen Attribut, das an der Wurzel Informationsgewinn größer 0 hat. Teile dann den orangen Zweig mit einem Schritt und den blauen Zweig mit zwei Merkmalen bis alle Blätter rein sind.",
+          "sampleSolution": "Vollständiger Fisch-Baum:\n• Wurzel: Schuppenfarbe\n  – orange → Bauchfarbe: schwarz → friedlich | weiß → feindselig\n  – blau → entweder erst Muster (ohne Punkte → friedlich | Punkte → Bauchfarbe: schwarz → feindselig, weiß → friedlich)\n           ODER erst Bauchfarbe (weiß → friedlich | schwarz → Muster: ohne Punkte → friedlich, Punkte → feindselig)."
+        },
+        {
+          "id": "ki-ki-ebl-07",
+          "prompt": "Bringe die Bausteine in die richtige Reihenfolge, um die wichtigste Abbruchbedingung beim Aufbau eines Entscheidungsbaums festzuhalten.",
+          "context": "Formuliere den Merksatz vollständig.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "alle daten",
+            "blatt",
+            "darin",
+            "das gleiche",
+            "ein knoten",
+            "label tragen",
+            "sobald",
+            "wird zum"
+          ],
+          "correctAnswers": [
+            "ein knoten wird zum blatt sobald alle daten darin das gleiche label tragen"
+          ],
+          "hint": "Beginne damit, was aus einem Knoten wird, und schließe die Bedingung für die enthaltenen Daten an.",
+          "placeholder": "Bausteine ordnen...",
+          "sampleSolution": "Ein Knoten wird zum Blatt, sobald alle Daten darin das gleiche Label tragen."
+        },
+        {
+          "id": "ki-ki-ebl-08",
+          "prompt": "Anwendung auf eine neue App: Im fertigen App-Baum gilt für den Web-Zweig die Regel „Bewertungen echt → sicher, Bewertungen auffällig → verdächtig“. Wie stuft der Baum eine neue App mit Quelle Web, wenigen Berechtigungen, auffälligen Bewertungen und kleiner Speichergröße ein?",
+          "context": "Trage das vorhergesagte Label als einzelnes Wort ein.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "verdächtig",
+            "als verdächtig",
+            "verdaechtig"
+          ],
+          "hint": "Folge im Web-Zweig genau dem dort geprüften Merkmal und ignoriere Berechtigungen sowie Speichergröße.",
+          "placeholder": "Vorhergesagtes Label eingeben...",
+          "sampleSolution": "Die App stammt aus dem Web und hat auffällige Bewertungen. Der Baum prüft im Web-Zweig allein die Bewertungen und stuft sie daher als verdächtig ein."
+        }
+      ]
+    },
+    {
+      "id": "ki-ki-konfusionsmatrix-labor",
+      "topicSlug": "ki-konfusionsmatrix-labor",
+      "date": "01.01.2026",
+      "title": "Konfusionsmatrix-Labor: Interaktiv auswerten, Fehler deuten & Genauigkeit prüfen",
+      "subject": "Informatik",
+      "topic": "Konfusionsmatrix-Labor",
+      "dateBadge": "Teil 7: Interaktives Matrix-Labor",
+      "description": "Trainiere die prüfungsrelevante Konfusionsmatrix direkt praktisch: Hake Testdaten aus eigenen Realwelt-Szenarien (App-Check, Fabrik-Bauteilprüfung, Wildtierkamera, Social-Media-Filter) und den Testfischen ab, fülle die 2×2-Matrix interaktiv aus und deute typische Fehlerarten.",
+      "type": "input",
+      "readingText": {
+        "title": "Spickzettel: Konfusionsmatrix sicher ausfüllen & kritisch bewerten",
+        "content": "1. ZEILEN UND SPALTEN NIEMALS VERWECHSELN\n   • ZEILE = Tatsächliches Label (die echte Wahrheit aus den Testdaten).\n   • SPALTE = Berechnetes Label (was dein Entscheidungsbaum vorhergesagt hat).\n   • Kontrolltrick: Die Summe aller 4 Felder muss exakt gleich der Gesamtanzahl der Testdaten sein!\n\n2. HAUPTDIAGONALE VS. FEHLERFELDER\n   • Hauptdiagonale (oben links & unten rechts): Richtig klassifizierte Daten.\n   • Nebendiagonale (oben rechts & unten links): Fehlklassifikationen.\n   • Genauigkeit (Accuracy) = (Summe der Hauptdiagonale) : (Gesamtanzahl aller Testdaten).\n\n3. WARUM REICHT DIE GENAUIGKEIT ALLEIN OFT NICHT?\n   • Nicht jeder Fehler wiegt gleich schwer! Beispiel App-Sicherheit oder Defektprüfung:\n     – Eine gefährliche App als „sicher“ durchzulassen ist viel riskanter als eine harmlose App vorsichtshalber zu warnen.\n   • Falle bei unausgeglichenen Daten (95 % einwandfrei, 5 % defekt): Eine KI, die blind immer „einwandfrei“ rät, erreicht 95 % Genauigkeit – erkennt aber 0 % der echten Defekte! Erst der Blick in die Konfusionsmatrix entlarvt diesen Schwachpunkt.",
+        "source": "Informatik • Interaktives Konfusionsmatrix-Labor"
+      },
+      "checklistItems": [
+        {
+          "id": "ki-ki-chk-kml1",
+          "text": "Ich ordne tatsächliche Label immer den Zeilen und vorhergesagte Label immer den Spalten zu.",
+          "category": "Aufbau"
+        },
+        {
+          "id": "ki-ki-chk-kml2",
+          "text": "Ich kann Testdaten selbst durch gegebene Baum-Regeln laufen lassen und direkt in die 2×2-Matrix eintragen.",
+          "category": "Praxis"
+        },
+        {
+          "id": "ki-ki-chk-kml3",
+          "text": "Ich kann fehlende Felder einer Konfusionsmatrix aus Zeilen- und Spaltensummen sicher ergänzen.",
+          "category": "Summen-Check"
+        },
+        {
+          "id": "ki-ki-chk-kml4",
+          "text": "Ich kann erklären, warum unterschiedliche Fehler verschieden riskant sind und wann hohe Genauigkeit täuscht.",
+          "category": "Bewertung"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "ki-ki-kml-01",
+          "prompt": "App-Sicherheitscheck im Test (8 Test-Apps): Trage alle 8 Prüfergebnisse direkt in die interaktive Konfusionsmatrix ein und berechne die Genauigkeit.",
+          "context": "Hake jede eingetragene App per Klick ab und kontrolliere am Ende die Gesamtsumme 8.",
+          "interactionType": "confusion_matrix",
+          "confusionMatrix": {
+            "labels": [
+              "sicher",
+              "verdächtig"
+            ],
+            "requireAccuracy": true,
+            "testItems": [
+              {
+                "id": "a1",
+                "name": "A1: WetterFix",
+                "actual": "sicher",
+                "predicted": "sicher"
+              },
+              {
+                "id": "a2",
+                "name": "A2: GratisCoins",
+                "actual": "verdächtig",
+                "predicted": "verdächtig"
+              },
+              {
+                "id": "a3",
+                "name": "A3: NotizPlus",
+                "actual": "sicher",
+                "predicted": "sicher"
+              },
+              {
+                "id": "a4",
+                "name": "A4: SchnellKredit",
+                "actual": "verdächtig",
+                "predicted": "sicher"
+              },
+              {
+                "id": "a5",
+                "name": "A5: LernTimer",
+                "actual": "sicher",
+                "predicted": "verdächtig"
+              },
+              {
+                "id": "a6",
+                "name": "A6: FakeBooster",
+                "actual": "verdächtig",
+                "predicted": "verdächtig"
+              },
+              {
+                "id": "a7",
+                "name": "A7: MusikPad",
+                "actual": "sicher",
+                "predicted": "sicher"
+              },
+              {
+                "id": "a8",
+                "name": "A8: FotoWelt",
+                "actual": "sicher",
+                "predicted": "sicher"
+              }
+            ]
+          },
+          "correctAnswers": [
+            "m00=4; m01=1; m10=1; m11=2; acc=75%"
+          ],
+          "hint": "Suche für jede App zuerst die passende Zeile (Tatsächlich) und danach die Spalte (Vorhersage). Teile am Schluss die Summe der beiden grün hinterlegten Felder durch 8.",
+          "sampleSolution": "Konfusionsmatrix (8 Test-Apps):\n• Tatsächlich sicher & berechnet sicher: 4 (A1, A3, A7, A8)\n• Tatsächlich sicher & berechnet verdächtig: 1 (A5)\n• Tatsächlich verdächtig & berechnet sicher: 1 (A4)\n• Tatsächlich verdächtig & berechnet verdächtig: 2 (A2, A6)\n\nGenauigkeit = (4 + 2) / 8 = 6 / 8 = 0,75 = 75 %."
+        },
+        {
+          "id": "ki-ki-kml-02",
+          "prompt": "Eigenes Beispiel Fabrik-Qualitätskontrolle (10 Bauteile): Wende die gegebenen Entscheidungsbaum-Regeln selbst auf jedes Bauteil an, fülle die Konfusionsmatrix aus und berechne die Genauigkeit.",
+          "context": "Bestimme zu jedem Bauteil zuerst die Vorhersage des Baums und vergleiche sie mit dem tatsächlichen Zustand.",
+          "interactionType": "confusion_matrix",
+          "confusionMatrix": {
+            "labels": [
+              "defekt",
+              "einwandfrei"
+            ],
+            "requireAccuracy": true,
+            "treeRulesSummary": [
+              "Prüfe zuerst „Riss“: Ist Riss = ja → Vorhersage: defekt.",
+              "Ist Riss = nein, prüfe „Maß“: Ist Maß = Abweichung → Vorhersage: defekt.",
+              "Ist Riss = nein UND Maß = exakt → Vorhersage: einwandfrei."
+            ],
+            "testItems": [
+              {
+                "id": "b1",
+                "name": "Bauteil B1",
+                "attributes": "Riss: ja · Maß: exakt",
+                "actual": "defekt"
+              },
+              {
+                "id": "b2",
+                "name": "Bauteil B2",
+                "attributes": "Riss: nein · Maß: exakt",
+                "actual": "einwandfrei"
+              },
+              {
+                "id": "b3",
+                "name": "Bauteil B3",
+                "attributes": "Riss: nein · Maß: Abweichung",
+                "actual": "defekt"
+              },
+              {
+                "id": "b4",
+                "name": "Bauteil B4",
+                "attributes": "Riss: nein · Maß: exakt",
+                "actual": "defekt"
+              },
+              {
+                "id": "b5",
+                "name": "Bauteil B5",
+                "attributes": "Riss: nein · Maß: exakt",
+                "actual": "einwandfrei"
+              },
+              {
+                "id": "b6",
+                "name": "Bauteil B6",
+                "attributes": "Riss: ja · Maß: Abweichung",
+                "actual": "defekt"
+              },
+              {
+                "id": "b7",
+                "name": "Bauteil B7",
+                "attributes": "Riss: nein · Maß: Abweichung",
+                "actual": "einwandfrei"
+              },
+              {
+                "id": "b8",
+                "name": "Bauteil B8",
+                "attributes": "Riss: nein · Maß: exakt",
+                "actual": "einwandfrei"
+              },
+              {
+                "id": "b9",
+                "name": "Bauteil B9",
+                "attributes": "Riss: ja · Maß: exakt",
+                "actual": "defekt"
+              },
+              {
+                "id": "b10",
+                "name": "Bauteil B10",
+                "attributes": "Riss: nein · Maß: exakt",
+                "actual": "einwandfrei"
+              }
+            ]
+          },
+          "correctAnswers": [
+            "m00=4; m01=1; m10=1; m11=4; acc=80%"
+          ],
+          "hint": "Nur Bauteile ohne Riss UND mit exaktem Maß werden als einwandfrei vorhergesagt. Achte besonders auf B4 (tatsächlich defekt, aber ohne Riss/Abweichung) und B7.",
+          "sampleSolution": "Vorhersagen des Baums:\n• Richtig defekt (4): B1, B3, B6, B9\n• Übersehener Defekt – tatsächlich defekt, vorhergesagt einwandfrei (1): B4\n• Fehlalarm – tatsächlich einwandfrei, vorhergesagt defekt (1): B7\n• Richtig einwandfrei (4): B2, B5, B8, B10\n\nGenauigkeit = (4 + 4) / 10 = 8 / 10 = 0,8 = 80 %."
+        },
+        {
+          "id": "ki-ki-kml-03",
+          "prompt": "Eigenes Beispiel KI-Wildtierkamera (10 Aufnahmen): Zähle die 10 Kamerabilder (Wolf vs. kein Wolf) in der Konfusionsmatrix aus und berechne die Genauigkeit.",
+          "context": "Prüfe am Ende, ob die Zeilensummen 3 (Wolf) und 7 (kein Wolf) ergeben.",
+          "interactionType": "confusion_matrix",
+          "confusionMatrix": {
+            "labels": [
+              "Wolf",
+              "kein Wolf"
+            ],
+            "requireAccuracy": true,
+            "testItems": [
+              {
+                "id": "k1",
+                "name": "Bild K1 (Waldrand)",
+                "actual": "Wolf",
+                "predicted": "Wolf"
+              },
+              {
+                "id": "k2",
+                "name": "Bild K2 (Reh)",
+                "actual": "kein Wolf",
+                "predicted": "kein Wolf"
+              },
+              {
+                "id": "k3",
+                "name": "Bild K3 (Fuchs im Nebel)",
+                "actual": "kein Wolf",
+                "predicted": "Wolf"
+              },
+              {
+                "id": "k4",
+                "name": "Bild K4 (Rudel)",
+                "actual": "Wolf",
+                "predicted": "Wolf"
+              },
+              {
+                "id": "k5",
+                "name": "Bild K5 (Wildschwein)",
+                "actual": "kein Wolf",
+                "predicted": "kein Wolf"
+              },
+              {
+                "id": "k6",
+                "name": "Bild K6 (Hase)",
+                "actual": "kein Wolf",
+                "predicted": "kein Wolf"
+              },
+              {
+                "id": "k7",
+                "name": "Bild K7 (Nachtsicht)",
+                "actual": "Wolf",
+                "predicted": "Wolf"
+              },
+              {
+                "id": "k8",
+                "name": "Bild K8 (Dachs)",
+                "actual": "kein Wolf",
+                "predicted": "kein Wolf"
+              },
+              {
+                "id": "k9",
+                "name": "Bild K9 (Rehkitz)",
+                "actual": "kein Wolf",
+                "predicted": "kein Wolf"
+              },
+              {
+                "id": "k10",
+                "name": "Bild K10 (leer)",
+                "actual": "kein Wolf",
+                "predicted": "kein Wolf"
+              }
+            ]
+          },
+          "correctAnswers": [
+            "m00=3; m01=0; m10=1; m11=6; acc=90%"
+          ],
+          "hint": "Nur ein einziges Bild (der Fuchs im Nebel) wurde verwechselt. Achte darauf, in welcher Zeile „kein Wolf“ steht!",
+          "sampleSolution": "Konfusionsmatrix (10 Kamerabilder):\n• Tatsächlich Wolf & berechnet Wolf: 3 (K1, K4, K7)\n• Tatsächlich Wolf & berechnet kein Wolf: 0\n• Tatsächlich kein Wolf & berechnet Wolf: 1 (K3)\n• Tatsächlich kein Wolf & berechnet kein Wolf: 6 (K2, K5, K6, K8, K9, K10)\n\nGenauigkeit = (3 + 6) / 10 = 9 / 10 = 0,9 = 90 %."
+        },
+        {
+          "id": "ki-ki-kml-04",
+          "prompt": "Transfer auf die 5 Testfische: Wende die Fisch-Baum-Regeln selbst auf alle 5 Testfische an, trage das Ergebnis interaktiv in die Konfusionsmatrix ein und berechne die Genauigkeit.",
+          "context": "So übst du den gesamten Prüfungsablauf vom Baum über die Matrix bis zur Prozentzahl in einem Durchgang.",
+          "interactionType": "confusion_matrix",
+          "confusionMatrix": {
+            "labels": [
+              "friedlich",
+              "feindselig"
+            ],
+            "requireAccuracy": true,
+            "treeRulesSummary": [
+              "Schuppenfarbe = blau: Nur bei „Punkte UND Bauch schwarz“ → feindselig; sonst → friedlich.",
+              "Schuppenfarbe = orange: Bei „Bauch schwarz“ → friedlich; bei „Bauch weiß“ → feindselig."
+            ],
+            "testItems": [
+              {
+                "id": "f1",
+                "name": "Test 1",
+                "attributes": "blau · ohne Punkte · Bauch schwarz · Flosse rot",
+                "actual": "friedlich"
+              },
+              {
+                "id": "f2",
+                "name": "Test 2",
+                "attributes": "orange · ohne Punkte · Bauch schwarz · Flosse gelb",
+                "actual": "friedlich"
+              },
+              {
+                "id": "f3",
+                "name": "Test 3",
+                "attributes": "orange · Punkte · Bauch weiß · Flosse rot",
+                "actual": "feindselig"
+              },
+              {
+                "id": "f4",
+                "name": "Test 4",
+                "attributes": "orange · Punkte · Bauch schwarz · Flosse gelb",
+                "actual": "feindselig"
+              },
+              {
+                "id": "f5",
+                "name": "Test 5",
+                "attributes": "blau · ohne Punkte · Bauch weiß · Flosse rot",
+                "actual": "friedlich"
+              }
+            ]
+          },
+          "correctAnswers": [
+            "m00=3; m01=0; m10=1; m11=1; acc=80%"
+          ],
+          "hint": "Schau dir besonders Test 4 genau an: Er ist orange mit schwarzem Bauch – was sagt die Baum-Regel für ihn voraus, und welches Label hat er in Wirklichkeit?",
+          "sampleSolution": "Einzelprüfung:\n• Test 1 (blau, ohne P.) → Vorhersage friedlich, tatsächlich friedlich (richtig)\n• Test 2 (orange, schwarz) → Vorhersage friedlich, tatsächlich friedlich (richtig)\n• Test 3 (orange, weiß) → Vorhersage feindselig, tatsächlich feindselig (richtig)\n• Test 4 (orange, schwarz) → Vorhersage friedlich, tatsächlich feindselig (Falsch!)\n• Test 5 (blau, ohne P.) → Vorhersage friedlich, tatsächlich friedlich (richtig)\n\nMatrix: friedlich→[3, 0], feindselig→[1, 1]\nGenauigkeit = (3 + 1) / 5 = 4 / 5 = 0,8 = 80 %."
+        },
+        {
+          "id": "ki-ki-kml-05",
+          "prompt": "Konfusionsmatrix-Logikrätsel (20 Social-Media-Accounts): Ein Filter prüft 20 Profile. Insgesamt sind 8 Profile tatsächlich Fake, davon erkennt die KI genau 7 richtig als Fake. Von den übrigen 12 tatsächlich echten Profilen markiert die KI 2 fälschlich als Fake. Ergänze alle vier Felder und berechne die Genauigkeit.",
+          "context": "Nutze die Zeilensummen (8 Fake und 12 Echt), um die fehlenden beiden Felder auszurechnen.",
+          "interactionType": "confusion_matrix",
+          "confusionMatrix": {
+            "labels": [
+              "Fake",
+              "Echt"
+            ],
+            "requireAccuracy": true
+          },
+          "correctAnswers": [
+            "m00=7; m01=1; m10=2; m11=10; acc=85%"
+          ],
+          "hint": "Zeile 1 (Fake) muss zusammen 8 ergeben, Zeile 2 (Echt) muss zusammen 12 ergeben. Ziehe die jeweils bekannte Zahl von der Zeilensumme ab.",
+          "sampleSolution": "Zeile „Fake“ (Summe 8): 7 richtig als Fake erkannt → 8 − 7 = 1 als Echt übersehen.\nZeile „Echt“ (Summe 12): 2 fälschlich als Fake markiert → 12 − 2 = 10 richtig als Echt erkannt.\n\nGenauigkeit = (7 + 10) / 20 = 17 / 20 = 0,85 = 85 %."
+        },
+        {
+          "id": "ki-ki-kml-06",
+          "prompt": "Fehlerarten vergleichen: Welcher Fehler in der Konfusionsmatrix eines App-Sicherheitschecks ist für Nutzerinnen und Nutzer im Alltag deutlich riskanter?",
+          "context": "Überlege, welche praktische Folge jeder der beiden Fehler auf dem Smartphone hat.",
+          "interactionType": "choice",
+          "options": [
+            "Eine harmlose Lern-App löst eine unnötige Warnmeldung im Store aus",
+            "Die Gesamtsumme der Spalten wird höher eingetragen als die der Zeilen",
+            "Eine tatsächlich schädliche App wird fälschlich als sicher freigegeben",
+            "Eine bereits gelöschte App taucht überhaupt nicht mehr im Testdatensatz auf"
+          ],
+          "correctAnswers": [
+            "Eine tatsächlich schädliche App wird fälschlich als sicher freigegeben"
+          ],
+          "hint": "Vergleiche einen harmlosen Fehlalarm mit einer übersehenen Gefahr, die unbemerkt auf dem Gerät landet.",
+          "placeholder": "Riskanteren Fehler wählen...",
+          "sampleSolution": "Wenn eine tatsächlich verdächtige bzw. schädliche App fälschlich als sicher eingestuft wird, können Nutzer sie arglos installieren – das ist viel gefährlicher als ein Fehlalarm bei einer harmlosen App."
+        },
+        {
+          "id": "ki-ki-kml-07",
+          "prompt": "Genauigkeits-Falle bei unausgeglichenen Daten: In einer Fabrik sind 95 von 100 getesteten Bauteilen einwandfrei und 5 defekt. Eine ganz simple KI sagt einfach IMMER „einwandfrei“ vorher und erreicht 95 % Genauigkeit. Was zeigt erst die Konfusionsmatrix?",
+          "context": "Prüfe, wie viele der 5 echten Defekte diese KI überhaupt entdeckt.",
+          "interactionType": "choice",
+          "options": [
+            "Sie erkennt keinen einzigen Defekt, obwohl die Prozentzahl hoch wirkt",
+            "Sie macht genau fünf Fehlalarme bei eigentlich intakten Bauteilen",
+            "Die Genauigkeit wurde falsch berechnet und liegt in Wahrheit bei 50 %",
+            "Der Entscheidungsbaum hat zu viele Knoten und leidet unter Overfitting"
+          ],
+          "correctAnswers": [
+            "Sie erkennt keinen einzigen Defekt, obwohl die Prozentzahl hoch wirkt"
+          ],
+          "hint": "Stell dir die Zeile „tatsächlich defekt“ vor: Wie viele der 5 defekten Bauteile landen in der Spalte „defekt“?",
+          "placeholder": "Passende Erkenntnis wählen...",
+          "sampleSolution": "In der Matrix steht bei „tatsächlich defekt & berechnet defekt“ eine 0 (alle 5 Defekte werden übersehen!). Bei unausgeglichenen Daten kann eine hohe Genauigkeit täuschen – die Konfusionsmatrix deckt das sofort auf."
+        },
+        {
+          "id": "ki-ki-kml-08",
+          "prompt": "Bringe die Bausteine in die richtige Reihenfolge, um die Berechnungsregel für die Genauigkeit aus der Konfusionsmatrix festzuhalten.",
+          "context": "Formuliere den vollständigen Merksatz.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "alle treffer",
+            "der hauptdiagonale",
+            "die genauigkeit",
+            "durch",
+            "sämtliche",
+            "teilt",
+            "testdaten"
+          ],
+          "correctAnswers": [
+            "die genauigkeit teilt alle treffer der hauptdiagonale durch sämtliche testdaten"
+          ],
+          "hint": "Starte mit dem gesuchten Kennwert und nenne zuerst den Zähler und danach den Nenner des Bruchs.",
+          "placeholder": "Bausteine ordnen...",
+          "sampleSolution": "Die Genauigkeit teilt alle Treffer der Hauptdiagonale durch sämtliche Testdaten."
+        }
+      ]
+    }
+  ]
+}

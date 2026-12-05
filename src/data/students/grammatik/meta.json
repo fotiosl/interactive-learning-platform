@@ -1,0 +1,15 @@
+{
+  "slug": "deutsch-grammatik",
+  "name": "Deutsch: Sprachkunde, Wortarten & Wortbildung",
+  "grade": "Grundlagen • Sprachuntersuchung",
+  "schoolType": "Grammatik & Rechtschreibung",
+  "subject": "Deutsch",
+  "avatarLetter": "G",
+  "notesForTeacher": "Didaktischer Schwerpunkt: Satzglieder (Prädikat, Prädikatsklammer, Subjekt), Wortarten (Nomen, Verben, Adjektive, Pronomen), Zeitformen (Präsens, Präteritum, Perfekt), trennbare/untrennbare Vorsilben, Aufforderungssätze, Rechtschreibstrategien, wörtliche Rede sowie Nomenbildung mit Nachsilben.",
+  "units": [
+    "unit-01-01-2026.json",
+    "unit-02-01-2026.json",
+    "unit-03-01-2026.json",
+    "unit-04-01-2026.json"
+  ]
+}

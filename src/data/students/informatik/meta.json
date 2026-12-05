@@ -1,0 +1,13 @@
+{
+  "slug": "informatik-java",
+  "name": "Informatik: Java Programmierung",
+  "grade": "Einsteiger & Grundlagen • Informatik",
+  "schoolType": "Softwareentwicklung",
+  "subject": "Informatik",
+  "avatarLetter": "J",
+  "notesForTeacher": "Didaktischer Schwerpunkt: Schrittweiser Einstieg und Vertiefung in Java – Bildschirmausgaben, Variablen, Scanner-Eingaben, Berechnungen, Verzweigungen (if/else, switch), while-Schleifen, Kompetenz-Checkliste und Praxis-Check im Live-Code-Runner.",
+  "units": [
+    "unit-01-01-2026.json",
+    "unit-02-01-2026.json"
+  ]
+}
