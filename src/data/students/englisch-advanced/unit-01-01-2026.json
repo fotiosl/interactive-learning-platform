@@ -1,0 +1,467 @@
+{
+  "id": "englisch-advanced-modul-1",
+  "date": "01.01.2026",
+  "title": "Modul 1: Would + Infinitive, Complex Object & Gerunds vs. Infinitives",
+  "description": "Vertiefende englische Grammatik: Höfliche Bitten und Aussagen mit would + infinitive, Object + Infinitive (want, tell, ask, warn) sowie feste Verben und Bedeutungsunterschiede bei Gerund vs. Infinitive.",
+  "tasks": [
+    {
+      "id": "engadv-would-infinitive",
+      "topicSlug": "would-infinitive",
+      "date": "01.01.2026",
+      "title": "Would + Infinitive: Aussagen, Fragen & höfliche Bitten",
+      "subject": "Englisch",
+      "topic": "Would + Infinitive",
+      "dateBadge": "Would + Infinitive",
+      "description": "Festige den Gebrauch von would + Infinitiv: Aussagesätze ohne Frage (Hypothesen & Bedingungen), Fragesätze mit would sowie höfliche Bitten und Angebote.",
+      "type": "input",
+      "readingText": {
+        "title": "Grammar Guide: Would in Aussagen und Fragen",
+        "content": "Das Hilfsverb would wird im Englischen vielseitig eingesetzt:\n\n1. AUSSAGEN MIT WOULD (ohne Frage)\n   • Muster: Subjekt + would + reiner Infinitiv (ohne to, ohne -s, ohne -ing)\n   • Verwendung: Hypothetische Vorstellungen oder Konsequenzen\n     Beispiel: Without your help, we would fail the exam.\n   • Verneinung: would not oder wouldn't + reiner Infinitiv\n     Beispiel: A sensible person would not do that.\n\n2. FRAGEN MIT WOULD\n   • Entscheidungsfragen: Would + Subjekt + reiner Infinitiv\n     Beispiel: Would you come with us?\n   • W-Fragen: Fragewort + would + Subjekt + reiner Infinitiv\n     Beispiel: What would you do in this situation?\n\n3. HÖFLICHE ANGEBOTE & BITTEN\n   • Would you like...? = Möchtest du...?\n     Beispiel: Would you like a cup of tea?\n   • Would you please + Infinitiv = Würdest du bitte...\n     Beispiel: Would you please open the door?\n   • would rather + Infinitiv = lieber etwas tun wollen\n     Beispiel: I would rather stay at home tonight.",
+        "source": "English Grammar • Modal Auxiliaries"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-w-1",
+          "text": "Ich verwende nach would immer den reinen Infinitiv ohne to und ohne Endung.",
+          "category": "Grundform"
+        },
+        {
+          "id": "chk-w-2",
+          "text": "Ich kann Fragesätze mit would nach dem Muster Would + Subjekt + Infinitiv bilden.",
+          "category": "Fragenbildung"
+        },
+        {
+          "id": "chk-w-3",
+          "text": "Ich nutze Wendungen wie would you like, would you please und would rather sicher.",
+          "category": "Höfliche Wendungen"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "w-q1",
+          "prompt": "Welcher Aussagesatz mit „would + Infinitiv“ ist grammatikalisch richtig?",
+          "context": "Achte auf die korrekte Grundform des Verbs nach dem Hilfsverb would.",
+          "interactionType": "choice",
+          "options": [
+            "Without your help, we would fail the final exam",
+            "Without your help, we would to fail the final exam",
+            "Without your help, we would failing the final exam",
+            "Without your help, we would fails the final exam"
+          ],
+          "correctAnswers": [
+            "Without your help, we would fail the final exam"
+          ],
+          "placeholder": "Wähle den korrekten Satz...",
+          "hint": "Auf das Hilfsverb would folgt immer der reine Infinitiv ohne to oder ing.",
+          "sampleSolution": "Without your help, we would fail the final exam (reiner Infinitiv nach would)."
+        },
+        {
+          "id": "w-q2",
+          "prompt": "Formuliere ein höfliches Angebot: ___ a cold drink?",
+          "context": "Nutze die typische englische Höflichkeitsformel für „Möchtest du...“.",
+          "interactionType": "input",
+          "placeholder": "Frageanfang eingeben...",
+          "correctAnswers": [
+            "Would you like",
+            "would you like",
+            "Would you like to have",
+            "would you like to have",
+            "Would you like to drink",
+            "would you like to drink"
+          ],
+          "hint": "Höflichkeitsangebote beginnen im Englischen mit dem passenden Hilfsverb und der direkten Anrede.",
+          "sampleSolution": "Would you like (höfliche Frage: Would you like a cold drink?)."
+        },
+        {
+          "id": "w-q3",
+          "prompt": "Welche Frage über eine vorgestellte Situation ist grammatikalisch richtig?",
+          "context": "Achte auf die Satzstellung und die Verbform in einer englischen W-Frage.",
+          "interactionType": "choice",
+          "options": [
+            "What would you to buy with one million dollars now?",
+            "What would you buy with one million dollars today?",
+            "What would buying you with one million dollars now?",
+            "What would you bought with one million dollars now?"
+          ],
+          "correctAnswers": [
+            "What would you buy with one million dollars today?"
+          ],
+          "placeholder": "Wähle die fehlerfreie Frage...",
+          "hint": "Das Hilfsverb would verlangt direkt den reinen Infinitiv ohne to oder Vergangenheitsendung.",
+          "sampleSolution": "What would you buy with one million dollars today? (Fragewort + would + Subjekt + reiner Infinitiv)."
+        },
+        {
+          "id": "w-q4",
+          "prompt": "Bringe die Satzbausteine in die richtige Reihenfolge für einen vollständigen Satz:",
+          "context": "Baue einen Aussagesatz mit einer Bedingung („an deiner Stelle“) und einer hypothetischen Aussage.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "the job offer",
+            "in your position",
+            "we would accept"
+          ],
+          "correctAnswers": [
+            "in your position we would accept the job offer",
+            "we would accept the job offer in your position"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle entweder die gedachte Situation („an eurer Stelle“) oder direkt Subjekt und Verb nach vorn.",
+          "sampleSolution": "in your position we would accept the job offer"
+        },
+        {
+          "id": "w-q5",
+          "prompt": "Vervollständige die hypothetische Aussage mit der verneinten Form von „say“: A polite person ___ such rude things.",
+          "context": "Drücke aus, was eine höfliche Person in dieser Situation nicht tun würde.",
+          "interactionType": "input",
+          "placeholder": "Verneinte Form eingeben...",
+          "correctAnswers": [
+            "would not say",
+            "wouldn't say",
+            "would not say.",
+            "wouldn't say."
+          ],
+          "hint": "Verneine das Hilfsverb mit not oder der Kurzform und setze das Verb in den reinen Infinitiv.",
+          "sampleSolution": "would not say / wouldn't say (would not + reiner Infinitiv)."
+        },
+        {
+          "id": "w-q6",
+          "prompt": "Welcher Satz drückt eine persönliche Vorliebe mit „would rather“ korrekt aus?",
+          "context": "Achte darauf, welche Verbform sich an die Wendung would rather anschließt.",
+          "interactionType": "choice",
+          "options": [
+            "I would rather staying at home this evening",
+            "I would rather to stay at home this evening",
+            "I would rather stay at home this evening",
+            "I would rather stayed at home this evening"
+          ],
+          "correctAnswers": [
+            "I would rather stay at home this evening"
+          ],
+          "placeholder": "Wähle den korrekten Satz...",
+          "hint": "Auf die feste Wendung would rather folgt die reine Grundform des Verbs.",
+          "sampleSolution": "I would rather stay at home this evening (would rather + reiner Infinitiv)."
+        },
+        {
+          "id": "w-q7",
+          "prompt": "Welche Formulierung stellt eine höfliche Bitte mit „Would you please“ dar?",
+          "context": "Überlege, welche Form das Hauptverb bei so einer Bitte hat.",
+          "interactionType": "choice",
+          "options": [
+            "Would you please to pass the salt across the table?",
+            "Would you please passing the salt across the table?",
+            "Would you please passed the salt across the table?",
+            "Would you please pass the salt across the table?"
+          ],
+          "correctAnswers": [
+            "Would you please pass the salt across the table?"
+          ],
+          "placeholder": "Wähle die passende Bitte...",
+          "hint": "Bei einer höflichen Bitte mit would bleibt das Hauptverb im reinen Infinitiv.",
+          "sampleSolution": "Would you please pass the salt across the table? (reiner Infinitiv nach Would you please)."
+        }
+      ]
+    },
+    {
+      "id": "engadv-object-infinitive",
+      "topicSlug": "object-infinitive",
+      "date": "01.01.2026",
+      "title": "Object + Infinitive (Complex Object): want, tell, ask & warn",
+      "subject": "Englisch",
+      "topic": "Object + Infinitive",
+      "dateBadge": "Object + Infinitive",
+      "description": "Übe die Konstruktion Verb + Objekt + to-Infinitiv: Vermeide typische Fehler mit deutschen that-Sätzen, trainiere Verneinungen mit not to und lerne Verben wie want, tell, ask, advise und expect sicher anzuwenden.",
+      "type": "input",
+      "readingText": {
+        "title": "Grammar Guide: Object + to-Infinitive (Complex Object)",
+        "content": "Viele englische Verben fordern eine andere Satzstruktur als im Deutschen:\n\n1. GRUNDSTRUKTUR\n   • Formel: Subjekt + Verb + Objekt (Pronomen / Name) + to-Infinitiv\n   • Beispiele:\n     - I want you to listen. (Ich möchte, dass du zuhörst.)\n     - The teacher told us to open the book. (Der Lehrer sagte uns, wir sollen das Buch öffnen.)\n\n2. DER HÄUFIGSTE FEHLER: KEIN THAT-SATZ!\n   Im Deutschen verwendet man oft einen Nebensatz mit „dass“:\n   „Ich will, dass du mir hilfst.“\n   Im Englischen ist ein that-Satz hier streng falsch!\n   ❌ Falsch: I want that you help me.\n   ✅ Richtig: I want you to help me.\n\n3. DIE VERNEINUNG (NOT TO ...)\n   Soll jemand etwas NICHT tun, wandert „not“ direkt vor das „to“:\n   • Subjekt + Verb + Objekt + NOT + to-Infinitiv\n     Beispiel: The guide warned the tourists not to touch the wall.\n     Beispiel: She advised him not to drive in the snow.\n\n4. HÄUFIGE VERBEN MIT DIESEM MUSTER:\n   • want (wollen/möchten)\n   • ask (bitten)\n   • tell (auffordern/anweisen)\n   • advise (raten)\n   • warn (warnen)\n   • expect (erwarten)",
+        "source": "English Grammar • Complex Object Constructions"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-oi-1",
+          "text": "Ich wende das Schema Verb + Objekt + to-Infinitiv (want you to do) an.",
+          "category": "Grundstruktur"
+        },
+        {
+          "id": "chk-oi-2",
+          "text": "Ich vermeide falsche deutsche that-Sätze nach Verben wie want, tell oder ask.",
+          "category": "Fehlervermeidung"
+        },
+        {
+          "id": "chk-oi-3",
+          "text": "Ich kann Verneinungen korrekt bilden (Objekt + not to + Infinitiv).",
+          "category": "Verneinte Bitten"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "oi-q1",
+          "prompt": "Welche englische Übersetzung für „Ich möchte, dass du mir hilfst“ ist richtig?",
+          "context": "Überlege, wie der deutsche dass-Satz nach Verben des Wollens im Englischen wiedergegeben wird.",
+          "interactionType": "choice",
+          "options": [
+            "I want you to help me with this project",
+            "I want that you help me with this project",
+            "I want that you will help with this project",
+            "I want you helping me with this project"
+          ],
+          "correctAnswers": [
+            "I want you to help me with this project"
+          ],
+          "placeholder": "Wähle die korrekte Übersetzung...",
+          "hint": "Das Verb want verlangt die Konstruktion Objektpronomen + to-Infinitiv, keinen Nebensatz mit der Konjunktion that.",
+          "sampleSolution": "I want you to help me with this project (want + Objekt you + to-Infinitiv to help)."
+        },
+        {
+          "id": "oi-q2",
+          "prompt": "Setze die verneinte Form von „touch“ ein: The guide warned the tourists ___ the ancient stones.",
+          "context": "Der Reiseleiter warnt davor, die Steine zu berühren.",
+          "interactionType": "input",
+          "placeholder": "Infinitivkonstruktion eingeben...",
+          "correctAnswers": [
+            "not to touch",
+            "not to touch."
+          ],
+          "hint": "Überlege, an welche Stelle das Verneinungswort bei einer Infinitivgruppe gesetzt wird.",
+          "sampleSolution": "not to touch (warn somebody not to do something)."
+        },
+        {
+          "id": "oi-q3",
+          "prompt": "Welcher Satz übersetzt die Aufforderung „Die Bibliothekarin forderte uns auf, leise zu sein“ richtig?",
+          "context": "Überlege, welche Konstruktion das englische Verb tell bei einer Aufforderung verlangt.",
+          "interactionType": "choice",
+          "options": [
+            "The librarian told to us to remain quiet in the library",
+            "The librarian told us to remain quiet in the library",
+            "The librarian told that we remain quiet in the library",
+            "The librarian told us remaining quiet in the library"
+          ],
+          "correctAnswers": [
+            "The librarian told us to remain quiet in the library"
+          ],
+          "placeholder": "Wähle den korrekten Satz...",
+          "hint": "Auf tell folgt direkt das Objekt ohne zusätzliche Präposition, gefolgt vom to-Infinitiv.",
+          "sampleSolution": "The librarian told us to remain quiet in the library (tell + Objekt us + to remain)."
+        },
+        {
+          "id": "oi-q4",
+          "prompt": "Bringe die Satzbausteine in die richtige Reihenfolge für einen vollständigen englischen Satz:",
+          "context": "Baue einen Aussagesatz mit Zeitangabe und einer Aufforderung.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "to listen carefully",
+            "yesterday",
+            "the teacher told the students"
+          ],
+          "correctAnswers": [
+            "yesterday the teacher told the students to listen carefully",
+            "the teacher told the students to listen carefully yesterday"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle entweder die Zeitangabe von gestern oder direkt die Lehrperson mit Verb nach vorn.",
+          "sampleSolution": "yesterday the teacher told the students to listen carefully"
+        },
+        {
+          "id": "oi-q5",
+          "prompt": "Vervollständige die Bitte mit der passenden Form von „close“: She asked her brother ___ the open window.",
+          "context": "Überlege, welche Verbform nach „ask + Objekt“ stehen muss.",
+          "interactionType": "input",
+          "placeholder": "Infinitivform eingeben...",
+          "correctAnswers": [
+            "to close",
+            "to close."
+          ],
+          "hint": "Bestimmte Verben des Bittens und Aufforderns fordern nach dem Objekt die Grundform mit einer Infinitivpartikel.",
+          "sampleSolution": "to close (ask someone to do something)."
+        },
+        {
+          "id": "oi-q6",
+          "prompt": "Welcher Satz drückt die Erwartung des Trainers an die Spieler richtig aus?",
+          "context": "Überlege, wie das Verb expect mit einem Objekt und der nachfolgenden Handlung verknüpft wird.",
+          "interactionType": "choice",
+          "options": [
+            "Our coach expects that all players arrive on time",
+            "Our coach expects for all players to arrive on time",
+            "Our coach expects all players to arrive on time",
+            "Our coach expects all players arriving on time"
+          ],
+          "correctAnswers": [
+            "Our coach expects all players to arrive on time"
+          ],
+          "placeholder": "Wähle den passenden Satz...",
+          "hint": "Prüfe, ob expect wie want und tell direkt mit einem Objekt und einem to-Infinitiv steht.",
+          "sampleSolution": "Our coach expects all players to arrive on time (expect + Objekt + to-Infinitiv)."
+        },
+        {
+          "id": "oi-q7",
+          "prompt": "Welcher Satz gibt den Ratschlag „Der Arzt riet ihm, keinen Kaffee zu trinken“ korrekt wieder?",
+          "context": "Achte auf die korrekte Stellung des Verneinungsworts bei einer Infinitivgruppe.",
+          "interactionType": "choice",
+          "options": [
+            "The doctor advised that he not drink coffee today",
+            "The doctor advised him to not drink coffee today",
+            "The doctor advised him not drinking coffee today",
+            "The doctor advised him not to drink coffee today"
+          ],
+          "correctAnswers": [
+            "The doctor advised him not to drink coffee today"
+          ],
+          "placeholder": "Wähle die passende Übersetzung...",
+          "hint": "Überlege, an welcher Position das Verneinungswort vor der to-Partikel und dem Infinitiv stehen muss.",
+          "sampleSolution": "The doctor advised him not to drink coffee today (advise + him + not to drink)."
+        }
+      ]
+    },
+    {
+      "id": "engadv-gerunds-infinitives",
+      "topicSlug": "gerunds-infinitives",
+      "date": "01.01.2026",
+      "title": "Gerunds vs. Infinitives: Feste Verben & Bedeutungsunterschiede",
+      "subject": "Englisch",
+      "topic": "Gerund vs. Infinitive",
+      "dateBadge": "Gerund vs. Infinitive",
+      "description": "Unterscheide Verben mit Gerund (-ing) von Verben mit to-Infinitiv und meistere Verben mit Bedeutungsunterschied wie stop doing vs. stop to do und remember.",
+      "type": "input",
+      "readingText": {
+        "title": "Grammar Guide: Gerund oder to-Infinitive?",
+        "content": "Im Englischen hängt es vom vorangehenden Verb ab, ob die Grundform mit to oder das Gerund (-ing) folgt:\n\n1. VERBEN NUR MIT GERUND (-ing)\n   Diese Verben verlangen immer die ing-Form der nachfolgenden Handlung:\n   • enjoy (genießen / gern tun)\n   • avoid (vermeiden)\n   • mind (etwas ausmachen)\n   • keep (etwas weiterhin tun)\n   • consider (in Betracht ziehen)\n   • look forward to (sich freuen auf – nach Präposition immer Gerund!)\n   Beispiel: She avoids talking to strangers.\n\n2. VERBEN NUR MIT TO-INFINITIV\n   Diese Verben verlangen immer to + Grundform:\n   • decide (beschließen / sich entscheiden)\n   • hope (hoffen)\n   • plan (planen)\n   • promise (versprechen)\n   • refuse (sich weigern)\n   • afford (sich leisten können)\n   Beispiel: We decided to stay at home.\n\n3. VERBEN MIT BEIDEN FORMEN & BEDEUTUNGSUNTERSCHIED\n   • STOP:\n     - stop doing: mit einer Tätigkeit ganz aufhören (He stopped smoking.)\n     - stop to do: anhalten / innehalten, um etwas zu tun (He stopped to buy a coffee.)\n   • REMEMBER:\n     - remember doing: sich an etwas Vergangenes erinnern (I remember visiting Paris.)\n     - remember to do: daran denken, eine Pflicht zu erledigen (Remember to lock the door.)",
+        "source": "English Grammar • Verb Complementation"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-gi-1",
+          "text": "Ich kenne typische Verben, auf die zwingend ein Gerund (-ing) folgt (enjoy, avoid, mind).",
+          "category": "Gerund-Verben"
+        },
+        {
+          "id": "chk-gi-2",
+          "text": "Ich kenne typische Verben, auf die ein to-Infinitiv folgt (decide, hope, plan).",
+          "category": "Infinitiv-Verben"
+        },
+        {
+          "id": "chk-gi-3",
+          "text": "Ich kann den Bedeutungsunterschied bei stop und remember sicher erklären und anwenden.",
+          "category": "Bedeutungsunterschiede"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "gi-q1",
+          "prompt": "Welcher Satz mit dem Verb „enjoy“ ist grammatikalisch richtig?",
+          "context": "Überlege, welche Verbform nach Verben wie enjoy oder like stehen muss.",
+          "interactionType": "choice",
+          "options": [
+            "She enjoys to swim in the lake in the summer",
+            "She enjoys swim in the lake in the summer",
+            "She enjoys swimming in the lake in the summer",
+            "She enjoys of swimming in the lake in the summer"
+          ],
+          "correctAnswers": [
+            "She enjoys swimming in the lake in the summer"
+          ],
+          "placeholder": "Wähle den korrekten Satz...",
+          "hint": "Nach Verben wie enjoy folgt direkt die ing-Form – ohne to und ohne Präposition.",
+          "sampleSolution": "She enjoys swimming in the lake in the summer (enjoy + Gerund)."
+        },
+        {
+          "id": "gi-q2",
+          "prompt": "Setze die passende Form von „spend“ nach „decided“ ein: We decided ___ our holidays in Scotland.",
+          "context": "Überlege, welches Muster nach Verben der Entscheidung (wie decide) folgt.",
+          "interactionType": "input",
+          "placeholder": "Infinitivform eingeben...",
+          "correctAnswers": [
+            "to spend",
+            "to spend."
+          ],
+          "hint": "Nach Verben wie decide oder want steht die Grundform immer mit „to“.",
+          "sampleSolution": "to spend (decide + to-Infinitive: decided to spend)."
+        },
+        {
+          "id": "gi-q3",
+          "prompt": "Welcher Satz bedeutet: „Er hielt an, um nach dem richtigen Weg zu fragen“?",
+          "context": "Überlege, ob hier das dauerhafte Beenden einer Handlung oder das kurze Innehalten für einen Zweck gemeint ist.",
+          "interactionType": "choice",
+          "options": [
+            "He stopped asking for directions right now",
+            "He stopped to ask for directions right now",
+            "He stopped and ask for directions right now",
+            "He stopped for asking directions right now"
+          ],
+          "correctAnswers": [
+            "He stopped to ask for directions right now"
+          ],
+          "placeholder": "Wähle die passende Formulierung...",
+          "hint": "Wenn man innehält, um einen Zweck zu erfüllen, folgt der to-Infinitiv auf stop.",
+          "sampleSolution": "He stopped to ask for directions right now (stop to do = anhalten, um etwas zu tun)."
+        },
+        {
+          "id": "gi-q4",
+          "prompt": "Bringe die Satzbausteine in die richtige Reihenfolge für einen vollständigen Satz:",
+          "context": "Baue einen vollständigen Aussagesatz mit Subjekt, Prädikat und Ortsangabe.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "talking about his problems",
+            "he always avoids",
+            "in public"
+          ],
+          "correctAnswers": [
+            "he always avoids talking about his problems in public",
+            "in public he always avoids talking about his problems"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle Subjekt und Verb nach vorn oder alternativ den Ort vor den Leuten.",
+          "sampleSolution": "he always avoids talking about his problems in public"
+        },
+        {
+          "id": "gi-q5",
+          "prompt": "Setze die richtige Form von „make“ nach „avoid“ ein: You should avoid ___ silly mistakes in the exam.",
+          "context": "Überlege, welche Verbform nach Verben des Vermeidens stehen muss.",
+          "interactionType": "input",
+          "placeholder": "Gerundform eingeben...",
+          "correctAnswers": [
+            "making",
+            "making."
+          ],
+          "hint": "Hänge die regelmäßige Endung ing an den Verbstamm an (beachte stummes e am Wortende).",
+          "sampleSolution": "making (avoid + Gerund: avoid making mistakes)."
+        },
+        {
+          "id": "gi-q6",
+          "prompt": "Welcher Satz bedeutet: „Denke bitte daran, das Fenster zu schließen“?",
+          "context": "Überlege, ob es sich um eine künftige Aufgabe oder um eine Erinnerung an Vergangenes handelt.",
+          "interactionType": "choice",
+          "options": [
+            "Please remember closing the bedroom window tonight",
+            "Please remember of closing the bedroom window tonight",
+            "Please remember closed the bedroom window tonight",
+            "Please remember to close the bedroom window tonight"
+          ],
+          "correctAnswers": [
+            "Please remember to close the bedroom window tonight"
+          ],
+          "placeholder": "Wähle die passende Formulierung...",
+          "hint": "Wenn man daran denken soll, eine Aufgabe künftig zu erledigen, folgt der to-Infinitiv auf remember.",
+          "sampleSolution": "Please remember to close the bedroom window tonight (remember to do = an eine Aufgabe denken)."
+        },
+        {
+          "id": "gi-q7",
+          "prompt": "Welcher Satz verwendet die Wendung „look forward to“ grammatikalisch richtig?",
+          "context": "Achte auf die grammatikalische Funktion des Worts „to“ in dieser festen Wendung.",
+          "interactionType": "choice",
+          "options": [
+            "I look forward to meeting your new friends tomorrow",
+            "I look forward to meet your new friends tomorrow",
+            "I look forward meeting your new friends tomorrow",
+            "I look forward of meeting your new friends tomorrow"
+          ],
+          "correctAnswers": [
+            "I look forward to meeting your new friends tomorrow"
+          ],
+          "placeholder": "Wähle die korrekte Wendung...",
+          "hint": "In „look forward to“ ist to eine feste Präposition – danach steht im Englischen immer das Gerund (-ing).",
+          "sampleSolution": "I look forward to meeting your new friends tomorrow (look forward to + Gerund)."
+        }
+      ]
+    }
+  ]
+}

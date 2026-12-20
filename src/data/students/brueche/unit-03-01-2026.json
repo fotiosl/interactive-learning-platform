@@ -1,0 +1,705 @@
+{
+  "id": "brueche-modul-3",
+  "date": "03.01.2026",
+  "title": "Modul 3: Bruchteile von Größen, Gemischte Zahlen & Brüche vergleichen",
+  "description": "Vertiefendes Rechentraining zu Bruchteilen von Größen (Zeit, Gewicht, Länge), Umwandlung zwischen gemischten Zahlen und unechten Brüchen, Erweitern auf gemeinsame Nenner sowie Unbekannte x bestimmen.",
+  "tasks": [
+    {
+      "id": "brueche-24-11-t1",
+      "topicSlug": "mathe-ha-brueche-dezimalbrueche",
+      "date": "03.01.2026",
+      "dateBadge": "Mathe 1: Praxistraining",
+      "title": "Mathematik: Brüche in Dezimalbrüche umwandeln (Praxistraining)",
+      "subject": "Mathematik",
+      "topic": "Mathe: Brüche in Dezimalbrüche",
+      "description": "Wandle alle gemischten Brüche sicher in Dezimalbrüche um – zuerst geschickt im Kopf oder durch Erweitern und danach mit schriftlicher Division.",
+      "type": "rechnung",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Brüche sicher in Dezimalbrüche umwandeln",
+        "content": "Du hast drei schnelle Wege, aus einem Bruch eine Kommazahl zu machen:\n\n1. Glatt teilen (Zähler : Nenner geht direkt auf)\n• Beispiel: 8/4 = 8 : 4 = 2.\n\n2. Auf einen Zehnerbruch erweitern (Nenner 10, 100 oder 1000)\n• Wichtige Paare: 2 · 5 = 10, 4 · 25 = 100, 5 · 2 = 10, 8 · 125 = 1000.\n• Beispiel: 1/4 = 25/100 = 0,25.\n\n3. Schriftlich teilen (Zähler : Nenner)\n• Jeden Bruchstrich darfst du als Geteiltzeichen lesen.\n• Bleibt ein Rest, setzt du im Ergebnis ein Komma und hängst an den Rest eine 0 an.\n• Wiederholt sich derselbe Rest immer wieder (wie bei 1 : 3 = 0,333…), entsteht ein periodischer Dezimalbruch."
+      },
+      "inputQuestions": [
+        {
+          "id": "brueche-2411-ha-q1",
+          "interactionType": "rechnung",
+          "prompt": "Wandle den Bruch 8/4 in eine ganze Zahl oder einen Dezimalbruch um.",
+          "placeholder": "Zahl eingeben...",
+          "correctAnswers": [
+            "2",
+            "2,0",
+            "2.0"
+          ],
+          "hint": "Lies den Bruchstrich als Geteiltzeichen: Wie oft passt die 4 genau in die 8?",
+          "sampleSolution": "8/4 = 8 : 4 = 2."
+        },
+        {
+          "id": "brueche-2411-ha-q2",
+          "interactionType": "rechnung",
+          "prompt": "Wandle den Bruch 7/2 in einen Dezimalbruch um.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "3,5",
+            "3.5"
+          ],
+          "hint": "Du kannst 7 durch 2 teilen oder zuerst auf den Nenner 10 erweitern.",
+          "sampleSolution": "7/2 = 35/10 = 3,5 (oder 7 : 2 = 3 Rest 1 → 3,5)."
+        },
+        {
+          "id": "brueche-2411-ha-q3",
+          "interactionType": "rechnung",
+          "prompt": "Wandle den Bruch 10/4 in einen Dezimalbruch um.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "2,5",
+            "2.5"
+          ],
+          "hint": "Kürze 10/4 zuerst durch 2 oder teile 10 schriftlich durch 4.",
+          "sampleSolution": "10/4 = 5/2 = 25/10 = 2,5 (oder 10 : 4 = 2,5)."
+        },
+        {
+          "id": "brueche-2411-ha-q4",
+          "interactionType": "rechnung",
+          "prompt": "Wandle den Bruch 1/2 in einen Dezimalbruch um.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,5",
+            "0.5"
+          ],
+          "hint": "Erweitere den Nenner 2 auf 10 und nimm auch den Zähler mit derselben Zahl mal.",
+          "sampleSolution": "1/2 = 5/10 = 0,5."
+        },
+        {
+          "id": "brueche-2411-ha-q5",
+          "interactionType": "rechnung",
+          "prompt": "Wandle den Bruch 1/10 in einen Dezimalbruch um.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,1",
+            "0.1"
+          ],
+          "hint": "Das ist schon ein Zehnerbruch: Der Nenner 10 steht für genau eine Stelle nach dem Komma.",
+          "sampleSolution": "1/10 = 1 Zehntel = 0,1."
+        },
+        {
+          "id": "brueche-2411-ha-q6",
+          "interactionType": "rechnung",
+          "prompt": "Wandle den Bruch 1/4 in einen Dezimalbruch um.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,25",
+            "0.25"
+          ],
+          "hint": "Erweitere den Nenner 4 auf 100. Überlege, wie oft die 4 in 100 passt.",
+          "sampleSolution": "Erweitern mit 25:\n1/4 = 25/100 = 0,25."
+        },
+        {
+          "id": "brueche-2411-ha-q7",
+          "interactionType": "rechnung",
+          "prompt": "Wandle den Bruch 1/5 in einen Dezimalbruch um.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,2",
+            "0.2"
+          ],
+          "hint": "Mit welcher Zahl wird aus dem Nenner 5 eine 10? Erweitere Zähler und Nenner damit.",
+          "sampleSolution": "Erweitern mit 2:\n1/5 = 2/10 = 0,2."
+        },
+        {
+          "id": "brueche-2411-ha-q8",
+          "interactionType": "rechnung",
+          "prompt": "Wandle den Bruch 7/10 in einen Dezimalbruch um.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "0,7",
+            "0.7"
+          ],
+          "hint": "7 Zehntel brauchen genau eine Stelle direkt hinter dem Komma.",
+          "sampleSolution": "7/10 = 7 Zehntel = 0,7."
+        },
+        {
+          "id": "brueche-2411-ha-q9",
+          "interactionType": "choice",
+          "prompt": "Welcher Dezimalbruch entsteht, wenn du 1/3 durch Division (1 : 3) umwandelst?",
+          "options": [
+            "0,3 (genau eine Stelle nach dem Komma)",
+            "0,33 (genau zwei Stellen nach dem Komma)",
+            "0,333… (Periode 3 direkt nach dem Komma)",
+            "0,13 (eins und drei nach dem Komma)"
+          ],
+          "correctAnswers": [
+            "0,333… (Periode 3 direkt nach dem Komma)"
+          ],
+          "hint": "Teile 1,000 durch 3: Welcher Rest taucht nach jedem Schritt immer wieder auf?",
+          "sampleSolution": "1 : 3 = 0,333… = 0,3̄. Weil immer wieder Rest 1 bleibt, wiederholt sich die 3 unendlich oft."
+        },
+        {
+          "id": "brueche-2411-ha-q10",
+          "interactionType": "rechnung",
+          "prompt": "Wandle den Bruch 87/3 durch schriftliche Division (87 : 3) um.",
+          "placeholder": "Ergebnis eingeben...",
+          "correctAnswers": [
+            "29",
+            "29,0",
+            "29.0"
+          ],
+          "hint": "Teile zuerst 8 durch 3, hole dann die 7 herunter und teile die entstandene Zahl durch 3.",
+          "sampleSolution": "87 : 3 = 29\n8 : 3 = 2 (Rest 2)\n27 : 3 = 9 (Rest 0)\nErgebnis: 29."
+        },
+        {
+          "id": "brueche-2411-ha-q11",
+          "interactionType": "rechnung",
+          "prompt": "Wandle den Bruch 13/4 durch schriftliche Division (13 : 4) in einen Dezimalbruch um.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "3,25",
+            "3.25"
+          ],
+          "hint": "Teile zuerst 13 durch 4. Setze beim Rest im Ergebnis das Komma und hänge zum Weiterrechnen Nullen an.",
+          "sampleSolution": "13 : 4 = 3,25\n13 : 4 = 3 (Rest 1 → Komma setzen)\n10 : 4 = 2 (Rest 2)\n20 : 4 = 5 (Rest 0)\nErgebnis: 3,25."
+        },
+        {
+          "id": "brueche-2411-ha-q12",
+          "interactionType": "rechnung",
+          "prompt": "Wandle den Bruch 12/5 durch schriftliche Division (12 : 5) in einen Dezimalbruch um.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "2,4",
+            "2.4"
+          ],
+          "hint": "Wie oft passt 5 in 12? Hänge an den Rest eine Null an und vergiss das Komma im Ergebnis nicht.",
+          "sampleSolution": "12 : 5 = 2,4\n12 : 5 = 2 (Rest 2 → Komma setzen)\n20 : 5 = 4 (Rest 0)\nErgebnis: 2,4."
+        },
+        {
+          "id": "brueche-2411-ha-q13",
+          "interactionType": "rechnung",
+          "prompt": "Wandle den Bruch 55/4 durch schriftliche Division (55 : 4) in einen Dezimalbruch um.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "13,75",
+            "13.75"
+          ],
+          "hint": "Teile Schritt für Schritt: erst 5 durch 4, dann die nächste zweistellige Zahl durch 4 und beim Rest mit Komma und Nullen weiter.",
+          "sampleSolution": "55 : 4 = 13,75\n5 : 4 = 1 (Rest 1)\n15 : 4 = 3 (Rest 3 → Komma setzen)\n30 : 4 = 7 (Rest 2)\n20 : 4 = 5 (Rest 0)\nErgebnis: 13,75."
+        },
+        {
+          "id": "brueche-2411-ha-q14",
+          "interactionType": "rechnung",
+          "prompt": "Wandle den Bruch 17/8 durch schriftliche Division (17 : 8) in einen Dezimalbruch um.",
+          "placeholder": "Dezimalbruch eingeben...",
+          "correctAnswers": [
+            "2,125",
+            "2.125"
+          ],
+          "hint": "Bestimme zuerst, wie oft 8 in 17 passt. Setze beim Rest das Komma und rechne mit angehängten Nullen bis Rest 0 weiter.",
+          "sampleSolution": "17 : 8 = 2,125\n17 : 8 = 2 (Rest 1 → Komma setzen)\n10 : 8 = 1 (Rest 2)\n20 : 8 = 2 (Rest 4)\n40 : 8 = 5 (Rest 0)\nErgebnis: 2,125."
+        },
+        {
+          "id": "brueche-2411-ha-q15",
+          "interactionType": "choice",
+          "prompt": "Welcher Dezimalbruch entsteht, wenn du 20/3 schriftlich als 20 : 3 teilst?",
+          "options": [
+            "6,2 (weil nach der 6 der Rest 2 bleibt)",
+            "6,666… (Periode 6 direkt nach dem Komma)",
+            "6,333… (Periode 3 direkt nach dem Komma)",
+            "6,67 (genau zwei Stellen nach dem Komma)"
+          ],
+          "correctAnswers": [
+            "6,666… (Periode 6 direkt nach dem Komma)"
+          ],
+          "hint": "Teile 20 durch 3 und schau beim nächsten Schritt mit angehängter Null genau hin: Welche Ziffer und welcher Rest wiederholen sich ständig?",
+          "sampleSolution": "20 : 3 = 6 (Rest 2 → Komma setzen)\n20 : 3 = 6 (Rest 2)\n20 : 3 = 6 (Rest 2) …\nErgebnis: 6,666… = 6,6̄."
+        }
+      ]
+    },
+    {
+      "id": "brueche-24-11-t2",
+      "topicSlug": "mathe-test-bruchteile-und-darstellung",
+      "date": "03.01.2026",
+      "dateBadge": "Mathe 2: Test-Training 1",
+      "title": "Mathematik: Brüche zeichnen & Bruchteile von Größen",
+      "subject": "Mathematik",
+      "topic": "Mathe: Darstellung & Bruchteile",
+      "description": "Trainiere die ersten beiden Aufgabentypen für den Nachschreibetest: Brüche richtig zeichnen (nicht mit der Stellenwerttafel verwechseln!) und Bruchteile von Größen mit Einheiten berechnen.",
+      "type": "rechnung",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Brüche zeichnen & Bruchteile von Größen",
+        "content": "1. Einen Bruch zeichnen (z. B. 2/8):\n• Der Nenner (unten) sagt, in wie viele GLEICH GROSSE Teile du ein Ganzes teilst (z. B. ein Rechteck mit 8 Kästchen oder einen Kreis mit 8 Stücken).\n• Der Zähler (oben) sagt, wie viele Teile du ausmalst (bei 2/8 genau 2 von 8 Kästchen).\n• Wichtig: Eine Stellenwerttafel gehört zu Kommazahlen – zum Zeichnen eines Bruchs brauchst du immer Kästchen, Balken oder Kreise!\n\n2. Bruchteile von Größen berechnen (2-Schritt-Regel):\n• Schritt 1: Teile die Größe durch den Nenner (dann weißt du, wie viel 1 Teil ist).\n• Schritt 2: Nimm dieses Ergebnis MAL den Zähler (niemals plus rechnen!).\n• Schritt 3: Schreibe die Einheit dazu!\n\n3. Der Einheiten-Trick (wenn die Zahl kleiner ist als der Nenner):\n• Rechne zuerst in die kleinere Einheit um: 1 h = 60 min, 1 m = 100 cm, 1 kg = 1000 g, 1 € = 100 ct.\n• Danach rechnest du genau wie gewohnt: durch Nenner teilen, mal Zähler!"
+      },
+      "inputQuestions": [
+        {
+          "id": "brueche-2411-bt-q1",
+          "interactionType": "choice",
+          "prompt": "Wie zeichnest du den Bruch 2/8 richtig auf Karopapier?",
+          "options": [
+            "Ich zeichne eine Stellenwerttafel und trage 2 bei E und 8 bei z ein.",
+            "Ich zeichne 8 gleich große Kästchen und male genau 2 Kästchen aus.",
+            "Ich zeichne 2 gleich große Kästchen und male danach 8 Kästchen aus.",
+            "Ich zeichne 10 Kästchen nebeneinander und male 2 und 8 Kästchen aus."
+          ],
+          "correctAnswers": [
+            "Ich zeichne 8 gleich große Kästchen und male genau 2 Kästchen aus."
+          ],
+          "hint": "Überlege: Welche Zahl gibt an, wie viele gleich große Teile das Ganze insgesamt hat, und welche Zahl sagt, wie viele du ausmalst?",
+          "sampleSolution": "Der Nenner 8 bedeutet 8 gleich große Teile insgesamt, der Zähler 2 bedeutet 2 ausgemalte Teile."
+        },
+        {
+          "id": "brueche-2411-bt-q2",
+          "interactionType": "choice",
+          "prompt": "Ein Kreis wird in 12 gleich große Stücke geteilt und 5 Stücke werden ausgemalt. Welcher Bruch ist dargestellt?",
+          "options": [
+            "Der Bruch 12/5",
+            "Der Bruch 5/7",
+            "Der Bruch 7/12",
+            "Der Bruch 5/12"
+          ],
+          "correctAnswers": [
+            "Der Bruch 5/12"
+          ],
+          "hint": "Oben im Zähler stehen die ausgemalten Stücke, unten im Nenner alle gleich großen Stücke zusammen.",
+          "sampleSolution": "5 ausgemalte Stücke von insgesamt 12 gleich großen Stücken ergeben den Bruch 5/12."
+        },
+        {
+          "id": "brueche-2411-bt-q3",
+          "interactionType": "sentence_builder",
+          "prompt": "Bringe die 2-Schritt-Regel für Bruchteile von Größen in die richtige Reihenfolge.",
+          "tiles": [
+            "und nimmst das ergebnis",
+            "erst teilst du die größe",
+            "mit dem zähler mal",
+            "durch den nenner"
+          ],
+          "correctAnswers": [
+            "erst teilst du die größe durch den nenner und nimmst das ergebnis mit dem zähler mal"
+          ],
+          "hint": "Überlege, welcher Rechenschritt mit dem Nenner zuerst kommt und was du danach mit dem Zähler tust.",
+          "sampleSolution": "Erst teilst du die Größe durch den Nenner und nimmst das Ergebnis mit dem Zähler mal."
+        },
+        {
+          "id": "brueche-2411-bt-q4",
+          "interactionType": "choice",
+          "prompt": "Fehler-Detektiv! Bei der Aufgabe 4/9 von 81 € rechnet jemand 81 : 9 = 9 und danach 9 + 4 = 13 €. Was ist dabei schiefgelaufen?",
+          "options": [
+            "Im zweiten Schritt wurde plus 4 gerechnet statt mal 4 zu nehmen.",
+            "Im ersten Schritt hätte man 81 durch 4 teilen müssen statt durch 9.",
+            "Man muss 81 € zuerst in Cent umwandeln, bevor man durch 9 teilt.",
+            "Nach dem Teilen durch 9 darf man den Zähler 4 komplett weglassen."
+          ],
+          "correctAnswers": [
+            "Im zweiten Schritt wurde plus 4 gerechnet statt mal 4 zu nehmen."
+          ],
+          "hint": "Wenn ein Neuntel 9 € wert ist, wie rechnest du aus, wie viel vier solcher Neuntel zusammen kosten?",
+          "sampleSolution": "1/9 von 81 € sind 9 €. Für 4/9 braucht man viermal so viel: 9 € · 4 = 36 € (nicht plus 4!)."
+        },
+        {
+          "id": "brueche-2411-bt-q5",
+          "interactionType": "rechnung",
+          "prompt": "Berechne 3/8 von 40 cm. Schreibe das Ergebnis mit der Einheit cm.",
+          "placeholder": "Ergebnis in cm eingeben...",
+          "correctAnswers": [
+            "15 cm",
+            "15cm",
+            "15"
+          ],
+          "hint": "Teile 40 cm zuerst durch den Nenner 8. Vergiss danach nicht, das Zwischenergebnis mit dem Zähler 3 malzunehmen!",
+          "sampleSolution": "1. Durch den Nenner teilen: 40 cm : 8 = 5 cm (das ist 1/8).\n2. Mal den Zähler rechnen: 5 cm · 3 = 15 cm.\nErgebnis: 15 cm."
+        },
+        {
+          "id": "brueche-2411-bt-q6",
+          "interactionType": "rechnung",
+          "prompt": "Berechne 4/9 von 63 €. Schreibe das Ergebnis mit der Einheit €.",
+          "placeholder": "Ergebnis in € eingeben...",
+          "correctAnswers": [
+            "28 €",
+            "28€",
+            "28 Euro",
+            "28"
+          ],
+          "hint": "Teile 63 € durch 9 und nimm das Ergebnis danach mit 4 mal (nicht plus!).",
+          "sampleSolution": "1. Durch den Nenner teilen: 63 € : 9 = 7 € (das ist 1/9).\n2. Mal den Zähler rechnen: 7 € · 4 = 28 €.\nErgebnis: 28 €."
+        },
+        {
+          "id": "brueche-2411-bt-q7",
+          "interactionType": "rechnung",
+          "prompt": "Berechne 5/6 von 42 m. Schreibe das Ergebnis mit der Einheit m.",
+          "placeholder": "Ergebnis in m eingeben...",
+          "correctAnswers": [
+            "35 m",
+            "35m",
+            "35"
+          ],
+          "hint": "Berechne zuerst 1/6 von 42 m durch Teilen und multipliziere anschließend mit dem Zähler 5.",
+          "sampleSolution": "1. Durch den Nenner teilen: 42 m : 6 = 7 m (das ist 1/6).\n2. Mal den Zähler rechnen: 7 m · 5 = 35 m.\nErgebnis: 35 m."
+        },
+        {
+          "id": "brueche-2411-bt-q8",
+          "interactionType": "rechnung",
+          "prompt": "Berechne 1/6 von 3 h in Minuten. Wandle die Stunden zuerst in Minuten um und gib das Ergebnis in min an.",
+          "placeholder": "Ergebnis in min eingeben...",
+          "correctAnswers": [
+            "30 min",
+            "30min",
+            "30 Minuten",
+            "30"
+          ],
+          "hint": "Weil 3 kleiner als 6 ist, wandle die Stunden zuerst in Minuten um (eine Stunde hat 60 Minuten). Teile die Minutenanzahl danach durch 6.",
+          "sampleSolution": "1. Stunden in Minuten umrechnen: 3 h = 3 · 60 min = 180 min.\n2. Durch den Nenner teilen: 180 min : 6 = 30 min.\nErgebnis: 30 min."
+        },
+        {
+          "id": "brueche-2411-bt-q9",
+          "interactionType": "rechnung",
+          "prompt": "Berechne 3/4 von 2 h in Minuten. Wandle die Stunden zuerst in Minuten um und gib das Ergebnis in min an.",
+          "placeholder": "Ergebnis in min eingeben...",
+          "correctAnswers": [
+            "90 min",
+            "90min",
+            "90 Minuten",
+            "90"
+          ],
+          "hint": "Rechne 2 h zuerst in Minuten um (eine Stunde hat 60 Minuten). Teile danach durch den Nenner 4 und nimm mal 3.",
+          "sampleSolution": "1. In Minuten umrechnen: 2 h = 2 · 60 min = 120 min.\n2. Durch den Nenner teilen: 120 min : 4 = 30 min.\n3. Mal den Zähler rechnen: 30 min · 3 = 90 min.\nErgebnis: 90 min."
+        },
+        {
+          "id": "brueche-2411-bt-q10",
+          "interactionType": "rechnung",
+          "prompt": "Berechne 2/5 von 3 m in Zentimetern. Wandle die Meter zuerst in Zentimeter um und gib das Ergebnis in cm an.",
+          "placeholder": "Ergebnis in cm eingeben...",
+          "correctAnswers": [
+            "120 cm",
+            "120cm",
+            "120"
+          ],
+          "hint": "Wandle 3 m zuerst in Zentimeter um (ein Meter hat 100 Zentimeter). Teile die Zentimeter danach durch 5 und rechne mal 2.",
+          "sampleSolution": "1. In Zentimeter umrechnen: 3 m = 3 · 100 cm = 300 cm.\n2. Durch den Nenner teilen: 300 cm : 5 = 60 cm.\n3. Mal den Zähler rechnen: 60 cm · 2 = 120 cm.\nErgebnis: 120 cm."
+        }
+      ]
+    },
+    {
+      "id": "brueche-24-11-t3",
+      "topicSlug": "mathe-test-gemischte-zahlen-unechte-brueche",
+      "date": "03.01.2026",
+      "dateBadge": "Mathe 3: Test-Training 2",
+      "title": "Mathematik: Gemischte Zahlen & unechte Brüche umwandeln",
+      "subject": "Mathematik",
+      "topic": "Mathe: Gemischte & unechte Brüche",
+      "description": "Übe beide Richtungen sicher für den Nachschreibetest: unechte Brüche in gemischte Zahlen verwandeln (und am Ende kürzen!) sowie gemischte Zahlen mit dem Bogen-Trick in unechte Brüche umwandeln.",
+      "type": "rechnung",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Unechter Bruch ↔ Gemischte Zahl",
+        "content": "1. Unechter Bruch → Gemischte Zahl (und kürzen!)\n• Frage: Wie oft passt der Nenner GANZ in den Zähler? Das ergibt die Ganzen.\n• Der Rest bleibt oben im Zähler stehen, der Nenner bleibt gleich.\n• Letzter Check: Lässt sich der Restbruch noch kürzen?\n• Beispiel: 14/6 → 14 : 6 = 2 Rest 2 → 2 2/6 → kürzen mit 2 → 2 1/3.\n\n2. Gemischte Zahl → Unechter Bruch (Der Bogen-Trick!)\n• Neuer Zähler = Ganze · Nenner + Zähler.\n• Der Nenner bleibt IMMER genau gleich!\n• Beispiel: 3 2/5 → oben: 3 · 5 + 2 = 17, unten bleibt 5 → 17/5.\n• Achtung, häufige Falle: Niemals einfach Zähler UND Nenner mit der ganzen Zahl malnehmen – sonst wird der Bruch nicht größer als 1!"
+      },
+      "inputQuestions": [
+        {
+          "id": "brueche-2411-gz-q1",
+          "interactionType": "choice",
+          "prompt": "Fehler-Detektiv! Jemand soll 6 2/5 als unechten Bruch schreiben und rechnet 6 · 2 = 12 oben und 6 · 5 = 30 unten (12/30). Warum ist das falsch?",
+          "options": [
+            "Weil man beim Umwandeln immer 6 plus 2 im Zähler und 6 plus 5 im Nenner rechnet.",
+            "Weil man zuerst den Zähler durch den Nenner teilt und die 6 einfach weglässt.",
+            "Weil man Ganze mal Nenner plus Zähler rechnet und der Nenner 5 immer gleich bleibt.",
+            "Weil man den Bruch zuerst auf den Nenner 100 erweitern muss, bevor man umwandelt."
+          ],
+          "correctAnswers": [
+            "Weil man Ganze mal Nenner plus Zähler rechnet und der Nenner 5 immer gleich bleibt."
+          ],
+          "hint": "Überlege: 6 Ganze sind schon 30 Fünftel, dazu kommen noch 2 Fünftel. Bleibt der Nenner 5 dabei gleich?",
+          "sampleSolution": "Bei 6 2/5 rechnest du (6 · 5 + 2)/5 = 32/5. Der Nenner 5 bleibt immer unverändert."
+        },
+        {
+          "id": "brueche-2411-gz-q2",
+          "interactionType": "rechnung",
+          "prompt": "Schreibe den unechten Bruch 11/4 als gemischte Zahl (Format: Ganze Leerzeichen Bruch).",
+          "placeholder": "Gemischte Zahl eingeben...",
+          "correctAnswers": [
+            "2 3/4",
+            "2 3 / 4"
+          ],
+          "hint": "Wie oft passt 4 ganz in 11, und welcher Rest bleibt im Zähler übrig? Der Nenner 4 bleibt gleich.",
+          "sampleSolution": "11 : 4 = 2 Rest 3.\nErgebnis: 2 3/4."
+        },
+        {
+          "id": "brueche-2411-gz-q3",
+          "interactionType": "rechnung",
+          "prompt": "Schreibe den unechten Bruch 29/5 als gemischte Zahl.",
+          "placeholder": "Gemischte Zahl eingeben...",
+          "correctAnswers": [
+            "5 4/5",
+            "5 4 / 5"
+          ],
+          "hint": "Suche die größte Zahl aus der 5er-Reihe unter 29. Die Anzahl der 5er sind die Ganzen, was übrig bleibt kommt in den Zähler.",
+          "sampleSolution": "29 : 5 = 5 Rest 4 (weil 5 · 5 = 25).\nErgebnis: 5 4/5."
+        },
+        {
+          "id": "brueche-2411-gz-q4",
+          "interactionType": "rechnung",
+          "prompt": "Schreibe den unechten Bruch 39/4 als gemischte Zahl.",
+          "placeholder": "Gemischte Zahl eingeben...",
+          "correctAnswers": [
+            "9 3/4",
+            "9 3 / 4"
+          ],
+          "hint": "Wie oft passt die 4 ganz in 39? Nutze die 4er-Reihe bis kurz vor 39 und schau auf den Rest.",
+          "sampleSolution": "39 : 4 = 9 Rest 3 (weil 9 · 4 = 36).\nErgebnis: 9 3/4."
+        },
+        {
+          "id": "brueche-2411-gz-q5",
+          "interactionType": "rechnung",
+          "prompt": "Schreibe den unechten Bruch 26/8 als gemischte Zahl und kürze den Restbruch vollständig.",
+          "placeholder": "Gekürzte gemischte Zahl eingeben...",
+          "correctAnswers": [
+            "3 1/4",
+            "3 1 / 4"
+          ],
+          "hint": "Teile 26 durch 8 mit Rest. Prüfe danach, durch welche Zahl sich Zähler und Nenner des Restbruchs noch teilen lassen.",
+          "sampleSolution": "1. 26 : 8 = 3 Rest 2 → 3 2/8.\n2. Den Bruch 2/8 mit 2 kürzen → 1/4.\nErgebnis: 3 1/4."
+        },
+        {
+          "id": "brueche-2411-gz-q6",
+          "interactionType": "rechnung",
+          "prompt": "Schreibe den unechten Bruch 30/8 als gemischte Zahl und kürze den Restbruch vollständig.",
+          "placeholder": "Gekürzte gemischte Zahl eingeben...",
+          "correctAnswers": [
+            "3 3/4",
+            "3 3 / 4"
+          ],
+          "hint": "Finde zuerst Ganze und Rest beim Teilen durch 8. Kürze den Restbruch danach noch durch 2.",
+          "sampleSolution": "1. 30 : 8 = 3 Rest 6 → 3 6/8.\n2. Den Bruch 6/8 mit 2 kürzen → 3/4.\nErgebnis: 3 3/4."
+        },
+        {
+          "id": "brueche-2411-gz-q7",
+          "interactionType": "rechnung",
+          "prompt": "Schreibe die gemischte Zahl 4 3/5 als unechten Bruch.",
+          "placeholder": "Unechten Bruch eingeben (Zähler/Nenner)...",
+          "correctAnswers": [
+            "23/5",
+            "23 / 5"
+          ],
+          "hint": "Nutze den Bogen-Trick: Ganze mal Nenner plus Zähler ergibt den neuen Zähler. Der Nenner 5 bleibt unverändert.",
+          "sampleSolution": "Neuer Zähler: 4 · 5 + 3 = 20 + 3 = 23.\nNenner bleibt 5.\nErgebnis: 23/5."
+        },
+        {
+          "id": "brueche-2411-gz-q8",
+          "interactionType": "rechnung",
+          "prompt": "Schreibe die gemischte Zahl 7 3/7 als unechten Bruch.",
+          "placeholder": "Unechten Bruch eingeben (Zähler/Nenner)...",
+          "correctAnswers": [
+            "52/7",
+            "52 / 7"
+          ],
+          "hint": "Rechne die 7 Ganzen mal den Nenner 7 und zähle den Zähler 3 dazu. Der Nenner 7 bleibt unten stehen.",
+          "sampleSolution": "Neuer Zähler: 7 · 7 + 3 = 49 + 3 = 52.\nNenner bleibt 7.\nErgebnis: 52/7."
+        },
+        {
+          "id": "brueche-2411-gz-q9",
+          "interactionType": "rechnung",
+          "prompt": "Schreibe die gemischte Zahl 5 2/9 als unechten Bruch.",
+          "placeholder": "Unechten Bruch eingeben (Zähler/Nenner)...",
+          "correctAnswers": [
+            "47/9",
+            "47 / 9"
+          ],
+          "hint": "Multipliziere die ganze Zahl 5 mit dem Nenner 9 und addiere den Zähler 2. Der Nenner 9 verändert sich nicht.",
+          "sampleSolution": "Neuer Zähler: 5 · 9 + 2 = 45 + 2 = 47.\nNenner bleibt 9.\nErgebnis: 47/9."
+        },
+        {
+          "id": "brueche-2411-gz-q10",
+          "interactionType": "sentence_builder",
+          "prompt": "Setze die Regel zum Umwandeln einer gemischten Zahl in einen unechten Bruch richtig zusammen.",
+          "tiles": [
+            "bleibt dabei unverändert",
+            "man rechnet ganze mal nenner",
+            "und der nenner",
+            "plus zähler"
+          ],
+          "correctAnswers": [
+            "man rechnet ganze mal nenner plus zähler und der nenner bleibt dabei unverändert"
+          ],
+          "hint": "Nenne zuerst die Rechnung für den neuen Zähler und danach, was mit dem Nenner passiert.",
+          "sampleSolution": "Man rechnet Ganze mal Nenner plus Zähler und der Nenner bleibt dabei unverändert."
+        }
+      ]
+    },
+    {
+      "id": "brueche-24-11-t4",
+      "topicSlug": "mathe-test-erweitern-x-und-vergleichen",
+      "date": "03.01.2026",
+      "dateBadge": "Mathe 4: Test-Training 3",
+      "title": "Mathematik: Auf Nenner erweitern, x finden & Brüche vergleichen",
+      "subject": "Mathematik",
+      "topic": "Mathe: Erweitern, x & Vergleichen",
+      "description": "Meistere die letzten drei Aufgabentypen des Nachschreibetests: Brüche auf einen festen Nenner erweitern, die fehlende Zahl x bestimmen und Brüche sauber gleichnamig machen und vergleichen.",
+      "type": "rechnung",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Erweitern, fehlendes x & Gleichnamig machen",
+        "content": "1. Auf einen Zielnenner erweitern (z. B. Nenner 30):\n• Schritt 1: Finde die Erweiterungszahl → Zielnenner : alter Nenner.\n• Schritt 2: Nimm den Zähler mal GENAU diese Zahl!\n• Beispiel: 2/5 auf Nenner 30 → 30 : 5 = 6 → oben 2 · 6 = 12 → 12/30.\n\n2. Fehlendes x berechnen (z. B. 5/3 = x/21):\n• Schau auf die Zeile (oben oder unten), wo BEIDE Zahlen bekannt sind.\n• Finde die Erweiterungs- oder Kürzungszahl – aber STOPP: Das ist noch nicht x!\n• Wende diese Zahl erst noch auf die andere Zeile an, dann hast du x.\n\n3. Brüche vergleichen (immer gleichnamig machen!):\n• Bringe beide Brüche auf denselben Nenner und schreibe BEIDE neuen Brüche auf (das bringt wichtige Punkte im Test!).\n• Danach einfach die Zähler vergleichen und <, > oder = setzen."
+      },
+      "checklistItems": [
+        {
+          "id": "chk-jb-mathe-1",
+          "text": "Beim Zeichnen eines Bruchs teile ich eine Figur in gleich große Teile nach dem Nenner (keine Stellenwerttafel).",
+          "category": "Darstellung"
+        },
+        {
+          "id": "chk-jb-mathe-2",
+          "text": "Bei Bruchteilen von Größen teile ich erst durch den Nenner, rechne dann MAL den Zähler und schreibe die Einheit dazu.",
+          "category": "Bruchteile"
+        },
+        {
+          "id": "chk-jb-mathe-3",
+          "text": "Bei unechten Brüchen rechne ich Ganze · Nenner + Zähler – der Nenner bleibt unverändert.",
+          "category": "Umwandeln"
+        },
+        {
+          "id": "chk-jb-mathe-4",
+          "text": "Bei x-Aufgaben notiere ich nicht nur die Erweiterungszahl, sondern rechne das gesuchte x zu Ende aus.",
+          "category": "Erweitern & x"
+        },
+        {
+          "id": "chk-jb-mathe-5",
+          "text": "Beim Vergleichen von Brüchen schreibe ich immer beide gleichnamigen Brüche sauber in die Lücken.",
+          "category": "Vergleichen"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "brueche-2411-ev-q1",
+          "interactionType": "rechnung",
+          "prompt": "Schreibe den Bruch 3/5 mit dem Nenner 30.",
+          "placeholder": "Erweiterten Bruch eingeben (Zähler/Nenner)...",
+          "correctAnswers": [
+            "18/30",
+            "18 / 30"
+          ],
+          "hint": "Überlege zuerst, wie oft 5 in 30 passt. Nimm dann auch den Zähler 3 mit genau dieser Zahl mal.",
+          "sampleSolution": "30 : 5 = 6 (Erweiterungszahl 6).\nZähler: 3 · 6 = 18.\nErgebnis: 18/30."
+        },
+        {
+          "id": "brueche-2411-ev-q2",
+          "interactionType": "rechnung",
+          "prompt": "Schreibe den Bruch 5/6 mit dem Nenner 30.",
+          "placeholder": "Erweiterten Bruch eingeben (Zähler/Nenner)...",
+          "correctAnswers": [
+            "25/30",
+            "25 / 30"
+          ],
+          "hint": "Teile den neuen Nenner 30 durch den alten Nenner 6. Multipliziere den Zähler 5 mit dieser Zahl.",
+          "sampleSolution": "30 : 6 = 5 (Erweiterungszahl 5).\nZähler: 5 · 5 = 25.\nErgebnis: 25/30."
+        },
+        {
+          "id": "brueche-2411-ev-q3",
+          "interactionType": "rechnung",
+          "prompt": "Schreibe den Bruch 3/15 mit dem Nenner 30.",
+          "placeholder": "Erweiterten Bruch eingeben (Zähler/Nenner)...",
+          "correctAnswers": [
+            "6/30",
+            "6 / 30"
+          ],
+          "hint": "Wie oft passt 15 in 30? Erweitere auch den Zähler 3 mit genau dieser Zahl.",
+          "sampleSolution": "30 : 15 = 2 (Erweiterungszahl 2).\nZähler: 3 · 2 = 6.\nErgebnis: 6/30."
+        },
+        {
+          "id": "brueche-2411-ev-q4",
+          "interactionType": "rechnung",
+          "prompt": "Schreibe den Bruch 5/8 mit dem Nenner 24.",
+          "placeholder": "Erweiterten Bruch eingeben (Zähler/Nenner)...",
+          "correctAnswers": [
+            "15/24",
+            "15 / 24"
+          ],
+          "hint": "Finde heraus, mit welcher Zahl der Nenner 8 auf 24 erweitert wurde, und nimm auch 5 damit mal.",
+          "sampleSolution": "24 : 8 = 3 (Erweiterungszahl 3).\nZähler: 5 · 3 = 15.\nErgebnis: 15/24."
+        },
+        {
+          "id": "brueche-2411-ev-q5",
+          "interactionType": "rechnung",
+          "prompt": "Bestimme die fehlende Zahl x in der Gleichung 5/3 = x/21.",
+          "placeholder": "Wert für x eingeben...",
+          "correctAnswers": [
+            "35",
+            "x = 35",
+            "x=35"
+          ],
+          "hint": "Unten kennst du 3 und 21: Finde die Erweiterungszahl. Vergiss danach nicht, den Zähler 5 damit malzunehmen!",
+          "sampleSolution": "Nenner: 3 · 7 = 21 → Erweiterungszahl ist 7.\nZähler: x = 5 · 7 = 35."
+        },
+        {
+          "id": "brueche-2411-ev-q6",
+          "interactionType": "rechnung",
+          "prompt": "Bestimme die fehlende Zahl x in der Gleichung 4/x = 2/7.",
+          "placeholder": "Wert für x eingeben...",
+          "correctAnswers": [
+            "14",
+            "x = 14",
+            "x=14"
+          ],
+          "hint": "Schau oben auf 2 und 4: Mit welcher Zahl wird aus 2 die 4? Rechne den Nenner 7 mal genau dieselbe Zahl.",
+          "sampleSolution": "Von rechts nach links: 2 · 2 = 4 (mit 2 erweitern).\nAlso auch unten: x = 7 · 2 = 14."
+        },
+        {
+          "id": "brueche-2411-ev-q7",
+          "interactionType": "rechnung",
+          "prompt": "Bestimme die fehlende Zahl x in der Gleichung 4/13 = 16/x.",
+          "placeholder": "Wert für x eingeben...",
+          "correctAnswers": [
+            "52",
+            "x = 52",
+            "x=52"
+          ],
+          "hint": "Vergleiche die beiden Zähler 4 und 16 für die Erweiterungszahl. Multipliziere dann 13 mit dieser Zahl.",
+          "sampleSolution": "Zähler: 4 · 4 = 16 → Erweiterungszahl ist 4.\nNenner: x = 13 · 4 = 52."
+        },
+        {
+          "id": "brueche-2411-ev-q8",
+          "interactionType": "choice",
+          "prompt": "Du sollst 2/9 und 8/27 gleichnamig machen und vergleichen. Welche Zeile ist vollständig richtig?",
+          "options": [
+            "2/9 = 4/27 und 4/27 < 8/27",
+            "2/9 = 6/27 und 6/27 < 8/27",
+            "2/9 = 9/27 und 9/27 > 8/27",
+            "2/9 = 8/27 und 8/27 = 8/27"
+          ],
+          "correctAnswers": [
+            "2/9 = 6/27 und 6/27 < 8/27"
+          ],
+          "hint": "Mit welcher Zahl erweiterst du 9 auf 27? Nimm auch den Zähler 2 mit derselben Zahl mal und vergleiche dann die Zähler.",
+          "sampleSolution": "2/9 mit 3 erweitern ergibt 6/27. Da 6 < 8 gilt: 6/27 < 8/27, also 2/9 < 8/27."
+        },
+        {
+          "id": "brueche-2411-ev-q9",
+          "interactionType": "choice",
+          "prompt": "Mache 6/8 und 3/7 auf dem gemeinsamen Nenner 56 gleichnamig. Welcher Vergleich stimmt?",
+          "options": [
+            "6/8 = 36/56 und 3/7 = 24/56, also 6/8 > 3/7",
+            "6/8 = 42/56 und 3/7 = 48/56, also 6/8 < 3/7",
+            "6/8 = 24/56 und 3/7 = 42/56, also 6/8 < 3/7",
+            "6/8 = 42/56 und 3/7 = 24/56, also 6/8 > 3/7"
+          ],
+          "correctAnswers": [
+            "6/8 = 42/56 und 3/7 = 24/56, also 6/8 > 3/7"
+          ],
+          "hint": "Erweitere den ersten Bruch mit 7 und den zweiten Bruch mit 8, damit beide den Nenner 56 bekommen.",
+          "sampleSolution": "6/8 · 7/7 = 42/56 und 3/7 · 8/8 = 24/56. Da 42 > 24 ist 6/8 > 3/7."
+        },
+        {
+          "id": "brueche-2411-ev-q10",
+          "interactionType": "choice",
+          "prompt": "Mache 5/6 und 7/9 auf dem gemeinsamen Nenner 18 gleichnamig. Welcher Vergleich stimmt?",
+          "options": [
+            "5/6 = 15/18 und 7/9 = 14/18, also 5/6 > 7/9",
+            "5/6 = 15/18 und 7/9 = 16/18, also 5/6 < 7/9",
+            "5/6 = 12/18 und 7/9 = 14/18, also 5/6 < 7/9",
+            "5/6 = 14/18 und 7/9 = 14/18, also 5/6 = 7/9"
+          ],
+          "correctAnswers": [
+            "5/6 = 15/18 und 7/9 = 14/18, also 5/6 > 7/9"
+          ],
+          "hint": "Erweitere 5/6 mit 3 auf 18 und 7/9 mit 2 auf 18. Vergleiche danach die beiden Zähler.",
+          "sampleSolution": "5/6 = 15/18 (mit 3 erweitert) und 7/9 = 14/18 (mit 2 erweitert). Da 15 > 14 gilt 5/6 > 7/9."
+        }
+      ]
+    }
+  ]
+}

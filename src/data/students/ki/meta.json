@@ -1,0 +1,12 @@
+{
+  "slug": "informatik-ki",
+  "name": "Informatik: Künstliche Intelligenz & Machine Learning",
+  "grade": "Vertiefungsstufe • Informatik & KI",
+  "schoolType": "KI, ML & Datenanalyse",
+  "subject": "Informatik",
+  "avatarLetter": "K",
+  "notesForTeacher": "Didaktischer Schwerpunkt: 1) KI-Grundlagen (Turing-Test, Chinesisches Zimmer, schwache vs. starke KI), 2) Wissensbasierte Systeme (Deduktion/Abduktion/Induktion, Tic-Tac-Toe) vs. Maschinelles Lernen, 3) Entscheidungsbäume & Informationsgewinn, 4) Entropie & Gini-Index (rechnung), 5) Hyperparameter, Overfitting/Underfitting & Regression, 6) Interaktives Entscheidungsbaum-Labor (split_table & decision_tree), 7) Interaktives Konfusionsmatrix-Labor (confusion_matrix).",
+  "units": [
+    "unit-01-01-2026.json"
+  ]
+}

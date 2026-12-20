@@ -1,0 +1,13 @@
+{
+  "slug": "englisch-advanced-grammar",
+  "name": "Englisch: Advanced Grammar (Gerunds, Reflexives & Inversion)",
+  "grade": "Vertiefungsstufe • Englische Grammatik",
+  "schoolType": "Grammatik & Stilistik",
+  "subject": "Englisch",
+  "avatarLetter": "A",
+  "notesForTeacher": "Didaktischer Schwerpunkt: Gehobene englische Grammatik – Would + Infinitive, Object + Infinitive (Complex Object), Gerunds vs. Infinitives, emphatisches Do/Does, Reflexive Pronouns sowie Inversion nach negativen Adverbialen (Never, Seldom, Hardly, Not only).",
+  "units": [
+    "unit-01-01-2026.json",
+    "unit-02-01-2026.json"
+  ]
+}

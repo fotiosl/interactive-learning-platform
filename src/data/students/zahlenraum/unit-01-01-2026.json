@@ -1,0 +1,834 @@
+{
+  "id": "zahlenraum-modul-1",
+  "date": "01.01.2026",
+  "title": "Modul 1: Würfelgebäude, Symmetrie, Rechentricks & Sachaufgaben",
+  "description": "Raumvorstellung mit Würfelgebäuden und Würfelnetzen, Spiegelachsen erkennen, halbschriftliche Rechenstrategien, Stellenwerttafel-Rätsel sowie Sachaufgaben zu Uhrzeit, Geld und Kombinatorik.",
+  "tasks": [
+    {
+      "id": "zahlenraum-mathe-raumvorstellung-koerpergeometrie",
+      "topicSlug": "raumvorstellung-koerpergeometrie",
+      "date": "01.01.2026",
+      "title": "Würfelgebäude, Würfelnetze & verschiedene Ansichten",
+      "subject": "Mathematik",
+      "topic": "Geometrie",
+      "dateBadge": "Thema 1",
+      "description": "Zähle Würfel im Gebäude, finde fehlende Würfel zum großen 3x3x3-Würfel, untersuche Würfelnetze und vergleiche Kästchen-Flächen.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Würfelgebäude & Würfelnetze",
+        "content": "Mit diesen drei Tricks löst du Würfel-Aufgaben ganz leicht:\n\n1. Wie viele Würfel fehlen zum großen 3x3x3-Würfel?\n   Ein voller Block (3 lang, 3 breit, 3 hoch) hat genau 3 · 3 · 3 = 27 kleine Würfel.\n   • Zähle zuerst alle Würfel zusammen, die schon da stehen.\n   • Ziehe diese Zahl dann von 27 ab.\n\n2. Würfelnetze: Welche Seiten liegen gegenüber?\n   Ein fertiges Würfelnetz hat immer genau 6 Quadrate.\n   • Zwei Seiten, die beim Falten genau gegenüberliegen, stoßen im Netz nie mit einer Kante direkt aneinander.\n   • In einer geraden Reihe von Quadraten liegt immer genau ein Quadrat als Platzhalter dazwischen.\n\n3. Von der Seite schauen:\n   Wenn du von rechts auf das Gebäude schaust, liegt die hintere Reihe für deine Augen ganz links und die vordere Reihe ganz rechts."
+      },
+      "checklistItems": [
+        {
+          "id": "chk-k4-geo-1",
+          "text": "Ich weiß, dass ein voller 3x3x3-Würfel aus 27 kleinen Würfeln besteht.",
+          "category": "Würfelgebäude"
+        },
+        {
+          "id": "chk-k4-geo-2",
+          "text": "Ich erkenne, welche Seiten beim Falten gegenüberliegen.",
+          "category": "Würfelnetze"
+        },
+        {
+          "id": "chk-k4-geo-3",
+          "text": "Ich sehe ein Bauwerk von verschiedenen Seiten (rechts, oben, vorne).",
+          "category": "Ansichten"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-k4-geo-01",
+          "prompt": "Aus wie vielen kleinen Würfeln besteht ein voller Würfelblock, der 3 Würfel lang, 3 Würfel breit und 3 Würfel hoch ist?",
+          "context": "Rechne Länge mal Breite mal Höhe.",
+          "interactionType": "choice",
+          "options": [
+            "Er besteht aus genau 27 Würfeln",
+            "Er besteht aus genau 18 Würfeln",
+            "Er besteht aus genau 24 Würfeln",
+            "Er besteht aus genau 36 Würfeln"
+          ],
+          "correctAnswers": [
+            "Er besteht aus genau 27 Würfeln"
+          ],
+          "hint": "Rechne zuerst 3 mal 3 und nimm das Ergebnis dann noch einmal mal 3.",
+          "placeholder": "Wähle die richtige Anzahl..."
+        },
+        {
+          "id": "lg-k4-geo-02",
+          "prompt": "Auf einem 3x3-Feld stehen Würfeltürme. Hinten: 3, 2, 2. Mitte: 1, 0, 2. Vorne: 1, 0, 1. Wie viele kleine Würfel fehlen noch bis zum vollen 3x3x3-Würfel?",
+          "context": "Zähle zuerst alle vorhandenen Würfel zusammen und ziehe sie dann von 27 ab.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "15",
+            "15 Würfel"
+          ],
+          "hint": "Zähle alle neun Türme zusammen und rechne dann 27 minus deine Zahl.",
+          "placeholder": "Zahl eingeben..."
+        },
+        {
+          "id": "lg-k4-geo-03",
+          "prompt": "Aus wie vielen Quadraten besteht ein ganzes Würfelnetz?",
+          "context": "Überlege, wie viele Seiten ein richtiger Spielwürfel hat.",
+          "interactionType": "choice",
+          "options": [
+            "Es hat genau 4 Flächen",
+            "Es hat genau 6 Flächen",
+            "Es hat genau 8 Flächen",
+            "Es hat genau 5 Flächen"
+          ],
+          "correctAnswers": [
+            "Es hat genau 6 Flächen"
+          ],
+          "hint": "Zähle alle Seiten zusammen: oben, unten und die vier Wände rundherum.",
+          "placeholder": "Wähle die richtige Anzahl..."
+        },
+        {
+          "id": "lg-k4-geo-04",
+          "prompt": "Du faltest eine Reihe aus vier Quadraten zu einem Würfel. Wo liegt die Fläche, die dem ersten Quadrat genau gegenüberliegt?",
+          "context": "Denke an zwei Wände gegenüber – wie Deckel und Boden.",
+          "interactionType": "choice",
+          "options": [
+            "Sie liegt als dritte Fläche mit genau einem Quadrat dazwischen",
+            "Sie liegt als zweite Fläche direkt an der gemeinsamen Faltkante",
+            "Sie liegt als vierte Fläche ganz am anderen Ende der Reihe",
+            "Sie liegt gar nicht in der Reihe, sondern an einer Ecke außen"
+          ],
+          "correctAnswers": [
+            "Sie liegt als dritte Fläche mit genau einem Quadrat dazwischen"
+          ],
+          "hint": "Zwei Seiten gegenüber können sich nicht direkt an einer Kante berühren. Es muss eine Wand dazwischen liegen.",
+          "placeholder": "Wähle den richtigen Platz..."
+        },
+        {
+          "id": "lg-k4-geo-05",
+          "prompt": "Auf Karopapier sind vier Figuren gemalt. Figur A hat 5 Kästchen, Figur B hat 5 Kästchen, Figur C hat 4 Kästchen und Figur D hat 5 Kästchen. Wie viele Figuren sind gleich groß?",
+          "context": "Vergleiche bei allen vier Figuren, wie viele Kästchen sie haben.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "3",
+            "3 Figuren",
+            "drei",
+            "drei Figuren"
+          ],
+          "hint": "Zähle, bei wie vielen Figuren dieselbe Kästchen-Zahl steht.",
+          "placeholder": "Anzahl eingeben..."
+        },
+        {
+          "id": "lg-k4-geo-06",
+          "prompt": "Du schaust ein Würfelgebäude genau von rechts an. Welche Türme stehen für dich ganz links?",
+          "context": "Stelle dir vor, du stehst rechts neben dem Gebäude und schaust darauf.",
+          "interactionType": "choice",
+          "options": [
+            "Man sieht die Türme der vorderen Reihe",
+            "Man sieht die Türme der hinteren Reihe",
+            "Man sieht die Türme der mittleren Reihe",
+            "Man sieht nur die Türme der rechten Reihe"
+          ],
+          "correctAnswers": [
+            "Man sieht die Türme der hinteren Reihe"
+          ],
+          "hint": "Drehe das Gebäude im Kopf so, dass die rechte Seite vorne ist. Was vorher hinten war, wandert dabei nach links.",
+          "placeholder": "Wähle die richtige Antwort..."
+        },
+        {
+          "id": "lg-k4-geo-07",
+          "prompt": "Ein Gebäude aus 4 kleinen Würfeln wird einmal nach rechts gekippt. Wie viele kleine Würfel hat das Gebäude danach?",
+          "context": "Überlege, ob durch das Kippen Würfel verschwinden oder dazukommen.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "4",
+            "4 Würfel",
+            "vier",
+            "vier Würfel"
+          ],
+          "hint": "Wenn du ein Bauwerk nur drehst oder kippst, geht kein einziger Würfel verloren.",
+          "placeholder": "Anzahl der Würfel eingeben..."
+        },
+        {
+          "id": "lg-k4-geo-08",
+          "prompt": "Bringe die Regel für Seiten im Würfelnetz in die richtige Reihenfolge:",
+          "context": "Setze die Wörter zu einem klaren Merksatz zusammen.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "niemals",
+            "kante",
+            "im",
+            "berühren",
+            "flächen",
+            "einer",
+            "netz",
+            "gegenüberliegende",
+            "an",
+            "sich"
+          ],
+          "correctAnswers": [
+            "gegenüberliegende flächen berühren sich im netz niemals an einer kante",
+            "im netz berühren sich gegenüberliegende flächen niemals an einer kante"
+          ],
+          "hint": "Überlege zuerst, wo sich die gegenüberliegenden Flächen im Netz auf keinen Fall berühren dürfen.",
+          "placeholder": "Merksatz zusammenbauen..."
+        }
+      ]
+    },
+    {
+      "id": "zahlenraum-mathe-symmetrie-spiegelachsen",
+      "topicSlug": "symmetrie-spiegelachsen",
+      "date": "01.01.2026",
+      "title": "Symmetrie & Spiegelachsen: Finden & spiegeln",
+      "subject": "Mathematik",
+      "topic": "Geometrie",
+      "dateBadge": "Thema 2",
+      "description": "Finde alle Spiegelachsen an Sternen, Quadraten und Vierecken, spiegle an schrägen Linien und lege Dreiecke zu Rechtecken zusammen.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Spiegelachsen & Spiegeln",
+        "content": "So klappen Aufgaben zur Symmetrie ganz sicher:\n\n1. Was ist eine Spiegelachse?\n   Wenn du eine Figur an dieser Linie faltest, passen beide Hälften genau aufeinander. Jeder Punkt hat auf der anderen Seite genau den gleichen Abstand zur Linie.\n\n2. Mehrere Spiegelachsen finden:\n   Manche Figuren kannst du auf mehrere Arten genau gleich falten. Ein vierzackiger Stern hat zum Beispiel 4 Spiegelachsen:\n   • 1 von oben nach unten\n   • 1 von links nach rechts\n   • 2 schräg von Spitze zu Spitze\n\n3. An einer schrägen Linie spiegeln:\n   Geht die Spiegelachse schräg durch die Kästchen, darfst du nicht einfach nach rechts zählen! Zähle den Abstand immer genau im rechten Winkel (senkrecht) zur schrägen Linie."
+      },
+      "checklistItems": [
+        {
+          "id": "chk-k4-sym-1",
+          "text": "Ich finde alle geraden und schrägen Spiegelachsen.",
+          "category": "Spiegelachsen"
+        },
+        {
+          "id": "chk-k4-sym-2",
+          "text": "Ich spiegle Punkte immer im rechten Winkel zur Spiegelachse.",
+          "category": "Spiegeln"
+        },
+        {
+          "id": "chk-k4-sym-3",
+          "text": "Ich erkenne, wie zwei Dreiecke zu einem Rechteck zusammenpassen.",
+          "category": "Formen"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-k4-sym-01",
+          "prompt": "Wie viele Spiegelachsen hat ein gleichmäßiger vierzackiger Stern insgesamt?",
+          "context": "Zähle alle Faltlinien: von oben nach unten, von links nach rechts und die beiden schrägen.",
+          "interactionType": "choice",
+          "options": [
+            "Er besitzt genau zwei Achsen",
+            "Er besitzt genau vier Achsen",
+            "Er besitzt genau sechs Achsen",
+            "Er besitzt genau acht Achsen"
+          ],
+          "correctAnswers": [
+            "Er besitzt genau vier Achsen"
+          ],
+          "hint": "Du kannst den Stern nicht nur gerade in der Mitte falten, sondern auch schräg von Spitze zu Spitze.",
+          "placeholder": "Wähle die richtige Anzahl..."
+        },
+        {
+          "id": "lg-k4-sym-02",
+          "prompt": "Ein Trapez mit zwei gleich langen schrägen Seiten wird genau in der Mitte von oben nach unten gefaltet. Wie viele Spiegelachsen hat es insgesamt?",
+          "context": "Prüfe, ob du es auch noch quer oder schräg genau aufeinander falten kannst.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "1",
+            "1 Achse",
+            "eine",
+            "eine Achse"
+          ],
+          "hint": "Oben und unten sind verschieden breit. Deshalb klappt das Falten von oben nach unten auf keinen Fall.",
+          "placeholder": "Anzahl eingeben..."
+        },
+        {
+          "id": "lg-k4-sym-03",
+          "prompt": "Welche Form entsteht, wenn du zwei genau gleiche, rechtwinklige Dreiecke an ihrer längsten Seite zusammenlegst?",
+          "context": "Stelle dir ein Blatt Papier vor, das du genau schräg von Ecke zu Ecke durchschneidest.",
+          "interactionType": "choice",
+          "options": [
+            "Es entsteht ein Rechteck",
+            "Es entsteht ein Kreis",
+            "Es entsteht ein Fünfeck",
+            "Es entsteht ein Sechseck"
+          ],
+          "correctAnswers": [
+            "Es entsteht ein Rechteck"
+          ],
+          "hint": "Aus einem halben Blatt und noch einem halben Blatt entsteht wieder die ganze viereckige Form mit vier Ecken.",
+          "placeholder": "Wähle die richtige Form..."
+        },
+        {
+          "id": "lg-k4-sym-04",
+          "prompt": "Die Spiegelachse geht schräg über das Karopapier. In welche Richtung musst du die gespiegelten Punkte zeichnen?",
+          "context": "Denke an das Geodreieck: Wie misst man den Abstand zu einer Linie?",
+          "interactionType": "choice",
+          "options": [
+            "Genau senkrecht zur schrägen Spiegelachse",
+            "Genau waagerecht am unteren Blattrand entlang",
+            "Genau parallel neben der schrägen Spiegelachse",
+            "Genau senkrecht am linken Papierrand nach oben"
+          ],
+          "correctAnswers": [
+            "Genau senkrecht zur schrägen Spiegelachse"
+          ],
+          "hint": "Der Abstand zu einer Linie geht immer im rechten Winkel (senkrecht) von ihr weg.",
+          "placeholder": "Wähle die richtige Richtung..."
+        },
+        {
+          "id": "lg-k4-sym-05",
+          "prompt": "Ein Punkt ist 3 Kästchen schräg von der Spiegelachse entfernt. Wie viele Kästchen Abstand hat der gespiegelte Punkt auf der anderen Seite?",
+          "context": "Beim Spiegeln bleibt der Abstand zur Linie gleich groß.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "3",
+            "3 Kästchen",
+            "drei",
+            "drei Kästchen"
+          ],
+          "hint": "Auf beiden Seiten der Spiegelachse ist der Punkt genau gleich weit von der Linie weg.",
+          "placeholder": "Abstand eingeben..."
+        },
+        {
+          "id": "lg-k4-sym-06",
+          "prompt": "Woran merkst du ganz sicher, ob eine Linie eine echte Spiegelachse ist?",
+          "context": "Überlege, was passiert, wenn du die Figur an der Linie faltest.",
+          "interactionType": "choice",
+          "options": [
+            "Die Figur zerfällt dadurch in vier gleich große Teile",
+            "Beide Hälften passen beim Falten genau aufeinander",
+            "Die Linie geht immer genau von oben nach unten",
+            "Beide Hälften sehen danach völlig unterschiedlich aus"
+          ],
+          "correctAnswers": [
+            "Beide Hälften passen beim Falten genau aufeinander"
+          ],
+          "hint": "Wenn du das Papier an dieser Linie knickst, darf auf keiner Seite etwas überstehen.",
+          "placeholder": "Wähle die richtige Antwort..."
+        },
+        {
+          "id": "lg-k4-sym-07",
+          "prompt": "Wie viele Spiegelachsen hat ein Quadrat insgesamt?",
+          "context": "Zähle die zwei Linien durch die Seitenmitten und die zwei Linien von Ecke zu Ecke.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "4",
+            "4 Achsen",
+            "vier",
+            "vier Achsen"
+          ],
+          "hint": "Du kannst ein Quadrat zweimal gerade in der Mitte falten und zweimal schräg über die Ecken.",
+          "placeholder": "Anzahl eingeben..."
+        },
+        {
+          "id": "lg-k4-sym-08",
+          "prompt": "Bringe den Merksatz zur Spiegelachse in die richtige Reihenfolge:",
+          "context": "Setze die Wörter zu einem klaren Satz zusammen.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "die",
+            "deckungsgleiche",
+            "figur",
+            "in",
+            "zwei",
+            "spiegelachse",
+            "hälften",
+            "eine",
+            "teilt"
+          ],
+          "correctAnswers": [
+            "eine spiegelachse teilt die figur in zwei deckungsgleiche hälften",
+            "in zwei deckungsgleiche hälften teilt eine spiegelachse die figur"
+          ],
+          "hint": "Erkläre zuerst, wer etwas teilt, und dann, wie die beiden Teile danach sind.",
+          "placeholder": "Wörter ordnen..."
+        }
+      ]
+    },
+    {
+      "id": "zahlenraum-mathe-rechenverfahren-strategien",
+      "topicSlug": "rechenverfahren-strategien",
+      "date": "01.01.2026",
+      "title": "Schlau rechnen: Halbschriftlich & Rechentricks",
+      "subject": "Mathematik",
+      "topic": "Rechenstrategien",
+      "dateBadge": "Thema 3",
+      "description": "Übe halbschriftliches Mal- und Geteiltrechnen, den Trick mit Verdoppeln und Halbieren und das Rechnen mit runden Hilfszahlen.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Schlaue Rechentricks",
+        "content": "Diese Tricks helfen dir beim Rechnen und sichern dir viele Punkte:\n\n1. Immer deinen Rechenweg aufschreiben!\n   Notiere deine Zwischenschritte sauber. Und ganz wichtig: Lass kein Feld leer! Selbst wenn du unsicher bist, schreibe immer dein bestes Ergebnis hinein.\n\n2. Halbschriftlich teilen (z. B. 450 : 5 und 48 : 4):\n   • Bei 450 : 5 kennst du schon 45 : 5 = 9. Da 450 eine Null mehr hat, ist das Ergebnis 90.\n   • Bei 48 : 4 teilst du erst Zehner, dann Einer: 40 : 4 = 10 und 8 : 4 = 2. Zusammen: 10 + 2 = 12.\n\n3. Halbschriftlich malnehmen (z. B. 6 · 38):\n   Teile 38 in 30 und 8:\n   • 6 · 30 = 180\n   • 6 · 8 = 48\n   • 180 + 48 = 228\n\n4. Trick beim Malrechnen (32 · 25 = 16 · 50):\n   Du darfst eine Zahl halbieren (32 : 2 = 16), wenn du die andere gleichzeitig verdoppelst (25 · 2 = 50). Das Ergebnis bleibt genau gleich!\n\n5. Runder Hunderter als Hilfszahl (478 - 97):\n   Wenn du zuerst 100 abziehst (478 - 100 = 378), hast du 3 zu viel abgezogen. Darum zählst du am Ende wieder 3 dazu: 378 + 3 = 381!"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-k4-calc-1",
+          "text": "Ich schreibe meinen Rechenweg auf und lasse nie ein Feld leer.",
+          "category": "Test-Tipp"
+        },
+        {
+          "id": "chk-k4-calc-2",
+          "text": "Ich teile Zahlen beim halbschriftlichen Rechnen in Zehner und Einer.",
+          "category": "Halbschriftlich"
+        },
+        {
+          "id": "chk-k4-calc-3",
+          "text": "Ich weiß, warum man bei minus 100 danach wieder 3 dazuzählen muss.",
+          "category": "Rechentricks"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-k4-calc-01",
+          "prompt": "Nutze die kleine Aufgabe 45 : 5 = 9. Wie viel ist dann 450 : 5?",
+          "context": "Denke an die Null hinten an der 450.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "90"
+          ],
+          "hint": "450 ist zehnmal so groß wie 45. Nimm also auch das Ergebnis 9 mal 10.",
+          "placeholder": "Ergebnis eingeben..."
+        },
+        {
+          "id": "lg-k4-calc-02",
+          "prompt": "Rechne in zwei Schritten: 40 : 4 und 8 : 4. Wie viel ist 48 : 4?",
+          "context": "Teile erst die Zehner durch 4 und dann die Einer durch 4.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "12"
+          ],
+          "hint": "Zähle beide Zwischenergebnisse aus 40 : 4 und 8 : 4 zusammen.",
+          "placeholder": "Ergebnis eingeben..."
+        },
+        {
+          "id": "lg-k4-calc-03",
+          "prompt": "Rechne halbschriftlich in Schritten: 6 · 30 und 6 · 8. Wie viel ist 6 · 38?",
+          "context": "Zähle 180 und 48 zusammen.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "228"
+          ],
+          "hint": "Rechne erst 180 plus 40 und zähle danach noch die 8 dazu.",
+          "placeholder": "Ergebnis eingeben..."
+        },
+        {
+          "id": "lg-k4-calc-04",
+          "prompt": "Warum ergibt 32 · 25 genau dasselbe wie 16 · 50?",
+          "context": "Schau genau hin, was mit der 32 und der 25 passiert ist.",
+          "interactionType": "choice",
+          "options": [
+            "Man halbiert die erste Zahl und verdoppelt die zweite",
+            "Man zieht von beiden Zahlen jeweils sechzehn ab",
+            "Man verdoppelt die erste Zahl und halbiert die zweite",
+            "Man zählt zu beiden Zahlen denselben Zehner dazu"
+          ],
+          "correctAnswers": [
+            "Man halbiert die erste Zahl und verdoppelt die zweite"
+          ],
+          "hint": "32 geteilt durch 2 ist 16. Gleichzeitig ist 25 mal 2 genau 50.",
+          "placeholder": "Wähle die passende Regel..."
+        },
+        {
+          "id": "lg-k4-calc-05",
+          "prompt": "Lena will 478 - 97 rechnen. Sie rechnet zuerst 478 - 100 = 378. Warum muss sie danach noch 3 dazuzählen?",
+          "context": "Überlege, ob sie mit minus 100 zu viel oder zu wenig weggenommen hat.",
+          "interactionType": "choice",
+          "options": [
+            "Weil das Ergebnis immer größer sein muss als die erste Zahl",
+            "Weil sie mit minus 100 genau drei zu viel abgezogen hat",
+            "Weil sie beim Rechnen drei Zehner am Rand vergessen hat",
+            "Weil jede Hilfsaufgabe am Schluss mit drei malgenommen wird"
+          ],
+          "correctAnswers": [
+            "Weil sie mit minus 100 genau drei zu viel abgezogen hat"
+          ],
+          "hint": "Wer 100 Schritte zurückgeht statt nur 97, ist 3 Schritte zu weit gelaufen und geht 3 Schritte wieder vor.",
+          "placeholder": "Wähle die richtige Erklärung..."
+        },
+        {
+          "id": "lg-k4-calc-06",
+          "prompt": "Wie groß ist der Unterschied zwischen 602 und 598 (602 - 598)? Nutze die runde Zahl 600 im Kopf!",
+          "context": "Zähle die Schritte von 598 bis 600 und dann von 600 bis 602.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "4",
+            "4 Punkte",
+            "vier"
+          ],
+          "hint": "Wie viel fehlt von 598 bis 600? Und wie viel geht es danach noch weiter bis 602?",
+          "placeholder": "Ergebnis eingeben..."
+        },
+        {
+          "id": "lg-k4-calc-07",
+          "prompt": "Ein Kind hat 3 Tüten mit je 4 Gummibärchen (3 · 4). Wie sehen die Sprünge auf dem Zahlenstrahl dazu aus?",
+          "context": "Achte darauf, wie oft gesprungen wird und wie weit jeder Sprung geht.",
+          "interactionType": "choice",
+          "options": [
+            "Vier Sprünge mit einer Weite von jeweils drei",
+            "Zwei Sprünge mit einer Weite von jeweils sechs",
+            "Drei Sprünge mit einer Weite von jeweils vier",
+            "Sechs Sprünge mit einer Weite von jeweils zwei"
+          ],
+          "correctAnswers": [
+            "Drei Sprünge mit einer Weite von jeweils vier"
+          ],
+          "hint": "Die erste Zahl (3) zeigt, wie viele Sprünge du machst. Die zweite Zahl (4) zeigt, wie weit jeder Sprung ist.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-k4-calc-08",
+          "prompt": "Bringe diesen wichtigen Tipp für Rechenaufgaben in die richtige Reihenfolge:",
+          "context": "Setze die Wörter zu einem guten Rat für deinen Test zusammen.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "einen",
+            "schreibe",
+            "kein",
+            "rechenweg",
+            "leer",
+            "immer",
+            "und",
+            "lasse",
+            "feld"
+          ],
+          "correctAnswers": [
+            "schreibe immer einen rechenweg und lasse kein feld leer",
+            "lasse kein feld leer und schreibe immer einen rechenweg"
+          ],
+          "hint": "Überlege zuerst, was du aufschreiben sollst, und dann, was du mit keinem Feld machen sollst.",
+          "placeholder": "Satzteile ordnen..."
+        }
+      ]
+    },
+    {
+      "id": "zahlenraum-mathe-stellenwerte-zahlenmuster",
+      "topicSlug": "stellenwerte-zahlenmuster",
+      "date": "01.01.2026",
+      "title": "Stellenwerttafel: Plättchen schieben, bündeln & rätseln",
+      "subject": "Mathematik",
+      "topic": "Zahlenraum bis 10.000",
+      "dateBadge": "Thema 4",
+      "description": "Schiebe Plättchen richtig in der Stellenwerttafel, bündle Zehner und Hunderter, finde die Mitte zwischen zwei Zahlen und löse Zahlenrätsel.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Stellenwerttafel & Zahlenrätsel",
+        "content": "Bei Zahlen bis 10.000 helfen dir diese Regeln:\n\n1. Ein Plättchen in der Stellenwerttafel verschieben:\n   Wenn du EIN Plättchen verschiebst, tauschst du keine Ziffern! Stattdessen:\n   • Du nimmst 1 Plättchen aus einer Spalte weg (dort wird die Zahl um 1 kleiner).\n   • Du legst genau dieses Plättchen in eine andere Spalte (dort wird die Zahl um 1 größer).\n   Beispiel bei 1027 (T: 1, H: 0, Z: 2, E: 7):\n   Schiebst du 1 Plättchen von den Zehnern zu den Hundertern, bleibt nur 1 Zehner, aber es kommt 1 Hunderter dazu. Die neue Zahl heißt 1117!\n\n2. Bündeln in der Stellenwerttafel:\n   Immer 10 Plättchen wandern eine Spalte nach links:\n   5 Hunderter, 13 Zehner und 2 Einer = 5 Hunderter + (1 Hunderter + 3 Zehner) + 2 Einer = 6 Hunderter, 3 Zehner, 2 Einer = 632.\n\n3. Genau die Mitte zwischen zwei Zahlen finden (z. B. 340 und 480):\n   • Abstand ausrechnen: 480 - 340 = 140.\n   • Abstand halbieren: 140 : 2 = 70.\n   • Zur kleinen Zahl dazuzählen: 340 + 70 = 410!\n\n4. Zahlenrätsel (Zusammen 100, Unterschied 10):\n   Teile 100 in die Hälfte (50) und 10 in die Hälfte (5). Rechne einmal 50 + 5 = 55 und einmal 50 - 5 = 45!"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-k4-num-1",
+          "text": "Ich weiß: Ein Plättchen verschieben heißt nicht einfach Ziffern tauschen.",
+          "category": "Plättchen"
+        },
+        {
+          "id": "chk-k4-num-2",
+          "text": "Ich mache aus 10 kleinen Einheiten 1 von der nächsten Stelle.",
+          "category": "Bündeln"
+        },
+        {
+          "id": "chk-k4-num-3",
+          "text": "Ich finde genau die Mitte zwischen zwei Zahlen.",
+          "category": "Zahlenstrahl"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-k4-num-01",
+          "prompt": "Auf der Stellenwerttafel liegt die Zahl 1027. Was bedeutet die Aufgabe: „Verschiebe genau ein Plättchen in der Tafel“?",
+          "context": "Stelle dir echte Spielplättchen vor, die in den Spalten liegen.",
+          "interactionType": "choice",
+          "options": [
+            "Man nimmt ein Plättchen weg und legt es auf eine andere Spalte",
+            "Man vertauscht die Ziffern der Zahl in einer beliebigen Folge",
+            "Man streicht eine Ziffer durch und ersetzt sie durch die Null",
+            "Man verdoppelt alle Plättchen in jeder einzelnen Spalte der Tafel"
+          ],
+          "correctAnswers": [
+            "Man nimmt ein Plättchen weg und legt es auf eine andere Spalte"
+          ],
+          "hint": "Es kommt kein neues Plättchen dazu und keins fliegt weg — es wandert nur in eine andere Spalte.",
+          "placeholder": "Wähle die richtige Erklärung..."
+        },
+        {
+          "id": "lg-k4-num-02",
+          "prompt": "Bei 1027 (T: 1, H: 0, Z: 2, E: 7) verschiebst du 1 Plättchen von den Zehnern zu den Hundertern. Welche Zahl entsteht?",
+          "context": "Bei den Zehnern wird es 1 weniger, bei den Hundertern 1 mehr.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "1117"
+          ],
+          "hint": "T bleibt 1, aus 0 Hundertern wird 1, aus 2 Zehnern wird 1, und die 7 Einer bleiben.",
+          "placeholder": "Neue Zahl eingeben..."
+        },
+        {
+          "id": "lg-k4-num-03",
+          "prompt": "Eine Zahl hat 5 Hunderter, 13 Zehner und 2 Einer. Welche Zahl ist das nach dem Bündeln?",
+          "context": "10 Zehner sind zusammen ein neuer Hunderter.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "632"
+          ],
+          "hint": "Aus 13 Zehnern machst du 1 Hunderter und 3 Zehner. Zähle den neuen Hunderter zu den 5 Hundertern dazu.",
+          "placeholder": "Zahl eingeben..."
+        },
+        {
+          "id": "lg-k4-num-04",
+          "prompt": "Welche Zahl liegt auf dem Zahlenstrahl genau in der Mitte zwischen 340 und 480?",
+          "context": "Rechne erst den Abstand von 340 bis 480 aus. Nimm dann die Hälfte davon und zähle sie zu 340 dazu.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "410"
+          ],
+          "hint": "Von 340 bis 480 sind es 140 Schritte. Wie weit ist der halbe Weg von 340 aus?",
+          "placeholder": "Zahl in der Mitte eingeben..."
+        },
+        {
+          "id": "lg-k4-num-05",
+          "prompt": "Wie geht die Zahlenreihe weiter: 10, 7, 14, 11, 22, 19, 38, 35, 70, ...?",
+          "context": "Schau dir an, was von Zahl zu Zahl gerechnet wird (Minus und Mal wechseln sich ab).",
+          "interactionType": "input",
+          "correctAnswers": [
+            "67"
+          ],
+          "hint": "Immer erst minus 3, dann mal 2! Welcher Schritt ist nach der 70 dran?",
+          "placeholder": "Nächste Zahl eingeben..."
+        },
+        {
+          "id": "lg-k4-num-06",
+          "prompt": "Zwei Zahlen ergeben zusammen 100. Ihr Unterschied ist genau 10. Wie heißen die beiden Zahlen?",
+          "context": "Probiere aus, welche zwei Zahlen zusammen 100 sind und genau 10 auseinanderliegen.",
+          "interactionType": "choice",
+          "options": [
+            "Die gesuchten Zahlen heißen 60 und 50",
+            "Die gesuchten Zahlen heißen 55 und 45",
+            "Die gesuchten Zahlen heißen 52 und 48",
+            "Die gesuchten Zahlen heißen 70 und 30"
+          ],
+          "correctAnswers": [
+            "Die gesuchten Zahlen heißen 55 und 45"
+          ],
+          "hint": "Rechne beide Zahlen im Kopf zusammen: Ergibt es 100? Und ist zwischen ihnen genau ein Abstand von 10?",
+          "placeholder": "Wähle das richtige Paar..."
+        },
+        {
+          "id": "lg-k4-num-07",
+          "prompt": "Du baust eine Zahlenmauer mit drei Steinen unten: 20, 25 und 30. Wo muss die 30 unten liegen, damit der Stein ganz oben möglichst groß wird?",
+          "context": "Überlege, welcher Stein unten beim Addieren zweimal gebraucht wird.",
+          "interactionType": "choice",
+          "options": [
+            "Die dreißig muss ganz oben auf dem fertigen Deckstein liegen",
+            "Die dreißig muss in der ersten Reihe ganz links außen liegen",
+            "Die dreißig muss in der ersten Reihe in der Mitte liegen",
+            "Die dreißig muss in der zweiten Reihe ganz rechts außen liegen"
+          ],
+          "correctAnswers": [
+            "Die dreißig muss in der ersten Reihe in der Mitte liegen"
+          ],
+          "hint": "Der Stein unten in der Mitte hilft links UND rechts beim Bauen der zweiten Reihe — er zählt also doppelt!",
+          "placeholder": "Wähle den besten Platz..."
+        },
+        {
+          "id": "lg-k4-num-08",
+          "prompt": "Bringe die Erklärung in die richtige Reihenfolge:",
+          "context": "Setze die Satzteile so zusammen, dass man gut versteht, warum sich das Ergebnis ändert.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "111",
+            "wächst",
+            "erste",
+            "die",
+            "100",
+            "um",
+            "steigt",
+            "sinkt,",
+            "zahl",
+            "die",
+            "summe",
+            "die",
+            "und",
+            "zweite",
+            "um",
+            "11",
+            "um",
+            "weil"
+          ],
+          "correctAnswers": [
+            "weil die erste zahl um 111 steigt und die zweite um 11 sinkt, wächst die summe um 100"
+          ],
+          "hint": "Nenne zuerst den Grund mit der ersten Zahl und erkläre danach, was mit dem Ergebnis passiert.",
+          "placeholder": "Satzteile ordnen..."
+        }
+      ]
+    },
+    {
+      "id": "zahlenraum-mathe-sachaufgaben-kombinatorik-diagramme",
+      "topicSlug": "sachaufgaben-kombinatorik-diagramme",
+      "date": "01.01.2026",
+      "title": "Sachaufgaben: Uhrzeit, Geld, Möglichkeiten & Begründen",
+      "subject": "Mathematik",
+      "topic": "Sachaufgaben",
+      "dateBadge": "Thema 5",
+      "description": "Rechne Uhrzeiten Schritt für Schritt aus, finde Kombinationen, lies Diagramme richtig und erkläre in einem Satz, welches Ticket günstiger ist.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Sachaufgaben schlau lösen",
+        "content": "So gehst du bei Sachaufgaben in Schritten vor:\n\n1. Uhrzeiten mit Rechenweg ausrechnen:\n   Samira geht um 16:18 Uhr los und läuft 45 Minuten. Rechne zuerst bis zur nächsten vollen Stunde (17:00 Uhr):\n   • Bis 17:00 Uhr fehlen: 60 Minuten - 18 Minuten = 42 Minuten.\n   • Übrige Minuten: 45 Minuten - 42 Minuten = 3 Minuten.\n   • Ankunft: 17:00 Uhr + 3 Minuten = 17:03 Uhr.\n\n2. Möglichkeiten ausrechnen (z. B. beim Müsli):\n   Du hast 2 Schalen (Milch, Joghurt), 2 Flocken (Hafer, Dinkel) und 2 Früchte (Apfel, Banane):\n   2 · 2 · 2 = 8 verschiedene Müslis.\n   Kommt Orange als 3. Frucht dazu, gibt es 2 · 2 · 3 = 12 Müslis. Das sind 4 neue Möglichkeiten mehr (denn 2 · 2 · 1 = 4)!\n\n3. Gut begründen (z. B. beim Gruppenticket):\n   Kostet ein Gruppenticket 72 Euro für 9 Erwachsene (Einzelticket: 8,50 Euro):\n   • Einzeltickets: 9 · 8,50 Euro = 76,50 Euro.\n   • Vergleich: 76,50 Euro ist 4,50 Euro teurer als 72 Euro.\n   • Antwortsatz: „Ja, es lohnt sich, weil die Gruppe 4,50 Euro spart.“"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-k4-app-1",
+          "text": "Ich rechne Uhrzeiten Schritt für Schritt über die volle Stunde aus.",
+          "category": "Uhrzeiten"
+        },
+        {
+          "id": "chk-k4-app-2",
+          "text": "Ich rechne Schritt für Schritt aus, wie viele Kombinationen es gibt.",
+          "category": "Möglichkeiten"
+        },
+        {
+          "id": "chk-k4-app-3",
+          "text": "Ich erkläre mit einer Rechnung, warum etwas günstiger ist.",
+          "category": "Antwortsatz"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-k4-app-01",
+          "prompt": "Samira geht um 16:18 Uhr los und läuft 45 Minuten nach Hause. Um wie viel Uhr kommt sie an?",
+          "context": "Rechne erst bis zur vollen Stunde um 17:00 Uhr.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "17:03",
+            "17:03 Uhr",
+            "17.03",
+            "17.03 Uhr",
+            "17,03",
+            "17,03 Uhr"
+          ],
+          "hint": "Überlege zuerst, wie viele Minuten von 16:18 Uhr bis 17:00 Uhr fehlen. Den Rest zählst du danach zu 17:00 Uhr dazu.",
+          "placeholder": "Uhrzeit eingeben..."
+        },
+        {
+          "id": "lg-k4-app-02",
+          "prompt": "In der Eisdiele kostet eine Kugel Eis 1,50 Euro. Jede weitere Kugel kostet 1,50 Euro mehr. Wie viel kosten 3 Kugeln?",
+          "context": "Rechne dreimal 1,50 Euro zusammen.",
+          "interactionType": "choice",
+          "options": [
+            "Drei Kugeln kosten 4,50 Euro",
+            "Drei Kugeln kosten 6,00 Euro",
+            "Drei Kugeln kosten 3,50 Euro",
+            "Drei Kugeln kosten 5,00 Euro"
+          ],
+          "correctAnswers": [
+            "Drei Kugeln kosten 4,50 Euro"
+          ],
+          "hint": "Zwei Kugeln kosten 3,00 Euro. Zähle einfach noch 1,50 Euro für die dritte Kugel dazu.",
+          "placeholder": "Wähle den richtigen Preis..."
+        },
+        {
+          "id": "lg-k4-app-03",
+          "prompt": "Vier Kinder kaufen jeweils 2 Kugeln Eis (2 Kugeln kosten 3,00 Euro). Sie zahlen mit einem 50-Euro-Schein. Wie viel Euro bekommen sie zurück?",
+          "context": "Rechne erst aus, was alle vier zusammen zahlen müssen. Ziehe das dann von 50 Euro ab.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "38",
+            "38 Euro",
+            "38 €",
+            "38,00",
+            "38,00 Euro",
+            "38,00 €",
+            "38.00",
+            "38.00 Euro",
+            "38.00 €"
+          ],
+          "hint": "Rechne zuerst 4 mal 3 Euro für das ganze Eis. Diesen Preis ziehst du dann von 50 Euro ab.",
+          "placeholder": "Rückgeld eingeben..."
+        },
+        {
+          "id": "lg-k4-app-04",
+          "prompt": "Für dein Müsli wählst du aus 2 Schalen (Milch oder Joghurt), 2 Flocken (Hafer oder Dinkel) und 2 Früchten (Apfel oder Banane). Wie viele verschiedene Müslis sind möglich?",
+          "context": "Nimm die drei Anzahlen miteinander mal.",
+          "interactionType": "choice",
+          "options": [
+            "Es gibt genau 6 Zusammenstellungen",
+            "Es gibt genau 8 Zusammenstellungen",
+            "Es gibt genau 12 Zusammenstellungen",
+            "Es gibt genau 16 Zusammenstellungen"
+          ],
+          "correctAnswers": [
+            "Es gibt genau 8 Zusammenstellungen"
+          ],
+          "hint": "Rechne 2 mal 2 und das Ergebnis dann noch einmal mal 2.",
+          "placeholder": "Wähle die richtige Anzahl..."
+        },
+        {
+          "id": "lg-k4-app-05",
+          "prompt": "Tom sagt: „Wenn es zu Apfel und Banane auch noch Orange gibt, entsteht genau eine Möglichkeit mehr.“ Warum stimmt das nicht?",
+          "context": "Überlege, wozu die Orange alles passen kann (Schale und Flocken!).",
+          "interactionType": "choice",
+          "options": [
+            "Es kommt überhaupt keine Möglichkeit hinzu, weil Orangen nicht ins Müsli passen",
+            "Es verdoppeln sich alle Möglichkeiten, weil Orangen zwei Schalen benötigen",
+            "Es kommen vier neue Möglichkeiten hinzu, weil zwei mal zwei gleich vier ist",
+            "Es verringern sich die Möglichkeiten, weil man nun weniger Flocken wählen darf"
+          ],
+          "correctAnswers": [
+            "Es kommen vier neue Möglichkeiten hinzu, weil zwei mal zwei gleich vier ist"
+          ],
+          "hint": "Mit Orange gibt es wieder 2 Schalen mal 2 Flocken zur Auswahl — das sind mehrere neue Müslis auf einmal!",
+          "placeholder": "Wähle die richtige Erklärung..."
+        },
+        {
+          "id": "lg-k4-app-06",
+          "prompt": "In einer Klasse haben 8 Kinder kein Haustier. Jetzt ziehen 2 von diesen Kindern weg. Wie viele Kinder ohne Haustier werden nun im Balkendiagramm eingetragen?",
+          "context": "Ziehe die 2 Kinder, die weggezogen sind, von 8 ab.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "6",
+            "6 Kinder",
+            "sechs",
+            "sechs Kinder"
+          ],
+          "hint": "Rechne 8 minus 2.",
+          "placeholder": "Neue Anzahl eingeben..."
+        },
+        {
+          "id": "lg-k4-app-07",
+          "prompt": "9 Erwachsene wollen Seilbahn fahren. Ein Einzelticket kostet 8,50 Euro. Das Gruppenticket für alle zusammen kostet 72 Euro. Warum lohnt sich das Gruppenticket?",
+          "context": "Rechne aus, was 9 Einzeltickets zusammen kosten, und vergleiche mit 72 Euro.",
+          "interactionType": "choice",
+          "options": [
+            "Weil das Gruppenticket für bis zu zwanzig Personen gleichzeitig gilt",
+            "Weil Einzeltickets zusammen 76,50 Euro kosten und man 4,50 Euro spart",
+            "Weil Einzeltickets am Wochenende für Erwachsene fast immer teurer sind",
+            "Weil der Gruppenpreis genau doppelt so hoch ist wie ein Kinderticket"
+          ],
+          "correctAnswers": [
+            "Weil Einzeltickets zusammen 76,50 Euro kosten und man 4,50 Euro spart"
+          ],
+          "hint": "Rechne zuerst 9 mal 8,50 Euro. Vergleiche diesen Preis mit den 72 Euro für das Gruppenticket.",
+          "placeholder": "Wähle die richtige Erklärung..."
+        },
+        {
+          "id": "lg-k4-app-08",
+          "prompt": "Bringe den Antwortsatz für das Gruppenticket in die richtige Reihenfolge:",
+          "context": "Setze die Wörter zu einer guten Begründung zusammen.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "euro",
+            "gruppenticket",
+            "das",
+            "4,50",
+            "spart",
+            "wandergruppe",
+            "lohnt",
+            "weil",
+            "die",
+            "sich,"
+          ],
+          "correctAnswers": [
+            "das gruppenticket lohnt sich, weil die wandergruppe 4,50 euro spart"
+          ],
+          "hint": "Schreibe erst, dass das Gruppenticket günstiger ist, und erkläre dann mit „weil“ warum.",
+          "placeholder": "Antwortsatz ordnen..."
+        }
+      ]
+    }
+  ]
+}

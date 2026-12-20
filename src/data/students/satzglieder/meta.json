@@ -1,0 +1,14 @@
+{
+  "slug": "deutsch-satzglieder",
+  "name": "Deutsch: Satzglieder, Wortarten & Groß-/Kleinschreibung",
+  "grade": "Unter- & Mittelstufe • Satzanalyse",
+  "schoolType": "Grammatik & Satzglieder",
+  "subject": "Deutsch",
+  "avatarLetter": "S",
+  "notesForTeacher": "Didaktischer Schwerpunkt: Umstellprobe, Satzgliedgrenzen, einteilige und zweiteilige Prädikate (Prädikatsklammer), alle 4 adverbialen Bestimmungen (Ort, Zeit, Art und Weise, Grund), Subjekt und Objekte in den vier Fällen (Nominativ, Genitiv, Dativ, Akkusativ), Groß- und Kleinschreibung (Nominalisierungen & Signalwort-Falle) sowie alle neun Wortarten und der Unterschied Wortart ≠ Satzglied.",
+  "units": [
+    "unit-01-01-2026.json",
+    "unit-02-01-2026.json",
+    "unit-03-01-2026.json"
+  ]
+}

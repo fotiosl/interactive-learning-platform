@@ -1,0 +1,462 @@
+{
+  "id": "englisch-advanced-modul-2",
+  "date": "02.01.2026",
+  "title": "Modul 2: Emphatic Do/Does, Reflexive Pronouns & Inversion",
+  "description": "Stilistisch sicheres Englisch: Betonung und Fragen mit do/does, Reflexivpronomen (myself, yourself & typische Stolpersteine) sowie gehobene Satzumstellung (Inversion) nach negativen Adverbialen.",
+  "tasks": [
+    {
+      "id": "engadv-do-does",
+      "topicSlug": "do-does",
+      "date": "02.01.2026",
+      "title": "Do & Does: Fragen, Verneinungen & Emphatischer Gebrauch",
+      "subject": "Englisch",
+      "topic": "Do & Does",
+      "dateBadge": "Do & Does",
+      "description": "Meistere den sicheren Einsatz von do und does im Simple Present: Fragebildung, Verneinung mit don't und doesn't, Vermeidung des Doppel-S sowie das betonte Do (Emphasis).",
+      "type": "input",
+      "readingText": {
+        "title": "Grammar Guide: Do & Does im Simple Present",
+        "content": "Das Hilfsverb do/does wird im Englischen in mehreren wichtigen Funktionen gebraucht:\n\n1. FRAGEN IM SIMPLE PRESENT\n   • Für I, you, we, they: Do + Subjekt + reiner Infinitiv\n     Beispiel: Do you like sports?\n   • Für he, she, it (3. Person Singular): Does + Subjekt + reiner Infinitiv\n     Beispiel: Does Peter live in Berlin?\n   ⚠️ Wichtig: Das \"s\" der 3. Person wandert bereits in das Hilfsverb \"does\"! Das Vollverb bleibt im reinen Infinitiv ohne \"s\" (Kein Doppel-S: ❌ Does he plays... -> ✅ Does he play...).\n\n2. VERNEINUNG IM SIMPLE PRESENT\n   • Für I, you, we, they: do not / don't + reiner Infinitiv\n     Beispiel: We don't understand the question.\n   • Für he, she, it: does not / doesn't + reiner Infinitiv\n     Beispiel: She doesn't eat meat.\n\n3. EMPHATISCHES DO (BETONUNG / EMPHASIS)\n   In Aussagesätzen kann do/does vor das Vollverb gesetzt werden, um eine Aussage nachdrücklich zu bekräftigen oder einem Zweifel zu widersprechen:\n   • Beispiel: I do believe you! (Ich glaube dir wirklich!)\n   • Beispiel: He does work hard. (Er arbeitet tatsächlich hart.)",
+        "source": "English Grammar • Auxiliary Verbs & Present Tense"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-dd-1",
+          "text": "Ich wende does bei he, she, it an und behalte das Vollverb im reinen Infinitiv.",
+          "category": "Fragenbildung"
+        },
+        {
+          "id": "chk-dd-2",
+          "text": "Ich bilde Verneinungen mit don't und doesn't ohne überflüssiges Doppel-S.",
+          "category": "Verneinung"
+        },
+        {
+          "id": "chk-dd-3",
+          "text": "Ich verstehe den Gebrauch des betonten do/does zur Verstärkung von Aussagen.",
+          "category": "Emphasis"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "dd-q1",
+          "prompt": "Welcher Fragesatz im Simple Present ist grammatikalisch richtig?",
+          "context": "Achte auf die korrekte Form von Hilfsverb und Vollverb bei der 3. Person Singular.",
+          "interactionType": "choice",
+          "options": [
+            "Does your older brother plays tennis every Sunday?",
+            "Do your older brother play tennis every Sunday?",
+            "Does your older brother play tennis every Sunday?",
+            "Does your older brother to play tennis on Sunday?"
+          ],
+          "correctAnswers": [
+            "Does your older brother play tennis every Sunday?"
+          ],
+          "placeholder": "Wähle den korrekten Satz...",
+          "hint": "In Fragen der 3. Person trägt does bereits die Markierung; das Vollverb steht im reinen Infinitiv.",
+          "sampleSolution": "Does your older brother play tennis every Sunday? (Does + Subjekt + reiner Infinitiv play)."
+        },
+        {
+          "id": "dd-q2",
+          "prompt": "Vervollständige die Verneinung im Simple Present: David ___ meat because he is a vegetarian.",
+          "context": "Setze die verneinte Form von „eat“ für die 3. Person Singular ein.",
+          "interactionType": "input",
+          "placeholder": "Verneinte Verbform eingeben...",
+          "correctAnswers": [
+            "doesn't eat",
+            "does not eat",
+            "doesnt eat"
+          ],
+          "hint": "Verwende das Hilfsverb für die dritte Person Einzahl mit der Verneinungspartikel und dem Infinitiv.",
+          "sampleSolution": "doesn't eat / does not eat (Hilfsverb does + not + reiner Infinitiv eat)."
+        },
+        {
+          "id": "dd-q3",
+          "prompt": "Welche bejahende Antwort auf die Frage „Do your classmates like the new project?“ ist korrekt?",
+          "context": "Beachte das Personalpronomen und das passende Hilfsverb bei einer bejahenden Aussage.",
+          "interactionType": "choice",
+          "options": [
+            "Yes, they do enjoy working together on it",
+            "Yes, they does enjoy working together on it",
+            "Yes, they are enjoy working together on it",
+            "Yes, they do like working together on it"
+          ],
+          "correctAnswers": [
+            "Yes, they do enjoy working together on it"
+          ],
+          "placeholder": "Wähle die passende Antwort...",
+          "hint": "Für das Subjekt they im Plural wird das Hilfsverb do ohne s-Endung verwendet.",
+          "sampleSolution": "Yes, they do enjoy working together on it (Pluralform they verlangt do)."
+        },
+        {
+          "id": "dd-q4",
+          "prompt": "Bringe die Satzbausteine in die richtige Reihenfolge für eine englische Frage:",
+          "context": "Baue eine Frage mit Fragewort, Hilfsverb, Subjekt, Vollverb und Zeitangabe.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "do you play",
+            "in your free time",
+            "what sports"
+          ],
+          "correctAnswers": [
+            "what sports do you play in your free time",
+            "in your free time what sports do you play"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle die Fragegruppe nach vorn oder die Zeitangabe am Ende der Freizeit.",
+          "sampleSolution": "what sports do you play in your free time"
+        },
+        {
+          "id": "dd-q5",
+          "prompt": "Setze das betonte Hilfsverb (Emphasis) ein: Although he is quiet, he ___ care about your opinion.",
+          "context": "Verstärke die Aussage für die 3. Person Singular bejahend nachdrücklich.",
+          "interactionType": "input",
+          "placeholder": "Hilfsverb eintragen...",
+          "correctAnswers": [
+            "does",
+            "Does"
+          ],
+          "hint": "Bei he/she/it setzt man das konjugierte Hilfsverb vor den Infinitiv, um eine Aussage zu bekräftigen.",
+          "sampleSolution": "does (emphatisches does zur nachdrücklichen Betonung: he does care)."
+        },
+        {
+          "id": "dd-q6",
+          "prompt": "Welche Frage fragt grammatikalisch richtig nach dem Wohnort von Peter?",
+          "context": "Achte darauf, wo das Hilfsverb does in einer englischen W-Frage steht.",
+          "interactionType": "choice",
+          "options": [
+            "Where living Peter during the school term?",
+            "Where Peter does live during school term?",
+            "Where Peter lives during the school term?",
+            "Where does Peter live during school term?"
+          ],
+          "correctAnswers": [
+            "Where does Peter live during school term?"
+          ],
+          "placeholder": "Wähle die fehlerfreie Frage...",
+          "hint": "Die englische Satzstellung in W-Fragen folgt dem Schema: Fragewort + Hilfsverb + Subjekt + Vollverb.",
+          "sampleSolution": "Where does Peter live during school term? (Fragewort Where + does + Peter + live)."
+        },
+        {
+          "id": "dd-q7",
+          "prompt": "Welcher verneinte Aussagesatz im Simple Present ist richtig?",
+          "context": "Prüfe die Übereinstimmung zwischen Subjekt im Plural und der Verneinung.",
+          "interactionType": "choice",
+          "options": [
+            "The local trains doesn't stop at this small platform",
+            "The local trains don't stop at this small platform",
+            "The local trains no stop at this small platform",
+            "The local trains not stop at this small platform"
+          ],
+          "correctAnswers": [
+            "The local trains don't stop at this small platform"
+          ],
+          "placeholder": "Wähle den korrekten Satz...",
+          "hint": "Bei Subjekten im Plural wird im Simple Present mit don't verneint, nicht mit doesn't.",
+          "sampleSolution": "The local trains don't stop at this small platform (Pluralsubjekt verlangt don't)."
+        }
+      ]
+    },
+    {
+      "id": "engadv-reflexive-pronouns",
+      "topicSlug": "reflexive-pronouns",
+      "date": "02.01.2026",
+      "title": "Reflexive Pronouns: myself, yourself & typische Stolpersteine",
+      "subject": "Englisch",
+      "topic": "Reflexive Pronouns",
+      "dateBadge": "Reflexive Pronouns",
+      "description": "Lerne den korrekten Gebrauch der Reflexivpronomen (myself, himself, themselves), unterscheide reflexive Verben von each other und vermeide typische deutsche Fehlübersetzungen.",
+      "type": "input",
+      "readingText": {
+        "title": "Grammar Guide: Reflexive Pronouns & False Friends",
+        "content": "Reflexivpronomen beziehen sich auf das Subjekt des Satzes zurück:\n\n1. DIE FORMEN DER REFLEXIVPRONOMEN:\n   • I -> myself\n   • you (Singular) -> yourself\n   • he -> himself (nicht: hisself!)\n   • she -> herself\n   • it -> itself\n   • we -> ourselves\n   • you (Plural) -> yourselves\n   • they -> themselves (nicht: theirselves!)\n\n2. ZWEI HAUPTFUNKTIONEN:\n   • Reflexiv (Subjekt und Objekt sind identisch):\n     He cut himself while chopping vegetables.\n   • Emphatisch / zur Betonung (selbst / eigenhändig):\n     The manager completed the repair herself.\n\n3. REFLEXIVPRONOMEN VS. „EACH OTHER“:\n   • themselves = sich selbst (jeder für sich)\n   • each other = einander / gegenseitig\n     Beispiel: Tom and David looked at each other. (Sie sahen einander an.)\n\n4. TYPISCHE STOLPERSTEINE (DEUTSCHE FEHLÜBERSETZUNGEN!):\n   Viele Verben, die im Deutschen reflexiv sind, stehen im Englischen OHNE Reflexivpronomen:\n   • to relax = sich entspannen (nicht: ❌ relax myself)\n   • to feel = sich fühlen (nicht: ❌ feel myself)\n   • to concentrate = sich konzentrieren\n   • to change = sich umziehen\n   • to meet = sich treffen",
+        "source": "English Grammar • Pronouns & Usage"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-rp-1",
+          "text": "Ich kenne alle Formen der Reflexivpronomen im Singular (-self) und Plural (-selves).",
+          "category": "Formenbildung"
+        },
+        {
+          "id": "chk-rp-2",
+          "text": "Ich unterscheide sich selbst (themselves) von einander (each other).",
+          "category": "Bedeutung"
+        },
+        {
+          "id": "chk-rp-3",
+          "text": "Ich vermeide deutsche Fehlübersetzungen bei Verben wie relax, feel oder concentrate.",
+          "category": "Fehlervermeidung"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "rp-q1",
+          "prompt": "Welcher Satz drückt korrekt aus, dass sich Peter beim Kochen selbst in den Finger geschnitten hat?",
+          "context": "Subjekt und Objekt der Handlung sind identisch.",
+          "interactionType": "choice",
+          "options": [
+            "While preparing dinner Peter cut him with the sharp knife",
+            "While preparing dinner Peter cut himself with a sharp knife",
+            "While preparing dinner Peter cut hisself with a sharp knife",
+            "While preparing dinner Peter cut themself with a sharp knife"
+          ],
+          "correctAnswers": [
+            "While preparing dinner Peter cut himself with a sharp knife"
+          ],
+          "placeholder": "Wähle den korrekten Satz...",
+          "hint": "Achte auf die korrekte Bildung des Reflexivpronomens der dritten Person Einzahl männlich (ohne Possessivstamm his-).",
+          "sampleSolution": "While preparing dinner Peter cut himself with a sharp knife (himself als echtes Reflexivpronomen)."
+        },
+        {
+          "id": "rp-q2",
+          "prompt": "Ergänze das passende Reflexivpronomen: The children behaved very well and made lunch all by ___.",
+          "context": "Setze das Reflexivpronomen der 3. Person Plural ein.",
+          "interactionType": "input",
+          "placeholder": "Reflexivpronomen eingeben...",
+          "correctAnswers": [
+            "themselves",
+            "themselves."
+          ],
+          "hint": "Achte auf die regelmäßige Endung für die Mehrzahl bei Pronomen der dritten Person Plural.",
+          "sampleSolution": "themselves (by themselves = alleine / selbstständig)."
+        },
+        {
+          "id": "rp-q3",
+          "prompt": "Welcher Satz übersetzt „Nach dem langen Schultag muss ich mich erst einmal entspannen“ korrekt?",
+          "context": "Das englische Verb relax wird im Gegensatz zum Deutschen nicht reflexiv verwendet.",
+          "interactionType": "choice",
+          "options": [
+            "After the long school day I must relax myself on the sofa",
+            "After the long school day I must to relax on the big sofa",
+            "After the long school day I must relaxing on the soft sofa",
+            "After the long school day I must simply relax on the sofa"
+          ],
+          "correctAnswers": [
+            "After the long school day I must simply relax on the sofa"
+          ],
+          "placeholder": "Wähle die passende Übersetzung...",
+          "hint": "Im Englischen steht das Verb relax für sich allein, ohne ein zusätzliches Reflexivpronomen.",
+          "sampleSolution": "After the long school day I must simply relax on the sofa (relax steht ohne myself)."
+        },
+        {
+          "id": "rp-q4",
+          "prompt": "Bringe die Satzbausteine in die richtige Reihenfolge für einen vollständigen englischen Satz:",
+          "context": "Baue einen Aussagesatz, in dem das Reflexivpronomen zur nachdrücklichen Betonung dient.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "the difficult repair",
+            "the manager herself",
+            "completed yesterday"
+          ],
+          "correctAnswers": [
+            "the manager herself completed the difficult repair yesterday",
+            "yesterday the manager herself completed the difficult repair"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle die handelnde Person samt Betonung voran oder zuerst die Zeitangabe.",
+          "sampleSolution": "the manager herself completed the difficult repair yesterday"
+        },
+        {
+          "id": "rp-q5",
+          "prompt": "Ergänze die Anrede an mehrere Gäste: Welcome to our home, please help ___ to some food and drinks!",
+          "context": "Setze das Reflexivpronomen der 2. Person Plural (ihr / euch) ein.",
+          "interactionType": "input",
+          "placeholder": "Reflexivpronomen eintragen...",
+          "correctAnswers": [
+            "yourselves",
+            "yourselves."
+          ],
+          "hint": "Bei der Anrede an mehrere Personen endet das Pronomen auf die Pluralendung.",
+          "sampleSolution": "yourselves (help yourselves = bedient euch)."
+        },
+        {
+          "id": "rp-q6",
+          "prompt": "Welcher Satz drückt aus, dass sich zwei Freunde gegenseitig ansehen?",
+          "context": "Unterscheide die wechselseitige Beziehung (einander) von einer Handlung an sich selbst.",
+          "interactionType": "choice",
+          "options": [
+            "Tom and David looked at each other with great surprise",
+            "Tom and David looked at themselves with great surprise",
+            "Tom and David looked at theirselves with big surprise",
+            "Tom and David looked at oneselves with great surprise"
+          ],
+          "correctAnswers": [
+            "Tom and David looked at each other with great surprise"
+          ],
+          "placeholder": "Wähle die korrekte Formulierung...",
+          "hint": "Wenn zwei Personen einander wechselseitig ansehen, nutzt man im Englischen each other.",
+          "sampleSolution": "Tom and David looked at each other with great surprise (each other = einander)."
+        },
+        {
+          "id": "rp-q7",
+          "prompt": "Welche englische Übersetzung für „Ich fühle mich heute wirklich großartig“ ist richtig?",
+          "context": "Achte darauf, ob das englische Verb feel ein Reflexivpronomen verlangt.",
+          "interactionType": "choice",
+          "options": [
+            "I am feeling myself really fantastic today",
+            "I feel myself really fantastic on this day",
+            "I feel really fantastic on this sunny day",
+            "I feeling really fantastic on this sunny day"
+          ],
+          "correctAnswers": [
+            "I feel really fantastic on this sunny day"
+          ],
+          "placeholder": "Wähle die fehlerfreie Variante...",
+          "hint": "Verben wie feel (sich fühlen) benutzt man im Englischen ohne reflexives Fürwort wie myself.",
+          "sampleSolution": "I feel really fantastic on this sunny day (feel wird nicht reflexiv gebraucht)."
+        }
+      ]
+    },
+    {
+      "id": "engadv-inversion",
+      "topicSlug": "inversion",
+      "date": "02.01.2026",
+      "title": "Inversion: Negative Adverbials & Satzumstellung im Englischen",
+      "subject": "Englisch",
+      "topic": "Inversion",
+      "dateBadge": "Inversion",
+      "description": "Lerne die gehobene Satzumstellung (Inversion) nach negativen oder einschränkenden Adverbialen (Never, Seldom, Hardly, Not only) kennen und bilde ausdrucksstarke englische Sätze.",
+      "type": "input",
+      "readingText": {
+        "title": "Grammar Guide: Inversion with Negative Adverbials",
+        "content": "Inversion bedeutet, dass das Hilfsverb VOR das Subjekt wandert (wie bei einer Frage), obwohl es sich um einen Aussagesatz handelt:\n\n1. DAS GRUNDMUSTER\n   Normaler Satz: I have never seen such a view.\n   Mit Inversion: Never have I seen such a view!\n   • Schema: Negatives Adverbial + Hilfsverb + Subjekt + Vollverb\n\n2. HÄUFIGE AUSLÖSER FÜR INVERSION:\n   • Never (noch nie) -> Never have I ever...\n   • Seldom / Rarely (selten) -> Seldom do we see...\n   • Hardly ... when / Scarcely ... when (kaum ... als)\n     Beispiel: Hardly had we arrived when it started to snow.\n   • No sooner ... than (kaum ... als)\n     Beispiel: No sooner had he sat down than the phone rang.\n   • Not only ... but also (nicht nur ... sondern auch)\n     Beispiel: Not only did she win, but she also broke the record.\n   • Only then / Only later (erst dann / erst später)\n     Beispiel: Only then did he realize his mistake.\n   • Little (wenig / kaum)\n     Beispiel: Little did he know what was coming.\n\n3. HILFSVERB ERGÄNZEN (DO / DOES / DID)\n   Gibt es im Ausgangssatz kein Hilfsverb (wie have, be, can), muss wie bei einer Frage ein Hilfsverb von do eingesetzt werden:\n   • Normal: We rarely go there.\n   • Inversion: Rarely do we go there.\n   • Normal: He realized the danger only then.\n   • Inversion: Only then did he realize the danger.",
+        "source": "Advanced English Grammar • Word Order & Inversion"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-inv-1",
+          "text": "Ich kenne typische negative Adverbiale wie Never, Seldom, Hardly und Not only.",
+          "category": "Signalwörter"
+        },
+        {
+          "id": "chk-inv-2",
+          "text": "Ich wende die Inversionsstellung (Hilfsverb vor Subjekt) sicher an.",
+          "category": "Satzstellung"
+        },
+        {
+          "id": "chk-inv-3",
+          "text": "Ich setze do/does/did ein, wenn der Ausgangssatz kein eigenständiges Hilfsverb hat.",
+          "category": "Hilfsverbergänzung"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "inv-q1",
+          "prompt": "Welcher Satz mit vorangestelltem „Never“ weist die korrekte Inversion auf?",
+          "context": "Achte auf die Satzstellung von Hilfsverb und Subjekt nach verneinten Adverbialen an der Satzspitze.",
+          "interactionType": "choice",
+          "options": [
+            "Never have I seen such a breathtaking sunset over the ocean",
+            "Never I have seen such a breathtaking sunset over the ocean",
+            "Never saw I such a breathtaking sunset over the blue ocean",
+            "Never did I saw such a breathtaking sunset over the ocean"
+          ],
+          "correctAnswers": [
+            "Never have I seen such a breathtaking sunset over the ocean"
+          ],
+          "placeholder": "Wähle den fehlerfreien Satz...",
+          "hint": "Nach negativem Satzanfang rückt das Hilfsverb have unmittelbar vor das Subjekt I.",
+          "sampleSolution": "Never have I seen such a breathtaking sunset over the ocean (Inversion: Never + have + I + seen)."
+        },
+        {
+          "id": "inv-q2",
+          "prompt": "Vervollständige die Inversion im Simple Present: Seldom ___ we experience such freezing temperatures in October.",
+          "context": "Setze das Hilfsverb ein, das für die Inversion im Simple Present (Subjekt: we) erforderlich ist.",
+          "interactionType": "input",
+          "placeholder": "Hilfsverb eingeben...",
+          "correctAnswers": [
+            "do",
+            "Do"
+          ],
+          "hint": "Wenn im Ausgangssatz kein Hilfsverb vorhanden ist, wird die Inversion im Simple Present mit der Mehrzahlform von do gebildet.",
+          "sampleSolution": "do (Seldom do we experience...)."
+        },
+        {
+          "id": "inv-q3",
+          "prompt": "Welcher Satz verbindet die zeitliche Abfolge zweier Ereignisse mit „Hardly“ grammatikalisch korrekt?",
+          "context": "Achte auf das Hilfsverb im Past Perfect und die passende Verbindungskonjunktion.",
+          "interactionType": "choice",
+          "options": [
+            "Hardly we had entered the building than the heavy rain began",
+            "Hardly did we enter the building while the heavy rain began",
+            "Hardly had we entered the building when the heavy rain began",
+            "Hardly had we enter the building before the heavy rain began"
+          ],
+          "correctAnswers": [
+            "Hardly had we entered the building when the heavy rain began"
+          ],
+          "placeholder": "Wähle den korrekten Satz...",
+          "hint": "Die feste Wendung verbindet Hardly had + Subjekt + Partizip mit der Konjunktion when im Folgesatz.",
+          "sampleSolution": "Hardly had we entered the building when the heavy rain began (Hardly had ... when ...)."
+        },
+        {
+          "id": "inv-q4",
+          "prompt": "Bringe die Satzbausteine in die richtige Reihenfolge für einen englischen Inversionssatz:",
+          "context": "Baue einen Aussagesatz mit vorangestelltem Adverb, Hilfsverb, Subjekt und Vollverb.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "the upcoming surprise",
+            "at that moment",
+            "little did he suspect"
+          ],
+          "correctAnswers": [
+            "little did he suspect the upcoming surprise at that moment",
+            "at that moment little did he suspect the upcoming surprise"
+          ],
+          "placeholder": "Ordne die Satzglieder...",
+          "hint": "Stelle die verneinte Inversionsgruppe nach vorn oder die Zeitangabe.",
+          "sampleSolution": "little did he suspect the upcoming surprise at that moment"
+        },
+        {
+          "id": "inv-q5",
+          "prompt": "Ergänze das Hilfsverb im Simple Past für die Inversion: Not only ___ she win the gold medal, but she also set a new record.",
+          "context": "Setze das passende Hilfsverb für die einfache Vergangenheit ein.",
+          "interactionType": "input",
+          "placeholder": "Hilfsverb eintragen...",
+          "correctAnswers": [
+            "did",
+            "Did"
+          ],
+          "hint": "Bilde die Inversion in der einfachen Vergangenheit mit der Vergangenheitsform des Hilfsverbs do.",
+          "sampleSolution": "did (Not only did she win...)."
+        },
+        {
+          "id": "inv-q6",
+          "prompt": "Welcher Satz nach dem Zeitausdruck „Only then“ ist richtig?",
+          "context": "Überlege, wie sich die Wortstellung nach bestimmten Ausdrücken am Satzanfang ändert.",
+          "interactionType": "choice",
+          "options": [
+            "Only then he realized how dangerous the mountain climb was",
+            "Only then did he realize how dangerous the mountain path was",
+            "Only then realized he how dangerous the mountain path was",
+            "Only then was he realize how dangerous the mountain path was"
+          ],
+          "correctAnswers": [
+            "Only then did he realize how dangerous the mountain path was"
+          ],
+          "placeholder": "Wähle die passende Inversion...",
+          "hint": "Nach Only then verlangt die Inversion im Simple Past das Hilfsverb did gefolgt vom Subjekt und Infinitiv.",
+          "sampleSolution": "Only then did he realize how dangerous the mountain path was (Only then + did + he + realize)."
+        },
+        {
+          "id": "inv-q7",
+          "prompt": "Welcher Satz drückt eine hypothetische Bedingung der Vergangenheit durch Inversion ohne „if“ aus?",
+          "context": "Ersetze den Konditionalsatz durch Voranstellung des Hilfsverbs.",
+          "interactionType": "choice",
+          "options": [
+            "If had I known about the cancellation I would have stayed",
+            "Had I know about the sudden cancellation I would have stayed",
+            "Did I had known about the cancellation I would have stayed",
+            "Had I known about the cancellation I would have stayed home"
+          ],
+          "correctAnswers": [
+            "Had I known about the cancellation I would have stayed home"
+          ],
+          "placeholder": "Wähle die korrekte Bedingungsumstellung...",
+          "hint": "Im Konditionalgefüge des Type 3 kann if entfallen, indem Had an die Satzspitze vor das Subjekt rückt.",
+          "sampleSolution": "Had I known about the cancellation I would have stayed home (Inversion statt If I had known)."
+        }
+      ]
+    }
+  ]
+}

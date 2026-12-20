@@ -1,0 +1,12 @@
+{
+  "slug": "deutsch-gegenstandsbeschreibung",
+  "name": "Deutsch: Gegenstandsbeschreibung & Suchanzeige",
+  "grade": "Grundlagen • Informierendes Schreiben",
+  "schoolType": "Aufsatz & Beschreiben",
+  "subject": "Deutsch",
+  "avatarLetter": "B",
+  "notesForTeacher": "Didaktischer Schwerpunkt: Dreiteiliger Aufbau einer Gegenstandsbeschreibung, Reihenfolge von außen nach innen, sachlicher Stil im Präsens, präzise Fachausdrücke und Adjektive, abwechslungsreiche Satzanfänge sowie alle Pflichtangaben einer Suchanzeige.",
+  "units": [
+    "unit-01-01-2026.json"
+  ]
+}

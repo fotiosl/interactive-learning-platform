@@ -1,0 +1,1934 @@
+{
+  "id": "satzglieder-modul-3",
+  "date": "03.01.2026",
+  "title": "Modul 3: Groß- & Kleinschreibung, Satzglieder & alle neun Wortarten",
+  "description": "Umfassendes Training in acht Etappen: Groß- und Kleinschreibung (Nominalisierungen & Signalwort-Falle), alle Satzglieder mit Umstellprobe und Frageproben, alle neun Wortarten plus „Wortart ≠ Satzglied“ sowie eine große Generalprobe.",
+  "tasks": [
+    {
+      "id": "satzglieder-05-12-t1",
+      "topicSlug": "deutsch-gross-klein-grundlagen-verben",
+      "date": "03.01.2026",
+      "dateBadge": "Etappe 1: Groß & Klein – Verben als Nomen",
+      "title": "Groß- und Kleinschreibung: Satzanfänge, Nomen, Eigennamen & Verben als Nomen",
+      "subject": "Deutsch",
+      "topic": "Groß & Klein: Grundlagen & Verben",
+      "description": "Starte sicher in die Rechtschreibung: Wiederhole Satzanfänge, Nomen und Eigennamen und erkenne zuverlässig, wann Verben mit Artikeln, versteckten Artikeln, Begleitern oder Adjektiven als Nomen gebraucht werden.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Satzanfänge, Nomen, Eigennamen & Verben als Nomen",
+        "content": "1. Grundregeln für Großschreibung:\n• Satzanfänge werden immer großgeschrieben.\n• Nomen (auch Gefühle und Gedanken wie Freude, Mut, Pause, Hoffnung) schreibt man groß.\n• Eigennamen schreibt man immer groß: Personen, Städte, Länder, Flüsse, Berge, Sehenswürdigkeiten und Feste (z. B. Berlin, Rhein, Zugspitze, Ostern).\n\n2. Verben als Nomen (Nominalisierung):\n• Normales Verb (klein): Wir wandern. / Am Sonntag wollen wir wandern.\n• Verb als Nomen (groß): Das Wandern macht Spaß.\n\n3. Typische Signale vor Verben als Nomen:\n• Artikel: das Lesen, ein lautes Lachen\n• Versteckte Artikel: beim (bei dem), zum (zu dem), zur (zu der), am (an dem), im (in dem), vom (von dem), ins (in das), ans (an das)\n• Begleiter: mein Zeichnen, dieses Flüstern, sein Summen\n• Adjektive vor nominalisierten Verben: lautes Jubeln, tägliches Üben, schnelles Laufen"
+      },
+      "inputQuestions": [
+        {
+          "id": "satzglieder-0512-t1-q1",
+          "interactionType": "choice",
+          "prompt": "Vergleiche beide Sätze: „Wir wandern.“ – „Das Wandern macht Spaß.“ Warum wird „Wandern“ im zweiten Satz großgeschrieben?",
+          "options": [
+            "Weil es am Anfang des zweiten Satzes ganz vorn steht.",
+            "Weil das Verb hier mit Artikel als Nomen gebraucht wird.",
+            "Weil es ein Eigenname für einen bekannten Sportverein ist.",
+            "Weil man alle Verben mit -ern am Ende immer großschreibt."
+          ],
+          "correctAnswers": [
+            "Weil das Verb hier mit Artikel als Nomen gebraucht wird."
+          ],
+          "hint": "Schau auf das kleine Wort ‚Das‘ direkt vor ‚Wandern‘ und überlege, welche Rolle ‚Wandern‘ in diesem Satz übernimmt.",
+          "sampleSolution": "Im zweiten Satz steht der Artikel ‚Das‘ vor dem Verb ‚wandern‘ – das Verb wird wie ein Nomen gebraucht (Nominalisierung) und deshalb großgeschrieben."
+        },
+        {
+          "id": "satzglieder-0512-t1-q2",
+          "interactionType": "word_select",
+          "prompt": "Fehler-Detektiv! Klicke im Satz genau auf das Wort, das ein Nomen ist und deshalb großgeschrieben werden muss.",
+          "words": [
+            "Im",
+            "Sommer",
+            "fahren",
+            "wir",
+            "mit",
+            "voller",
+            "freude",
+            "an",
+            "die",
+            "Nordsee"
+          ],
+          "correctAnswers": [
+            "freude"
+          ],
+          "placeholder": "Fehlerhaftes Wort anklicken...",
+          "hint": "Auch Gefühle, die man nicht anfassen kann, sind Nomen – mache die Artikelprobe mit ‚die‘.",
+          "sampleSolution": "‚die Freude‘ ist ein Nomen (Gefühl) und muss großgeschrieben werden."
+        },
+        {
+          "id": "satzglieder-0512-t1-q3",
+          "interactionType": "input",
+          "prompt": "Im Satz „Beim Schwimmen trägt sie eine Taucherbrille.“ steckt der versteckte Artikel „beim“. Aus welchen zwei Wörtern besteht „beim“?",
+          "placeholder": "Zwei Wörter eingeben...",
+          "correctAnswers": [
+            "bei dem"
+          ],
+          "hint": "Löse die Verschmelzung wieder in das Verhältniswort und den passenden Artikel im 3. Fall auf.",
+          "sampleSolution": "beim = bei dem (Verhältniswort ‚bei‘ + Artikel ‚dem‘)."
+        },
+        {
+          "id": "satzglieder-0512-t1-q4",
+          "interactionType": "word_select",
+          "prompt": "Fehler-Detektiv! Klicke im Satz auf das Verb, das hier als Nomen gebraucht wird und deshalb großgeschrieben werden muss.",
+          "words": [
+            "Nach",
+            "dem",
+            "langen",
+            "Spiel",
+            "macht",
+            "das",
+            "ausruhen",
+            "allen",
+            "Kindern",
+            "Spaß"
+          ],
+          "correctAnswers": [
+            "ausruhen"
+          ],
+          "placeholder": "Nominalisiertes Verb anklicken...",
+          "hint": "Suche im Satz nach dem Artikel ‚das‘ und schau genau auf das Wort direkt dahinter.",
+          "sampleSolution": "Nach dem Artikel ‚das‘ wird das Verb als Nomen gebraucht → ‚das Ausruhen‘."
+        },
+        {
+          "id": "satzglieder-0512-t1-q5",
+          "interactionType": "choice",
+          "prompt": "Versteckte Artikel im Check! In welchem der vier Sätze ist die Groß- und Kleinschreibung komplett richtig?",
+          "options": [
+            "Zum rechnen braucht die Gruppe heute nur einen Bleistift.",
+            "Am Abend wollen wir noch kurz durch den Park Joggen.",
+            "Beim Klettern in der Halle sichern sich alle gegenseitig.",
+            "Am Wochenende Wandern wir zusammen über die grüne Wiese."
+          ],
+          "correctAnswers": [
+            "Beim Klettern in der Halle sichern sich alle gegenseitig."
+          ],
+          "hint": "Prüfe in jedem Satz, ob ein echtes gebeugtes Verb vorliegt oder ob ein versteckter Artikel das Verb zum Nomen macht.",
+          "sampleSolution": "Nur ‚Beim Klettern in der Halle sichern sich alle gegenseitig.‘ ist richtig (beim = bei dem → Klettern groß)."
+        },
+        {
+          "id": "satzglieder-0512-t1-q6",
+          "interactionType": "input",
+          "prompt": "Im Satz „Er hat heute leider keine Lust zum Lernen.“ steckt der versteckte Artikel „zum“. Aus welchen zwei Wörtern besteht „zum“?",
+          "placeholder": "Zwei Wörter eingeben...",
+          "correctAnswers": [
+            "zu dem"
+          ],
+          "hint": "Zerlege die Verschmelzung in das kleine Verhältniswort und den Artikel im Dativ.",
+          "sampleSolution": "zum = zu dem (deshalb wird ‚Lernen‘ großgeschrieben)."
+        },
+        {
+          "id": "satzglieder-0512-t1-q7",
+          "interactionType": "word_select",
+          "prompt": "Signalwort-Check mit Begleiter! Klicke im Satz genau auf das Wort, das hier fälschlich kleingeschrieben steht.",
+          "words": [
+            "Dieses",
+            "ständige",
+            "flüstern",
+            "stört",
+            "alle",
+            "Zuhörer",
+            "im",
+            "dunklen",
+            "Saal"
+          ],
+          "correctAnswers": [
+            "flüstern"
+          ],
+          "placeholder": "Fehlerhaftes Wort anklicken...",
+          "hint": "Achte auf den Begleiter ‚Dieses‘ und das Adjektiv direkt davor – sie zeigen ein Verb als Nomen an.",
+          "sampleSolution": "Nach dem Begleiter ‚Dieses‘ und dem Adjektiv ‚ständige‘ wird das Verb großgeschrieben → ‚Flüstern‘."
+        },
+        {
+          "id": "satzglieder-0512-t1-q8",
+          "interactionType": "choice",
+          "prompt": "Lücke füllen: „Lautes ___ hallte durch die ganze Turnhalle.“ Welche Schreibweise mit Begründung passt genau?",
+          "options": [
+            "Lachen – ein Adjektiv davor zeigt das Verb als Nomen.",
+            "lachen – Verben bleiben nach einem Adjektiv immer klein.",
+            "Lachen – das Wort steht ganz am Anfang des Satzes.",
+            "lachen – nur vor einem Artikel schreibt man Verben groß."
+          ],
+          "correctAnswers": [
+            "Lachen – ein Adjektiv davor zeigt das Verb als Nomen."
+          ],
+          "hint": "Prüfe, ob man vor ‚Lautes ___‘ den Artikel ‚ein‘ setzen könnte und welche Rolle das Wort damit im Satz hat.",
+          "sampleSolution": "‚Lautes Lachen‘: Das Adjektiv ‚Lautes‘ kündigt das nominalisierte Verb ‚Lachen‘ an (ein lautes Lachen)."
+        },
+        {
+          "id": "satzglieder-0512-t1-q9",
+          "interactionType": "word_select",
+          "prompt": "Eigennamen-Check! Klicke im Satz genau auf das Wort, das als Eigenname großgeschrieben werden muss.",
+          "words": [
+            "In",
+            "den",
+            "Ferien",
+            "besuchen",
+            "meine",
+            "Eltern",
+            "einen",
+            "alten",
+            "Freund",
+            "in",
+            "münchen"
+          ],
+          "correctAnswers": [
+            "münchen"
+          ],
+          "placeholder": "Eigennamen anklicken...",
+          "hint": "Suche im Satz nach dem Namen einer Stadt, der hier kleingeschrieben wurde.",
+          "sampleSolution": "Städtenamen sind Eigennamen und werden immer großgeschrieben → ‚München‘."
+        },
+        {
+          "id": "satzglieder-0512-t1-q10",
+          "interactionType": "input",
+          "prompt": "Im Satz „Im Urlaub denkt niemand ans Aufräumen.“ steckt der versteckte Artikel „ans“. Aus welchen zwei Wörtern besteht „ans“?",
+          "placeholder": "Zwei Wörter eingeben...",
+          "correctAnswers": [
+            "an das"
+          ],
+          "hint": "Überlege, welcher Artikel vor ‚Aufräumen‘ passt, und kombiniere ihn mit dem kurzen Verhältniswort.",
+          "sampleSolution": "ans = an das (deshalb wird ‚Aufräumen‘ großgeschrieben)."
+        },
+        {
+          "id": "satzglieder-0512-t1-q11",
+          "interactionType": "choice",
+          "prompt": "Vergleich Verb vs. Nomen! In welchem Satz ist das markierte Tätigkeitswort ein ganz normales Verb und bleibt deshalb klein?",
+          "options": [
+            "Das frühe Aufstehen fällt mir im Winter oft schwer.",
+            "Beim Backen duftet die ganze Wohnung nach Zimt.",
+            "Sein leises Summen beruhigt das müde Baby sofort.",
+            "Am Sonntag wollen wir gemeinsam im Wald wandern."
+          ],
+          "correctAnswers": [
+            "Am Sonntag wollen wir gemeinsam im Wald wandern."
+          ],
+          "hint": "Suche den einen Satz ohne Artikel, versteckten Artikel oder Begleiter vor dem Tätigkeitswort.",
+          "sampleSolution": "In ‚Am Sonntag wollen wir gemeinsam im Wald wandern.‘ gehört ‚wandern‘ zum mehrteiligen Prädikat ‚wollen … wandern‘ (normales Verb → klein)."
+        },
+        {
+          "id": "satzglieder-0512-t1-q12",
+          "interactionType": "word_select",
+          "prompt": "Doppel-Detektiv! Klicke im Satz auf BEIDE Wörter, die hier großgeschrieben werden müssen (achte auf Satzanfang und Begleiter!).",
+          "words": [
+            "leider",
+            "klappt",
+            "mein",
+            "zeichnen",
+            "heute",
+            "noch",
+            "nicht",
+            "richtig",
+            "gut"
+          ],
+          "correctAnswers": [
+            "leider zeichnen"
+          ],
+          "placeholder": "Beide Wörter anklicken...",
+          "hint": "Prüfe ganz vorn das allererste Wort des Satzes und außerdem das Wort direkt hinter dem Begleiter ‚mein‘.",
+          "sampleSolution": "‚Leider‘ steht am Satzanfang und ‚Zeichnen‘ wird nach dem Begleiter ‚mein‘ als Nomen gebraucht."
+        }
+      ]
+    },
+    {
+      "id": "satzglieder-05-12-t2",
+      "topicSlug": "deutsch-gross-klein-adjektive-signalwort-falle",
+      "date": "03.01.2026",
+      "dateBadge": "Etappe 2: Adjektive & Signalwort-Falle",
+      "title": "Groß- und Kleinschreibung: Adjektive als Nomen & die Signalwort-Falle",
+      "subject": "Deutsch",
+      "topic": "Adjektive als Nomen & Signalwort-Falle",
+      "description": "Trainiere Adjektive als Nomen nach Mengenwörtern und Artikeln – und durchschaue die größte Falle der Prüfung: Ein Signalwort allein reicht nicht, wenn dahinter noch ein Nomen steht!",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Adjektive als Nomen & die Signalwort-Falle",
+        "content": "1. Adjektive als Nomen (groß!):\n• Nach Mengenwörtern: etwas Rotes, viel Gutes, wenig Spannendes, alles Wichtige, nichts Neues, allerlei Lustiges\n• Nach Artikeln & Begleitern: das Beste, der Schnellste, mein Liebstes\n• Nach versteckten Artikeln: im Dunkeln, ins Grüne, im Freien, aufs Neue\n\n2. DIE SIGNALWORT-FALLE (ganz genau prüfen!):\n• Eine rote Jacke → ‚rote‘ beschreibt das Nomen ‚Jacke‘ → KLEIN!\n• etwas Rotes → ‚Rotes‘ steht allein nach dem Mengenwort → GROSS!\n• etwas rote Farbe → trotz ‚etwas‘ steht dahinter das Nomen ‚Farbe‘! ‚rote‘ beschreibt nur ‚Farbe‘ → KLEIN!\n\n3. Gleicher Trick bei Adjektiven vor Verben als Nomen:\n• beim schnellen Laufen → ‚schnellen‘ beschreibt das Nomen ‚Laufen‘ → ‚schnellen‘ KLEIN, ‚Laufen‘ GROSS!\n• Merksatz: Ein Signalwort allein reicht nie – prüfe immer, welche Rolle das Wort im Satz übernimmt!"
+      },
+      "inputQuestions": [
+        {
+          "id": "satzglieder-0512-t2-q1",
+          "interactionType": "choice",
+          "prompt": "Die Signalwort-Falle! Warum schreibt man in „etwas rote Farbe“ das Wort „rote“ klein, obwohl davor das Mengenwort „etwas“ steht?",
+          "options": [
+            "Weil Farben im Deutschen grundsätzlich immer kleingeschrieben werden.",
+            "Weil das Wort „etwas“ gar kein Signalwort für Großschreibung ist.",
+            "Weil „rote“ hier als Adjektiv das dahinterstehende Nomen „Farbe“ beschreibt.",
+            "Weil man nach Mengenwörtern immer nur das allererste Wort großschreibt."
+          ],
+          "correctAnswers": [
+            "Weil „rote“ hier als Adjektiv das dahinterstehende Nomen „Farbe“ beschreibt."
+          ],
+          "hint": "Schau genau auf das Wort hinter ‚rote‘: Steht ‚rote‘ allein als Nomen oder beschreibt es ein anderes Nomen?",
+          "sampleSolution": "Ein Signalwort allein reicht nicht: In ‚etwas rote Farbe‘ bezieht sich ‚rote‘ auf das Nomen ‚Farbe‘ und bleibt deshalb ein normales Adjektiv (klein)."
+        },
+        {
+          "id": "satzglieder-0512-t2-q2",
+          "interactionType": "word_select",
+          "prompt": "Mengenwort-Check! Klicke im Satz genau auf das Adjektiv, das hier als Nomen gebraucht wird und großgeschrieben werden muss.",
+          "words": [
+            "Zum",
+            "Geburtstag",
+            "wünscht",
+            "sich",
+            "Luca",
+            "etwas",
+            "spannendes",
+            "für",
+            "seine",
+            "Konsole"
+          ],
+          "correctAnswers": [
+            "spannendes"
+          ],
+          "placeholder": "Adjektiv als Nomen anklicken...",
+          "hint": "Suche das Mengenwort ‚etwas‘ und prüfe, ob dahinter noch ein anderes Nomen folgt, auf das sich das Eigenschaftswort bezieht.",
+          "sampleSolution": "Nach ‚etwas‘ steht kein weiteres Nomen dahinter → ‚etwas Spannendes‘ (groß)."
+        },
+        {
+          "id": "satzglieder-0512-t2-q3",
+          "interactionType": "input",
+          "prompt": "Signalwort-Falle durchschauen! Im Satz „Nach dem Training trinkt sie viel kaltes Wasser.“ bleibt „kaltes“ trotz „viel“ klein. Auf welches Nomen im Satz bezieht sich „kaltes“?",
+          "placeholder": "Bezugswort eingeben...",
+          "correctAnswers": [
+            "Wasser",
+            "das Wasser"
+          ],
+          "hint": "Frage dich ganz einfach: Was genau ist hier kalt? Nenne das Nomen direkt hinter dem Adjektiv.",
+          "sampleSolution": "‚kaltes‘ beschreibt das Nomen ‚Wasser‘ und bleibt deshalb klein."
+        },
+        {
+          "id": "satzglieder-0512-t2-q4",
+          "interactionType": "choice",
+          "prompt": "Falle oder echt groß? In welchem der vier Sätze ist die Groß- und Kleinschreibung komplett richtig?",
+          "options": [
+            "In der Zeitung stand heute nichts Neues über das Turnier.",
+            "In der Küche liegt noch viel Frisches Brot auf dem Brett.",
+            "Im Bastelraum brauchen wir heute noch etwas Grüne Pappe.",
+            "Beim Ausflug haben wir zusammen allerlei lustiges erlebt."
+          ],
+          "correctAnswers": [
+            "In der Zeitung stand heute nichts Neues über das Turnier."
+          ],
+          "hint": "Prüfe bei jedem Mengenwort (nichts, viel, etwas, allerlei), ob danach noch ein Nomen steht oder ob das Adjektiv allein steht.",
+          "sampleSolution": "Nur ‚In der Zeitung stand heute nichts Neues über das Turnier.‘ ist richtig (bei ‚viel frisches Brot‘ und ‚etwas grüne Pappe‘ folgt ein Nomen; bei ‚allerlei Lustiges‘ fehlt der Großbuchstabe)."
+        },
+        {
+          "id": "satzglieder-0512-t2-q5",
+          "interactionType": "word_select",
+          "prompt": "Achtung, Falle! Ein Wort wurde trotz Signalwort fälschlich großgeschrieben. Klicke genau auf das fehlerhafte Wort.",
+          "words": [
+            "Für",
+            "das",
+            "Plakat",
+            "mischt",
+            "die",
+            "Gruppe",
+            "etwas",
+            "Blaue",
+            "Farbe",
+            "an"
+          ],
+          "correctAnswers": [
+            "Blaue"
+          ],
+          "placeholder": "Fehlerhaftes Wort anklicken...",
+          "hint": "Schau hinter das Mengenwort ‚etwas‘: Welches Eigenschaftswort beschreibt hier eigentlich das Nomen dahinter?",
+          "sampleSolution": "In ‚etwas blaue Farbe‘ bezieht sich ‚blaue‘ auf ‚Farbe‘ und wird kleingeschrieben."
+        },
+        {
+          "id": "satzglieder-0512-t2-q6",
+          "interactionType": "choice",
+          "prompt": "Doppel-Falle! „Beim ___ kühlt der Fahrtwind sofort das Gesicht.“ Welche Lösung mit Begründung ist richtig?",
+          "options": [
+            "Schnellen Radfahren – beides steht direkt nach einem versteckten Artikel.",
+            "schnellen radfahren – nach dem Wort „beim“ schreibt man alles klein.",
+            "Schnellen radfahren – nur das erste Wort nach „beim“ wird großgeschrieben.",
+            "schnellen Radfahren – das Adjektiv beschreibt das nominalisierte Verb."
+          ],
+          "correctAnswers": [
+            "schnellen Radfahren – das Adjektiv beschreibt das nominalisierte Verb."
+          ],
+          "hint": "Überlege, welches der beiden Wörter das eigentliche Nomen ist und welches Wort dieses Nomen nur näher beschreibt.",
+          "sampleSolution": "‚Beim schnellen Radfahren‘: ‚Radfahren‘ wird zum Nomen (groß), ‚schnellen‘ ist das beschreibende Adjektiv davor (klein)."
+        },
+        {
+          "id": "satzglieder-0512-t2-q7",
+          "interactionType": "input",
+          "prompt": "Signalwort-Falle! Im Satz „Im Korb liegt alles reife Obst für den Salat.“ bleibt „reife“ trotz „alles“ klein. Auf welches Nomen bezieht sich „reife“?",
+          "placeholder": "Nomen aus dem Satz eingeben...",
+          "correctAnswers": [
+            "Obst",
+            "das Obst"
+          ],
+          "hint": "Frage dich: Was genau im Korb ist reif? Schreibe genau dieses Bezugswort auf.",
+          "sampleSolution": "‚reife‘ beschreibt das Nomen ‚Obst‘ und bleibt deshalb kleingeschrieben."
+        },
+        {
+          "id": "satzglieder-0512-t2-q8",
+          "interactionType": "word_select",
+          "prompt": "Adjektiv nach Artikel! Klicke im Satz genau auf das Wort, das hier als Nomen gebraucht wird und großgeschrieben werden muss.",
+          "words": [
+            "Im",
+            "Urlaub",
+            "war",
+            "das",
+            "beste",
+            "für",
+            "uns",
+            "die",
+            "Bootsfahrt",
+            "am",
+            "Hafen"
+          ],
+          "correctAnswers": [
+            "beste"
+          ],
+          "placeholder": "Wort anklicken...",
+          "hint": "Suche den Artikel ‚das‘ und schau, welches Eigenschaftswort direkt dahinter allein wie ein Nomen steht.",
+          "sampleSolution": "Nach dem Artikel ‚das‘ steht kein weiteres Nomen → ‚das Beste‘ (groß)."
+        },
+        {
+          "id": "satzglieder-0512-t2-q9",
+          "interactionType": "choice",
+          "prompt": "Versteckte Artikel & Mengenwörter! Welcher dieser vier Sätze ist komplett richtig geschrieben?",
+          "options": [
+            "Ohne Taschenlampe sieht man im dunkeln kaum den Weg.",
+            "Am Wochenende fahren viele Familien gern ins Grüne.",
+            "Bei dem Spiel gibt es leider nur wenig gutes zu sehen.",
+            "Meine Tante kauft am Marktstand viel Süßes Gebäck ein."
+          ],
+          "correctAnswers": [
+            "Am Wochenende fahren viele Familien gern ins Grüne."
+          ],
+          "hint": "Prüfe jedes Adjektiv nach ‚im‘, ‚ins‘, ‚wenig‘ und ‚viel‘: Steht dahinter ein Nomen oder steht das Adjektiv selbst als Nomen?",
+          "sampleSolution": "Nur ‚Am Wochenende fahren viele Familien gern ins Grüne.‘ ist richtig (ins = in das → Grüne groß)."
+        },
+        {
+          "id": "satzglieder-0512-t2-q10",
+          "interactionType": "word_select",
+          "prompt": "Profi-Check! Zwischen Mengenwort und Adjektiv schiebt sich das Wort „wirklich“. Klicke genau auf das EINE Wort, das großgeschrieben werden muss.",
+          "words": [
+            "Nach",
+            "dem",
+            "langen",
+            "Regen",
+            "erleben",
+            "wir",
+            "endlich",
+            "etwas",
+            "wirklich",
+            "schönes"
+          ],
+          "correctAnswers": [
+            "schönes"
+          ],
+          "placeholder": "Ein einzelnes Wort anklicken...",
+          "hint": "Welches der beiden Wörter hinter ‚etwas‘ ist das eigentliche Nomen und welches verstärkt es nur?",
+          "sampleSolution": "‚etwas wirklich Schönes‘: ‚wirklich‘ bleibt klein, ‚Schönes‘ wird großgeschrieben."
+        },
+        {
+          "id": "satzglieder-0512-t2-q11",
+          "interactionType": "choice",
+          "prompt": "Direkter Vergleich gegen die Falle! In welchem der vier Sätze gehört das Adjektiv zu einem Nomen dahinter und bleibt deshalb klein?",
+          "options": [
+            "Wir haben gestern etwas Großartiges entdeckt.",
+            "Im Koffer fehlt diesmal nichts Wichtiges.",
+            "Im Glas schwimmt viel kaltes Eiswasser.",
+            "Sie wünscht ihrem Bruder alles Gute."
+          ],
+          "correctAnswers": [
+            "Im Glas schwimmt viel kaltes Eiswasser."
+          ],
+          "hint": "Suche den einen Satz, in dem hinter dem Eigenschaftswort noch ein echtes Nomen steht.",
+          "sampleSolution": "In ‚Im Glas schwimmt viel kaltes Eiswasser.‘ bezieht sich ‚kaltes‘ auf das Nomen ‚Eiswasser‘ und bleibt klein."
+        },
+        {
+          "id": "satzglieder-0512-t2-q12",
+          "interactionType": "word_select",
+          "prompt": "Doppel-Check! Klicke im Satz auf BEIDE Adjektive, die hier als Nomen gebraucht werden und großgeschrieben werden müssen.",
+          "words": [
+            "Im",
+            "Zeltlager",
+            "haben",
+            "wir",
+            "viel",
+            "lustiges",
+            "und",
+            "wenig",
+            "langweiliges",
+            "erlebt"
+          ],
+          "correctAnswers": [
+            "lustiges langweiliges"
+          ],
+          "placeholder": "Beide Wörter anklicken...",
+          "hint": "Schau jeweils direkt hinter die beiden Mengenwörter ‚viel‘ und ‚wenig‘.",
+          "sampleSolution": "Nach ‚viel‘ und ‚wenig‘ stehen beide Adjektive allein als Nomen → ‚viel Lustiges und wenig Langweiliges‘."
+        }
+      ]
+    },
+    {
+      "id": "satzglieder-05-12-t3",
+      "topicSlug": "deutsch-gross-klein-begruenden-korrektur",
+      "date": "03.01.2026",
+      "dateBadge": "Etappe 3: Begründen & Texte prüfen",
+      "title": "Groß- und Kleinschreibung: Schreibweise begründen & Fehler-Detektiv",
+      "subject": "Deutsch",
+      "topic": "Begründen & Texte prüfen",
+      "description": "Werde zum Korrektur-Profi: Begründe die richtige Schreibweise klar und sicher, löse versteckte Artikel auf und spüre typische Prüfungs-Fehler in ganzen Sätzen auf.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Schreibweise begründen & Texte sicher korrigieren",
+        "content": "1. So begründest du jede Schreibweise in der Prüfung:\n• Schritt 1: Satzanfang, normales Nomen oder Eigenname? → GROSS.\n• Schritt 2: Steht ein gebeugtes Verb an 2. Stelle oder ein Infinitiv am Satzende (z. B. ‚Am Nachmittag treffen sich…‘)? → KLEIN!\n• Schritt 3: Prüfe bei Signalwörtern (Artikel, versteckter Artikel, Begleiter, Mengenwort, Adjektiv) immer die Rolle im Satz:\n  – Beschreibt das Wort ein Nomen dahinter (‚beim lauten Lachen‘, ‚wenig dunkle Schokolade‘)? → KLEIN.\n  – Steht das Verb oder Adjektiv selbst als Nomen (‚tägliches Üben‘, ‚ins Grüne‘, ‚etwas Neues‘)? → GROSS.\n\n2. Alle wichtigen versteckten Artikel auf einen Blick:\n• am = an dem | ans = an das | beim = bei dem | im = in dem\n• ins = in das | vom = von dem | zum = zu dem | zur = zu der\n\n3. Korrektur-Tipp:\nLies am Schluss jeden Satz noch einmal langsam Wort für Wort durch und prüfe besonders alle Verben und Adjektive!"
+      },
+      "inputQuestions": [
+        {
+          "id": "satzglieder-0512-t3-q1",
+          "interactionType": "word_select",
+          "prompt": "Fehler-Detektiv! In diesem Satz wurde ein Wort fälschlich großgeschrieben. Klicke genau auf das fehlerhafte Wort.",
+          "words": [
+            "Am",
+            "Nachmittag",
+            "Treffen",
+            "sich",
+            "die",
+            "Freunde",
+            "auf",
+            "dem",
+            "Bolzplatz"
+          ],
+          "correctAnswers": [
+            "Treffen"
+          ],
+          "placeholder": "Fehlerhaftes Wort anklicken...",
+          "hint": "Prüfe, welches Wort in diesem Aussagesatz das gebeugte Verb an 2. Stelle (das Prädikat) ist.",
+          "sampleSolution": "‚treffen‘ ist hier das gebeugte Verb an 2. Stelle und kein Nomen → kleinschreiben."
+        },
+        {
+          "id": "satzglieder-0512-t3-q2",
+          "interactionType": "choice",
+          "prompt": "Schreibweise begründen! „Vom vielen Rennen war die Mannschaft völlig außer Atem.“ Warum wird „Rennen“ hier großgeschrieben?",
+          "options": [
+            "Es handelt sich um einen Eigennamen für einen bekannten Wettkampf.",
+            "Das Wort steht hier ganz am Anfang eines neuen Aussagesatzes.",
+            "Es ist ein gewöhnliches Adjektiv direkt nach einem Mengenwort.",
+            "Es ist ein nominalisiertes Verb nach verstecktem Artikel und Adjektiv."
+          ],
+          "correctAnswers": [
+            "Es ist ein nominalisiertes Verb nach verstecktem Artikel und Adjektiv."
+          ],
+          "hint": "Löse ‚Vom‘ in zwei Wörter auf und schau auf die beiden Signale vor ‚Rennen‘.",
+          "sampleSolution": "‚Vom‘ (= von dem) und das Adjektiv ‚vielen‘ zeigen an, dass ‚Rennen‘ hier als Nomen gebraucht wird."
+        },
+        {
+          "id": "satzglieder-0512-t3-q3",
+          "interactionType": "input",
+          "prompt": "Versteckter Artikel! Im Satz „Sie hat ein großes Talent zur Gestaltung.“ steckt „zur“. Aus welchen zwei Wörtern besteht „zur“?",
+          "placeholder": "Zwei Wörter eingeben...",
+          "correctAnswers": [
+            "zu der"
+          ],
+          "hint": "Überlege, welcher weibliche Artikel zu ‚Gestaltung‘ im Dativ gehört, und stelle das passende Verhältniswort davor.",
+          "sampleSolution": "zur = zu der."
+        },
+        {
+          "id": "satzglieder-0512-t3-q4",
+          "interactionType": "word_select",
+          "prompt": "Fehler-Detektiv! Achte auf das Adjektiv vor dem nominalisierten Verb – klicke genau auf das fehlerhafte Wort.",
+          "words": [
+            "Beim",
+            "Lauten",
+            "Lachen",
+            "fiel",
+            "ihm",
+            "beinahe",
+            "der",
+            "Löffel",
+            "herunter"
+          ],
+          "correctAnswers": [
+            "Lauten"
+          ],
+          "placeholder": "Fehlerhaftes Wort anklicken...",
+          "hint": "Nur das nominalisierte Verb selbst wird großgeschrieben – das beschreibende Adjektiv davor bleibt klein!",
+          "sampleSolution": "‚Beim lauten Lachen‘: ‚lauten‘ beschreibt ‚Lachen‘ und wird kleingeschrieben."
+        },
+        {
+          "id": "satzglieder-0512-t3-q5",
+          "interactionType": "choice",
+          "prompt": "Text-Check! Welcher dieser vier Sätze hat KEINEN einzigen Fehler bei der Groß- und Kleinschreibung?",
+          "options": [
+            "Ihr fröhliches Pfeifen hörte man schon im Treppenhaus.",
+            "Wir Wollen am Samstag früh mit dem Zug verreisen.",
+            "Nach dem Unfall brachte der Arzt etwas Kaltes Wasser.",
+            "Beim Basteln entstand diesmal leider nichts neues."
+          ],
+          "correctAnswers": [
+            "Ihr fröhliches Pfeifen hörte man schon im Treppenhaus."
+          ],
+          "hint": "Kontrolliere in jedem Satz die gebeugten Verben, die Mengenwörter und ob hinter einem Adjektiv noch ein Nomen folgt.",
+          "sampleSolution": "Nur ‚Ihr fröhliches Pfeifen hörte man schon im Treppenhaus.‘ ist komplett richtig (‚Ihr‘ + ‚fröhliches‘ vor ‚Pfeifen‘)."
+        },
+        {
+          "id": "satzglieder-0512-t3-q6",
+          "interactionType": "input",
+          "prompt": "Versteckter Artikel! Im Satz „Vom langen Warten bekam er kalte Füße.“ steckt „vom“. Aus welchen zwei Wörtern besteht „vom“?",
+          "placeholder": "Zwei Wörter eingeben...",
+          "correctAnswers": [
+            "von dem"
+          ],
+          "hint": "Zerlege die Verschmelzung in das Verhältniswort und den passenden Artikel im 3. Fall.",
+          "sampleSolution": "vom = von dem."
+        },
+        {
+          "id": "satzglieder-0512-t3-q7",
+          "interactionType": "word_select",
+          "prompt": "Ohne Artikel, aber mit Adjektiv davor! Klicke im Satz genau auf das Wort, das hier großgeschrieben werden muss.",
+          "words": [
+            "Tägliches",
+            "üben",
+            "hilft",
+            "dir",
+            "auf",
+            "der",
+            "Gitarre",
+            "sehr",
+            "schnell",
+            "weiter"
+          ],
+          "correctAnswers": [
+            "üben"
+          ],
+          "placeholder": "Fehlerhaftes Wort anklicken...",
+          "hint": "Prüfe das Wort direkt hinter ‚Tägliches‘: Man könnte auch ‚Das tägliche …‘ sagen!",
+          "sampleSolution": "‚Tägliches Üben‘: Das Adjektiv ‚Tägliches‘ zeigt das Verb als Nomen an → ‚Üben‘ groß."
+        },
+        {
+          "id": "satzglieder-0512-t3-q8",
+          "interactionType": "choice",
+          "prompt": "Schreibweise begründen! „Sie schreibt etwas Neues in ihr Heft.“ Warum wird „Neues“ hier großgeschrieben?",
+          "options": [
+            "Nach einem Verb schreibt man jedes Adjektiv grundsätzlich groß.",
+            "Nach dem Mengenwort steht das Adjektiv allein und wird zum Nomen.",
+            "Das Adjektiv beschreibt das Nomen „Heft“ direkt dahinter.",
+            "Alle Wörter mit der Endung -es sind im Deutschen immer Nomen."
+          ],
+          "correctAnswers": [
+            "Nach dem Mengenwort steht das Adjektiv allein und wird zum Nomen."
+          ],
+          "hint": "Prüfe, ob hinter ‚Neues‘ noch ein Nomen kommt, das zu ‚Neues‘ gehört, oder ob es nach ‚etwas‘ für sich steht.",
+          "sampleSolution": "Nach dem Mengenwort ‚etwas‘ folgt kein zugehöriges Nomen – ‚Neues‘ wird als Nomen gebraucht und großgeschrieben."
+        },
+        {
+          "id": "satzglieder-0512-t3-q9",
+          "interactionType": "word_select",
+          "prompt": "Fehler-Detektiv! Ein Adjektiv wird hier nach einem versteckten Artikel als Nomen gebraucht. Klicke genau auf das fehlerhafte Wort.",
+          "words": [
+            "Bei",
+            "Sonnenschein",
+            "radelt",
+            "die",
+            "ganze",
+            "Familie",
+            "gerne",
+            "ins",
+            "grüne"
+          ],
+          "correctAnswers": [
+            "grüne"
+          ],
+          "placeholder": "Fehlerhaftes Wort anklicken...",
+          "hint": "Löse ‚ins‘ im Kopf in ‚in das‘ auf und schau auf das letzte Wort im Satz.",
+          "sampleSolution": "ins = in das → ‚ins Grüne‘ (Adjektiv als Nomen → groß)."
+        },
+        {
+          "id": "satzglieder-0512-t3-q10",
+          "interactionType": "input",
+          "prompt": "Signalwort-Falle prüfen! Im Satz „Im Beutel ist noch wenig dunkle Schokolade übrig.“ bleibt „dunkle“ trotz „wenig“ klein. Auf welches Nomen bezieht sich „dunkle“?",
+          "placeholder": "Bezugswort eingeben...",
+          "correctAnswers": [
+            "Schokolade",
+            "die Schokolade"
+          ],
+          "hint": "Frage dich: Was genau ist hier dunkel? Schreibe genau dieses Nomen aus dem Satz auf.",
+          "sampleSolution": "‚dunkle‘ beschreibt das Nomen ‚Schokolade‘ und bleibt deshalb kleingeschrieben."
+        },
+        {
+          "id": "satzglieder-0512-t3-q11",
+          "interactionType": "choice",
+          "prompt": "Profi-Text-Check! Welcher dieser vier Sätze ist komplett fehlerfrei geschrieben?",
+          "options": [
+            "Das Laute Klatschen im Stadion dauerte mehrere Minuten.",
+            "Im Keller fanden die Kinder gestern allerlei altes.",
+            "Sein schnelles Reagieren rettete den Ball auf der Linie.",
+            "In der Pause aß er hastig etwas Trockenes Brot."
+          ],
+          "correctAnswers": [
+            "Sein schnelles Reagieren rettete den Ball auf der Linie."
+          ],
+          "hint": "Prüfe bei jedem Satz genau, ob beschreibende Adjektive klein und echte Nominalisierungen groß geschrieben sind.",
+          "sampleSolution": "Nur ‚Sein schnelles Reagieren rettete den Ball auf der Linie.‘ ist fehlerfrei (‚schnelles‘ klein, ‚Reagieren‘ groß)."
+        },
+        {
+          "id": "satzglieder-0512-t3-q12",
+          "interactionType": "word_select",
+          "prompt": "Abschluss-Check (2 Fehler in einem Satz!): Klicke auf BEIDE Wörter, die falsch geschrieben sind – eines zu groß, eines zu klein!",
+          "words": [
+            "Im",
+            "Urlaub",
+            "Freut",
+            "sich",
+            "die",
+            "Familie",
+            "auf",
+            "das",
+            "schwimmen",
+            "im",
+            "Meer"
+          ],
+          "correctAnswers": [
+            "Freut schwimmen"
+          ],
+          "placeholder": "Beide fehlerhaften Wörter anklicken...",
+          "hint": "Prüfe das gebeugte Verb an 2. Stelle im Satz und außerdem das Wort direkt hinter dem Artikel ‚das‘.",
+          "sampleSolution": "‚freut‘ ist ein normales gebeugtes Verb (klein) und ‚das Schwimmen‘ ist ein Verb als Nomen (groß)."
+        }
+      ]
+    },
+    {
+      "id": "satzglieder-05-12-t4",
+      "topicSlug": "deutsch-satzglieder-umstellprobe-praedikat-objekte",
+      "date": "03.01.2026",
+      "dateBadge": "Etappe 4: Satzglieder – Prädikat & Objekte",
+      "title": "Satzglieder: Umstellprobe, mehrteilige Prädikate, Subjekt & Objekte",
+      "subject": "Deutsch",
+      "topic": "Umstellprobe, Prädikat & Objekte",
+      "description": "Trainiere die Umstellprobe mit frischen Sätzen, erkenne einteilige und mehrteilige Prädikate (auch dreiteilig!) und unterscheide Subjekt, Dativobjekt und Akkusativobjekt bombensicher.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Umstellprobe, Prädikat, Subjekt & Objekte",
+        "content": "1. Umstellprobe:\n• Wörter, die beim Umstellen immer zusammen bleiben, bilden EIN Satzglied (z. B. ‚das neugierige Fohlen‘).\n• Im Aussagesatz steht das gebeugte Verb immer an 2. Stelle – davor steht genau EIN Satzglied!\n• Im Fragesatz ohne Fragewort rutscht das gebeugte Verb an die 1. Stelle.\n\n2. Prädikat (Frage: Was tut das Subjekt?):\n• Einteilig (baut, trägt) oder mehrteilig (will … aufhängen, nimmst … mit, hat … suchen müssen).\n• Alle Teile des Prädikats gehören zusammen, auch wenn sie im Satz getrennt stehen!\n\n3. Subjekt & Objekte:\n• Subjekt (1. Fall): Wer oder was? (Steht oft hinter dem Verb, wenn vorn Ort, Zeit oder Objekt steht!)\n• Dativobjekt (3. Fall): Wem? (z. B. der hungrigen Besucherin, ihr, dem mutigen Sänger)\n• Akkusativobjekt (4. Fall): Wen oder was? (Achtung: Kann auch ganz vorn stehen, z. B. ‚Die schwere Kiste trägt der Hausmeister.‘)"
+      },
+      "inputQuestions": [
+        {
+          "id": "satzglieder-0512-t4-q1",
+          "interactionType": "choice",
+          "prompt": "Umstellprobe! Wie viele Satzglieder stecken im Satz „Am Freitag schenkt der Opa seinem Enkel ein neues Fahrrad.“?",
+          "options": [
+            "Es sind genau 4 Satzglieder.",
+            "Es sind genau 6 Satzglieder.",
+            "Es sind genau 5 Satzglieder.",
+            "Es sind genau 7 Satzglieder."
+          ],
+          "correctAnswers": [
+            "Es sind genau 5 Satzglieder."
+          ],
+          "hint": "Teile den Satz in Pakete, die beim Umstellen zusammen wandern: Zeit – Verb – Wer? – Wem? – Wen oder was?",
+          "sampleSolution": "Die 5 Satzglieder sind: Am Freitag | schenkt | der Opa | seinem Enkel | ein neues Fahrrad."
+        },
+        {
+          "id": "satzglieder-0512-t4-q2",
+          "interactionType": "word_select",
+          "prompt": "Mehrteiliges Prädikat! Klicke im Satz genau auf BEIDE Wörter, die zusammen das vollständige Prädikat bilden.",
+          "words": [
+            "Unsere",
+            "Gruppe",
+            "will",
+            "morgen",
+            "auf",
+            "dem",
+            "Pausenhof",
+            "ein",
+            "Plakat",
+            "aufhängen"
+          ],
+          "correctAnswers": [
+            "will aufhängen"
+          ],
+          "placeholder": "Beide Prädikatsteile anklicken...",
+          "hint": "Ein Teil des Prädikats steht an 2. Stelle im Satz und der zweite Teil ganz am Ende.",
+          "sampleSolution": "Das mehrteilige Prädikat lautet: will … aufhängen."
+        },
+        {
+          "id": "satzglieder-0512-t4-q3",
+          "interactionType": "sentence_builder",
+          "prompt": "Umstellprobe! Stelle das Akkusativobjekt (Wen oder was?) ganz an den Satzanfang und baue einen richtigen Aussagesatz (Verb an 2. Stelle!).",
+          "tiles": [
+            "der kleine welpe",
+            "versteckt",
+            "im garten",
+            "den roten ball",
+            "sofort"
+          ],
+          "correctAnswers": [
+            "den roten ball versteckt der kleine welpe sofort im garten",
+            "den roten ball versteckt der kleine welpe im garten sofort",
+            "den roten ball versteckt sofort der kleine welpe im garten"
+          ],
+          "hint": "Frage zuerst ‚Wen oder was versteckt der Welpe?‘ für Platz 1 und setze direkt dahinter das gebeugte Verb auf Platz 2.",
+          "sampleSolution": "Den roten Ball versteckt der kleine Welpe sofort im Garten."
+        },
+        {
+          "id": "satzglieder-0512-t4-q4",
+          "interactionType": "word_select",
+          "prompt": "Subjekt hinter dem Verb! Klicke im Satz auf ALLE Wörter, die zusammen das vollständige Subjekt bilden.",
+          "words": [
+            "Hinter",
+            "der",
+            "alten",
+            "Scheune",
+            "entdeckt",
+            "das",
+            "neugierige",
+            "Fohlen",
+            "frisches",
+            "Heu"
+          ],
+          "correctAnswers": [
+            "das neugierige Fohlen"
+          ],
+          "placeholder": "Subjekt anklicken...",
+          "hint": "Frage laut: Wer oder was entdeckt hinter der alten Scheune frisches Heu? Nimm Artikel, Adjektiv und Nomen zusammen mit.",
+          "sampleSolution": "Wer oder was entdeckt frisches Heu? → das neugierige Fohlen."
+        },
+        {
+          "id": "satzglieder-0512-t4-q5",
+          "interactionType": "choice",
+          "prompt": "Vorfeld-Falle! „Die schwere Kiste trägt der Hausmeister allein in den Keller.“ Welches Satzglied ist „Die schwere Kiste“?",
+          "options": [
+            "Das Akkusativobjekt im vierten Fall",
+            "Das Subjekt im ersten Fall",
+            "Das Dativobjekt im dritten Fall",
+            "Eine Ortsangabe im ganzen Satz"
+          ],
+          "correctAnswers": [
+            "Das Akkusativobjekt im vierten Fall"
+          ],
+          "hint": "Lass dich vom Satzanfang nicht täuschen! Frage zuerst, wer aktiv handelt – und dann ‚Wen oder was trägt diese Person?‘.",
+          "sampleSolution": "Der Hausmeister handelt (= Subjekt). Wen oder was trägt er? → Die schwere Kiste (Akkusativobjekt)."
+        },
+        {
+          "id": "satzglieder-0512-t4-q6",
+          "interactionType": "word_select",
+          "prompt": "Zwei Objekte im Satz! Klicke genau auf das vollständige Dativobjekt (Frage: „Wem?“).",
+          "words": [
+            "Ein",
+            "Koch",
+            "reicht",
+            "der",
+            "hungrigen",
+            "Besucherin",
+            "einen",
+            "warmen",
+            "Teller",
+            "Suppe"
+          ],
+          "correctAnswers": [
+            "der hungrigen Besucherin"
+          ],
+          "placeholder": "Dativobjekt anklicken...",
+          "hint": "Frage nach der Person, die etwas bekommt: Wem reicht ein Koch einen warmen Teller Suppe?",
+          "sampleSolution": "Wem reicht ein Koch die Suppe? → der hungrigen Besucherin (Dativobjekt)."
+        },
+        {
+          "id": "satzglieder-0512-t4-q7",
+          "interactionType": "word_select",
+          "prompt": "Dreiteiliges Prädikat! Klicke im Satz genau auf ALLE DREI Wörter, die zusammen das vollständige Prädikat bilden.",
+          "words": [
+            "Mein",
+            "Bruder",
+            "hat",
+            "gestern",
+            "seinen",
+            "Schlüssel",
+            "lange",
+            "suchen",
+            "müssen"
+          ],
+          "correctAnswers": [
+            "hat suchen müssen"
+          ],
+          "placeholder": "Alle drei Prädikatsteile anklicken...",
+          "hint": "Alle Teile des Prädikats gehören zusammen: ein Hilfsverb an 2. Stelle und zwei Verbformen ganz am Schluss!",
+          "sampleSolution": "Das dreiteilige Prädikat lautet: hat … suchen müssen."
+        },
+        {
+          "id": "satzglieder-0512-t4-q8",
+          "interactionType": "input",
+          "prompt": "Setze die Klammer in den Dativ (Frage: „Wem?“): „Die Lehrerin gratuliert ___ (der mutige Sänger) nach dem Auftritt.“ Schreibe nur die drei fehlenden Wörter.",
+          "placeholder": "Drei Wörter im Dativ eingeben...",
+          "correctAnswers": [
+            "dem mutigen Sänger"
+          ],
+          "hint": "Stelle die Frage ‚Wem gratuliert die Lehrerin?‘ und passe Artikel sowie Adjektiv-Endung an den 3. Fall an.",
+          "sampleSolution": "Wem gratuliert die Lehrerin? → dem mutigen Sänger."
+        },
+        {
+          "id": "satzglieder-0512-t4-q9",
+          "interactionType": "choice",
+          "prompt": "Kleines Wort, großes Satzglied! „Nach dem Konzert applaudiert das Publikum ihr begeistert.“ Welches Satzglied ist „ihr“?",
+          "options": [
+            "Es ist das Subjekt im Satz.",
+            "Es ist ein Teil des Prädikats.",
+            "Es ist das Akkusativobjekt.",
+            "Es ist das Dativobjekt."
+          ],
+          "correctAnswers": [
+            "Es ist das Dativobjekt."
+          ],
+          "hint": "Stelle die passende Frage zum Verb ‚applaudiert‘: Wer, wen oder wem applaudiert das Publikum?",
+          "sampleSolution": "Wem applaudiert das Publikum begeistert? → ihr (Dativobjekt im 3. Fall)."
+        },
+        {
+          "id": "satzglieder-0512-t4-q10",
+          "interactionType": "word_select",
+          "prompt": "Objekte trennen! Klicke im Satz genau auf das vollständige Akkusativobjekt (Frage: „Wen oder was?“).",
+          "words": [
+            "Am",
+            "Abend",
+            "erzählt",
+            "die",
+            "Oma",
+            "ihrem",
+            "Enkel",
+            "eine",
+            "lustige",
+            "Geschichte"
+          ],
+          "correctAnswers": [
+            "eine lustige Geschichte"
+          ],
+          "placeholder": "Akkusativobjekt anklicken...",
+          "hint": "‚ihrem Enkel‘ antwortet auf ‚Wem?‘. Frage jetzt gezielt: Wen oder was erzählt die Oma?",
+          "sampleSolution": "Wen oder was erzählt die Oma ihrem Enkel? → eine lustige Geschichte (Akkusativobjekt)."
+        },
+        {
+          "id": "satzglieder-0512-t4-q11",
+          "interactionType": "choice",
+          "prompt": "Umstellprobe-Check! Welcher dieser vier Aussagesätze hält die Regel für die Verb-Zweitstellung genau ein?",
+          "options": [
+            "Gestern im Kino hat unsere ganze Familie gelacht.",
+            "Im Kino hat unsere ganze Familie gestern gelacht.",
+            "Unsere ganze Familie gestern im Kino hat gelacht.",
+            "Im Kino gestern unsere ganze Familie hat gelacht."
+          ],
+          "correctAnswers": [
+            "Im Kino hat unsere ganze Familie gestern gelacht."
+          ],
+          "hint": "Zähle vor dem gebeugten Verb ‚hat‘ genau nach: Es darf davor wirklich nur EIN Satzglied stehen.",
+          "sampleSolution": "Nur bei ‚Im Kino hat unsere ganze Familie gestern gelacht.‘ steht genau ein Satzglied (‚Im Kino‘) vor ‚hat‘."
+        },
+        {
+          "id": "satzglieder-0512-t4-q12",
+          "interactionType": "sentence_builder",
+          "prompt": "Fragesatz selbst bauen! Bilde einen Fragesatz ohne Fragewort (gebeugtes Verb an 1. Stelle, zweiter Prädikatsteil ganz hinten!).",
+          "tiles": [
+            "du",
+            "mit",
+            "morgen",
+            "deinen helm",
+            "nimmst",
+            "zum training"
+          ],
+          "correctAnswers": [
+            "nimmst du morgen deinen helm zum training mit",
+            "nimmst du morgen zum training deinen helm mit",
+            "nimmst du zum training morgen deinen helm mit",
+            "nimmst du deinen helm morgen zum training mit"
+          ],
+          "hint": "Setze das gebeugte Verb auf Platz 1, dahinter das Subjekt und schließe die Satzklammer ganz hinten mit der abgetrennten Vorsilbe.",
+          "sampleSolution": "Nimmst du morgen deinen Helm zum Training mit?"
+        }
+      ]
+    },
+    {
+      "id": "satzglieder-05-12-t5",
+      "topicSlug": "deutsch-satzglieder-adverbiale-und-satzbau",
+      "date": "03.01.2026",
+      "dateBadge": "Etappe 5: Adverbiale & Frageproben",
+      "title": "Satzglieder: Alle vier Adverbiale, Frageproben & Sätze sicher bauen",
+      "subject": "Deutsch",
+      "topic": "Adverbiale, Frageproben & Satzbau",
+      "description": "Bestimme alle vier Adverbiale (Zeit, Ort, Art und Weise, Grund) mit genauen Frageproben, entlarve typische Verwechslungsfallen und baue eigene Sätze sicher um.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Die vier Adverbiale & ihre zwei Fallen",
+        "content": "1. Die vier Adverbiale (Umstandsbestimmungen) mit Fragehilfen:\n• Zeit: Wann? / Wie lange? / Wie oft? (z. B. morgens, drei Wochen lang, zweimal pro Woche)\n• Ort: Wo? / Wohin? / Woher? (z. B. neben dem Brunnen, in die Hütte, aus dem Fenster)\n• Art und Weise: Wie? / Auf welche Art und Weise? (z. B. besonders vorsichtig, erschöpft)\n• Grund: Warum? / Weshalb? / Wieso? (z. B. wegen des Gewitters, aus purer Neugier, vor lauter Begeisterung)\n\n2. Zwei klassische Typische Prüfungsfallen:\n• Falle 1 (Ortsangabe vs. Dativobjekt): In ‚Neben dem großen Brunnen‘ steckt zwar ‚dem‘, aber die Frage heißt ‚Wo?‘ (nicht ‚Wem?‘) → immer ORTSANGABE!\n• Falle 2 (Art und Weise vs. Grund): ‚erschöpft‘ (Wie schläft er?) = Art und Weise, aber ‚vor Erschöpfung‘ (Warum schläft er?) = Grund!"
+      },
+      "inputQuestions": [
+        {
+          "id": "satzglieder-0512-t5-q1",
+          "interactionType": "word_select",
+          "prompt": "Zeitangabe finden! Klicke im Satz auf ALLE Wörter, die zusammen die Adverbiale der Zeit bilden.",
+          "words": [
+            "Die",
+            "neue",
+            "Brücke",
+            "bleibt",
+            "drei",
+            "Wochen",
+            "lang",
+            "wegen",
+            "der",
+            "Bauarbeiten",
+            "gesperrt"
+          ],
+          "correctAnswers": [
+            "drei Wochen lang"
+          ],
+          "placeholder": "Zeitangabe anklicken...",
+          "hint": "Frage nach der Dauer: Wie lange bleibt die neue Brücke gesperrt? Nimm alle drei zusammengehörigen Wörter.",
+          "sampleSolution": "Wie lange bleibt die neue Brücke gesperrt? → drei Wochen lang (Adverbiale der Zeit)."
+        },
+        {
+          "id": "satzglieder-0512-t5-q2",
+          "interactionType": "choice",
+          "prompt": "Genaue Frageprobe! „Aus dem offenen Fenster weht ein frischer Frühlingswind.“ Mit welchem Fragewort fragst du nach „Aus dem offenen Fenster“?",
+          "options": [
+            "Mit dem Fragewort Wohin?",
+            "Mit dem Fragewort Woher?",
+            "Mit dem Fragewort Wann?",
+            "Mit dem Fragewort Warum?"
+          ],
+          "correctAnswers": [
+            "Mit dem Fragewort Woher?"
+          ],
+          "hint": "Achte genau auf die Richtung: Kommt der Wind irgendwoher oder bewegt er sich irgendwohin?",
+          "sampleSolution": "Woher weht ein frischer Frühlingswind? → Aus dem offenen Fenster."
+        },
+        {
+          "id": "satzglieder-0512-t5-q3",
+          "interactionType": "word_select",
+          "prompt": "Art und Weise! Im Satz stecken mehrere Angaben – klicke genau auf die Adverbiale der Art und Weise.",
+          "words": [
+            "Wegen",
+            "des",
+            "glatten",
+            "Eises",
+            "fährt",
+            "der",
+            "Radler",
+            "heute",
+            "besonders",
+            "vorsichtig",
+            "zur",
+            "Schule"
+          ],
+          "correctAnswers": [
+            "besonders vorsichtig"
+          ],
+          "placeholder": "Art und Weise anklicken...",
+          "hint": "Stelle die Frage ‚Wie fährt der Radler?‘ und nimm beide zusammengehörigen Wörter vor der Ortsangabe mit.",
+          "sampleSolution": "Wie fährt der Radler zur Schule? → besonders vorsichtig."
+        },
+        {
+          "id": "satzglieder-0512-t5-q4",
+          "interactionType": "input",
+          "prompt": "Frageprobe selbst bilden! Satz: „Aus purer Neugier öffnet das Kätzchen den Karton.“ Mit welchem einzelnen Fragewort fragst du nach „Aus purer Neugier“?",
+          "placeholder": "Fragewort eingeben...",
+          "correctAnswers": [
+            "Warum",
+            "Warum?",
+            "Weshalb",
+            "Weshalb?",
+            "Wieso",
+            "Wieso?"
+          ],
+          "hint": "Überlege zuerst, ob die Wortgruppe am Satzanfang Ort, Zeit, Art und Weise oder Grund angibt, und wähle das passende W-Wort.",
+          "sampleSolution": "Warum / Weshalb / Wieso öffnet das Kätzchen den Karton? → Aus purer Neugier."
+        },
+        {
+          "id": "satzglieder-0512-t5-q5",
+          "interactionType": "choice",
+          "prompt": "Typische Prüfungsfalle! „Neben dem großen Brunnen wartet ein Mädchen auf seine Freundin.“ Welches Satzglied ist „Neben dem großen Brunnen“?",
+          "options": [
+            "Dativobjekt im dritten Fall",
+            "Adverbiale der Zeit",
+            "Adverbiale des Grundes",
+            "Adverbiale des Ortes"
+          ],
+          "correctAnswers": [
+            "Adverbiale des Ortes"
+          ],
+          "hint": "Lass dich von ‚dem‘ nicht austricksen! Entscheidend ist immer die Frageprobe: Passt ‚Wem?‘ oder ‚Wo?‘?",
+          "sampleSolution": "Wo wartet das Mädchen? → Neben dem großen Brunnen (Adverbiale des Ortes, kein Dativobjekt!)."
+        },
+        {
+          "id": "satzglieder-0512-t5-q6",
+          "interactionType": "word_select",
+          "prompt": "Grund finden! Klicke im Satz genau auf ALLE Wörter der Adverbiale des Grundes.",
+          "words": [
+            "Am",
+            "Abend",
+            "jubeln",
+            "die",
+            "Fans",
+            "vor",
+            "lauter",
+            "Begeisterung",
+            "auf",
+            "der",
+            "Tribüne"
+          ],
+          "correctAnswers": [
+            "vor lauter Begeisterung"
+          ],
+          "placeholder": "Angabe des Grundes anklicken...",
+          "hint": "Frage gezielt nach der Ursache: Weshalb jubeln die Fans? Wähle die drei Wörter zwischen Subjekt und Ortsangabe.",
+          "sampleSolution": "Warum / Weshalb jubeln die Fans? → vor lauter Begeisterung."
+        },
+        {
+          "id": "satzglieder-0512-t5-q7",
+          "interactionType": "choice",
+          "prompt": "Kniffelfrage! „Nach dem langen Ausflug schläft der Hund erschöpft ein.“ Zu welchem Satzglied gehört das Wort „erschöpft“?",
+          "options": [
+            "Adverbiale der Art und Weise",
+            "Adverbiale des Grundes",
+            "Adverbiale der Zeit",
+            "Adverbiale des Ortes"
+          ],
+          "correctAnswers": [
+            "Adverbiale der Art und Weise"
+          ],
+          "hint": "Teste direkt am Verb ‚schläft … ein‘: Welche Frage passt genau zu dem einzelnen Wort ‚erschöpft‘?",
+          "sampleSolution": "Wie schläft der Hund ein? → erschöpft (Art und Weise – erst ‚vor Erschöpfung‘ wäre ein Grund!)."
+        },
+        {
+          "id": "satzglieder-0512-t5-q8",
+          "interactionType": "sentence_builder",
+          "prompt": "Satz umstellen! Stelle die Ortsangabe ganz an den Satzanfang und baue einen richtigen Aussagesatz (Verb an 2. Stelle!).",
+          "tiles": [
+            "baut",
+            "die kleine biene",
+            "im alten baumstamm",
+            "sorgfältig",
+            "ihr nest"
+          ],
+          "correctAnswers": [
+            "im alten baumstamm baut die kleine biene sorgfältig ihr nest",
+            "im alten baumstamm baut die kleine biene ihr nest sorgfältig"
+          ],
+          "hint": "Suche das Paket, das auf ‚Wo?‘ antwortet, für Platz 1 und setze das gebeugte Verb direkt dahinter.",
+          "sampleSolution": "Im alten Baumstamm baut die kleine Biene sorgfältig ihr Nest."
+        },
+        {
+          "id": "satzglieder-0512-t5-q9",
+          "interactionType": "input",
+          "prompt": "Frageprobe Zeit! Satz: „Zweimal pro Woche trainiert der Verein im Schwimmbad.“ Mit welchen zwei Wörtern fragst du genau nach „Zweimal pro Woche“?",
+          "placeholder": "Zwei Fragewörter eingeben...",
+          "correctAnswers": [
+            "Wie oft",
+            "Wie oft?"
+          ],
+          "hint": "Hier geht es weder um einen einzelnen Zeitpunkt noch um eine Zeitdauer, sondern um eine regelmäßige Häufigkeit.",
+          "sampleSolution": "Wie oft trainiert der Verein im Schwimmbad? → Zweimal pro Woche."
+        },
+        {
+          "id": "satzglieder-0512-t5-q10",
+          "interactionType": "word_select",
+          "prompt": "Ortsangabe gesucht! Lass dich von Zeit und Art/Weise nicht ablenken – klicke genau auf die Adverbiale des Ortes.",
+          "words": [
+            "Vor",
+            "dem",
+            "Gewitter",
+            "flitzen",
+            "alle",
+            "Kinder",
+            "blitzschnell",
+            "in",
+            "die",
+            "sichere",
+            "Hütte"
+          ],
+          "correctAnswers": [
+            "in die sichere Hütte"
+          ],
+          "placeholder": "Ortsangabe anklicken...",
+          "hint": "Frage nach dem Ziel der Bewegung: Wohin flitzen alle Kinder? Wähle alle vier Wörter am Satzende.",
+          "sampleSolution": "Wohin flitzen alle Kinder? → in die sichere Hütte."
+        },
+        {
+          "id": "satzglieder-0512-t5-q11",
+          "interactionType": "choice",
+          "prompt": "Satzglied-Bauplan! Welche Reihenfolge passt genau zum Satz „Aus Freude schenkt die Tante ihrem Neffen einen Kompass.“?",
+          "options": [
+            "Art und Weise – Prädikat – Subjekt – Dativobjekt – Akkusativobjekt",
+            "Grund – Prädikat – Subjekt – Akkusativobjekt – Dativobjekt",
+            "Grund – Prädikat – Subjekt – Dativobjekt – Akkusativobjekt",
+            "Zeit – Prädikat – Subjekt – Dativobjekt – Akkusativobjekt"
+          ],
+          "correctAnswers": [
+            "Grund – Prädikat – Subjekt – Dativobjekt – Akkusativobjekt"
+          ],
+          "hint": "Gehe die fünf Pakete von links nach rechts durch: Warum? – Was tut? – Wer? – Wem? – Wen oder was?",
+          "sampleSolution": "Aus Freude (Grund) | schenkt (Prädikat) | die Tante (Subjekt) | ihrem Neffen (Dativobjekt) | einen Kompass (Akkusativobjekt)."
+        },
+        {
+          "id": "satzglieder-0512-t5-q12",
+          "interactionType": "sentence_builder",
+          "prompt": "Satz selbst bauen! Stelle die Angabe des Grundes ganz an den Satzanfang und bilde einen richtigen Aussagesatz (Verb an 2. Stelle!).",
+          "tiles": [
+            "alle fenster",
+            "schließen",
+            "wegen des gewitters",
+            "wir",
+            "rasch"
+          ],
+          "correctAnswers": [
+            "wegen des gewitters schließen wir alle fenster rasch",
+            "wegen des gewitters schließen wir rasch alle fenster"
+          ],
+          "hint": "Setze zuerst das Satzglied für ‚Warum?‘ nach ganz vorn, dahinter das gebeugte Verb und direkt danach das Subjekt.",
+          "sampleSolution": "Wegen des Gewitters schließen wir rasch alle Fenster."
+        }
+      ]
+    },
+    {
+      "id": "satzglieder-05-12-t6",
+      "topicSlug": "deutsch-wortarten-alle-neun-sicher-bestimmen",
+      "date": "03.01.2026",
+      "dateBadge": "Etappe 6: Alle 9 Wortarten",
+      "title": "Wortarten-Training: Alle neun Wortarten sicher erkennen & unterscheiden",
+      "subject": "Deutsch",
+      "topic": "Alle 9 Wortarten erkennen",
+      "description": "Lerne alle neun Wortarten aus deiner Lernübersicht bombensicher auseinanderzuhalten – inklusive dem Profi-Trick, wie du Adjektive und Adverbien nie mehr verwechselst!",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Alle 9 Wortarten auf einen Blick",
+        "content": "1. Nomen (Substantiv): Namen für Lebewesen, Dinge, Gefühle → mit Artikel (Hund, Freude, Wandern)\n2. Verb: Tätigkeiten, Vorgänge, Zustände – auch Hilfs-/Modalverben (läuft, ist, hat, wird, kann)\n3. Adjektiv: beschreibt, wie etwas ist – passt mit Endung vor ein Nomen & meist steigerbar (der schnelle Zug → schneller)\n4. Artikel: bestimmte (der, die, das, dem, den, des) und unbestimmte (ein, eine, einen, einem) Begleiter\n5. Pronomen (Fürwort): vertritt oder begleitet ein Nomen (ich, du, er, sie, wir, ihm, uns, mein, dieser, jemand)\n6. Präposition (Verhältniswort): zeigt Ort, Zeit, Art oder Grund vor einem Nomen/Pronomen (auf, unter, neben, hinter, mit, wegen, durch, trotz)\n7. Konjunktion (Bindewort): verbindet Wörter oder Sätze (und, oder, aber, denn, weil, dass, wenn, obwohl)\n8. Adverb (Umstandswort): unveränderlich! Passt NICHT mit Endung vor ein Nomen (heute, gestern, dort, draußen, oben, oft, sehr, trotzdem)\n   → Profi-Trick (Adjektiv vs. Adverb): ‚der laute Hund‘ klappt = Adjektiv. ‚der draußen Hund‘ klappt NICHT = Adverb!\n9. Numerale (Zahlwort): Zahlen, Reihenfolgen, Häufigkeiten (drei, sieben, hundert, erste, zweite, dreimal)"
+      },
+      "inputQuestions": [
+        {
+          "id": "satzglieder-0512-t6-q1",
+          "interactionType": "word_select",
+          "prompt": "Präposition suchen! Klicke im Satz genau auf die Präposition (das Verhältniswort).",
+          "words": [
+            "Die",
+            "schwarze",
+            "Katze",
+            "schläft",
+            "gemütlich",
+            "unter",
+            "dem",
+            "warmen",
+            "Ofen"
+          ],
+          "correctAnswers": [
+            "unter"
+          ],
+          "placeholder": "Präposition anklicken...",
+          "hint": "Suche das kleine Wort vor ‚dem warmen Ofen‘, das genau angibt, wo sich die Katze im Verhältnis zum Ofen befindet.",
+          "sampleSolution": "‚unter‘ ist die Präposition (das Verhältniswort)."
+        },
+        {
+          "id": "satzglieder-0512-t6-q2",
+          "interactionType": "choice",
+          "prompt": "Satz verbinden! „Wir bleiben heute zu Hause, weil es draußen heftig regnet.“ Zu welcher Wortart gehört „weil“?",
+          "options": [
+            "Präposition",
+            "Konjunktion",
+            "Pronomen",
+            "Adverb"
+          ],
+          "correctAnswers": [
+            "Konjunktion"
+          ],
+          "hint": "Schau auf die Aufgabe von ‚weil‘: Es verbindet den Hauptsatz mit dem Nebensatz dahinter.",
+          "sampleSolution": "‚weil‘ verbindet zwei Teilsätze miteinander → Konjunktion (Bindewort)."
+        },
+        {
+          "id": "satzglieder-0512-t6-q3",
+          "interactionType": "word_select",
+          "prompt": "Zahlwort entdecken! Klicke im Satz genau auf das Numerale (Zahlwort).",
+          "words": [
+            "In",
+            "unserem",
+            "Team",
+            "spielen",
+            "heute",
+            "sieben",
+            "motivierte",
+            "Kinder",
+            "mit"
+          ],
+          "correctAnswers": [
+            "sieben"
+          ],
+          "placeholder": "Numerale anklicken...",
+          "hint": "Suche das Wort, das genau angibt, wie viele Kinder mitspielen.",
+          "sampleSolution": "‚sieben‘ nennt eine genaue Anzahl → Numerale (Zahlwort)."
+        },
+        {
+          "id": "satzglieder-0512-t6-q4",
+          "interactionType": "choice",
+          "prompt": "Profi-Trick (Adjektiv vs. Adverb)! Welches dieser vier Wörter ist ein Adverb und lässt sich NICHT mit Endung vor ein Nomen setzen?",
+          "options": [
+            "schnell",
+            "lustig",
+            "sauber",
+            "draußen"
+          ],
+          "correctAnswers": [
+            "draußen"
+          ],
+          "hint": "Mach die Nomen-Probe mit ‚der ___ Hund‘ oder ‚das ___ Zimmer‘ – bei genau einem Wort klingt das völlig unmöglich!",
+          "sampleSolution": "‚der schnelle / lustige / saubere Hund‘ sind Adjektive; ‚draußen‘ ist unveränderlich → Adverb."
+        },
+        {
+          "id": "satzglieder-0512-t6-q5",
+          "interactionType": "input",
+          "prompt": "Wortart bestimmen! Satz: „Gestern hat er das spannende Rätsel allein gelöst.“ Zu welcher Wortart gehört das Wort „er“?",
+          "placeholder": "Wortart eingeben...",
+          "correctAnswers": [
+            "Pronomen",
+            "Personalpronomen",
+            "Fürwort"
+          ],
+          "hint": "Dieses kurze Wort vertritt eine Person aus einem früheren Satz, statt deren Namen zu wiederholen.",
+          "sampleSolution": "‚er‘ ist ein Pronomen (Personalpronomen / Fürwort)."
+        },
+        {
+          "id": "satzglieder-0512-t6-q6",
+          "interactionType": "word_select",
+          "prompt": "Adverb finden! Klicke im Satz genau auf das unveränderliche Adverb (Umstandswort).",
+          "words": [
+            "Der",
+            "kleine",
+            "Igel",
+            "sucht",
+            "dort",
+            "einen",
+            "trockenen",
+            "Laubhaufen"
+          ],
+          "correctAnswers": [
+            "dort"
+          ],
+          "placeholder": "Adverb anklicken...",
+          "hint": "Teste mit der Nomen-Probe: ‚kleine‘ und ‚trockenen‘ sind Adjektive – welches kleine Ortswort hinter dem Verb lässt sich nicht verändern?",
+          "sampleSolution": "‚dort‘ ist unveränderlich und nennt einen Ort → Adverb."
+        },
+        {
+          "id": "satzglieder-0512-t6-q7",
+          "interactionType": "choice",
+          "prompt": "Sortier-Check! Welche dieser vier Wortgruppen enthält nur Präpositionen?",
+          "options": [
+            "auf, hinter, wegen, durch",
+            "weil, aber, obwohl, denn",
+            "heute, dort, oft, sehr",
+            "drei, erste, zehn, zwölf"
+          ],
+          "correctAnswers": [
+            "auf, hinter, wegen, durch"
+          ],
+          "hint": "Überlege, welche Gruppe aus Verhältniswörtern besteht, die man direkt vor ein Nomen mit Artikel setzen kann.",
+          "sampleSolution": "‚auf, hinter, wegen, durch‘ sind alles Präpositionen (die anderen Gruppen sind Konjunktionen, Adverbien und Numerale)."
+        },
+        {
+          "id": "satzglieder-0512-t6-q8",
+          "interactionType": "word_select",
+          "prompt": "Bindewort suchen! Klicke im Satz genau auf die Konjunktion.",
+          "words": [
+            "Lena",
+            "liest",
+            "gern",
+            "Comics",
+            "oder",
+            "spielt",
+            "auf",
+            "dem",
+            "Hof",
+            "Federball"
+          ],
+          "correctAnswers": [
+            "oder"
+          ],
+          "placeholder": "Konjunktion anklicken...",
+          "hint": "Suche genau das kleine Wort, das die beiden Tätigkeiten von Lena miteinander verbindet.",
+          "sampleSolution": "‚oder‘ verbindet die beiden Satzteile → Konjunktion (Bindewort)."
+        },
+        {
+          "id": "satzglieder-0512-t6-q9",
+          "interactionType": "input",
+          "prompt": "Wortart bestimmen! Satz: „Beim Wettlauf belegte die Staffel den zweiten Platz.“ Zu welcher Wortart gehört das Wort „zweiten“?",
+          "placeholder": "Wortart eingeben...",
+          "correctAnswers": [
+            "Numerale",
+            "Zahlwort",
+            "Ordnungszahlwort",
+            "Ordnungszahl"
+          ],
+          "hint": "Überlege, was ‚zweiten‘ genau angibt: Es nennt eine feste Reihenfolge beim Zählen.",
+          "sampleSolution": "‚zweiten‘ ist ein Numerale (Zahlwort / Ordnungszahlwort)."
+        },
+        {
+          "id": "satzglieder-0512-t6-q10",
+          "interactionType": "choice",
+          "prompt": "Auch Hilfsverben gehören dazu! „Der neue Film wird bestimmt sehr erfolgreich.“ Zu welcher Wortart gehört „wird“?",
+          "options": [
+            "Artikel",
+            "Adverb",
+            "Verb",
+            "Nomen"
+          ],
+          "correctAnswers": [
+            "Verb"
+          ],
+          "hint": "Prüfe, ob man das Wort in Personen beugen kann (ich werde, du wirst, er …) – genau daran erkennst du diese Wortart!",
+          "sampleSolution": "‚wird‘ stammt von ‚werden‘ und lässt sich konjugieren (beugen) → Verb."
+        },
+        {
+          "id": "satzglieder-0512-t6-q11",
+          "interactionType": "word_select",
+          "prompt": "Artikel-Doppel! Klicke im Satz genau auf BEIDE Artikel (einen bestimmten und einen unbestimmten).",
+          "words": [
+            "Der",
+            "fleißige",
+            "Biber",
+            "baut",
+            "heute",
+            "einen",
+            "stabilen",
+            "Damm"
+          ],
+          "correctAnswers": [
+            "Der einen"
+          ],
+          "placeholder": "Beide Artikel anklicken...",
+          "hint": "Suche die beiden Begleiter, die jeweils die zwei Nomen ‚Biber‘ und ‚Damm‘ ankündigen.",
+          "sampleSolution": "‚Der‘ (bestimmter Artikel) und ‚einen‘ (unbestimmter Artikel)."
+        },
+        {
+          "id": "satzglieder-0512-t6-q12",
+          "interactionType": "choice",
+          "prompt": "Adverb-Profi! Welche der vier Gruppen besteht komplett aus Adverbien (und enthält kein einziges Adjektiv)?",
+          "options": [
+            "morgen, freundlich, bald",
+            "gestern, oben, trotzdem",
+            "oft, mutig, draußen",
+            "sehr, leise, immer"
+          ],
+          "correctAnswers": [
+            "gestern, oben, trotzdem"
+          ],
+          "hint": "Prüfe in jeder Gruppe mit der Nomen-Probe, ob sich ein Wort mit Endung vor ein Nomen setzen lässt (wie ‚der freundliche Mann‘) – dann scheidet die Gruppe aus!",
+          "sampleSolution": "Nur ‚gestern, oben, trotzdem‘ besteht komplett aus unveränderlichen Adverbien (freundlich, mutig und leise sind Adjektive)."
+        }
+      ]
+    },
+    {
+      "id": "satzglieder-05-12-t7",
+      "topicSlug": "deutsch-wortart-ungleich-satzglied-im-kontext",
+      "date": "03.01.2026",
+      "dateBadge": "Etappe 7: Wortart ≠ Satzglied",
+      "title": "Wortarten im Satzzusammenhang & der Unterschied: Wortart ≠ Satzglied",
+      "subject": "Deutsch",
+      "topic": "Wortart ≠ Satzglied & Kontext",
+      "description": "Meistere den wichtigsten Knackpunkt der Grammatik: Warum Wortarten und Satzglieder zwei ganz verschiedene Dinge sind und wie ein Wort je nach Satz die Wortart wechseln kann!",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Wortart ≠ Satzglied & Wörter im Satzzusammenhang",
+        "content": "1. Wortart ≠ Satzglied (nie verwechseln!):\n• Eine WORTART bestimmt immer genau EIN einzelnes Wort (Nomen, Verb, Adjektiv, Artikel, Pronomen, Präposition, Konjunktion, Adverb, Numerale).\n• Ein SATZGLIED ist ein ganzer Baustein im Satz, der oft aus mehreren Wörtern besteht (Subjekt, Prädikat, Dativobjekt, Akkusativobjekt, Adverbiale).\n• Beispiel: ‚Der junge Hund bellt.‘\n  – Wortarten: Der = Artikel | junge = Adjektiv | Hund = Nomen | bellt = Verb\n  – Satzglieder: ‚Der junge Hund‘ = Subjekt (3 Wörter zusammen!) | ‚bellt‘ = Prädikat\n\n2. Dasselbe Wort – andere Wortart im Satzzusammenhang!\n• ‚Wir sieben das Mehl.‘ (sieben = Verb) ↔ ‚Dort stehen sieben Stühle.‘ (sieben = Numerale)\n• ‚Morgen fahren wir los.‘ (Morgen = Adverb, nur groß wegen Satzanfang!) ↔ ‚Am frühen Morgen singen Vögel.‘ (Morgen = Nomen)\n• ‚Wir klettern gern.‘ (klettern = Verb) ↔ ‚Das Klettern macht Spaß.‘ (Klettern = Nomen)\n\n3. Wortart bleibt, Satzglied wechselt:\nIn ‚Der Lehrer lobt die Klasse‘ und ‚Die Klasse dankt dem Lehrer‘ ist ‚Lehrer‘ beides Mal ein Nomen – aber einmal im Subjekt und einmal im Dativobjekt!"
+      },
+      "inputQuestions": [
+        {
+          "id": "satzglieder-0512-t7-q1",
+          "interactionType": "choice",
+          "prompt": "Wortart ≠ Satzglied! Welche dieser vier Gruppen enthält nur Wortarten und kein einziges Satzglied?",
+          "options": [
+            "Subjekt, Nomen, Prädikat, Verb",
+            "Artikel, Dativobjekt, Adjektiv, Adverb",
+            "Artikel, Adjektiv, Präposition, Numerale",
+            "Nomen, Ortsangabe, Pronomen, Konjunktion"
+          ],
+          "correctAnswers": [
+            "Artikel, Adjektiv, Präposition, Numerale"
+          ],
+          "hint": "Streiche jede Gruppe durch, in der ein Baustein aus der Satzglied-Analyse (wie Subjekt, Objekt oder Ortsangabe) auftaucht.",
+          "sampleSolution": "Nur ‚Artikel, Adjektiv, Präposition, Numerale‘ besteht komplett aus Wortarten."
+        },
+        {
+          "id": "satzglieder-0512-t7-q2",
+          "interactionType": "choice",
+          "prompt": "Satz: „Die mutige Feuerwehrfrau rettet das Kätzchen.“ Was stimmt genau für die Wortgruppe „Die mutige Feuerwehrfrau“?",
+          "options": [
+            "Es ist das Subjekt des Satzes aus Artikel, Adjektiv und Nomen.",
+            "Es ist eine einzige Wortart, die man zusammen als Nomen nennt.",
+            "Es sind drei getrennte Satzglieder, die man einzeln umstellt.",
+            "Es ist das Prädikat des Satzes aus Artikel, Adverb und Verb."
+          ],
+          "correctAnswers": [
+            "Es ist das Subjekt des Satzes aus Artikel, Adjektiv und Nomen."
+          ],
+          "hint": "Erinnere dich an ‚Der junge Hund bellt‘: Mehrere verschiedene Wortarten bilden zusammen genau EIN Satzglied!",
+          "sampleSolution": "Die drei Wortarten ‚Die‘ (Artikel), ‚mutige‘ (Adjektiv) und ‚Feuerwehrfrau‘ (Nomen) bilden gemeinsam das Subjekt."
+        },
+        {
+          "id": "satzglieder-0512-t7-q3",
+          "interactionType": "input",
+          "prompt": "Satzzusammenhang! Satz: „Am frühen Morgen zwitschern die Vögel vor dem Fenster.“ Welche Wortart hat das Wort „Morgen“ in diesem Satz?",
+          "placeholder": "Wortart eingeben...",
+          "correctAnswers": [
+            "Nomen",
+            "Substantiv",
+            "Namenwort"
+          ],
+          "hint": "Schau genau auf die beiden Wörter davor: ‚Am‘ (= an dem) enthält einen Artikel und ‚frühen‘ ist ein Adjektiv!",
+          "sampleSolution": "Mit ‚Am frühen‘ davor bezeichnet ‚Morgen‘ eine Tageszeit als Nomen (der Morgen)."
+        },
+        {
+          "id": "satzglieder-0512-t7-q4",
+          "interactionType": "choice",
+          "prompt": "Dasselbe Wort, anderer Satz! „Morgen schreiben wir einen kleinen Test.“ Welche Wortart hat „Morgen“ hier, obwohl es am Satzanfang großgeschrieben ist?",
+          "options": [
+            "Präposition",
+            "Konjunktion",
+            "Adjektiv",
+            "Adverb"
+          ],
+          "correctAnswers": [
+            "Adverb"
+          ],
+          "hint": "Stelle das Wort in die Satzmitte (‚Wir schreiben morgen …‘): Dann steht es klein, ohne Artikel und unveränderlich!",
+          "sampleSolution": "Hier meint ‚morgen‘ den nächsten Tag und ist unveränderlich (‚Wir schreiben morgen …‘) → Adverb."
+        },
+        {
+          "id": "satzglieder-0512-t7-q5",
+          "interactionType": "word_select",
+          "prompt": "Kombi-Aufgabe! Klicke im Satz genau auf das Adjektiv, das innerhalb der Ortsangabe steht (nicht das Adjektiv im Subjekt!).",
+          "words": [
+            "Auf",
+            "dem",
+            "steilen",
+            "Dach",
+            "sitzt",
+            "eine",
+            "graue",
+            "Taube"
+          ],
+          "correctAnswers": [
+            "steilen"
+          ],
+          "placeholder": "Adjektiv in der Ortsangabe anklicken...",
+          "hint": "Suche zuerst die Ortsangabe (Wo sitzt die Taube?) und wähle dann genau das Eigenschaftswort darin aus.",
+          "sampleSolution": "Die Ortsangabe heißt ‚Auf dem steilen Dach‘ – das Adjektiv darin ist ‚steilen‘."
+        },
+        {
+          "id": "satzglieder-0512-t7-q6",
+          "interactionType": "choice",
+          "prompt": "Wortart im Kontext! „In der Küche sieben die Kinder das Mehl für die Pfannkuchen.“ Welche Wortart hat das Wort „sieben“ hier?",
+          "options": [
+            "Es ist ein Numerale.",
+            "Es ist ein Verb.",
+            "Es ist ein Adjektiv.",
+            "Es ist ein Adverb."
+          ],
+          "correctAnswers": [
+            "Es ist ein Verb."
+          ],
+          "hint": "Frage dich, was die Kinder in der Küche gerade tun – und prüfe, welches Wort an 2. Stelle im Aussagesatz steht!",
+          "sampleSolution": "Hier ist ‚sieben‘ (= durch ein Sieb schütteln) das gebeugte Verb an 2. Stelle, kein Zahlwort!"
+        },
+        {
+          "id": "satzglieder-0512-t7-q7",
+          "interactionType": "word_select",
+          "prompt": "Wortart-Wechsel im Satz! Klicke im Satz genau auf das einzige Nomen (Achtung: Es stammt ursprünglich von einem Verb!).",
+          "words": [
+            "Tägliches",
+            "Schwimmen",
+            "hält",
+            "uns",
+            "fit",
+            "und",
+            "macht",
+            "sehr",
+            "munter"
+          ],
+          "correctAnswers": [
+            "Schwimmen"
+          ],
+          "placeholder": "Nomen anklicken...",
+          "hint": "Achte auf das Adjektiv am Satzanfang und auf die Großschreibung des nominalisierten Tätigkeitsworts.",
+          "sampleSolution": "‚Schwimmen‘ wird nach dem Adjektiv ‚Tägliches‘ als Nomen gebraucht (Wortart: Nomen)."
+        },
+        {
+          "id": "satzglieder-0512-t7-q8",
+          "interactionType": "choice",
+          "prompt": "Satzglied zerlegen! „Die Ärztin hilft dem verletzten Sportler sofort.“ Aus welchen drei Wortarten besteht das Dativobjekt „dem verletzten Sportler“ der Reihe nach?",
+          "options": [
+            "Präposition – Adjektiv – Nomen",
+            "Artikel – Adverb – Nomen",
+            "Artikel – Adjektiv – Nomen",
+            "Pronomen – Verb – Nomen"
+          ],
+          "correctAnswers": [
+            "Artikel – Adjektiv – Nomen"
+          ],
+          "hint": "Bestimme jedes der drei Wörter einzeln: ‚dem‘ ist ein Begleiter im Dativ, ‚verletzten‘ beschreibt eine Eigenschaft und ‚Sportler‘ ist eine Person.",
+          "sampleSolution": "dem (Artikel) – verletzten (Adjektiv) – Sportler (Nomen) bilden gemeinsam das Dativobjekt."
+        },
+        {
+          "id": "satzglieder-0512-t7-q9",
+          "interactionType": "input",
+          "prompt": "Wortart vs. Satzglied! Satz: „Die Kinder füttern den zahmen Hamster.“ Das Wort „Hamster“ hat die Wortart Nomen. Welches Satzglied bildet die ganze Wortgruppe „den zahmen Hamster“?",
+          "placeholder": "Satzglied eingeben...",
+          "correctAnswers": [
+            "Akkusativobjekt",
+            "das Akkusativobjekt",
+            "Objekt im 4. Fall",
+            "4. Fall"
+          ],
+          "hint": "Die Kinder sind das Subjekt – stelle jetzt die passende Fall-Frage ‚Wen oder was füttern die Kinder?‘.",
+          "sampleSolution": "Wen oder was füttern die Kinder? → den zahmen Hamster (Satzglied: Akkusativobjekt)."
+        },
+        {
+          "id": "satzglieder-0512-t7-q10",
+          "interactionType": "choice",
+          "prompt": "Klare Trennung! Welche dieser vier Gruppen enthält nur Satzglieder und keine einzige Wortart?",
+          "options": [
+            "Subjekt, Prädikat, Dativobjekt, Ortsangabe",
+            "Subjekt, Adjektiv, Zeitangabe, Prädikat",
+            "Pronomen, Prädikat, Dativobjekt, Grundangabe",
+            "Subjekt, Präposition, Ortsangabe, Prädikat"
+          ],
+          "correctAnswers": [
+            "Subjekt, Prädikat, Dativobjekt, Ortsangabe"
+          ],
+          "hint": "Streiche jede Gruppe, in der eine Wortart wie Adjektiv, Pronomen oder Präposition versteckt ist.",
+          "sampleSolution": "Nur ‚Subjekt, Prädikat, Dativobjekt, Ortsangabe‘ enthält reine Satzglieder."
+        },
+        {
+          "id": "satzglieder-0512-t7-q11",
+          "interactionType": "word_select",
+          "prompt": "Kombi-Check! Im Satz gibt es zwei Präpositionen. Klicke genau auf die Präposition, die zur Ortsangabe gehört!",
+          "words": [
+            "Nach",
+            "der",
+            "Schule",
+            "treffen",
+            "sich",
+            "die",
+            "Freunde",
+            "hinter",
+            "dem",
+            "kleinen",
+            "Kiosk"
+          ],
+          "correctAnswers": [
+            "hinter"
+          ],
+          "placeholder": "Präposition der Ortsangabe anklicken...",
+          "hint": "‚Nach der Schule‘ beantwortet ‚Wann?‘ (Zeit). Suche zuerst die Antwort auf ‚Wo?‘ und klicke auf das Verhältniswort am Anfang dieses Satzglieds.",
+          "sampleSolution": "Die Ortsangabe heißt ‚hinter dem kleinen Kiosk‘ – ihre Präposition ist ‚hinter‘."
+        },
+        {
+          "id": "satzglieder-0512-t7-q12",
+          "interactionType": "choice",
+          "prompt": "Vergleiche beide Sätze: „Der Lehrer lobt die Klasse.“ und „Die Klasse dankt dem Lehrer.“ Was stimmt für das Wort „Lehrer“?",
+          "options": [
+            "Es wechselt von einem Nomen zu einem Pronomen.",
+            "Es ist in beiden Sätzen genau dasselbe Satzglied.",
+            "Es wechselt von einem Verb zu einem Dativobjekt.",
+            "Es bleibt immer ein Nomen, wechselt aber das Satzglied."
+          ],
+          "correctAnswers": [
+            "Es bleibt immer ein Nomen, wechselt aber das Satzglied."
+          ],
+          "hint": "Prüfe erst die Wortart von ‚Lehrer‘ in beiden Sätzen und frage dann jeweils ‚Wer?‘ bzw. ‚Wem?‘.",
+          "sampleSolution": "‚Lehrer‘ bleibt immer ein Nomen (Wortart), wechselt aber vom Subjekt (Wer lobt?) ins Dativobjekt (Wem dankt sie?)."
+        }
+      ]
+    },
+    {
+      "id": "satzglieder-05-12-t8",
+      "topicSlug": "deutsch-generalprobe-komplett",
+      "date": "03.01.2026",
+      "dateBadge": "Etappe 8: Große Generalprobe & Selbst-Check",
+      "title": "Große Generalprobe: Alle drei Themenbereiche im bunten Mix",
+      "subject": "Deutsch",
+      "topic": "Generalprobe: Alle 3 Bereiche",
+      "description": "Die komplette Generalprobe für deine Deutsch-Prüfung! Teste dich quer durch Groß- und Kleinschreibung, Satzglieder und alle neun Wortarten – und hake am Ende ehrlich deine Lernübersicht ab.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "pruefungs-Spickzettel: Alle 3 Bereiche auf 1 Blick",
+        "content": "1. Groß- und Kleinschreibung:\n• Satzanfang, Nomen, Eigennamen → GROSS.\n• Verben & Adjektive als Nomen nach Artikel, verstecktem Artikel (beim, zum, ins, im, vom, ans, zur), Begleiter, Mengenwort oder Adjektiv → GROSS.\n• Falle prüfen: Steht hinter dem Adjektiv noch ein Nomen (‚etwas rote Farbe‘, ‚beim entspannten Lesen‘)? → Adjektiv KLEIN!\n\n2. Satzglieder:\n• Umstellprobe: gebeugtes Verb im Aussagesatz an 2. Stelle! Alle Teile des Prädikats gehören zusammen.\n• Wer oder was? (Subjekt) | Wen oder was? (Akkusativobjekt) | Wem? (Dativobjekt)\n• Wann? / Wo, Wohin, Woher? / Wie? / Warum? (Adverbiale – ‚auf der Brücke‘ = Ort, NICHT Dativobjekt!)\n\n3. Wortarten (Wortart ≠ Satzglied!):\n• 9 Wortarten: Nomen, Verb, Adjektiv, Artikel, Pronomen, Präposition, Konjunktion, Adverb (unveränderlich!), Numerale.\n• Lerntipp: Erkläre dir jede Regel mit einem eigenen Beispiel. Sei ehrlich zu dir selbst und übe besonders die Bereiche, bei denen du noch unsicher bist!"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-jb-0512-1",
+          "text": "Ich kenne die Regeln für Satzanfänge, Nomen und Eigennamen.",
+          "category": "Groß- und Kleinschreibung"
+        },
+        {
+          "id": "chk-jb-0512-2",
+          "text": "Ich erkenne, wann Verben und Adjektive als Nomen gebraucht werden.",
+          "category": "Groß- und Kleinschreibung"
+        },
+        {
+          "id": "chk-jb-0512-3",
+          "text": "Ich kenne alle Signale (Artikel, versteckte Artikel wie ‚beim‘, Begleiter, Mengenwörter, Adjektive vor Verben als Nomen) und prüfe immer die Rolle im Satz.",
+          "category": "Groß- und Kleinschreibung"
+        },
+        {
+          "id": "chk-jb-0512-4",
+          "text": "Ich kann meine Schreibweise begründen und Texte sorgfältig auf Fehler überprüfen.",
+          "category": "Groß- und Kleinschreibung"
+        },
+        {
+          "id": "chk-jb-0512-5",
+          "text": "Ich kann mit der Umstellprobe Satzglieder erkennen und Sätze sinnvoll umstellen oder selbst bilden.",
+          "category": "Satzglieder"
+        },
+        {
+          "id": "chk-jb-0512-6",
+          "text": "Ich kenne Subjekt, einteilige und mehrteilige Prädikate, Akkusativ- und Dativobjekte sowie alle vier Adverbiale.",
+          "category": "Satzglieder"
+        },
+        {
+          "id": "chk-jb-0512-7",
+          "text": "Ich kann mit Frageproben (Wer/was?, Wen/was?, Wem?, Wann/Wo/Wohin/Wie/Warum?) Satzglieder genau bestimmen.",
+          "category": "Satzglieder"
+        },
+        {
+          "id": "chk-jb-0512-8",
+          "text": "Ich kann alle neun Wortarten unterscheiden: Nomen, Verben, Adjektive, Artikel, Pronomen, Präpositionen, Konjunktionen, Adverbien und Numerale.",
+          "category": "Wortarten"
+        },
+        {
+          "id": "chk-jb-0512-9",
+          "text": "Ich kann Wortarten im Satzzusammenhang bestimmen und sicher von Satzgliedern unterscheiden (Wortart ≠ Satzglied).",
+          "category": "Wortarten"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "satzglieder-0512-t8-q1",
+          "interactionType": "choice",
+          "prompt": "Groß- und Kleinschreibung im Mix! Welcher dieser vier Sätze ist komplett fehlerfrei geschrieben?",
+          "options": [
+            "Beim Schnellen Kochen vergaß er leider das Salz.",
+            "Sie probierte auf dem Markt etwas leckeres Obst.",
+            "Im Buchladen entdeckten wir gestern etwas tolles.",
+            "Am Nachmittag wollen wir zusammen im See Schwimmen."
+          ],
+          "correctAnswers": [
+            "Sie probierte auf dem Markt etwas leckeres Obst."
+          ],
+          "hint": "Achte in jedem Satz genau auf Signalwort-Fallen (Adjektiv vor Nomen!) und auf echte Verben im Prädikat.",
+          "sampleSolution": "Nur ‚Sie probierte auf dem Markt etwas leckeres Obst.‘ ist richtig (‚leckeres‘ beschreibt ‚Obst‘ und bleibt deshalb klein)."
+        },
+        {
+          "id": "satzglieder-0512-t8-q2",
+          "interactionType": "word_select",
+          "prompt": "Mehrteiliges Prädikat! Klicke im Satz genau auf BEIDE Wörter, die zusammen das vollständige Prädikat bilden.",
+          "words": [
+            "Nach",
+            "dem",
+            "langen",
+            "Spiel",
+            "räumen",
+            "alle",
+            "Kinder",
+            "die",
+            "Bälle",
+            "auf"
+          ],
+          "correctAnswers": [
+            "räumen auf"
+          ],
+          "placeholder": "Beide Teile des Prädikats anklicken...",
+          "hint": "Die Grundform heißt ‚aufräumen‘ – klicke das gebeugte Verb an 2. Stelle und das abgetrennte Wort ganz hinten an.",
+          "sampleSolution": "Das zweiteilige Prädikat lautet: räumen … auf."
+        },
+        {
+          "id": "satzglieder-0512-t8-q3",
+          "interactionType": "input",
+          "prompt": "Wortart bestimmen! Satz: „Trotz des starken Regens spaziert die Gruppe fröhlich weiter.“ Zu welcher Wortart gehört das Wort „Trotz“?",
+          "placeholder": "Wortart eingeben...",
+          "correctAnswers": [
+            "Präposition",
+            "Verhältniswort"
+          ],
+          "hint": "Das Wort steht ganz vorn vor ‚des starken Regens‘ und zeigt das Verhältnis (hier einen Gegengrund) im Satz an.",
+          "sampleSolution": "‚Trotz‘ ist eine Präposition (ein Verhältniswort)."
+        },
+        {
+          "id": "satzglieder-0512-t8-q4",
+          "interactionType": "word_select",
+          "prompt": "Fehler-Detektiv! Klicke im Satz genau auf das eine Wort, das hier falsch geschrieben ist.",
+          "words": [
+            "Durch",
+            "das",
+            "tägliche",
+            "trainieren",
+            "wurde",
+            "ihre",
+            "Ausdauer",
+            "immer",
+            "besser"
+          ],
+          "correctAnswers": [
+            "trainieren"
+          ],
+          "placeholder": "Fehlerhaftes Wort anklicken...",
+          "hint": "Schau hinter den Artikel ‚das‘ und das Adjektiv ‚tägliche‘: Welches Verb wird hier als Nomen gebraucht?",
+          "sampleSolution": "‚das tägliche Trainieren‘: Das Verb wird als Nomen gebraucht und großgeschrieben."
+        },
+        {
+          "id": "satzglieder-0512-t8-q5",
+          "interactionType": "choice",
+          "prompt": "Satzglied bestimmen! „Auf der langen Brücke winkt ein Kind seinem Großvater zu.“ Welches Satzglied ist „seinem Großvater“?",
+          "options": [
+            "Es ist eine Ortsangabe.",
+            "Es ist das Subjekt.",
+            "Es ist das Akkusativobjekt.",
+            "Es ist das Dativobjekt."
+          ],
+          "correctAnswers": [
+            "Es ist das Dativobjekt."
+          ],
+          "hint": "Stelle die genaue Frage zum Verb ‚winkt … zu‘: Wer winkt? Und wem winkt das Kind zu?",
+          "sampleSolution": "Wem winkt ein Kind auf der langen Brücke zu? → seinem Großvater (Dativobjekt)."
+        },
+        {
+          "id": "satzglieder-0512-t8-q6",
+          "interactionType": "word_select",
+          "prompt": "Wortarten-Check! Klicke im Satz genau auf das unveränderliche Adverb (achte auf den Unterschied zum Adjektiv!).",
+          "words": [
+            "Die",
+            "schnelle",
+            "Läuferin",
+            "trainiert",
+            "oft",
+            "auf",
+            "der",
+            "Aschenbahn"
+          ],
+          "correctAnswers": [
+            "oft"
+          ],
+          "placeholder": "Adverb anklicken...",
+          "hint": "Mach die Nomen-Probe: ‚schnelle‘ passt vor ein Nomen (Adjektiv) – welches kleine Zeitwort hinter dem Verb lässt sich nicht verändern?",
+          "sampleSolution": "‚oft‘ ist unveränderlich und gibt die Häufigkeit an → Adverb."
+        },
+        {
+          "id": "satzglieder-0512-t8-q7",
+          "interactionType": "input",
+          "prompt": "Versteckter Artikel! Im Satz „Im Laufen ruft er seinen Freunden eine Nachricht zu.“ steckt „im“. Aus welchen zwei Wörtern besteht „im“?",
+          "placeholder": "Zwei Wörter eingeben...",
+          "correctAnswers": [
+            "in dem"
+          ],
+          "hint": "Löse die kurze Verschmelzung wieder in Verhältniswort und Artikel im 3. Fall auf.",
+          "sampleSolution": "im = in dem (deshalb wird ‚Laufen‘ großgeschrieben)."
+        },
+        {
+          "id": "satzglieder-0512-t8-q8",
+          "interactionType": "choice",
+          "prompt": "Wortart ≠ Satzglied! Satz: „Unter dem hohen Baum wartet ein kleiner Fuchs.“ Welche Aussage verbindet Satzglied und Wortarten richtig?",
+          "options": [
+            "‚Unter dem hohen Baum‘ ist eine Ortsangabe aus Präposition, Artikel, Adjektiv und Nomen.",
+            "‚Unter dem hohen Baum‘ ist ein Dativobjekt aus Konjunktion, Artikel, Adverb und Nomen.",
+            "‚Unter dem hohen Baum‘ ist eine einzige Wortart und besteht aus vier Satzgliedern.",
+            "‚Unter dem hohen Baum‘ ist das Subjekt des Satzes aus Artikel, Adjektiv und Verb."
+          ],
+          "correctAnswers": [
+            "‚Unter dem hohen Baum‘ ist eine Ortsangabe aus Präposition, Artikel, Adjektiv und Nomen."
+          ],
+          "hint": "Frage zuerst ‚Wo wartet ein kleiner Fuchs?‘ für das Satzglied und bestimme dann jedes der vier einzelnen Wörter der Reihe nach.",
+          "sampleSolution": "Wo wartet er? → ‚Unter dem hohen Baum‘ (Ortsangabe), aufgebaut aus Präposition (Unter) + Artikel (dem) + Adjektiv (hohen) + Nomen (Baum)."
+        },
+        {
+          "id": "satzglieder-0512-t8-q9",
+          "interactionType": "sentence_builder",
+          "prompt": "Umstellprobe! Stelle die Ortsangabe ganz an den Satzanfang und bilde einen richtigen Aussagesatz (Verb an 2. Stelle!).",
+          "tiles": [
+            "eine warme decke",
+            "reicht",
+            "im zug",
+            "der schaffner",
+            "der frierenden oma"
+          ],
+          "correctAnswers": [
+            "im zug reicht der schaffner der frierenden oma eine warme decke",
+            "im zug reicht der schaffner eine warme decke der frierenden oma"
+          ],
+          "hint": "Setze zuerst das Satzglied für ‚Wo?‘ auf Platz 1 und direkt dahinter das gebeugte Verb auf Platz 2.",
+          "sampleSolution": "Im Zug reicht der Schaffner der frierenden Oma eine warme Decke."
+        },
+        {
+          "id": "satzglieder-0512-t8-q10",
+          "interactionType": "word_select",
+          "prompt": "Wortarten-Check! Klicke im Satz genau auf die Konjunktion (das Bindewort).",
+          "words": [
+            "Wir",
+            "starten",
+            "das",
+            "Turnier",
+            "pünktlich,",
+            "obwohl",
+            "drei",
+            "Spieler",
+            "fehlen"
+          ],
+          "correctAnswers": [
+            "obwohl"
+          ],
+          "placeholder": "Konjunktion anklicken...",
+          "hint": "Suche genau das Wort, das den Hauptsatz mit dem Nebensatz hinten verbindet.",
+          "sampleSolution": "‚obwohl‘ verbindet Haupt- und Nebensatz → Konjunktion."
+        },
+        {
+          "id": "satzglieder-0512-t8-q11",
+          "interactionType": "choice",
+          "prompt": "Schreibweise begründen! „Beim entspannten Lesen vergisst man manchmal die Zeit.“ Warum bleibt „entspannten“ klein, während „Lesen“ großgeschrieben wird?",
+          "options": [
+            "Weil nach dem Wort ‚beim‘ immer erst das zweite Wort groß sein darf.",
+            "Weil ‚entspannten‘ ein Verb ist und ‚Lesen‘ ein normales Adjektiv ist.",
+            "Weil ‚entspannten‘ als Adjektiv das nominalisierte Verb ‚Lesen‘ beschreibt.",
+            "Weil man in einem Aussagesatz immer nur ein einziges Nomen großschreibt."
+          ],
+          "correctAnswers": [
+            "Weil ‚entspannten‘ als Adjektiv das nominalisierte Verb ‚Lesen‘ beschreibt."
+          ],
+          "hint": "Prüfe, welches der beiden Wörter das Nomen ist und welches Wort dieses Nomen nur genauer beschreibt.",
+          "sampleSolution": "Nach ‚beim‘ (= bei dem) wird ‚Lesen‘ als Nomen gebraucht (groß); ‚entspannten‘ beschreibt als Adjektiv das Nomen ‚Lesen‘ (klein)."
+        },
+        {
+          "id": "satzglieder-0512-t8-q12",
+          "interactionType": "word_select",
+          "prompt": "Finale Subjekt-Prüfung! Klicke im Satz auf ALLE Wörter, die zusammen das vollständige Subjekt bilden.",
+          "words": [
+            "Wegen",
+            "des",
+            "lauten",
+            "Donners",
+            "hört",
+            "der",
+            "aufmerksame",
+            "Nachbar",
+            "das",
+            "Klingeln",
+            "nicht"
+          ],
+          "correctAnswers": [
+            "der aufmerksame Nachbar"
+          ],
+          "placeholder": "Subjekt anklicken...",
+          "hint": "Lass dich von der Grundangabe am Anfang nicht täuschen: Wer oder was hört das Klingeln nicht?",
+          "sampleSolution": "Wer oder was hört das Klingeln nicht? → der aufmerksame Nachbar (Subjekt)."
+        }
+      ]
+    }
+  ]
+}

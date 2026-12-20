@@ -1,0 +1,16 @@
+{
+  "slug": "mathematik-zahlenraum-geometrie",
+  "name": "Mathematik: Zahlenraum 100.000, Vierecke & Kreise",
+  "grade": "Grundlagen • Zahlen & Geometrie",
+  "schoolType": "Arithmetik & Geometrie",
+  "subject": "Mathematik",
+  "avatarLetter": "Z",
+  "notesForTeacher": "Didaktischer Schwerpunkt: Raumvorstellung (Würfelgebäude, Symmetrie), Orientierung im Zahlenraum bis 10.000 und 100.000, Nachbarzahlen & Runden, Quersumme & Stellenwerttafel, Punkt vor Strich, Gerade/Strecke/senkrecht/parallel, Eigenschaften der sechs Vierecke, Kreise & Zirkel (M, k, r, d), Textaufgaben sowie schriftliche Addition und Subtraktion.",
+  "units": [
+    "unit-01-01-2026.json",
+    "unit-02-01-2026.json",
+    "unit-03-01-2026.json",
+    "unit-04-01-2026.json",
+    "unit-05-01-2026.json"
+  ]
+}

@@ -1,0 +1,1336 @@
+{
+  "id": "mathematik-modul-1",
+  "date": "01.01.2026",
+  "title": "Modul 1: Statistik (Lage- & Streumaße) & Geometrie (Pythagoras & Flächen)",
+  "description": "Umfassendes Trainingspaket zu Statistik und Geometrie: Statistische Kenngrößen (Minimum, Maximum, Mittelwert, Modalwert), Quantile & Quartilsabstand, Satz des Pythagoras sowie Berechnungen an ebenen Figuren.",
+  "tasks": [
+    {
+      "id": "mathematik-statistik-kenngroessen",
+      "topicSlug": "statistik-kenngroessen",
+      "date": "01.01.2026",
+      "title": "Statistik-Grundlagen: Minimum, Maximum, Mittelwert & Modalwert",
+      "subject": "Mathematik",
+      "topic": "Statistik: Lagemaße",
+      "dateBadge": "Statistik: Lagemaße",
+      "description": "Übe die wichtigsten Werte aus Datenlisten: Minimum, Maximum, Spannweite, Mittelwert, Median und Modalwert an echten Beispielen.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "inputQuestions": [
+        {
+          "id": "sk-01",
+          "prompt": "Was bedeutet in der Statistik der Begriff „Minimum“ einer Datenreihe?",
+          "interactionType": "choice",
+          "options": [
+            "Der am häufigsten vorkommende Wert",
+            "Der kleinste gemessene Wert einer Datenreihe",
+            "Der mittlere Wert nach der Sortierung",
+            "Der Durchschnitt aller Werte geteilt durch zwei"
+          ],
+          "correctAnswers": [
+            "Der kleinste gemessene Wert einer Datenreihe"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Stell dir vor, alle Zahlen sind von links nach rechts der Größe nach sortiert. Wie heißt die Zahl ganz links?",
+          "sampleSolution": "Der kleinste gemessene Wert einer Datenreihe"
+        },
+        {
+          "id": "sk-02",
+          "prompt": "Bei einem Gaming-Turnier gab es diese Punkte: 450, 120, 890, 310, 240. Was ist das Minimum?",
+          "interactionType": "input",
+          "placeholder": "Wert eingeben...",
+          "correctAnswers": [
+            "120",
+            "120 Punkte"
+          ],
+          "hint": "Sortiere alle Punkte im Kopf von klein nach groß. Das Minimum steht ganz am Anfang.",
+          "sampleSolution": "120"
+        },
+        {
+          "id": "sk-03",
+          "prompt": "Was ist das Maximum bei diesen Punkten (450, 120, 890, 310, 240)?",
+          "interactionType": "input",
+          "placeholder": "Wert eingeben...",
+          "correctAnswers": [
+            "890",
+            "890 Punkte"
+          ],
+          "hint": "Sortiere die Zahlen von klein nach groß. Das Maximum ist der größte Wert ganz rechts.",
+          "sampleSolution": "890"
+        },
+        {
+          "id": "sk-04",
+          "prompt": "Berechne die Spannweite (Abstand zwischen größtem und kleinstem Wert) von 450, 120, 890, 310, 240.",
+          "interactionType": "input",
+          "placeholder": "Spannweite berechnen...",
+          "correctAnswers": [
+            "770",
+            "770 Punkte"
+          ],
+          "hint": "Wie misst man auf dem Zahlenstrahl den Abstand zwischen der größten und der kleinsten Zahl? Genau so entsteht die Formel für die Spannweite: größter Wert minus kleinster Wert.",
+          "sampleSolution": "770"
+        },
+        {
+          "id": "sk-05",
+          "prompt": "Was zeigt der Modalwert (Modus) in einer Datenliste an?",
+          "interactionType": "choice",
+          "options": [
+            "Den Wert, der nach dem Würfeln übrig bleibt",
+            "Den mathematischen Durchschnitt aller gemessenen Werte",
+            "Den Wert, der in einer Datenreihe am häufigsten vorkommt",
+            "Die Differenz zwischen größtem und kleinstem Wert"
+          ],
+          "correctAnswers": [
+            "Den Wert, der in einer Datenreihe am häufigsten vorkommt"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Das Wort steckt in „Mode“ – was ist gerade am beliebtesten? Welche Eigenschaft in einer Strichliste macht einen Wert zum Modalwert?",
+          "sampleSolution": "Den Wert, der in einer Datenreihe am häufigsten vorkommt"
+        },
+        {
+          "id": "sk-06",
+          "prompt": "In einer Klasse wurden diese Schuhgrößen notiert: 38, 39, 41, 39, 40, 39, 42. Was ist der Modalwert?",
+          "interactionType": "input",
+          "placeholder": "Modalwert eintragen...",
+          "correctAnswers": [
+            "39",
+            "Größe 39",
+            "39 Schuhgröße"
+          ],
+          "hint": "Mach im Kopf eine kleine Strichliste. Die Schuhgröße mit den meisten Strichen ist der Modalwert.",
+          "sampleSolution": "39"
+        },
+        {
+          "id": "sk-07",
+          "prompt": "Was gilt für den Modalwert, wenn zwei verschiedene Zahlen gleich oft am häufigsten vorkommen?",
+          "interactionType": "choice",
+          "options": [
+            "Es gibt in der Datenreihe zwei Modalwerte",
+            "Man bildet das arithmetische Mittel beider Werte",
+            "Der kleinere Wert gilt als alleiniger Modalwert",
+            "Es existiert für diese Reihe kein Modalwert"
+          ],
+          "correctAnswers": [
+            "Es gibt in der Datenreihe zwei Modalwerte"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Muss genau eine Zahl allein gewinnen, oder können zwei Werte gemeinsam am häufigsten vorkommen?",
+          "sampleSolution": "Es gibt in der Datenreihe zwei Modalwerte"
+        },
+        {
+          "id": "sk-08",
+          "prompt": "Bringe die Schritte für den Mittelwert (Durchschnitt) in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "durch die anzahl teilen",
+            "alle werte addieren",
+            "um den mittelwert zu berechnen"
+          ],
+          "correctAnswers": [
+            "alle werte addieren durch die anzahl teilen um den mittelwert zu berechnen",
+            "um den mittelwert zu berechnen alle werte addieren durch die anzahl teilen"
+          ],
+          "placeholder": "Ordne die Rechenschritte...",
+          "hint": "Denk ans faire Aufteilen: Zuerst kommt alles in einen großen Topf (addieren), dann teilt man gerecht durch die Anzahl.",
+          "sampleSolution": "alle werte addieren durch die anzahl teilen um den mittelwert zu berechnen"
+        },
+        {
+          "id": "sk-09",
+          "prompt": "Bei 5 Mathe-Tests gab es diese Punkte: 14, 18, 12, 16 und 20. Berechne das arithmetische Mittel (Mittelwert).",
+          "interactionType": "input",
+          "placeholder": "Mittelwert berechnen...",
+          "correctAnswers": [
+            "16",
+            "16 Punkte",
+            "16,0",
+            "16.0"
+          ],
+          "hint": "So kommst du auf die Mittelwert-Formel: Zähle zuerst alle Punkte zusammen (Gesamtpunkte) und teile diese Summe gerecht durch die Anzahl der Tests.",
+          "sampleSolution": "16"
+        },
+        {
+          "id": "sk-10",
+          "prompt": "An vier Oktobertagen hatte es 15 °C, 17 °C, 18 °C und 20 °C. Wie hoch war die Durchschnittstemperatur?",
+          "interactionType": "input",
+          "placeholder": "Temperaturmittelwert eingeben...",
+          "correctAnswers": [
+            "17,5",
+            "17.5",
+            "17,5 °C",
+            "17.5 °C",
+            "17,5°C",
+            "17.5°C",
+            "17,5 Grad",
+            "17.5 Grad"
+          ],
+          "hint": "Stell dir vor, alle vier Tage wären genau gleich warm gewesen und ergäben zusammen dieselbe Gesamtwärme: Addiere zuerst alle vier Werte und teile durch 4.",
+          "sampleSolution": "17,5 °C"
+        },
+        {
+          "id": "sk-11",
+          "prompt": "Was passiert mit dem Mittelwert, wenn ein einzelner extremer Ausreißer nach oben dabei ist?",
+          "interactionType": "choice",
+          "options": [
+            "Der Taschenrechner zeigt einen Syntaxfehler an",
+            "Das arithmetische Mittel bleibt völlig unverändert",
+            "Der Mittelwert halbiert sich automatisch",
+            "Das arithmetische Mittel wird stark nach oben verzerrt"
+          ],
+          "correctAnswers": [
+            "Das arithmetische Mittel wird stark nach oben verzerrt"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Bei der Mittelwert-Formel fließen alle Zahlen direkt in die Gesamtsumme ein. Ein einziger riesiger Wert zieht daher die Summe stark nach oben.",
+          "sampleSolution": "Das arithmetische Mittel wird stark nach oben verzerrt"
+        },
+        {
+          "id": "sk-12",
+          "prompt": "Rückwärts rechnen: Eine Schülerin hat in drei Tests 15, 18 und 14 Punkte. Wie viele Punkte braucht sie im vierten Test für genau 16 Punkte Durchschnitt?",
+          "interactionType": "input",
+          "placeholder": "Benötigte Punktzahl eingeben...",
+          "correctAnswers": [
+            "17",
+            "17 Punkte"
+          ],
+          "hint": "Dreh die Mittelwert-Formel einfach um: Für einen Schnitt von 16 über 4 Tests rechnest du zuerst Wunsch-Schnitt mal Test-Anzahl, um die nötige Gesamtsumme zu finden. Zieh davon die bisherigen Punkte ab.",
+          "sampleSolution": "17"
+        },
+        {
+          "id": "sk-13",
+          "prompt": "Was ist der Median (Zentralwert) einer sortierten Datenreihe?",
+          "interactionType": "choice",
+          "options": [
+            "Der Mittelwert aus dem kleinsten und dem größten Datenwert",
+            "Der Wert, der genau in der Mitte der sortierten Reihe steht",
+            "Die Differenz zwischen den beiden häufigsten Werten der Reihe",
+            "Die Summe aller Messwerte geteilt durch das jeweilige Maximum"
+          ],
+          "correctAnswers": [
+            "Der Wert, der genau in der Mitte der sortierten Reihe steht"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Welcher Wert teilt die sortierte Liste genau in eine untere Hälfte und eine obere Hälfte?",
+          "sampleSolution": "Der Wert, der genau in der Mitte der sortierten Reihe steht"
+        },
+        {
+          "id": "sk-14",
+          "prompt": "Bestimme den Median der sortierten Reihe: 3, 7, 8, 12, 15.",
+          "interactionType": "input",
+          "placeholder": "Median eingeben...",
+          "correctAnswers": [
+            "8"
+          ],
+          "hint": "Bei einer ungeraden Anzahl von Zahlen bleibt beim Streichen von links und rechts genau eine Zahl in der Mitte übrig.",
+          "sampleSolution": "8"
+        },
+        {
+          "id": "sk-15",
+          "prompt": "Bestimme den Median der sortierten Reihe mit gerader Anzahl: 4, 6, 10, 14.",
+          "interactionType": "input",
+          "placeholder": "Median eingeben...",
+          "correctAnswers": [
+            "8",
+            "8,0",
+            "8.0"
+          ],
+          "hint": "Bei einer geraden Anzahl stehen in der Mitte zwei Zahlen nebeneinander. Von diesen beiden inneren Zahlen bildest du den Mittelwert (beide addieren und durch 2 teilen).",
+          "sampleSolution": "8"
+        },
+        {
+          "id": "sk-16",
+          "prompt": "Warum muss man eine Datenreihe zuerst sortieren, bevor man den Median bestimmt?",
+          "interactionType": "choice",
+          "options": [
+            "Weil das arithmetische Mittel sonst negativ werden würde",
+            "Weil ungeordnete Zahlen vom Computer gelöscht werden",
+            "Weil der Median die Lage in der geordneten Rangfolge beschreibt",
+            "Nur aus Gewohnheit, mathematisch ist die Reihenfolge egal"
+          ],
+          "correctAnswers": [
+            "Weil der Median die Lage in der geordneten Rangfolge beschreibt"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Beim Median zählt der Platz genau in der Mitte der Liste. Würfelst du die Zahlen bunt durcheinander, steht plötzlich eine ganz andere Zahl in der Mitte.",
+          "sampleSolution": "Weil der Median die Lage in der geordneten Rangfolge beschreibt"
+        },
+        {
+          "id": "sk-17",
+          "prompt": "Taschengeld von 6 Freunden: 10 €, 15 €, 15 €, 20 €, 25 €, 95 €. Wie hoch ist der Mittelwert?",
+          "interactionType": "input",
+          "placeholder": "Durchschnitt berechnen...",
+          "correctAnswers": [
+            "30",
+            "30 €",
+            "30€",
+            "30 Euro",
+            "30,0",
+            "30.0"
+          ],
+          "hint": "Wirf im Kopf alle Beträge in einen Topf (Summe) und teile dann gerecht durch alle 6 Personen.",
+          "sampleSolution": "30 €"
+        },
+        {
+          "id": "sk-18",
+          "prompt": "Bringe die Schritte für die Spannweite in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "ergibt die spannweite",
+            "vom maximum",
+            "das minimum subtrahieren"
+          ],
+          "correctAnswers": [
+            "vom maximum das minimum subtrahieren ergibt die spannweite",
+            "das minimum subtrahieren vom maximum ergibt die spannweite"
+          ],
+          "placeholder": "Ordne die Bausteine...",
+          "hint": "Die Spannweite misst den Abstand vom größten bis zum kleinsten Wert – genau als Minus-Rechnung.",
+          "sampleSolution": "vom maximum das minimum subtrahieren ergibt die spannweite"
+        },
+        {
+          "id": "sk-19",
+          "prompt": "Welche Kenngröße kannst du auch bestimmen, wenn die Antworten Wörter statt Zahlen sind?",
+          "interactionType": "choice",
+          "options": [
+            "Der Modalwert (der häufigste Eintrag)",
+            "Das arithmetische Mittel (der Durchschnitt)",
+            "Der Median (der Wert genau in der Mitte)",
+            "Die Spannweite (Abstand außen bis außen)"
+          ],
+          "correctAnswers": [
+            "Der Modalwert (der häufigste Eintrag)"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Schau auf die Rechenwege: Welche Kenngröße funktioniert ganz ohne Plus-Rechnen und ohne Zahlen zu sortieren, indem man einfach Striche zählt?",
+          "sampleSolution": "Der Modalwert (der häufigste Eintrag)"
+        },
+        {
+          "id": "sk-20",
+          "prompt": "Rückwärts rechnen: Das Minimum im Winter liegt bei -4 °C. Die Spannweite ist 15 °C. Wie hoch war das Maximum?",
+          "interactionType": "input",
+          "placeholder": "Maximum berechnen...",
+          "correctAnswers": [
+            "11",
+            "11 °C",
+            "11°C",
+            "11 Grad",
+            "+11",
+            "+11 °C"
+          ],
+          "hint": "Aus der Formel „Spannweite ist Maximum minus Minimum“ folgt rückwärts: Starte ganz links beim Minimum (-4 °C) und wandere um die ganze Spannweite nach rechts.",
+          "sampleSolution": "11 °C"
+        }
+      ]
+    },
+    {
+      "id": "mathematik-quantile-quartilsabstand",
+      "topicSlug": "quantile-quartilsabstand",
+      "date": "01.01.2026",
+      "title": "Quartile & Boxplot: Streuung einfach verstehen",
+      "subject": "Mathematik",
+      "topic": "Statistik: Streumaße",
+      "dateBadge": "Statistik: Streumaße",
+      "description": "Lerne unteres Quartil, Median und oberes Quartil kennen, berechne den Quartilsabstand und lies Boxplots richtig ab.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "inputQuestions": [
+        {
+          "id": "qq-01",
+          "prompt": "Was bedeutet der Begriff „Quartil“ in der Statistik?",
+          "interactionType": "choice",
+          "options": [
+            "Man teilt die Werte in zehn Abschnitte zu je 10 %",
+            "Man nimmt alle gemessenen Werte einfach mal vier",
+            "Man teilt die geordnete Reihe in vier Viertel zu je 25 %",
+            "Man zieht den vierthöchsten vom viertniedrigsten Wert ab"
+          ],
+          "correctAnswers": [
+            "Man teilt die geordnete Reihe in vier Viertel zu je 25 %"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Das Wort kommt von „Quartal“ oder „Viertel“. In wie viele gleich große Teile zerschneidest du die sortierte Liste?",
+          "sampleSolution": "Man teilt die geordnete Reihe in vier Viertel zu je 25 %"
+        },
+        {
+          "id": "qq-02",
+          "prompt": "Sortierte Reihe mit 8 Werten: 2, 4, 6, 8, 10, 12, 14, 16. Bestimme das untere Quartil q₁ (Median der unteren 4 Werte: 2, 4, 6, 8).",
+          "interactionType": "input",
+          "placeholder": "Unteres Quartil q₁ eingeben...",
+          "correctAnswers": [
+            "5",
+            "5,0",
+            "5.0",
+            "q1 = 5",
+            "q1=5"
+          ],
+          "hint": "Der Gesamtmedian teilt die Liste genau in zwei Hälften. Nimm die untere Hälfte und berechne dort den Mittelwert der beiden inneren Zahlen.",
+          "sampleSolution": "5"
+        },
+        {
+          "id": "qq-03",
+          "prompt": "Bestimme das obere Quartil q₃ derselben Reihe (Median der oberen 4 Werte: 10, 12, 14, 16).",
+          "interactionType": "input",
+          "placeholder": "Oberes Quartil q₃ eingeben...",
+          "correctAnswers": [
+            "13",
+            "13,0",
+            "13.0",
+            "q3 = 13",
+            "q3=13"
+          ],
+          "hint": "Schau jetzt nur auf die obere Hälfte rechts vom Gesamtmedian. Nimm die beiden mittleren Zahlen dieser Hälfte und berechne ihren Durchschnitt.",
+          "sampleSolution": "13"
+        },
+        {
+          "id": "qq-04",
+          "prompt": "Berechne den Quartilsabstand (IQR) für q₁ = 5 und q₃ = 13.",
+          "interactionType": "input",
+          "placeholder": "Quartilsabstand berechnen...",
+          "correctAnswers": [
+            "8",
+            "8,0",
+            "8.0",
+            "iqr = 8"
+          ],
+          "hint": "Der Quartilsabstand ist die Breite der Box im Boxplot: Rechnest du dafür die obere Box-Kante q₃ minus die untere Box-Kante q₁, hast du schon die Formel.",
+          "sampleSolution": "8"
+        },
+        {
+          "id": "qq-05",
+          "prompt": "Bringe die Formel für den Quartilsabstand in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "abgezogen",
+            "das untere quartil",
+            "ergibt den quartilsabstand",
+            "vom oberen quartil"
+          ],
+          "correctAnswers": [
+            "das untere quartil vom oberen quartil abgezogen ergibt den quartilsabstand",
+            "vom oberen quartil das untere quartil abgezogen ergibt den quartilsabstand"
+          ],
+          "placeholder": "Ordne die Bausteine...",
+          "hint": "Überlege, was von was abgezogen wird: Der Abstand geht von der unteren Box-Kante q₁ bis zur oberen Box-Kante q₃.",
+          "sampleSolution": "vom oberen quartil das untere quartil abgezogen ergibt den quartilsabstand"
+        },
+        {
+          "id": "qq-06",
+          "prompt": "Wie viel Prozent aller Werte liegen im Boxplot in der Box (zwischen q₁ und q₃)?",
+          "interactionType": "choice",
+          "options": [
+            "Genau 50 %",
+            "Genau 25 %",
+            "Mindestens 95 %",
+            "Immer 100 %"
+          ],
+          "correctAnswers": [
+            "Genau 50 %"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "q₁ liegt bei einem Viertel der Daten (25 %) und q₃ bei drei Vierteln (75 %). Wie viel Prozent liegen genau dazwischen?",
+          "sampleSolution": "Genau 50 %"
+        },
+        {
+          "id": "qq-07",
+          "prompt": "Sortierte Reihe mit 7 Werten: 11, 13, 15, 17, 19, 21, 23. Bestimme den Median q₂.",
+          "interactionType": "input",
+          "placeholder": "Median q₂ eingeben...",
+          "correctAnswers": [
+            "17",
+            "q2 = 17"
+          ],
+          "hint": "Streich im Kopf abwechselnd links und rechts eine Zahl weg. Die Zahl genau in der Mitte bleibt übrig.",
+          "sampleSolution": "17"
+        },
+        {
+          "id": "qq-08",
+          "prompt": "Bestimme bei derselben Reihe (11, 13, 15, 17, 19, 21, 23) das untere Quartil q₁ (Median der Werte links vom Zentralwert: 11, 13, 15).",
+          "interactionType": "input",
+          "placeholder": "q₁ eingeben...",
+          "correctAnswers": [
+            "13",
+            "q1 = 13"
+          ],
+          "hint": "Schau jetzt nur auf die drei Zahlen links von der Mitte und suche dort wieder die Zahl genau in der Mitte.",
+          "sampleSolution": "13"
+        },
+        {
+          "id": "qq-09",
+          "prompt": "Bestimme das obere Quartil q₃ derselben Reihe (Median der Werte rechts: 19, 21, 23).",
+          "interactionType": "input",
+          "placeholder": "q₃ eingeben...",
+          "correctAnswers": [
+            "21",
+            "q3 = 21"
+          ],
+          "hint": "Schau nur auf die drei Zahlen rechts vom Gesamtmedian und lies die mittlere Zahl ab.",
+          "sampleSolution": "21"
+        },
+        {
+          "id": "qq-10",
+          "prompt": "Berechne den Quartilsabstand dieser Reihe mit q₁ = 13 und q₃ = 21.",
+          "interactionType": "input",
+          "placeholder": "Quartilsabstand eingeben...",
+          "correctAnswers": [
+            "8",
+            "iqr = 8"
+          ],
+          "hint": "Die Box reicht von der unteren Kante q₁ bis zur oberen Kante q₃. Wie groß ist der Abstand (obere Kante minus untere Kante)?",
+          "sampleSolution": "8"
+        },
+        {
+          "id": "qq-11",
+          "prompt": "Welche fünf Kennwerte brauchst du, um einen Boxplot zu zeichnen?",
+          "interactionType": "choice",
+          "options": [
+            "Spannweite, Quartilsabstand, Stichprobengröße, Minimum und Summe",
+            "Mittelwert, Standardabweichung, Varianz, Summe und Spannweite",
+            "Modalwert, Median, arithmetisches Mittel, Minimum und Maximum",
+            "Minimum, unteres Quartil, Median, oberes Quartil und Maximum"
+          ],
+          "correctAnswers": [
+            "Minimum, unteres Quartil, Median, oberes Quartil und Maximum"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Für einen Boxplot brauchst du die beiden Enden der Antennen außen, die beiden Ränder der Box und den Strich in der Mitte.",
+          "sampleSolution": "Minimum, unteres Quartil, Median, oberes Quartil und Maximum"
+        },
+        {
+          "id": "qq-12",
+          "prompt": "Warum ist der Quartilsabstand im Vergleich zur Spannweite kaum anfällig für Ausreißer?",
+          "interactionType": "choice",
+          "options": [
+            "Weil er bei jeder Datenreihe immer eine glatte ganze Zahl ergibt",
+            "Weil einzelne extreme Ausreißer ganz am Rand gar nicht mitzählen",
+            "Weil er für die Rechnung nur den kleinsten und größten Wert nutzt",
+            "Weil man ihn ganz ohne Minusrechnen einfach aus der Tabelle liest"
+          ],
+          "correctAnswers": [
+            "Weil einzelne extreme Ausreißer ganz am Rand gar nicht mitzählen"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Die Box deckt nur die mittleren 50 % ab. Die äußersten Viertel links und rechts fallen für die Boxbreite einfach weg.",
+          "sampleSolution": "Weil einzelne extreme Ausreißer ganz am Rand gar nicht mitzählen"
+        },
+        {
+          "id": "qq-13",
+          "prompt": "Ein Boxplot hat diese Werte: Minimum = 10, q₁ = 25, q₂ = 40, q₃ = 60, Maximum = 95. Wie lang ist die Box?",
+          "interactionType": "input",
+          "placeholder": "Länge der Box berechnen...",
+          "correctAnswers": [
+            "35",
+            "35 Einheiten",
+            "iqr = 35"
+          ],
+          "hint": "Die Länge der Box ist genau der Quartilsabstand – also der Abstand von q₁ bis q₃.",
+          "sampleSolution": "35"
+        },
+        {
+          "id": "qq-14",
+          "prompt": "Wie groß ist die gesamte Spannweite dieses Boxplots (von Minimum 10 bis Maximum 95)?",
+          "interactionType": "input",
+          "placeholder": "Spannweite berechnen...",
+          "correctAnswers": [
+            "85",
+            "r = 85"
+          ],
+          "hint": "Die gesamte Spannweite geht von der linken Antennenspitze (Minimum) bis zur rechten Antennenspitze (Maximum): größter Wert minus kleinster Wert.",
+          "sampleSolution": "85"
+        },
+        {
+          "id": "qq-15",
+          "prompt": "Was bedeutet es im Boxplot, wenn der Median q₂ viel näher an q₁ liegt als an q₃?",
+          "interactionType": "choice",
+          "options": [
+            "Die Messwerte verteilen sich links und rechts völlig gleichmäßig",
+            "Im oberen Teil der Box liegen die Werte enger beisammen als unten",
+            "Im unteren Teil der Box liegen die Werte enger beisammen als oben",
+            "Der kleinste Wert und der größte Wert der Liste sind genau gleich"
+          ],
+          "correctAnswers": [
+            "Im unteren Teil der Box liegen die Werte enger beisammen als oben"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "In jedem Abschnitt liegen gleich viele Werte (je 25 %). Wenn ein Abschnitt schmaler ist, drängen sich dort also gleich viele Werte auf kleinerem Raum.",
+          "sampleSolution": "Im unteren Teil der Box liegen die Werte enger beisammen als oben"
+        },
+        {
+          "id": "qq-16",
+          "prompt": "Sortierte Noten von 12 Schülern: 1, 1, 2, 2, 2, 3, 3, 4, 4, 4, 5, 5. Bestimme das untere Quartil q₁ (Median der ersten 6 Noten: 1, 1, 2, 2, 2, 3).",
+          "interactionType": "input",
+          "placeholder": "q₁ eintragen...",
+          "correctAnswers": [
+            "2",
+            "Note 2",
+            "q1 = 2"
+          ],
+          "hint": "Teile die Liste genau in die unteren 6 und die oberen 6 Noten. Bei 6 Zahlen nimmst du die beiden mittleren Plätze der unteren Hälfte und bildest ihren Durchschnitt.",
+          "sampleSolution": "2"
+        },
+        {
+          "id": "qq-17",
+          "prompt": "Bestimme das obere Quartil q₃ derselben Notenliste (Median der oberen 6 Noten: 3, 4, 4, 4, 5, 5).",
+          "interactionType": "input",
+          "placeholder": "q₃ eintragen...",
+          "correctAnswers": [
+            "4",
+            "Note 4",
+            "q3 = 4"
+          ],
+          "hint": "Nimm die oberen 6 Noten, such die beiden mittleren Zahlen dieser Hälfte heraus und bilde ihren Durchschnitt.",
+          "sampleSolution": "4"
+        },
+        {
+          "id": "qq-18",
+          "prompt": "Wie groß ist der Quartilsabstand dieser Noten mit q₁ = 2 und q₃ = 4?",
+          "interactionType": "input",
+          "placeholder": "Quartilsabstand eingeben...",
+          "correctAnswers": [
+            "2",
+            "2 Notenstufen",
+            "iqr = 2"
+          ],
+          "hint": "Berechne einfach den Abstand von q₁ bis q₃ (oberes Quartil minus unteres Quartil).",
+          "sampleSolution": "2"
+        },
+        {
+          "id": "qq-19",
+          "prompt": "Bringe die Aussage über den Bereich in der Box in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "aller messwerte",
+            "innerhalb der box",
+            "genau fünfzig prozent",
+            "befinden sich"
+          ],
+          "correctAnswers": [
+            "innerhalb der box befinden sich genau fünfzig prozent aller messwerte",
+            "genau fünfzig prozent aller messwerte befinden sich innerhalb der box"
+          ],
+          "placeholder": "Ordne die Kacheln...",
+          "hint": "Von q₁ bis q₃ liegen zwei Viertel der Daten in der Box – wie viel Prozent sind das zusammen?",
+          "sampleSolution": "innerhalb der box befinden sich genau fünfzig prozent aller messwerte"
+        },
+        {
+          "id": "qq-20",
+          "prompt": "Ein Schüler meint: „Wenn sich das Maximum durch einen Tippfehler verdoppelt, verdoppelt sich auch der Quartilsabstand.“ Stimmt das?",
+          "interactionType": "choice",
+          "options": [
+            "Nein, denn jede Änderung am Maximum halbiert stattdessen immer den Median",
+            "Ja, denn das Maximum fließt immer direkt in die Rechnung vom Quartilsabstand ein",
+            "Ja, aber das passiert nur bei ungerader Anzahl von Messwerten",
+            "Nein, denn der Quartilsabstand hängt nur von q₁ und q₃ ab und ignoriert Ausreißer"
+          ],
+          "correctAnswers": [
+            "Nein, denn der Quartilsabstand hängt nur von q₁ und q₃ ab und ignoriert Ausreißer"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Schau dir an, welche zwei Werte man für den Quartilsabstand braucht: Das Maximum ganz außen kommt in der Formel gar nicht vor.",
+          "sampleSolution": "Nein, denn der Quartilsabstand hängt nur von q₁ und q₃ ab und ignoriert Ausreißer"
+        }
+      ]
+    },
+    {
+      "id": "mathematik-satz-des-pythagoras",
+      "topicSlug": "satz-des-pythagoras",
+      "date": "01.01.2026",
+      "title": "Satz des Pythagoras: Rechtwinklige Dreiecke & Praxis",
+      "subject": "Mathematik",
+      "topic": "Geometrie: Pythagoras",
+      "dateBadge": "Geometrie: Pythagoras",
+      "description": "Übe den Satz des Pythagoras (a² + b² = c²): Berechne Hypotenuse und Katheten, prüfe rechte Winkel und löse Alltagsaufgaben.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "inputQuestions": [
+        {
+          "id": "py-01",
+          "prompt": "Für welche Dreiecke gilt der Satz des Pythagoras immer?",
+          "interactionType": "choice",
+          "options": [
+            "Für ausnahmslos alle denkbaren Dreiecke",
+            "Ausschließlich für gleichseitige Dreiecke",
+            "Ausschließlich für gleichschenklige Dreiecke",
+            "Ausschließlich für rechtwinklige Dreiecke"
+          ],
+          "correctAnswers": [
+            "Ausschließlich für rechtwinklige Dreiecke"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "In welchem Dreieck gibt es genau einen 90°-Winkel und eine eindeutig längste Seite genau gegenüber?",
+          "sampleSolution": "Ausschließlich für rechtwinklige Dreiecke"
+        },
+        {
+          "id": "py-02",
+          "prompt": "Bringe die Regel zum Satz des Pythagoras in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "ist gleich dem",
+            "hypotenusenquadrat",
+            "die summe der kathetenquadrate"
+          ],
+          "correctAnswers": [
+            "die summe der kathetenquadrate ist gleich dem hypotenusenquadrat",
+            "dem hypotenusenquadrat ist gleich die summe der kathetenquadrate"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stell dir Quadrate über allen drei Seiten vor: Die beiden kleineren Quadrate an den Katheten sind zusammen genau so groß wie das große Quadrat über der Hypotenuse.",
+          "sampleSolution": "die summe der kathetenquadrate ist gleich dem hypotenusenquadrat"
+        },
+        {
+          "id": "py-03",
+          "prompt": "Gegeben sind die beiden Katheten a = 3 cm und b = 4 cm. Berechne die Länge der Hypotenuse c.",
+          "interactionType": "input",
+          "placeholder": "Hypotenuse c berechnen...",
+          "correctAnswers": [
+            "5",
+            "5 cm",
+            "5cm",
+            "c = 5",
+            "c = 5 cm",
+            "c=5"
+          ],
+          "hint": "Die beiden Seiten am rechten Winkel sind die Katheten. Für die längste Seite gegenüber rechnest du zuerst beide Katheten hoch 2 zusammen und ziehst ganz am Ende die Wurzel, um wieder von der Fläche zur Seitenlänge zu kommen.",
+          "sampleSolution": "5 cm"
+        },
+        {
+          "id": "py-04",
+          "prompt": "Gegeben sind die Katheten a = 6 cm und b = 8 cm. Berechne die Hypotenuse c.",
+          "interactionType": "input",
+          "placeholder": "Hypotenuse c berechnen...",
+          "correctAnswers": [
+            "10",
+            "10 cm",
+            "10cm",
+            "c = 10",
+            "c = 10 cm",
+            "c=10"
+          ],
+          "hint": "Beide Seiten schließen den rechten Winkel ein (Katheten). Quadriere beide Seiten, zähle die Quadrate zusammen und zieh daraus die Wurzel für die Hypotenuse.",
+          "sampleSolution": "10 cm"
+        },
+        {
+          "id": "py-05",
+          "prompt": "Gegeben sind die Kathete a = 5 m und die Hypotenuse c = 13 m. Berechne die fehlende Kathete b.",
+          "interactionType": "input",
+          "placeholder": "Kathete b berechnen...",
+          "correctAnswers": [
+            "12",
+            "12 m",
+            "12m",
+            "b = 12",
+            "b = 12 m",
+            "b=12"
+          ],
+          "hint": "Schau genau hin, was gegeben ist: Die Hypotenuse gegenüber vom 90°-Winkel ist schon bekannt! Darum stellst du die Formel um: Hypotenuse hoch 2 minus bekannte Kathete hoch 2, und am Ende die Wurzel ziehen.",
+          "sampleSolution": "12 m"
+        },
+        {
+          "id": "py-06",
+          "prompt": "Gegeben sind die Kathete b = 15 cm und die Hypotenuse c = 17 cm. Berechne die Kathete a.",
+          "interactionType": "input",
+          "placeholder": "Kathete a berechnen...",
+          "correctAnswers": [
+            "8",
+            "8 cm",
+            "8cm",
+            "a = 8",
+            "a = 8 cm",
+            "a=8"
+          ],
+          "hint": "Da eine Kathete gesucht ist, rechnest du rückwärts: Zieh vom Quadrat der längsten Seite (Hypotenuse) das Quadrat der bekannten Kathete ab und zieh daraus die Wurzel.",
+          "sampleSolution": "8 cm"
+        },
+        {
+          "id": "py-07",
+          "prompt": "Wo liegt im rechtwinkligen Dreieck immer die Hypotenuse?",
+          "interactionType": "choice",
+          "options": [
+            "Direkt am rechten Winkel anliegend als kürzeste Seite",
+            "Gegenüber dem rechten Winkel als längste Dreiecksseite",
+            "Immer an der senkrecht stehenden Kathete des Dreiecks",
+            "Entlang der waagrechten Grundlinie an der Dreiecksbasis"
+          ],
+          "correctAnswers": [
+            "Gegenüber dem rechten Winkel als längste Dreiecksseite"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "In jedem Dreieck liegt dem größten Winkel die längste Seite gegenüber. Wo liegt also die Seite gegenüber dem 90°-Winkel?",
+          "sampleSolution": "Gegenüber dem rechten Winkel als längste Dreiecksseite"
+        },
+        {
+          "id": "py-08",
+          "prompt": "Ein Rechteck hat die Seiten a = 12 cm und b = 9 cm. Berechne die Länge der Diagonale d.",
+          "interactionType": "input",
+          "placeholder": "Diagonale d berechnen...",
+          "correctAnswers": [
+            "15",
+            "15 cm",
+            "15cm",
+            "d = 15",
+            "d = 15 cm",
+            "d=15"
+          ],
+          "hint": "Zeichne ein Rechteck mit Diagonale: In jeder Ecke steckt ein rechter Winkel zwischen den Seiten. Die Diagonale liegt diesem 90°-Winkel genau gegenüber und ist damit die Hypotenuse.",
+          "sampleSolution": "15 cm"
+        },
+        {
+          "id": "py-09",
+          "prompt": "Rechten Winkel prüfen: Ein Dreieck hat die Seiten a = 7 cm, b = 24 cm und c = 25 cm. Ist es rechtwinklig?",
+          "interactionType": "choice",
+          "options": [
+            "Nein, weil 24² - 7² = 576 - 49 = 527 ungleich 25² ist",
+            "Nein, weil 7² + 24² = 49 + 480 = 529 ungleich 25² ist",
+            "Ja, weil 7² + 24² = 49 + 576 = 625 = 25² genau stimmt",
+            "Ja, weil 7 + 24 = 31 größer als die längste Seite ist"
+          ],
+          "correctAnswers": [
+            "Ja, weil 7² + 24² = 49 + 576 = 625 = 25² genau stimmt"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Du kannst ein Dreieck ohne Geodreieck testen: Quadriere die beiden kürzeren Seiten und zähle sie zusammen. Ergibt das genau das Quadrat der längsten Seite?",
+          "sampleSolution": "Ja, weil 7² + 24² = 49 + 576 = 625 = 25² genau stimmt"
+        },
+        {
+          "id": "py-10",
+          "prompt": "Ein Dreieck hat die Seiten 4 cm, 5 cm und 6 cm. Ist dieses Dreieck rechtwinklig?",
+          "interactionType": "choice",
+          "options": [
+            "Nein, weil 4² + 5² = 41 ist und nicht dem Quadrat 6² = 36 entspricht",
+            "Ja, weil die drei Seitenlängen 4, 5 und 6 aufeinanderfolgende Zahlen sind",
+            "Ja, weil 4² + 5² = 41 größer als die Quadratzahl der Hypotenuse 6² = 36 ist",
+            "Nein, weil ein Dreieck nur bei ungeraden Seitenlängen rechtwinklig sein kann"
+          ],
+          "correctAnswers": [
+            "Nein, weil 4² + 5² = 41 ist und nicht dem Quadrat 6² = 36 entspricht"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Mach die Pythagoras-Probe: Vergleiche die beiden kleineren Seiten zum Quadrat zusammen mit dem Quadrat der längsten Seite.",
+          "sampleSolution": "Nein, weil 4² + 5² = 41 ist und nicht dem Quadrat 6² = 36 entspricht"
+        },
+        {
+          "id": "py-11",
+          "prompt": "Praxisaufgabe Leiter: Eine 5 m lange Leiter steht an einer senkrechten Hauswand. Der Fuß der Leiter steht 3 m von der Wand entfernt. In welcher Höhe berührt die Leiter die Wand?",
+          "interactionType": "input",
+          "placeholder": "Höhe berechnen...",
+          "correctAnswers": [
+            "4",
+            "4 m",
+            "4m",
+            "h = 4",
+            "h = 4 m",
+            "h=4"
+          ],
+          "hint": "Zeichne Wand, Boden und Leiter als Skizze: Wand und Boden bilden einen rechten Winkel (Katheten). Die schräge Leiter ist die Hypotenuse. Stelle die Formel daher mit Minus nach der fehlenden Wandhöhe um.",
+          "sampleSolution": "4 m"
+        },
+        {
+          "id": "py-12",
+          "prompt": "Fußballplatz: Ein Spielfeld ist 80 m lang und 60 m breit. Ein Spieler sprintet diagonal über das ganze Feld. Wie viele Meter legt er dabei zurück?",
+          "interactionType": "input",
+          "placeholder": "Diagonale berechnen...",
+          "correctAnswers": [
+            "100",
+            "100 m",
+            "100m",
+            "d = 100",
+            "d = 100 m",
+            "d=100"
+          ],
+          "hint": "Die beiden Spielfeldränder treffen an der Ecke im rechten Winkel aufeinander. Die diagonale Laufstrecke schließt das Dreieck als Hypotenuse.",
+          "sampleSolution": "100 m"
+        },
+        {
+          "id": "py-13",
+          "prompt": "Bringe die umgestellte Formel für eine Kathete in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "minus",
+            "kathete im quadrat",
+            "andere kathete im quadrat",
+            "ist hypotenuse im quadrat"
+          ],
+          "correctAnswers": [
+            "kathete im quadrat ist hypotenuse im quadrat minus andere kathete im quadrat"
+          ],
+          "placeholder": "Ordne die Formelschritte...",
+          "hint": "Starte bei „Kathete² + Kathete² = Hypotenuse²“ und bringe die bekannte Kathete mit Minus auf die andere Seite.",
+          "sampleSolution": "kathete im quadrat ist hypotenuse im quadrat minus andere kathete im quadrat"
+        },
+        {
+          "id": "py-14",
+          "prompt": "Gegeben sind die Kathete a = 9 cm und die Hypotenuse c = 15 cm. Wie lang ist die Kathete b?",
+          "interactionType": "input",
+          "placeholder": "Kathete b berechnen...",
+          "correctAnswers": [
+            "12",
+            "12 cm",
+            "12cm",
+            "b = 12",
+            "b = 12 cm",
+            "b=12"
+          ],
+          "hint": "Schau auf die Rollen: c ist die Hypotenuse gegenüber von 90°, a ist eine Kathete. Ziehe vom Quadrat der längsten Seite das Quadrat der bekannten Kathete ab und zieh zuletzt die Wurzel.",
+          "sampleSolution": "12 cm"
+        },
+        {
+          "id": "py-15",
+          "prompt": "Laptop-Bildschirm: Ein Display ist 32 cm breit und 24 cm hoch. Wie lang ist die Bildschirmdiagonale?",
+          "interactionType": "input",
+          "placeholder": "Diagonale berechnen...",
+          "correctAnswers": [
+            "40",
+            "40 cm",
+            "40cm",
+            "d = 40",
+            "d = 40 cm",
+            "d=40"
+          ],
+          "hint": "Ein Bildschirm ist ein Rechteck: Breite und Höhe stehen im rechten Winkel zueinander (Katheten), die Diagonale ist die Hypotenuse gegenüber.",
+          "sampleSolution": "40 cm"
+        },
+        {
+          "id": "py-16",
+          "prompt": "Häufiger Fehler: Ein Schüler rechnet bei a = 3 cm und b = 4 cm einfach c = 3 + 4 = 7 cm. Warum stimmt das nicht?",
+          "interactionType": "choice",
+          "options": [
+            "Weil das Ergebnis bei Katheten 3 und 4 stets kleiner als vier ausfallen muss",
+            "Weil die beiden Katheten multipliziert werden müssen, bevor man Wurzeln zieht",
+            "Weil die Seitenlängen im rechtwinkligen Dreieck immer Dezimalbrüche sein müssen",
+            "Weil man erst die Quadrate addieren muss, bevor die Wurzel gezogen werden darf"
+          ],
+          "correctAnswers": [
+            "Weil man erst die Quadrate addieren muss, bevor die Wurzel gezogen werden darf"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Beim Pythagoras addiert man nicht einfach Längen, sondern erst ihre Quadrate! Eine Wurzel darf man nie getrennt über ein Plus ziehen.",
+          "sampleSolution": "Weil man erst die Quadrate addieren muss, bevor die Wurzel gezogen werden darf"
+        },
+        {
+          "id": "py-17",
+          "prompt": "Sendemast: Ein 24 m hoher Funkmast wird mit einem Drahtseil abgespannt, das 10 m vom Mastfuß entfernt im Boden verankert ist. Wie lang ist das Seil?",
+          "interactionType": "input",
+          "placeholder": "Seillänge berechnen...",
+          "correctAnswers": [
+            "26",
+            "26 m",
+            "26m",
+            "s = 26",
+            "s = 26 m",
+            "s=26"
+          ],
+          "hint": "Mast und Boden bilden einen rechten Winkel (Katheten). Das gespannte Seil liegt genau gegenüber als Hypotenuse.",
+          "sampleSolution": "26 m"
+        },
+        {
+          "id": "py-18",
+          "prompt": "Gegeben sind die Katheten a = 12 dm und b = 16 dm. Wie lang ist die Hypotenuse c?",
+          "interactionType": "input",
+          "placeholder": "Hypotenuse c berechnen...",
+          "correctAnswers": [
+            "20",
+            "20 dm",
+            "20dm",
+            "c = 20",
+            "c = 20 dm",
+            "c=20"
+          ],
+          "hint": "Beide Seiten liegen direkt am rechten Winkel (Katheten). Addiere ihre beiden Quadrate und zieh am Ende die Wurzel für die Hypotenuse.",
+          "sampleSolution": "20 dm"
+        },
+        {
+          "id": "py-19",
+          "prompt": "Welche drei Zahlen passen genau zu einem rechtwinkligen Dreieck?",
+          "interactionType": "choice",
+          "options": [
+            "(4, 5, 6)",
+            "(5, 12, 13)",
+            "(2, 3, 4)",
+            "(7, 10, 12)"
+          ],
+          "correctAnswers": [
+            "(5, 12, 13)"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Mach den Test: Bei welchem Trio ergibt „erste Zahl² + zweite Zahl²“ genau „größte Zahl²“?",
+          "sampleSolution": "(5, 12, 13)"
+        },
+        {
+          "id": "py-20",
+          "prompt": "Skater-Rampe: Eine Rampe ist am Boden 2 m lang und 1,5 m hoch. Wie lang ist die schräge Abfahrt?",
+          "interactionType": "input",
+          "placeholder": "Länge der Fahrbahn berechnen...",
+          "correctAnswers": [
+            "2,5",
+            "2.5",
+            "2,5 m",
+            "2.5 m",
+            "2,5m",
+            "2.5m"
+          ],
+          "hint": "Bodenlänge und Höhe stehen senkrecht aufeinander (Katheten). Die schräge Bahn liegt gegenüber als Hypotenuse – so entsteht wieder a² + b² unter der Wurzel.",
+          "sampleSolution": "2,5 m"
+        }
+      ]
+    },
+    {
+      "id": "mathematik-ebene-figuren-flaechen",
+      "topicSlug": "ebene-figuren-flaechen",
+      "date": "01.01.2026",
+      "title": "Flächen & Figuren mit Pythagoras: Dreieck, Trapez, Parallelogramm & Deltoid",
+      "subject": "Mathematik",
+      "topic": "Geometrie: Flächen & Figuren",
+      "dateBadge": "Geometrie: Flächen & Figuren",
+      "description": "Berechne Höhen, Diagonalen, Umfänge und Flächeninhalte mit dem Satz des Pythagoras am gleichseitigen Dreieck, Trapez, Parallelogramm und Deltoid.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "inputQuestions": [
+        {
+          "id": "ef-01",
+          "prompt": "Was macht ein Trapez im Vergleich zu irgendeinem Viereck besonders?",
+          "interactionType": "choice",
+          "options": [
+            "Alle vier Innenwinkel müssen genau 90° betragen",
+            "Mindestens zwei gegenüberliegende Seiten sind parallel zueinander",
+            "Alle vier Seiten müssen exakt gleich lang sein",
+            "Die Diagonalen stehen immer senkrecht aufeinander"
+          ],
+          "correctAnswers": [
+            "Mindestens zwei gegenüberliegende Seiten sind parallel zueinander"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Denk an das Haus der Vierecke: Was ist bei den Seiten eines Trapezes mindestens vorgeschrieben?",
+          "sampleSolution": "Mindestens zwei gegenüberliegende Seiten sind parallel zueinander"
+        },
+        {
+          "id": "ef-02",
+          "prompt": "Quadrat: Berechne den Flächeninhalt A eines Quadrats mit der Seitenlänge a = 7 cm.",
+          "interactionType": "input",
+          "placeholder": "Flächeninhalt A berechnen...",
+          "correctAnswers": [
+            "49",
+            "49 cm²",
+            "49cm²",
+            "49 qcm",
+            "49 cm^2",
+            "A = 49",
+            "A = 49 cm²",
+            "a=49"
+          ],
+          "hint": "Ein Quadrat ist ein Rechteck mit lauter gleichen Seiten. Rechnest du Seite mal Seite, hast du sofort die Flächenformel.",
+          "sampleSolution": "49 cm²"
+        },
+        {
+          "id": "ef-03",
+          "prompt": "Umkehraufgabe Quadrat: Ein Quadrat hat den Flächeninhalt A = 81 cm². Wie lang ist eine Seitenlänge a?",
+          "interactionType": "input",
+          "placeholder": "Seitenlänge a eingeben...",
+          "correctAnswers": [
+            "9",
+            "9 cm",
+            "9cm",
+            "a = 9",
+            "a = 9 cm",
+            "a=9"
+          ],
+          "hint": "Das Gegenteil vom Quadrieren (Seite mal Seite) ist das Wurzelziehen – so kommst du von der Fläche wieder zurück zur Seitenlänge.",
+          "sampleSolution": "9 cm"
+        },
+        {
+          "id": "ef-04",
+          "prompt": "Ein Quadrat hat einen Umfang von u = 48 cm. Wie groß ist sein Flächeninhalt A?",
+          "interactionType": "input",
+          "placeholder": "Flächeninhalt A berechnen...",
+          "correctAnswers": [
+            "144",
+            "144 cm²",
+            "144cm²",
+            "144 qcm",
+            "144 cm^2",
+            "A = 144",
+            "A = 144 cm²"
+          ],
+          "hint": "Geh in zwei Schritten vor: Teile zuerst den Umfang durch 4, um eine Seitenlänge zu bekommen. Danach rechnest du Seite hoch 2 für die Fläche.",
+          "sampleSolution": "144 cm² (Rechnung: a = 48 / 4 = 12 cm, A = 12² = 144 cm²)"
+        },
+        {
+          "id": "ef-05",
+          "prompt": "Bringe die Spezialformel für die Fläche eines gleichseitigen Dreiecks in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "und durch vier teilen",
+            "das quadrat der seitenlänge",
+            "mit der wurzel aus drei multiplizieren"
+          ],
+          "correctAnswers": [
+            "das quadrat der seitenlänge mit der wurzel aus drei multiplizieren und durch vier teilen",
+            "mit der wurzel aus drei multiplizieren das quadrat der seitenlänge und durch vier teilen"
+          ],
+          "placeholder": "Ordne die Rechenschritte...",
+          "hint": "Teile ein gleichseitiges Dreieck mit der Höhe genau in der Mitte: Mit Pythagoras entsteht für die Höhe (Wurzel 3 durch 2) mal Seite. Setzt du das in „Grundseite mal Höhe durch 2“ ein, kommt vor das a² der Faktor Wurzel 3 Viertel.",
+          "sampleSolution": "das quadrat der seitenlänge mit der wurzel aus drei multiplizieren und durch vier teilen"
+        },
+        {
+          "id": "ef-06",
+          "prompt": "Gleichseitiges Dreieck: Gegeben ist der Umfang u = 81 cm. Berechne die Seitenlänge a.",
+          "interactionType": "input",
+          "placeholder": "Seitenlänge a berechnen...",
+          "correctAnswers": [
+            "27",
+            "27 cm",
+            "27cm",
+            "a = 27",
+            "a = 27 cm",
+            "a=27"
+          ],
+          "hint": "Ein gleichseitiges Dreieck hat drei gleich lange Seiten rundherum. Wie lang ist also eine Seite?",
+          "sampleSolution": "27 cm (Rechnung: a = u / 3 = 81 / 3 = 27 cm)"
+        },
+        {
+          "id": "ef-07",
+          "prompt": "Gleichseitiges Dreieck: Berechne den Flächeninhalt A mit der Formel A = (√3 / 4) · a² für eine Seitenlänge von a = 12 cm. Runde auf zwei Nachkommastellen.",
+          "interactionType": "input",
+          "placeholder": "Flächeninhalt A berechnen...",
+          "correctAnswers": [
+            "62,35",
+            "62.35",
+            "62,35 cm²",
+            "62.35 cm²",
+            "62,35cm²",
+            "62.35cm²",
+            "A = 62,35",
+            "A = 62.35",
+            "A = 62,35 cm²",
+            "A = 62.35 cm²",
+            "62,35 cm^2",
+            "62.35 cm^2",
+            "62,35 cm2",
+            "62.35 cm2"
+          ],
+          "hint": "Wenn du das Dreieck mit der Höhe halbierst, bekommst du über Pythagoras die Höhe als Seite mal halbe Wurzel aus 3. Mit „Grundseite mal Höhe durch 2“ landest du genau bei dieser Formel.",
+          "sampleSolution": "62,35 cm² (Rechnung: (√3 / 4) · 12² = (√3 / 4) · 144 ≈ 62,35 cm²)"
+        },
+        {
+          "id": "ef-08",
+          "prompt": "Gleichschenkliges Trapez: Die parallelen Seiten sind a = 60 cm und c = 30 cm, die Schenkel b = d = 25 cm. Wie lang ist ein seitliches Stück x auf der unteren Seite a?",
+          "interactionType": "input",
+          "placeholder": "Abschnitt x berechnen...",
+          "correctAnswers": [
+            "15",
+            "15 cm",
+            "15cm",
+            "x = 15",
+            "x = 15 cm",
+            "x=15"
+          ],
+          "hint": "Zeichne von den beiden oberen Ecken die Höhen senkrecht nach unten. In der Mitte bleibt genau die obere Seite c liegen – der Rest (a minus c) teilt sich links und rechts genau gleich in zwei Stücke x.",
+          "sampleSolution": "15 cm (Rechnung: x = (60 - 30) / 2 = 30 / 2 = 15 cm)"
+        },
+        {
+          "id": "ef-09",
+          "prompt": "Gleichschenkliges Trapez: Berechne die Höhe h mit dem Satz des Pythagoras im rechtwinkligen Teildreieck (Hypotenuse b = 13 cm, Kathete x = 5 cm).",
+          "interactionType": "input",
+          "placeholder": "Höhe h berechnen...",
+          "correctAnswers": [
+            "12",
+            "12 cm",
+            "12cm",
+            "h = 12",
+            "h = 12 cm",
+            "h=12"
+          ],
+          "hint": "Außen am Rand entsteht durch die Höhe ein rechtwinkliges Dreieck. Der schräge Schenkel b ist die Hypotenuse, x und die Höhe h sind die Katheten – stelle also mit Minus auf h um.",
+          "sampleSolution": "12 cm (Rechnung: h = √(13² - 5²) = √(169 - 25) = √144 = 12 cm)"
+        },
+        {
+          "id": "ef-10",
+          "prompt": "Gleichschenkliges Trapez: Berechne den gesamten Umfang u (a = 44 cm, b = 17 cm, c = 28 cm, d = 17 cm).",
+          "interactionType": "input",
+          "placeholder": "Umfang u berechnen...",
+          "correctAnswers": [
+            "106",
+            "106 cm",
+            "106cm",
+            "u = 106",
+            "u = 106 cm",
+            "U = 106",
+            "U = 106 cm"
+          ],
+          "hint": "Der Umfang ist immer der ganze Weg einmal außen herum – einfach alle vier Seiten addieren.",
+          "sampleSolution": "106 cm (Rechnung: u = 44 + 2 · 17 + 28 = 106 cm)"
+        },
+        {
+          "id": "ef-11",
+          "prompt": "Gleichschenkliges Trapez: Berechne den Flächeninhalt A mit den parallelen Grundseiten a = 50 cm, c = 30 cm und der Höhe h = 18 cm.",
+          "interactionType": "input",
+          "placeholder": "Flächeninhalt A berechnen...",
+          "correctAnswers": [
+            "720",
+            "720 cm²",
+            "720cm²",
+            "720 qcm",
+            "720 cm^2",
+            "A = 720",
+            "A = 720 cm²"
+          ],
+          "hint": "Stell dir zwei gleiche Trapeze umgedreht nebeneinander vor: Zusammen werden sie zu einem Parallelogramm mit der Grundlinie (a + c) und derselben Höhe h. Da es die doppelte Fläche war, teilst du am Schluss wieder durch 2.",
+          "sampleSolution": "720 cm² (Rechnung: A = ((50 + 30) / 2) · 18 = 40 · 18 = 720 cm²)"
+        },
+        {
+          "id": "ef-12",
+          "prompt": "Bringe die Flächenformel für ein Parallelogramm in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "mit der höhe multiplizieren",
+            "die grundseite",
+            "um den flächeninhalt zu erhalten"
+          ],
+          "correctAnswers": [
+            "die grundseite mit der höhe multiplizieren um den flächeninhalt zu erhalten",
+            "um den flächeninhalt zu erhalten die grundseite mit der höhe multiplizieren"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Schneide im Kopf an einer Seite das überstehende Dreieck ab und klebe es auf der anderen Seite wieder an: Schon wird daraus ein Rechteck mit derselben Grundseite und Höhe!",
+          "sampleSolution": "die grundseite mit der höhe multiplizieren um den flächeninhalt zu erhalten"
+        },
+        {
+          "id": "ef-13",
+          "prompt": "Parallelogramm: Gegeben sind Grundseite a = 7,5 cm, Seite b = 5 cm und der waagrechte Abschnitt x = 3 cm. Berechne die Höhe h mit Pythagoras.",
+          "interactionType": "input",
+          "placeholder": "Höhe h berechnen...",
+          "correctAnswers": [
+            "4",
+            "4 cm",
+            "4cm",
+            "h = 4",
+            "h = 4 cm",
+            "h=4"
+          ],
+          "hint": "Im abgeschnittenen Dreieck außen am Rand ist die schräge Seite b die längste Seite (Hypotenuse). Der Abschnitt x und die Höhe h stehen senkrecht aufeinander.",
+          "sampleSolution": "4 cm (Rechnung: h = √(5² - 3²) = √(25 - 9) = √16 = 4 cm)"
+        },
+        {
+          "id": "ef-14",
+          "prompt": "Parallelogramm: Berechne den Flächeninhalt A mit Grundseite a = 12,5 cm und Höhe h = 6 cm.",
+          "interactionType": "input",
+          "placeholder": "Flächeninhalt A berechnen...",
+          "correctAnswers": [
+            "75",
+            "75 cm²",
+            "75cm²",
+            "75 qcm",
+            "75 cm^2",
+            "A = 75",
+            "A = 75 cm²"
+          ],
+          "hint": "Durch Abschneiden und Anstückeln des Randdreiecks machst du aus dem Parallelogramm ein flächengleiches Rechteck aus Grundseite und Höhe.",
+          "sampleSolution": "75 cm² (Rechnung: A = 12,5 · 6 = 75 cm²)"
+        },
+        {
+          "id": "ef-15",
+          "prompt": "Was ist an den beiden Diagonalen e und f bei einem Deltoid (Drachenviereck) besonders?",
+          "interactionType": "choice",
+          "options": [
+            "Die beiden Diagonalen sind immer exakt gleich lang und schneiden sich mittig",
+            "Die Hauptdiagonale e halbiert die Diagonale f und beide stehen senkrecht aufeinander",
+            "Die Diagonalen verlaufen parallel zueinander und berühren sich an keiner Stelle",
+            "Die Diagonale f halbiert die Diagonale e und beide bilden stets spitze Winkel"
+          ],
+          "correctAnswers": [
+            "Die Hauptdiagonale e halbiert die Diagonale f und beide stehen senkrecht aufeinander"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Schau auf die Spiegelachse in der Mitte des Drachens: Sie verbindet die Spitze mit der anderen Spitze und halbiert genau die Querverbindung im rechten Winkel.",
+          "sampleSolution": "Die Hauptdiagonale e halbiert die Diagonale f und beide stehen senkrecht aufeinander"
+        },
+        {
+          "id": "ef-16",
+          "prompt": "Deltoid: Gegeben sind die Seiten a = 25 cm, b = 38 cm und die Diagonale f = 3 cm. Da f halbiert wird, ist f/2 = 1,5 cm. Berechne den oberen Diagonalenabschnitt e₁ mit Pythagoras (Hypotenuse a = 25 cm). Runde auf zwei Nachkommastellen.",
+          "interactionType": "input",
+          "placeholder": "Abschnitt e₁ berechnen...",
+          "correctAnswers": [
+            "24,95",
+            "24.95",
+            "24,95 cm",
+            "24.95 cm",
+            "e1 = 24,95",
+            "e1 = 24.95",
+            "e1 = 24,95 cm",
+            "e₁ = 24,95",
+            "e₁ = 24.95",
+            "e₁ = 24,95 cm"
+          ],
+          "hint": "Im Deltoid stehen e und f im rechten Winkel aufeinander und f wird genau halbiert. Im oberen Dreieck sind f/2 und das gesuchte Teilstück e₁ die Katheten, Seite a ist die Hypotenuse – rechne also mit Minus nach e₁.",
+          "sampleSolution": "24,95 cm (Rechnung: e₁ = √(625 - 2,25) = √622,75 = 24,9549... ≈ 24,95 cm)"
+        },
+        {
+          "id": "ef-17",
+          "prompt": "Deltoid: Berechne den unteren Diagonalenabschnitt e₂ aus einem Schenkel b = 34 cm und der halben Querdiagonale f/2 = 2,5 cm. Runde auf zwei Nachkommastellen.",
+          "interactionType": "input",
+          "placeholder": "Abschnitt e₂ berechnen...",
+          "correctAnswers": [
+            "33,91",
+            "33.91",
+            "33,91 cm",
+            "33.91 cm",
+            "e2 = 33,91",
+            "e2 = 33.91",
+            "e2 = 33,91 cm",
+            "e₂ = 33,91",
+            "e₂ = 33.91",
+            "e₂ = 33,91 cm"
+          ],
+          "hint": "Auch unten stehen f/2 und der Abschnitt e₂ im 90°-Winkel zueinander; die lange Seite b liegt gegenüber als Hypotenuse. Ziehe (f/2)² von b² ab und zieh die Wurzel.",
+          "sampleSolution": "33,91 cm (Rechnung: e₂ = √(1156 - 6,25) = √1149,75 ≈ 33,91 cm)"
+        },
+        {
+          "id": "ef-18",
+          "prompt": "Deltoid: Berechne die Gesamtlänge der Hauptdiagonale e = e₁ + e₂ aus den beiden Diagonalenabschnitten e₁ = 16,4 cm und e₂ = 28,6 cm.",
+          "interactionType": "input",
+          "placeholder": "Diagonale e berechnen...",
+          "correctAnswers": [
+            "45",
+            "45 cm",
+            "45cm",
+            "e = 45",
+            "e = 45 cm",
+            "e=45"
+          ],
+          "hint": "Die lange Symmetriediagonale e besteht einfach aus ihrem oberen Stück e₁ und ihrem unteren Stück e₂ zusammen.",
+          "sampleSolution": "45 cm (Rechnung: e = 16,4 + 28,6 = 45 cm)"
+        },
+        {
+          "id": "ef-19",
+          "prompt": "Deltoid: Berechne den Umfang u eines Deltoids mit den Seitenlängen a = 18 cm und b = 32 cm.",
+          "interactionType": "input",
+          "placeholder": "Umfang u berechnen...",
+          "correctAnswers": [
+            "100",
+            "100 cm",
+            "100cm",
+            "u = 100",
+            "u = 100 cm",
+            "U = 100",
+            "U = 100 cm"
+          ],
+          "hint": "Ein Deltoid hat zweimal die Seite a und zweimal die Seite b. Zähle einfach alle vier Außenkanten zusammen.",
+          "sampleSolution": "100 cm (Rechnung: u = 2 · 18 + 2 · 32 = 36 + 64 = 100 cm)"
+        },
+        {
+          "id": "ef-20",
+          "prompt": "Deltoid: Berechne den Flächeninhalt A eines Deltoids mit der Formel A = (e · f) / 2 aus den Diagonalen e = 24 cm und f = 15 cm.",
+          "interactionType": "input",
+          "placeholder": "Flächeninhalt A berechnen...",
+          "correctAnswers": [
+            "180",
+            "180 cm²",
+            "180cm²",
+            "180 qcm",
+            "180 cm^2",
+            "A = 180",
+            "A = 180 cm²"
+          ],
+          "hint": "Zeichne um das Deltoid ein Rechteck mit den Seitenlängen e und f. Jedes der vier kleinen Dreiecke im Deltoid passt genau noch einmal in die Ecken außerhalb – das Deltoid nimmt also genau die halbe Fläche vom Rechteck ein.",
+          "sampleSolution": "180 cm² (Rechnung: A = (24 · 15) / 2 = 360 / 2 = 180 cm²)"
+        }
+      ]
+    }
+  ]
+}

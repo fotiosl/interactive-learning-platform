@@ -1,0 +1,14 @@
+{
+  "slug": "mathematik-brueche-dezimalbrueche",
+  "name": "Mathematik: Brüche & Dezimalbrüche",
+  "grade": "Unter- & Mittelstufe • Bruchrechnung",
+  "schoolType": "Bruchrechnung & Dezimalzahlen",
+  "subject": "Mathematik",
+  "avatarLetter": "B",
+  "notesForTeacher": "Didaktischer Schwerpunkt: Stellenwerttafel und Nachkommastellen, Umwandlung zwischen Brüchen und Dezimalbrüchen (Erweitern/Kürzen auf Zehnerbrüche, schriftliche Division, Perioden), Bruchteile von Größen, gemischte Zahlen vs. unechte Brüche sowie Erweitern und Größenvergleich.",
+  "units": [
+    "unit-01-01-2026.json",
+    "unit-02-01-2026.json",
+    "unit-03-01-2026.json"
+  ]
+}

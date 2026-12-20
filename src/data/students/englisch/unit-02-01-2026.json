@@ -1,0 +1,1089 @@
+{
+  "id": "englisch-modul-2",
+  "date": "02.01.2026",
+  "title": "Modul 2: The Amish, Immigration, Goals & Vocabulary Deep Dive",
+  "description": "Drei interaktive Themenbereiche zu Tradition und Moderne (The Amish), Auswanderung, Zielen und Erfolgen sowie vertiefendem Wortschatz und Gegenteilspaaren mit 64 abwechslungsreichen Übungen.",
+  "tasks": [
+    {
+      "id": "englisch-amish-community",
+      "topicSlug": "amish-community",
+      "date": "02.01.2026",
+      "title": "The Amish Way of Life: Community, Handwork & Opposites",
+      "subject": "Englisch",
+      "topic": "The Amish & Traditional Living",
+      "dateBadge": "Tradition & Moderne",
+      "description": "Leben ohne moderne Maschinen: Die amische Gemeinschaft in Pennsylvania, Handarbeit, Zusammenhalt und Antonyme rund um Eli und Esther.",
+      "type": "input",
+      "inputQuestions": [
+        {
+          "id": "ja-01",
+          "prompt": "Was bedeutet das englische Adjektiv \"strange\" auf Deutsch?",
+          "interactionType": "choice",
+          "options": [
+            "ungewöhnlich oder fremdartig",
+            "besonders heiter und lustig",
+            "außerordentlich gefährlich",
+            "wunderschön und farbenfroh"
+          ],
+          "correctAnswers": [
+            "ungewöhnlich oder fremdartig"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Denke an Dinge, die man nicht gewohnt ist und die einem sonderbar vorkommen.",
+          "sampleSolution": "ungewöhnlich oder fremdartig"
+        },
+        {
+          "id": "ja-02",
+          "prompt": "Die Amischen verzichten im Alltag auf Motoren und Elektronik: \"We don't use modern ... .\" Welches englische Nomen im Plural fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "machines",
+            "modern machines"
+          ],
+          "hint": "Überlege, welches englische Wort für Apparate und motorisierte Geräte steht.",
+          "sampleSolution": "machines"
+        },
+        {
+          "id": "ja-03",
+          "prompt": "Bringe die Satzbausteine über Elis Freude an körperlicher Arbeit in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "my hands",
+            "fascinating",
+            "to work with",
+            "i find it"
+          ],
+          "correctAnswers": [
+            "I find it fascinating to work with my hands.",
+            "To work with my hands, I find it fascinating.",
+            "To work with my hands I find it fascinating."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle zuerst deine Meinung („Ich finde es...“) voran und hänge danach die Tätigkeit an.",
+          "sampleSolution": "I find it fascinating to work with my hands."
+        },
+        {
+          "id": "ja-04",
+          "prompt": "Opposites: Welcher englische Ausdruck bildet das genaue Gegenteil von \"feel miserable\"?",
+          "interactionType": "choice",
+          "options": [
+            "feel hungry",
+            "feel sleepy",
+            "feel great",
+            "feel tired"
+          ],
+          "correctAnswers": [
+            "feel great"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Gesucht ist der Ausdruck für rundum glücklich und voller Wohlbefinden.",
+          "sampleSolution": "feel great"
+        },
+        {
+          "id": "ja-05",
+          "prompt": "Eli erledigt viele handwerkliche Tätigkeiten selbstständig: \"I can do a lot of things ... my own.\" Welches kurze Verbindungswort vervollständigt die Wendung?",
+          "interactionType": "input",
+          "placeholder": "Englisches Wort eintragen...",
+          "correctAnswers": [
+            "on",
+            "on my own"
+          ],
+          "hint": "Denke an die feste Präposition der Redewendung \"on one's own\".",
+          "sampleSolution": "on"
+        },
+        {
+          "id": "ja-06",
+          "prompt": "Klicke auf das Wort im Satz, das die Glaubensgemeinschaft meint:",
+          "interactionType": "word_select",
+          "words": [
+            "Hi,",
+            "my",
+            "name",
+            "is",
+            "Eli.",
+            "My",
+            "family",
+            "and",
+            "I",
+            "are",
+            "Amish."
+          ],
+          "correctAnswers": [
+            "Amish"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche den Eigennamen der Glaubensgruppe am Satzende.",
+          "sampleSolution": "Amish"
+        },
+        {
+          "id": "ja-07",
+          "prompt": "In welchen US-Bundesstaaten leben besonders viele Mitglieder der amischen Gemeinschaft?",
+          "interactionType": "choice",
+          "options": [
+            "In Texas, Florida und Alaska",
+            "In Pennsylvania, Ohio und Indiana",
+            "In Kalifornien, Oregon und Utah",
+            "In Georgia, Virginia und Hawaii"
+          ],
+          "correctAnswers": [
+            "In Pennsylvania, Ohio und Indiana"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Denke an den Nordosten und Mittleren Westen der USA rund um die großen traditionsreichen Siedlungsgebiete.",
+          "sampleSolution": "In Pennsylvania, Ohio und Indiana"
+        },
+        {
+          "id": "ja-08",
+          "prompt": "Bringe die Wörter für Elis Selbstständigkeit in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "on my own",
+            "a lot of things",
+            "i can do"
+          ],
+          "correctAnswers": [
+            "I can do a lot of things on my own.",
+            "On my own, I can do a lot of things.",
+            "On my own I can do a lot of things."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle zuerst Person und „ich kann“ nach vorn und hänge an, was er allein schafft.",
+          "sampleSolution": "I can do a lot of things on my own."
+        },
+        {
+          "id": "ja-09",
+          "prompt": "Welches englische Adjektiv ist das Antonym zu \"boring\" (langweilig) und bedeutet packend oder fesselnd?",
+          "interactionType": "input",
+          "placeholder": "Englisches Adjektiv eintragen...",
+          "correctAnswers": [
+            "fascinating"
+          ],
+          "hint": "Denke an das Adjektiv für eine Sache, die man mit großer Bewunderung und Neugier betrachtet.",
+          "sampleSolution": "fascinating"
+        },
+        {
+          "id": "ja-10",
+          "prompt": "Opposites: Welches Adjektiv steht im Buch als Gegenbegriff zu \"strange\" (merkwürdig, sonderbar)?",
+          "interactionType": "choice",
+          "options": [
+            "dangerous",
+            "typical",
+            "cheerful",
+            "powerful"
+          ],
+          "correctAnswers": [
+            "typical"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Suche das Adjektiv für gewöhnlich oder bezeichnend.",
+          "sampleSolution": "typical"
+        },
+        {
+          "id": "ja-11",
+          "prompt": "Wie nennt man die amische Glaubensgemeinschaft im Englischen als Gruppe mit „the“?",
+          "interactionType": "input",
+          "placeholder": "Englisches Substantiv mit Artikel...",
+          "correctAnswers": [
+            "The Amish",
+            "the amish",
+            "Amish"
+          ],
+          "hint": "Verwende den bestimmten Artikel zusammen mit dem Namen der Gruppe.",
+          "sampleSolution": "The Amish"
+        },
+        {
+          "id": "ja-12",
+          "prompt": "Bringe die Satzbausteine über die alltägliche Selbstständigkeit in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "like farming",
+            "on our own,",
+            "we do everything"
+          ],
+          "correctAnswers": [
+            "We do everything on our own, like farming.",
+            "Like farming, we do everything on our own.",
+            "We do everything on our own like farming.",
+            "Like farming we do everything on our own."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst Subjekt und Handlung („wir machen alles selbst“) und dann das Beispiel dazu.",
+          "sampleSolution": "We do everything on our own, like farming."
+        },
+        {
+          "id": "ja-13",
+          "prompt": "Opposites: Welcher Begriff aus Übung 23 ist das Gegenteil zu leblosen „machines“?",
+          "interactionType": "choice",
+          "options": [
+            "animals",
+            "plants",
+            "humans",
+            "minerals"
+          ],
+          "correctAnswers": [
+            "humans"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Überlege, wer aus Fleisch und Blut die Maschinen bedient oder ersetzt.",
+          "sampleSolution": "humans"
+        },
+        {
+          "id": "ja-14",
+          "prompt": "Wenn das Wetter ungemütlich ist oder die Ernte schwerfällt: \"Some days, when the work is hard, I feel ... , however.\" Welches Adjektiv für todunglücklich / elend passt hier?",
+          "interactionType": "input",
+          "placeholder": "Englisches Adjektiv eintragen...",
+          "correctAnswers": [
+            "miserable"
+          ],
+          "hint": "Suche das Adjektiv, das tiefes Unglücklichsein oder ein starkes Elendsgefühl beschreibt.",
+          "sampleSolution": "miserable"
+        },
+        {
+          "id": "ja-15",
+          "prompt": "Bringe die Satzbausteine über Esthers Verbundenheit zu Familie und Natur in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "to our families",
+            "brings us closer",
+            "the way we live",
+            "and to nature"
+          ],
+          "correctAnswers": [
+            "The way we live brings us closer to our families and to nature.",
+            "The way we live brings us closer to nature and to our families."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle die Lebensweise nach vorn und hänge dann Familie und Natur an.",
+          "sampleSolution": "The way we live brings us closer to our families and to nature."
+        },
+        {
+          "id": "ja-16",
+          "prompt": "Opposites: Was ist laut Übung 23 das Antonym zu \"on your own\" (völlig auf sich allein gestellt)?",
+          "interactionType": "choice",
+          "options": [
+            "without any problems",
+            "with the help of others",
+            "under heavy pressure",
+            "across the entire town"
+          ],
+          "correctAnswers": [
+            "with the help of others"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Suche die Formulierung, die Unterstützung durch Mitmenschen beschreibt.",
+          "sampleSolution": "with the help of others"
+        },
+        {
+          "id": "ja-17",
+          "prompt": "Klicke im Satz auf das Adjektiv, das faszinierend und anziehend bedeutet.",
+          "interactionType": "word_select",
+          "words": [
+            "Life",
+            "in",
+            "our",
+            "community",
+            "is",
+            "hard,",
+            "but",
+            "fascinating."
+          ],
+          "correctAnswers": [
+            "fascinating"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Finde das letzte Wort des Satzes.",
+          "sampleSolution": "fascinating"
+        },
+        {
+          "id": "ja-18",
+          "prompt": "Eli vermisst keine mobilen Geräte: \"I don't feel miserable for not having a ... , for example.\" Welches moderne Kommunikationsgerät nennt er im Text?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "phone",
+            "a phone",
+            "mobile phone",
+            "smartphone",
+            "cell phone"
+          ],
+          "hint": "Überlege, welches tragbare Telefon man heutzutage fast überall zur ständigen Erreichbarkeit mit sich führt.",
+          "sampleSolution": "phone"
+        },
+        {
+          "id": "ja-19",
+          "prompt": "Welche körperliche Tätigkeit auf dem Land wird im Lückentext als typisches Beispiel für Handarbeit genannt?",
+          "interactionType": "choice",
+          "options": [
+            "farming",
+            "fishing",
+            "weaving",
+            "hunting"
+          ],
+          "correctAnswers": [
+            "farming"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Schau in Satz 4 des Lückentextes: \"...like ...\".",
+          "sampleSolution": "farming"
+        },
+        {
+          "id": "ja-20",
+          "prompt": "Bringe die Satzbausteine darüber, wie Außenstehende Eli sehen, in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "find my life",
+            "strange",
+            "some people"
+          ],
+          "correctAnswers": [
+            "Some people find my life strange."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle die anderen Menschen als Subjekt nach vorn, dann Verb, Objekt und am Ende die Einschätzung.",
+          "sampleSolution": "Some people find my life strange."
+        },
+        {
+          "id": "ja-21",
+          "prompt": "Welches englische Nomen bedeutet „Gemeinschaft“: „Life in our ... is hard, but fascinating.“?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "community",
+            "our community"
+          ],
+          "hint": "Denke an das englische Wort für eine Dorf- oder Lebensgemeinschaft.",
+          "sampleSolution": "community"
+        },
+        {
+          "id": "ja-22",
+          "prompt": "Warum schätzt Esther ihr einfaches Leben in der Gemeinschaft trotz aller Entbehrungen?",
+          "interactionType": "choice",
+          "options": [
+            "Weil sie dort täglich viele teure Autos und Computer testen kann",
+            "Weil diese Lebensweise sie ihrer Familie und der Natur näherbringt",
+            "Weil man in dieser Region das ganze Jahr über schulfrei genießen darf",
+            "Weil alle Dorfbewohner regelmäßig weite Luxusreisen ins Ausland planen"
+          ],
+          "correctAnswers": [
+            "Weil diese Lebensweise sie ihrer Familie und der Natur näherbringt"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Lies den Schlusssatz von Übung 24 aufmerksam durch.",
+          "sampleSolution": "Weil diese Lebensweise sie ihrer Familie und der Natur näherbringt"
+        }
+      ]
+    },
+    {
+      "id": "englisch-camila-dreams-success",
+      "topicSlug": "camila-dreams-success",
+      "date": "02.01.2026",
+      "title": "Camila's Dreams, Achievements & Opportunities",
+      "subject": "Englisch",
+      "topic": "Goals, Opportunities & Immigration",
+      "dateBadge": "Ziele & Erfolge",
+      "description": "Ziele erreichen und Chancen ergreifen: Camilas Weg zur erfolgreichen Sängerin, starke Überzeugungen (beliefs), Auswanderung (immigrated) und Satzbau.",
+      "type": "input",
+      "inputQuestions": [
+        {
+          "id": "jc-01",
+          "prompt": "Camila glaubte als Kind fest an ihre Zukunft: \"Camila had a strong ... in her dreams.\" Welches Nomen steht für \"Glaube / Überzeugung\"?",
+          "interactionType": "choice",
+          "options": [
+            "bridge",
+            "branch",
+            "belief",
+            "bottle"
+          ],
+          "correctAnswers": [
+            "belief"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Denke an das Nomen für eine feste innere Überzeugung.",
+          "sampleSolution": "belief"
+        },
+        {
+          "id": "jc-02",
+          "prompt": "Camila nutzte jede günstige Gelegenheit: \"She took every ... to sing.\" Welches lange englische Nomen bedeutet Gelegenheit?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "opportunity",
+            "an opportunity"
+          ],
+          "hint": "Überlege, wie man im Englischen eine günstige Gelegenheit oder Chance nennt.",
+          "sampleSolution": "opportunity"
+        },
+        {
+          "id": "jc-03",
+          "prompt": "Bringe die Satzbausteine über Camilas Zielstrebigkeit in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "her goal",
+            "through hard work",
+            "she achieved"
+          ],
+          "correctAnswers": [
+            "She achieved her goal through hard work.",
+            "Through hard work, she achieved her goal.",
+            "Through hard work she achieved her goal."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle zuerst Person und Verb voran und füge an, wodurch sie es geschafft hat.",
+          "sampleSolution": "She achieved her goal through hard work."
+        },
+        {
+          "id": "jc-04",
+          "prompt": "Übung 26: Welches Wort passt in den Satz: \"Maria has strong ... and fights for them.\"?",
+          "interactionType": "choice",
+          "options": [
+            "grounds",
+            "beliefs",
+            "castles",
+            "tickets"
+          ],
+          "correctAnswers": [
+            "beliefs"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Maria kämpft für ihre festen inneren Werte und Überzeugungen.",
+          "sampleSolution": "beliefs"
+        },
+        {
+          "id": "jc-05",
+          "prompt": "Heute feiert die Sängerin große Triumphe: \"Camila celebrates big ... as a singer.\" Welches englische Wort steht für Erfolg?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "success",
+            "successes",
+            "big success"
+          ],
+          "hint": "Denke an das englische Substantiv für einen großen Triumph oder das Erreichen von Ruhm.",
+          "sampleSolution": "success"
+        },
+        {
+          "id": "jc-06",
+          "prompt": "Klicke auf das Adjektiv im Satz, das bedeutet \"bedeutsam / wichtig\".",
+          "interactionType": "word_select",
+          "words": [
+            "It",
+            "is",
+            "important",
+            "to",
+            "find",
+            "things",
+            "in",
+            "life",
+            "that",
+            "matter",
+            "to",
+            "you."
+          ],
+          "correctAnswers": [
+            "important"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche das Adjektiv nach der gebeugten Form von „to be“.",
+          "sampleSolution": "important"
+        },
+        {
+          "id": "jc-07",
+          "prompt": "Über welches Nachbarland wanderten Camilas Eltern von Kuba in die Vereinigten Staaten ein?",
+          "interactionType": "choice",
+          "options": [
+            "über das Land Panama",
+            "über das Land Mexiko",
+            "über das Land Kanada",
+            "über das Land Brasilien"
+          ],
+          "correctAnswers": [
+            "über das Land Mexiko"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Überlege dir geografisch, welches große lateinamerikanische Land direkt südlich an die USA grenzt.",
+          "sampleSolution": "über das Land Mexiko"
+        },
+        {
+          "id": "jc-08",
+          "prompt": "Bringe die Wörter für den Wanderungsweg von Camilas Familie in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "and then to the usa",
+            "camila's parents",
+            "from cuba to mexico",
+            "immigrated"
+          ],
+          "correctAnswers": [
+            "Camila's parents immigrated from Cuba to Mexico and then to the USA.",
+            "From Cuba to Mexico and then to the USA, Camila's parents immigrated."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst Camilas Eltern als Subjekt und ordne danach die Länder in zeitlicher Reihenfolge.",
+          "sampleSolution": "Camila's parents immigrated from Cuba to Mexico and then to the USA."
+        },
+        {
+          "id": "jc-09",
+          "prompt": "Übung 26: \"It doesn't ... to Ephraim what other people say.\" Welches Verb vervollständigt den Satz?",
+          "interactionType": "input",
+          "placeholder": "Englisches Verb eintragen...",
+          "correctAnswers": [
+            "matter"
+          ],
+          "hint": "Überlege, welches Verb ausdrückt, dass etwas von persönlicher Bedeutung ist.",
+          "sampleSolution": "matter"
+        },
+        {
+          "id": "jc-10",
+          "prompt": "Drei Athletinnen stehen mit ihren Medaillen auf dem Siegerpodest. Welcher englische Satz beschreibt diese Szene passend?",
+          "interactionType": "choice",
+          "options": [
+            "They are celebrating their success",
+            "They are repairing a yellow schoolbus",
+            "They are planting vegetables in a yard",
+            "They are writing letters to their aunts"
+          ],
+          "correctAnswers": [
+            "They are celebrating their success"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Die Läuferinnen freuen sich über ihren Sieg bei einem Wettkampf.",
+          "sampleSolution": "They are celebrating their success"
+        },
+        {
+          "id": "jc-11",
+          "prompt": "Stell dir Schülerinnen und Schüler beim gemeinsamen Lernen mit Büchern vor: \"Learning is a great ... .\" Welches Nomen für günstige Chance / Gelegenheit gehört hier hin?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "opportunity",
+            "an opportunity"
+          ],
+          "hint": "Überlege, welche günstige Möglichkeit zum Vorankommen das gemeinsame Lernen bietet.",
+          "sampleSolution": "opportunity"
+        },
+        {
+          "id": "jc-12",
+          "prompt": "Bringe die Satzbausteine über Zukunftswünsche in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "in life",
+            "what do you",
+            "to achieve",
+            "want"
+          ],
+          "correctAnswers": [
+            "What do you want to achieve in life?",
+            "In life, what do you want to achieve?",
+            "In life what do you want to achieve?"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle die Wörter zu einer offenen Frage nach dem Berufswunsch richtig zusammen.",
+          "sampleSolution": "What do you want to achieve in life?"
+        },
+        {
+          "id": "jc-13",
+          "prompt": "Übung 26: Welches Wort vervollständigt die motivierende Aufforderung: \"This is your ... . Take it!\"?",
+          "interactionType": "choice",
+          "options": [
+            "island",
+            "bridge",
+            "candle",
+            "chance"
+          ],
+          "correctAnswers": [
+            "chance"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Überlege, welches Wort für die einmalige Gelegenheit steht, die man ergreifen soll.",
+          "sampleSolution": "chance"
+        },
+        {
+          "id": "jc-14",
+          "prompt": "Übung 26: Vor sechzig Jahren zog Pedros Großvater in die USA: \"Pedro's grandpa ... to the USA sixty years ago.\" Welches Präteritum-Verb drückt die Einwanderung aus?",
+          "interactionType": "input",
+          "placeholder": "Englisches Verb in Simple Past...",
+          "correctAnswers": [
+            "immigrated"
+          ],
+          "hint": "Denke an das Verb für Einwandern in der einfachen Vergangenheitsform.",
+          "sampleSolution": "immigrated"
+        },
+        {
+          "id": "jc-15",
+          "prompt": "Bringe die Satzteile über die Chancengleichheit in Amerika in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "in the usa",
+            "people say",
+            "to live their dream",
+            "everybody has the chance"
+          ],
+          "correctAnswers": [
+            "People say in the USA everybody has the chance to live their dream.",
+            "In the USA, people say everybody has the chance to live their dream.",
+            "In the USA people say everybody has the chance to live their dream.",
+            "People say everybody has the chance to live their dream in the USA."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst den Satzanfang über das Gerede der Leute und dann, was in den USA möglich sei.",
+          "sampleSolution": "People say in the USA everybody has the chance to live their dream."
+        },
+        {
+          "id": "jc-16",
+          "prompt": "Was bedeutet das englische Verb \"to achieve\" auf Deutsch?",
+          "interactionType": "choice",
+          "options": [
+            "ein gestecktes Ziel erreichen",
+            "einen alten Brief vernichten",
+            "eine schwere Kiste verstecken",
+            "ein teures Kleidungsstück nähen"
+          ],
+          "correctAnswers": [
+            "ein gestecktes Ziel erreichen"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Denke daran, wie Camila durch Fleiß ihren Traum verwirklicht hat.",
+          "sampleSolution": "ein gestecktes Ziel erreichen"
+        },
+        {
+          "id": "jc-17",
+          "prompt": "Klicke auf das Nomen im Satz, das die Hoffnungen und Träume der Sängerin meint:",
+          "interactionType": "word_select",
+          "words": [
+            "Camila",
+            "had",
+            "a",
+            "strong",
+            "belief",
+            "in",
+            "her",
+            "dreams",
+            "as",
+            "a",
+            "child."
+          ],
+          "correctAnswers": [
+            "dreams"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche das Substantiv nach dem Possessivbegriff \"her\".",
+          "sampleSolution": "dreams"
+        },
+        {
+          "id": "jc-18",
+          "prompt": "Welches englische Wort mit vier Buchstaben bedeutet „Ziel“: „She achieved her ... through hard work.“?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "goal",
+            "her goal"
+          ],
+          "hint": "Überlege, welches Wort im Sport und im Leben für ein festes Ziel steht.",
+          "sampleSolution": "goal"
+        },
+        {
+          "id": "jc-19",
+          "prompt": "Welche englische Kolokation bedeutet \"jede Gelegenheit ergreifen / nutzen\"?",
+          "interactionType": "choice",
+          "options": [
+            "to break an opportunity",
+            "to take an opportunity",
+            "to hide an opportunity",
+            "to push an opportunity"
+          ],
+          "correctAnswers": [
+            "to take an opportunity"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Erinnere dich an Satz 2: \"She took every opportunity to sing.\"",
+          "sampleSolution": "to take an opportunity"
+        },
+        {
+          "id": "jc-20",
+          "prompt": "Bringe die Wörter über die Auswanderung von Pedros Großvater in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "sixty years ago",
+            "pedro's grandpa",
+            "to the usa",
+            "immigrated"
+          ],
+          "correctAnswers": [
+            "Pedro's grandpa immigrated to the USA sixty years ago.",
+            "Sixty years ago, Pedro's grandpa immigrated to the USA.",
+            "Sixty years ago Pedro's grandpa immigrated to the USA."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle Pedros Großvater als Subjekt voran und hänge Zielland und Zeitangabe an.",
+          "sampleSolution": "Pedro's grandpa immigrated to the USA sixty years ago."
+        },
+        {
+          "id": "jc-21",
+          "prompt": "Wie lautet das Nomen zum englischen Verb \"to believe\"? (Achte auf den letzten Buchstaben!)",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "belief",
+            "a belief"
+          ],
+          "hint": "Erinnere dich an die Nomenform für den festen Glauben.",
+          "sampleSolution": "belief"
+        },
+        {
+          "id": "jc-22",
+          "prompt": "Was steht im Mittelpunkt der Redewendung vom \"amerikanischen Traum\" (American Dream)?",
+          "interactionType": "choice",
+          "options": [
+            "Dass jeder Mensch durch Einsatz seine persönlichen Träume verwirklichen kann",
+            "Dass man in den Vereinigten Staaten niemals eine Schule besuchen muss",
+            "Dass alle Einwohner automatisch zu berühmten Schauspielern ausgebildet werden",
+            "Dass ausschließlich Millionäre die Erlaubnis besitzen, in Großstädten zu leben"
+          ],
+          "correctAnswers": [
+            "Dass jeder Mensch durch Einsatz seine persönlichen Träume verwirklichen kann"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Denke an Satz 7: \"...everybody has the chance to live their dream.\"",
+          "sampleSolution": "Dass jeder Mensch durch Einsatz seine persönlichen Träume verwirklichen kann"
+        }
+      ]
+    },
+    {
+      "id": "englisch-vocab-mastery",
+      "topicSlug": "vocab-mastery",
+      "date": "02.01.2026",
+      "title": "Vocabulary Mastery: Culture, Goals & Opposites",
+      "subject": "Englisch",
+      "topic": "Vocabulary Deep Dive & Collocations",
+      "dateBadge": "Vokabel-Vertiefung",
+      "description": "Intensives Vokabeltraining: Unterscheidung kniffliger Wortpaare (achieve vs. immigrate, opportunity vs. chance), Wortfamilien und alle Antonyme im direkten Vergleich.",
+      "type": "input",
+      "inputQuestions": [
+        {
+          "id": "jvm-01",
+          "prompt": "Welches Verb bedeutet \"in ein anderes Land auswandern / einwandern\"?",
+          "interactionType": "choice",
+          "options": [
+            "to immigrate",
+            "to calculate",
+            "to celebrate",
+            "to originate"
+          ],
+          "correctAnswers": [
+            "to immigrate"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Suche das Verb, das bedeutet: dauerhaft in ein anderes Land einwandern.",
+          "sampleSolution": "to immigrate"
+        },
+        {
+          "id": "jvm-02",
+          "prompt": "Wie lautet das zugehörige Substantiv zum Verb \"to succeed\" (Erfolg haben)?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "success",
+            "a success"
+          ],
+          "hint": "Denke an das Nomen, das man verwendet, wenn man ein Vorhaben erfolgreich meistert.",
+          "sampleSolution": "success"
+        },
+        {
+          "id": "jvm-03",
+          "prompt": "Bringe die Satzbausteine über Elis Einstellung zum einfachen Lebensstil in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "without modern devices",
+            "happy",
+            "eli feels"
+          ],
+          "correctAnswers": [
+            "Eli feels happy without modern devices.",
+            "Without modern devices, Eli feels happy.",
+            "Without modern devices Eli feels happy."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst Eli und wie er sich fühlt, und dann worauf er verzichtet.",
+          "sampleSolution": "Eli feels happy without modern devices."
+        },
+        {
+          "id": "jvm-04",
+          "prompt": "Welches Wortpaar bildet KEIN Antonym (Gegenteilspaar)?",
+          "interactionType": "choice",
+          "options": [
+            "machines und humans",
+            "strange und typical",
+            "fascinating und boring",
+            "goal und opportunity"
+          ],
+          "correctAnswers": [
+            "goal und opportunity"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Drei Paare sind echte Gegensätze. Eines besteht aus zwei verwandten Begriffen.",
+          "sampleSolution": "goal und opportunity"
+        },
+        {
+          "id": "jvm-05",
+          "prompt": "Ergänze das passende englische Adjektiv für \"typisch / gewöhnlich\", das das Antonym zu \"strange\" bildet.",
+          "interactionType": "input",
+          "placeholder": "Englisches Adjektiv eintragen...",
+          "correctAnswers": [
+            "typical"
+          ],
+          "hint": "Überlege, welches Adjektiv für charakteristische oder ganz gewöhnliche Eigenschaften steht.",
+          "sampleSolution": "typical"
+        },
+        {
+          "id": "jvm-06",
+          "prompt": "Klicke im Satz auf das Nomen, das die Gelegenheit oder Chance beschreibt.",
+          "interactionType": "word_select",
+          "words": [
+            "Studying",
+            "abroad",
+            "gives",
+            "young",
+            "people",
+            "a",
+            "valuable",
+            "opportunity",
+            "to",
+            "grow."
+          ],
+          "correctAnswers": [
+            "opportunity"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche das Nomen für die günstige Möglichkeit.",
+          "sampleSolution": "opportunity"
+        },
+        {
+          "id": "jvm-07",
+          "prompt": "Welche Präposition folgt auf das Nomen \"belief\", wenn man an etwas glaubt: \"She had a strong belief ... her dreams\"?",
+          "interactionType": "choice",
+          "options": [
+            "at",
+            "on",
+            "in",
+            "by"
+          ],
+          "correctAnswers": [
+            "in"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Im Englischen glaubt man \"in\" etwas (wie \"believe in\").",
+          "sampleSolution": "in"
+        },
+        {
+          "id": "jvm-08",
+          "prompt": "Bringe die Wörter für das Erreichen eines großen Wunsches in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "requires dedication",
+            "to achieve a big goal"
+          ],
+          "correctAnswers": [
+            "To achieve a big goal requires dedication."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle die Infinitivgruppe (das Erreichen eines großen Ziels) als Subjekt an die erste Stelle.",
+          "sampleSolution": "To achieve a big goal requires dedication."
+        },
+        {
+          "id": "jvm-09",
+          "prompt": "Wenn einem etwas völlig egal ist: \"It doesn't ... to me.\" Welches Verb vervollständigt diese englische Redewendung?",
+          "interactionType": "input",
+          "placeholder": "Englisches Verb eintragen...",
+          "correctAnswers": [
+            "matter"
+          ],
+          "hint": "Überlege, welches Verb bedeutet, dass eine Sache wirklich zählt oder eine Rolle spielt.",
+          "sampleSolution": "matter"
+        },
+        {
+          "id": "jvm-10",
+          "prompt": "Welches englische Adjektiv beschreibt jemanden, der sich elend, bedrückt und todtraurig fühlt?",
+          "interactionType": "choice",
+          "options": [
+            "friendly",
+            "peaceful",
+            "miserable",
+            "powerful"
+          ],
+          "correctAnswers": [
+            "miserable"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Erinnere dich an das Adjektiv für eine traurige, elende Gemütsverfassung.",
+          "sampleSolution": "miserable"
+        },
+        {
+          "id": "jvm-11",
+          "prompt": "Wie lautet die englische Übersetzung des Ausdrucks \"mit den eigenen Händen arbeiten\": \"to work with your ...\"?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen im Plural...",
+          "correctAnswers": [
+            "hands",
+            "my hands",
+            "your hands"
+          ],
+          "hint": "Denke an die Körperteile, mit denen man handwerkliche Werkzeuge greift.",
+          "sampleSolution": "hands"
+        },
+        {
+          "id": "jvm-12",
+          "prompt": "Bringe die Satzbausteine über Hilfsbereitschaft in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "in the community",
+            "with the help of others",
+            "they build barns"
+          ],
+          "correctAnswers": [
+            "They build barns in the community with the help of others.",
+            "With the help of others, they build barns in the community.",
+            "With the help of others they build barns in the community.",
+            "In the community, they build barns with the help of others.",
+            "In the community they build barns with the help of others."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Du kannst den Hauptsatz (Subjekt + Tätigkeit) an den Anfang stellen oder den Satz mit einer der Umstandsbestimmungen (dann mit Komma) eröffnen.",
+          "sampleSolution": "They build barns in the community with the help of others."
+        },
+        {
+          "id": "jvm-13",
+          "prompt": "Welches Verb gehört in die Lücke: \"Many families ... from Europe to North America in search of religious freedom.\"?",
+          "interactionType": "choice",
+          "options": [
+            "immigrated",
+            "discovered",
+            "calculated",
+            "translated"
+          ],
+          "correctAnswers": [
+            "immigrated"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Das Wort für Einwandern in der Vergangenheit.",
+          "sampleSolution": "immigrated"
+        },
+        {
+          "id": "jvm-14",
+          "prompt": "Ergänze das passende englische Adjektiv für \"fesselnd / faszinierend\".",
+          "interactionType": "input",
+          "placeholder": "Englisches Adjektiv eintragen...",
+          "correctAnswers": [
+            "fascinating"
+          ],
+          "hint": "Denke an das Adjektiv, das Begeisterung und staunendes Interesse ausdrückt.",
+          "sampleSolution": "fascinating"
+        },
+        {
+          "id": "jvm-15",
+          "prompt": "Bringe die Wörter für den Rat zur Entschlossenheit in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "take it now",
+            "this is your chance,",
+            "so"
+          ],
+          "correctAnswers": [
+            "This is your chance, so take it now.",
+            "So take it now, this is your chance."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Achte auf den Beistrich am Baustein \"this is your chance,\"!",
+          "sampleSolution": "This is your chance, so take it now."
+        },
+        {
+          "id": "jvm-16",
+          "prompt": "Welche Redewendung drückt aus, dass man Dinge ganz alleine ohne fremde Hilfe bewältigt?",
+          "interactionType": "choice",
+          "options": [
+            "out of order",
+            "on your own",
+            "by accident",
+            "under water"
+          ],
+          "correctAnswers": [
+            "on your own"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Wortwörtlich \"auf eigene Faust\".",
+          "sampleSolution": "on your own"
+        },
+        {
+          "id": "jvm-17",
+          "prompt": "Klicke auf das Verb im Satz, das das Erreichen eines Ziels meint:",
+          "interactionType": "word_select",
+          "words": [
+            "With",
+            "patience",
+            "and",
+            "practice,",
+            "you",
+            "will",
+            "achieve",
+            "your",
+            "ambitious",
+            "plans."
+          ],
+          "correctAnswers": [
+            "achieve"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche das Verb nach dem Hilfsverb \"will\".",
+          "sampleSolution": "achieve"
+        },
+        {
+          "id": "jvm-18",
+          "prompt": "Welches kurze Nomen meint „Menschen“ als Gegenteil zu Maschinen: „Machines were invented by ... .“?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen im Plural...",
+          "correctAnswers": [
+            "humans",
+            "human beings"
+          ],
+          "hint": "Wie heißt das englische Wort für Menschen (Mehrzahl, verwandt mit „human“)?",
+          "sampleSolution": "humans"
+        },
+        {
+          "id": "jvm-19",
+          "prompt": "Warum ist es im Englischen wichtig, zwischen dem Nomen \"belief\" und dem Verb \"believe\" zu unterscheiden?",
+          "interactionType": "choice",
+          "options": [
+            "Weil das Nomen mit f endet und das Verb mit ve geschrieben wird",
+            "Weil das Nomen aus dem Lateinischen und das Verb aus Asien stammt",
+            "Weil das Nomen ausschließlich in Einzahl und nie in Mehrzahl steht",
+            "Weil das Verb im Satz niemals eine direkte Vorsilbe annehmen darf"
+          ],
+          "correctAnswers": [
+            "Weil das Nomen mit f endet und das Verb mit ve geschrieben wird"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Achte auf die Schreibweise der Wortendungen (-f vs. -ve).",
+          "sampleSolution": "Weil das Nomen mit f endet und das Verb mit ve geschrieben wird"
+        },
+        {
+          "id": "jvm-20",
+          "prompt": "Bringe die Bausteine über Camilas Entschlossenheit in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "to reach her goal",
+            "never gave up",
+            "camila"
+          ],
+          "correctAnswers": [
+            "Camila never gave up to reach her goal.",
+            "To reach her goal, Camila never gave up.",
+            "To reach her goal Camila never gave up."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle zuerst Camila nach vorn und füge an, dass sie für ihr Ziel nicht aufgegeben hat.",
+          "sampleSolution": "Camila never gave up to reach her goal."
+        }
+      ]
+    }
+  ]
+}

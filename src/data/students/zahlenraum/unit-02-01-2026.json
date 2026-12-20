@@ -1,0 +1,993 @@
+{
+  "id": "zahlenraum-modul-2",
+  "date": "02.01.2026",
+  "title": "Modul 2: Zahlenraum bis 100.000, Quersumme, Vierecke, Kreise & schriftlich rechnen",
+  "description": "Orientierung im Zahlenraum bis 100.000, Quersummen- und Plättchenrätsel, Eigenschaften der sechs Vierecke, Kreise & Zirkel (Mittelpunkt, Radius, Durchmesser) sowie schriftliche Addition und Subtraktion.",
+  "tasks": [
+    {
+      "id": "zahlenraum-mathe-m2-zahlenraum-100000",
+      "topicSlug": "zahlenraum-100000-orientierung",
+      "date": "02.01.2026",
+      "title": "Orientierung im Zahlenraum bis 100.000: Bündeln, Nullen & Zahlwörter",
+      "subject": "Mathematik",
+      "topic": "Zahlenraum bis 100.000",
+      "dateBadge": "Thema 1",
+      "description": "Ordne Ziffern sicher in die Stellenwerttafel (ZT, T, H, Z, E), bündle richtig von rechts nach links, vergleiche Zahlen bis 100.000 und finde Nachbarn am Zahlenstrahl.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Zahlen bis 100.000 sicher beherrschen",
+        "content": "So behältst du bei großen Zahlen bis 100.000 immer den Überblick:\n\n1. Die fünf Spalten der Stellenwerttafel:\n   ZT (Zehntausender) | T (Tausender) | H (Hunderter) | Z (Zehner) | E (Einer)\n   • Fehlt eine Stelle (z. B. keine Tausender oder keine Hunderter), schreibe dort unbedingt eine 0 als Platzhalter!\n   • Beispiel: 7 ZT, 9 T, 1 H, 6 E = 79 106 (eine 0 bei den Zehnern!).\n\n2. Tauschen und Bündeln (immer von rechts nach links!):\n   Stehen in einer Spalte 10 oder mehr, wandern immer 10 Stück als 1 Stück eine Spalte weiter nach links:\n   • 10 E = 1 Z | 10 Z = 1 H | 10 H = 1 T | 10 T = 1 ZT\n   • Beispiel: 1 ZT, 17 T, 5 Z, 4 E → Aus 17 T werden 1 ZT + 7 T. Dazu fehlen die Hunderter (0 H) → 27 054!\n\n3. Zahlwörter richtig übersetzen:\n   Lies erst die Zahl vor dem Wort „tausend“ (z. B. siebzigtausend → 70) und hänge die drei hinteren Ziffern an (z. B. vierhundertachtzehn → 418 → 70 418).\n\n4. Nachbarn, Vergleichen & Mitte am Zahlenstrahl:\n   • Beim Vergleichen von links nach rechts schauen: erst ZT, dann T, H, Z, E.\n   • Vorsicht am Sprung: Der Vorgänger von 70 000 heißt 69 999.\n   • Für genau die Mitte zwischen zwei Zahlen teilst du den Abstand durch 2 und zählst ihn zur kleineren Zahl dazu."
+      },
+      "checklistItems": [
+        {
+          "id": "chk-m2-zr-1",
+          "text": "Ich trage in die Stellenwerttafel für jede fehlende Stelle eine 0 ein.",
+          "category": "Stellenwerttafel"
+        },
+        {
+          "id": "chk-m2-zr-2",
+          "text": "Ich bündle beim Tauschen sauber von rechts nach links (10 T = 1 ZT).",
+          "category": "Bündeln"
+        },
+        {
+          "id": "chk-m2-zr-3",
+          "text": "Ich finde Vorgänger, Zwischenzahlen und die Mitte auf dem Zahlenstrahl bis 100.000.",
+          "category": "Orientierung"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-m2-zr-01",
+          "prompt": "Welche fünfstellige Zahl hat 4 Zehntausender, 8 Hunderter, 3 Zehner und 9 Einer (ohne Tausender)?",
+          "context": "Achte darauf, wo die Null als Platzhalter stehen muss.",
+          "interactionType": "choice",
+          "options": [
+            "Die gesuchte Zahl lautet 48 390",
+            "Die gesuchte Zahl lautet 40 839",
+            "Die gesuchte Zahl lautet 40 893",
+            "Die gesuchte Zahl lautet 48 039"
+          ],
+          "correctAnswers": [
+            "Die gesuchte Zahl lautet 40 839"
+          ],
+          "hint": "Trage ZT, T, H, Z und E der Reihe nach ein und setze für fehlende Tausender eine Null.",
+          "placeholder": "Wähle die passende Zahl...",
+          "sampleSolution": "4 ZT, 0 T, 8 H, 3 Z, 9 E = 40 839"
+        },
+        {
+          "id": "lg-m2-zr-02",
+          "prompt": "Schreibe dieses Zahlwort in Ziffern: siebzigtausendvierhundertachtzehn",
+          "context": "Achte auf die fünf Stellen bis 100.000.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "70418",
+            "70.418",
+            "70 418"
+          ],
+          "hint": "Schreibe zuerst die Zahl vor tausend und hänge danach die drei hinteren Stellen an.",
+          "placeholder": "Zahl in Ziffern eingeben...",
+          "sampleSolution": "70 418"
+        },
+        {
+          "id": "lg-m2-zr-03",
+          "prompt": "Bündle richtig und schreibe die ganze Zahl: 2 ZT, 14 T, 6 Z und 3 E.",
+          "context": "Schau genau hin, welche Stelle bündelt und welche Stelle fehlt.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "34063",
+            "34.063",
+            "34 063"
+          ],
+          "hint": "Mach aus 10 Tausendern einen neuen Zehntausender und vergiss die fehlenden Hunderter nicht.",
+          "placeholder": "Zahl eingeben...",
+          "sampleSolution": "14 T = 1 ZT + 4 T → 3 ZT, 4 T, 0 H, 6 Z, 3 E = 34 063"
+        },
+        {
+          "id": "lg-m2-zr-04",
+          "prompt": "Tausche von rechts nach links und notiere die Zahl im Ergebnis: 4 ZT, 8 T, 25 H und 14 E.",
+          "context": "Schreibe jeden Bündelschritt erst sauber ins Notizfeld.",
+          "interactionType": "rechnung",
+          "correctAnswers": [
+            "50514",
+            "50.514",
+            "50 514"
+          ],
+          "hint": "Starte ganz rechts bei den Einern und schiebe jeweils 10 Einheiten eine Spalte nach links.",
+          "placeholder": "Fertige Zahl eingeben...",
+          "sampleSolution": "14 E = 1 Z + 4 E\n25 H = 2 T + 5 H\n8 T + 2 T = 10 T = 1 ZT + 0 T\n4 ZT + 1 ZT = 5 ZT\nErgebnis: 5 ZT, 0 T, 5 H, 1 Z, 4 E = 50 514"
+        },
+        {
+          "id": "lg-m2-zr-05",
+          "prompt": "Wie viele Hunderter ergeben zusammen genau die Zahl 42 000?",
+          "context": "Überlege, wie oft die 100 in 42 000 steckt.",
+          "interactionType": "choice",
+          "options": [
+            "Es sind genau 42 Hunderter",
+            "Es sind genau 4200 Hunderter",
+            "Es sind genau 400 Hunderter",
+            "Es sind genau 420 Hunderter"
+          ],
+          "correctAnswers": [
+            "Es sind genau 420 Hunderter"
+          ],
+          "hint": "Streiche gedanklich die zwei Nullen eines Hunderters am Ende der Zahl weg.",
+          "placeholder": "Wähle die richtige Anzahl...",
+          "sampleSolution": "420 Hunderter (denn 420 · 100 = 42 000)"
+        },
+        {
+          "id": "lg-m2-zr-06",
+          "prompt": "Wie heißt der direkte Vorgänger von 70 000?",
+          "context": "Achte auf den großen Sprung beim Rückwärtszählen.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "69999",
+            "69.999",
+            "69 999"
+          ],
+          "hint": "Ziehe von siebzigtausend genau eins ab und achte darauf, welche Ziffern sich vorne ändern.",
+          "placeholder": "Vorgänger eingeben...",
+          "sampleSolution": "69 999"
+        },
+        {
+          "id": "lg-m2-zr-07",
+          "prompt": "Welche Zahl ist größer als 54 890 und gleichzeitig kleiner als 55 020?",
+          "context": "Prüfe alle vier Zahlen ganz genau zwischen den beiden Grenzen.",
+          "interactionType": "choice",
+          "options": [
+            "Die Zahl 54 950 passt genau dazwischen",
+            "Die Zahl 54 809 passt genau dazwischen",
+            "Die Zahl 55 080 passt genau dazwischen",
+            "Die Zahl 54 099 passt genau dazwischen"
+          ],
+          "correctAnswers": [
+            "Die Zahl 54 950 passt genau dazwischen"
+          ],
+          "hint": "Vergleiche von links nach rechts Ziffer für Ziffer bei Zehntausendern, Tausendern und Hundertern.",
+          "placeholder": "Wähle die richtige Zahl...",
+          "sampleSolution": "54 950 liegt zwischen 54 890 und 55 020."
+        },
+        {
+          "id": "lg-m2-zr-08",
+          "prompt": "Welche Zahl liegt auf dem Zahlenstrahl genau in der Mitte zwischen 42 000 und 50 000?",
+          "context": "Schau dir zuerst den ganzen Abstand zwischen 42 000 und 50 000 an.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "46000",
+            "46.000",
+            "46 000"
+          ],
+          "hint": "Berechne den ganzen Abstand zwischen beiden Zahlen, halbiere ihn und zähle diese Hälfte zur kleineren Zahl dazu.",
+          "placeholder": "Mitte eingeben...",
+          "sampleSolution": "Abstand: 50 000 − 42 000 = 8 000; Hälfte: 4 000; Mitte: 42 000 + 4 000 = 46 000"
+        },
+        {
+          "id": "lg-m2-zr-09",
+          "prompt": "Bringe die wichtige Regel für leere Stellen in der Stellenwerttafel in die richtige Reihenfolge:",
+          "context": "Ordne alle Wortbausteine zu einem klaren Merksatz.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "schreibt",
+            "null",
+            "tafel",
+            "für",
+            "man",
+            "spalte",
+            "der",
+            "eine",
+            "leere",
+            "jede",
+            "in"
+          ],
+          "correctAnswers": [
+            "für jede leere spalte in der tafel schreibt man eine null",
+            "man schreibt eine null für jede leere spalte in der tafel",
+            "man schreibt für jede leere spalte in der tafel eine null",
+            "eine null schreibt man für jede leere spalte in der tafel",
+            "in der tafel schreibt man für jede leere spalte eine null"
+          ],
+          "hint": "Überlege, was man für eine leere Spalte in der Tafel aufschreibt.",
+          "placeholder": "Merksatz bauen...",
+          "sampleSolution": "für jede leere spalte in der tafel schreibt man eine null"
+        }
+      ]
+    },
+    {
+      "id": "zahlenraum-mathe-m2-quersumme",
+      "topicSlug": "quersumme-ziffernraetsel",
+      "date": "02.01.2026",
+      "title": "Quersumme berechnen, Plättchen zählen & Ziffernrätsel lösen",
+      "subject": "Mathematik",
+      "topic": "Quersumme & Ziffernrätsel",
+      "dateBadge": "Thema 2",
+      "description": "Rechne die Quersumme von Zahlen bis 100.000 sicher aus, verbinde Plättchen in der Stellenwerttafel mit der Quersumme und löse Zahlenrätsel.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Quersumme leicht erklärt",
+        "content": "Die Quersumme ist eine besonders einfache Rechnung — wenn man eine kleine Falle vermeidet:\n\n1. Was ist die Quersumme?\n   Du zählst alle einzelnen Ziffern einer Zahl miteinander zusammen.\n   • Beispiel 36 105: 3 + 6 + 1 + 0 + 5 = 15.\n   • Achtung: Rechne niemals 36 + 105, sondern immer Ziffer für Ziffer!\n   • Nullen in der Zahl verändern die Quersumme nicht (+ 0).\n\n2. Quersumme und Plättchen in der Stellenwerttafel:\n   Jede Ziffer zeigt dir, wie viele Plättchen in dieser Spalte liegen.\n   Deshalb gilt immer: Alle Plättchen zusammen = die Quersumme der Zahl!\n\n3. Größte und kleinste Zahl mit einer festen Quersumme finden:\n   • Größte vierstellige Zahl (z. B. Quersumme 12): Nimm möglichst große Ziffern (bis 9) ganz nach links, den Rest dahinter → 9 300 (9 + 3 + 0 + 0 = 12).\n   • Kleinste vierstellige Zahl (z. B. Quersumme 12): Vorne muss mindestens eine 1 stehen (keine 0!), möglichst große Ziffern wandern ganz nach rechts → 1 029 (1 + 0 + 2 + 9 = 12)."
+      },
+      "checklistItems": [
+        {
+          "id": "chk-m2-qs-1",
+          "text": "Ich zähle bei der Quersumme jede Ziffer einzeln zusammen (auch bei Nullen).",
+          "category": "Grundregel"
+        },
+        {
+          "id": "chk-m2-qs-2",
+          "text": "Ich weiß, dass die Gesamtzahl der Plättchen in der Stellenwerttafel genau die Quersumme ist.",
+          "category": "Stellenwert"
+        },
+        {
+          "id": "chk-m2-qs-3",
+          "text": "Ich finde fehlende Ziffern sowie die größte und kleinste Zahl zu einer Quersumme.",
+          "category": "Zahlenrätsel"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-m2-qs-01",
+          "prompt": "Wie rechnest du die Quersumme der Zahl 52 413 richtig aus?",
+          "context": "Denke daran, womit man bei der Quersumme genau rechnet.",
+          "interactionType": "choice",
+          "options": [
+            "Man zählt die Zahlen 52 plus 413 zusammen",
+            "Man nimmt alle fünf Ziffern miteinander mal",
+            "Man zählt alle fünf einzelnen Ziffern zusammen",
+            "Man zieht die kleinen Ziffern von den großen ab"
+          ],
+          "correctAnswers": [
+            "Man zählt alle fünf einzelnen Ziffern zusammen"
+          ],
+          "hint": "Bei der Quersumme schaust du dir jede Ziffer für sich an und addierst sie alle.",
+          "placeholder": "Wähle die richtige Erklärung...",
+          "sampleSolution": "Man zählt alle fünf einzelnen Ziffern zusammen (5 + 2 + 4 + 1 + 3 = 15)."
+        },
+        {
+          "id": "lg-m2-qs-02",
+          "prompt": "Wie groß ist die Quersumme der Zahl 40 708?",
+          "context": "Gehe Ziffer für Ziffer durch und vergiss die Nullen nicht.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "19",
+            "neunzehn"
+          ],
+          "hint": "Addiere die fünf einzelnen Ziffern miteinander. Die beiden Nullen verändern die Summe nicht.",
+          "placeholder": "Quersumme eingeben...",
+          "sampleSolution": "4 + 0 + 7 + 0 + 8 = 19"
+        },
+        {
+          "id": "lg-m2-qs-03",
+          "prompt": "Berechne die Quersumme der Zahl 68 352.",
+          "context": "Zähle alle fünf Ziffern sauber im Kopf zusammen.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "24",
+            "vierundzwanzig"
+          ],
+          "hint": "Rechne Schritt für Schritt von links nach rechts immer eine Ziffer zur nächsten dazu.",
+          "placeholder": "Quersumme eingeben...",
+          "sampleSolution": "6 + 8 + 3 + 5 + 2 = 24"
+        },
+        {
+          "id": "lg-m2-qs-04",
+          "prompt": "Welche fünfstellige Zahl hat genau die Quersumme 14?",
+          "context": "Prüfe bei jeder Zahl die Summe aller fünf Ziffern.",
+          "interactionType": "choice",
+          "options": [
+            "Die Zahl 35 123 hat diese Quersumme",
+            "Die Zahl 42 511 hat diese Quersumme",
+            "Die Zahl 71 421 hat diese Quersumme",
+            "Die Zahl 26 032 hat diese Quersumme"
+          ],
+          "correctAnswers": [
+            "Die Zahl 35 123 hat diese Quersumme"
+          ],
+          "hint": "Rechne bei jeder der vier Zahlen alle fünf Ziffern einzeln im Kopf zusammen.",
+          "placeholder": "Wähle die richtige Zahl...",
+          "sampleSolution": "3 + 5 + 1 + 2 + 3 = 14"
+        },
+        {
+          "id": "lg-m2-qs-05",
+          "prompt": "Bei der fünfstelligen Zahl 5_821 fehlt eine Ziffer. Die ganze Quersumme ist 20. Welche Ziffer fehlt?",
+          "context": "Schreibe die einzelne fehlende Ziffer auf.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "4",
+            "vier"
+          ],
+          "hint": "Zähle zuerst alle bekannten Ziffern zusammen und schaue, wie viel bis zwanzig noch fehlt.",
+          "placeholder": "Fehlende Ziffer eingeben...",
+          "sampleSolution": "5 + 8 + 2 + 1 = 16; 20 − 16 = 4 → die Zahl lautet 54 821."
+        },
+        {
+          "id": "lg-m2-qs-06",
+          "prompt": "In der Stellenwerttafel liegen genau 7 Plättchen. Welche fünfstellige Zahl könnte das sein?",
+          "context": "Zähle nach, wie viele Plättchen jede Zahl braucht.",
+          "interactionType": "choice",
+          "options": [
+            "Die gelegte Zahl könnte 32 102 sein",
+            "Die gelegte Zahl könnte 14 010 sein",
+            "Die gelegte Zahl könnte 50 111 sein",
+            "Die gelegte Zahl könnte 21 301 sein"
+          ],
+          "correctAnswers": [
+            "Die gelegte Zahl könnte 21 301 sein"
+          ],
+          "hint": "Die Anzahl aller Plättchen ist genauso groß wie die Quersumme der gelegten Zahl.",
+          "placeholder": "Wähle die passende Zahl...",
+          "sampleSolution": "2 + 1 + 3 + 0 + 1 = 7 Plättchen"
+        },
+        {
+          "id": "lg-m2-qs-07",
+          "prompt": "Wie heißt die größte vierstellige Zahl mit der Quersumme 15, wenn Ziffern doppelt vorkommen dürfen?",
+          "context": "Überlege, welche Ziffer ganz vorne bei den Tausendern stehen sollte.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "9600",
+            "9.600",
+            "9 600"
+          ],
+          "hint": "Stelle eine möglichst große Ziffer ganz nach links und fülle den Rest mit Nullen auf.",
+          "placeholder": "Vierstellige Zahl eingeben...",
+          "sampleSolution": "9 + 6 + 0 + 0 = 15 → 9 600"
+        },
+        {
+          "id": "lg-m2-qs-08",
+          "prompt": "Wie heißt die kleinste vierstellige Zahl mit der Quersumme 11? Vorne darf keine Null stehen.",
+          "context": "Ziffern dürfen sich auch hier wiederholen.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "1019",
+            "1.019",
+            "1 019"
+          ],
+          "hint": "Nimm ganz links die kleinste mögliche Ziffer außer Null und schiebe die großen Ziffern ganz nach rechts.",
+          "placeholder": "Vierstellige Zahl eingeben...",
+          "sampleSolution": "Vorne 1, bei H eine 0, hinten möglichst groß 9, bei Z der Rest 1 → 1 019 (1 + 0 + 1 + 9 = 11)."
+        },
+        {
+          "id": "lg-m2-qs-09",
+          "prompt": "Setze den Merksatz zur Quersumme in der richtigen Reihenfolge zusammen:",
+          "context": "Ordne alle Wortbausteine zu einem klaren Satz.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "einzelnen",
+            "man",
+            "zählt",
+            "alle",
+            "zusammen",
+            "quersumme",
+            "zahl",
+            "einer",
+            "ziffern",
+            "die",
+            "für"
+          ],
+          "correctAnswers": [
+            "für die quersumme zählt man alle einzelnen ziffern einer zahl zusammen",
+            "man zählt für die quersumme alle einzelnen ziffern einer zahl zusammen",
+            "alle einzelnen ziffern einer zahl zählt man für die quersumme zusammen",
+            "man zählt alle einzelnen ziffern einer zahl für die quersumme zusammen"
+          ],
+          "hint": "Erkläre zuerst, wofür man rechnet, und dann, was man zusammenzählt.",
+          "placeholder": "Merksatz bauen...",
+          "sampleSolution": "für die quersumme zählt man alle einzelnen ziffern einer zahl zusammen"
+        }
+      ]
+    },
+    {
+      "id": "zahlenraum-mathe-m2-flaechen-vierecke",
+      "topicSlug": "flaechen-vierecke-eigenschaften",
+      "date": "02.01.2026",
+      "title": "Flächen: Die sechs Vierecke & ihre Eigenschaften",
+      "subject": "Mathematik",
+      "topic": "Geometrie: Flächen",
+      "dateBadge": "Thema 3",
+      "description": "Unterscheide Quadrat, Rechteck, Raute, Parallelogramm, Trapez und Drachenviereck sicher an ihren Seiten, parallelen Linien und rechten Winkeln.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Die 6 Vierecke genau kennen",
+        "content": "Schau dir bei jedem Viereck genau diese drei Dinge an: gleich lange Seiten, parallele Seiten und rechte Winkel!\n\n1. Das Quadrat: Alle 4 Seiten sind gleich lang, 4 rechte Winkel, gegenüberliegende Seiten sind parallel.\n2. Das Rechteck: Gegenüberliegende Seiten sind gleich lang (immer 2 und 2) und parallel, dazu 4 rechte Winkel.\n3. Die Raute: Alle 4 Seiten sind gleich lang, gegenüberliegende Seiten sind parallel — aber es braucht KEINE rechten Winkel.\n   • Profi-Wissen: Jede Raute ist auch ein Parallelogramm! Und ein Quadrat ist eine besondere Raute mit rechten Winkeln.\n4. Das Parallelogramm: Beide Paare gegenüberliegender Seiten sind parallel und gleich lang (wie ein leicht schief gedrücktes Rechteck).\n5. Das Trapez: Mindestens ein Paar gegenüberliegender Seiten ist parallel.\n   • Wichtig gegen Verwechslung: Die beiden schrägen Seiten müssen beim Trapez NICHT gleich lang sein!\n6. Das Drachenviereck: Jeweils zwei nebeneinanderliegende Seiten (Nachbarseiten) sind gleich lang. Die Diagonalen stehen senkrecht aufeinander."
+      },
+      "checklistItems": [
+        {
+          "id": "chk-m2-fl-1",
+          "text": "Ich kann Quadrat, Rechteck, Raute, Parallelogramm, Trapez und Drachenviereck sicher unterscheiden.",
+          "category": "Vierecke"
+        },
+        {
+          "id": "chk-m2-fl-2",
+          "text": "Ich weiß, dass bei einem Trapez nur ein Paar parallele Seiten sicher sein muss (nicht gleich lange Seiten).",
+          "category": "Trapez"
+        },
+        {
+          "id": "chk-m2-fl-3",
+          "text": "Ich erkenne, dass jede Raute ein Parallelogramm ist und ein Quadrat rechte Winkel besitzt.",
+          "category": "Zusammenhänge"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-m2-fl-01",
+          "prompt": "Was hat ein Quadrat immer, was bei einer schiefen Raute fehlt?",
+          "context": "Vergleiche beide Formen, obwohl bei beiden alle vier Seiten gleich lang sind.",
+          "interactionType": "choice",
+          "options": [
+            "Vier genau gleich lange Seiten rundherum",
+            "Vier Ecken mit genau rechten Winkeln",
+            "Zwei Paare zueinander paralleler Seiten",
+            "Vier Ecken und vier gerade Seitenlinien"
+          ],
+          "correctAnswers": [
+            "Vier Ecken mit genau rechten Winkeln"
+          ],
+          "hint": "Prüfe mit dem Geodreieck in den vier Ecken: Was macht das Quadrat so gerade?",
+          "placeholder": "Wähle den Unterschied...",
+          "sampleSolution": "Vier Ecken mit genau rechten Winkeln."
+        },
+        {
+          "id": "lg-m2-fl-02",
+          "prompt": "Welche Seiten sind bei jedem Rechteck immer gleich lang?",
+          "context": "Schau nicht nur auf ein Quadrat, sondern auf ein langes Rechteck.",
+          "interactionType": "choice",
+          "options": [
+            "Alle vier Seiten rundherum sind gleich lang",
+            "Nur die oberen zwei Ecken sind gleich lang",
+            "Immer zwei nebeneinanderliegende Seiten gleich",
+            "Immer die beiden gegenüberliegenden Seiten"
+          ],
+          "correctAnswers": [
+            "Immer die beiden gegenüberliegenden Seiten"
+          ],
+          "hint": "Schau dir die obere und untere Seite sowie die linke und rechte Seite genau an.",
+          "placeholder": "Wähle die richtige Aussage...",
+          "sampleSolution": "Immer die beiden gegenüberliegenden Seiten (oben = unten und links = rechts)."
+        },
+        {
+          "id": "lg-m2-fl-03",
+          "prompt": "Ein Viereck hat vier gleich lange Seiten, aber keine rechten Winkel. Wie heißt dieses Viereck?",
+          "context": "Notiere den Fachbegriff für dieses Viereck.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Raute",
+            "die Raute",
+            "eine Raute"
+          ],
+          "hint": "Es sieht aus wie ein verschobenes Quadrat mit vier genau gleichen Seitenlängen.",
+          "placeholder": "Name des Vierecks...",
+          "sampleSolution": "Raute"
+        },
+        {
+          "id": "lg-m2-fl-04",
+          "prompt": "Welche Eigenschaft stimmt bei JEDEM Trapez ganz sicher?",
+          "context": "Denke auch an schiefe Trapeze, nicht nur an ein ganz gleichmäßiges.",
+          "interactionType": "choice",
+          "options": [
+            "Mindestens zwei gegenüberliegende Seiten sind parallel",
+            "Die beiden schrägen Seiten sind immer gleich lang",
+            "Alle vier Seiten sind immer genau gleich lang",
+            "Alle vier Ecken haben genau einen rechten Winkel"
+          ],
+          "correctAnswers": [
+            "Mindestens zwei gegenüberliegende Seiten sind parallel"
+          ],
+          "hint": "Ein Trapez braucht nicht immer gleich lange Seiten — wichtig sind nur zwei Linien mit gleichem Abstand.",
+          "placeholder": "Wähle die sichere Eigenschaft...",
+          "sampleSolution": "Mindestens zwei gegenüberliegende Seiten sind parallel."
+        },
+        {
+          "id": "lg-m2-fl-05",
+          "prompt": "Bei welchem Viereck sind jeweils zwei Nachbarseiten gleich lang und die Diagonalen stehen senkrecht aufeinander?",
+          "context": "Achte besonders auf die beiden gekreuzten Hilfslinien im Inneren.",
+          "interactionType": "choice",
+          "options": [
+            "Das gilt immer für jedes Trapez",
+            "Das gilt immer für jedes Rechteck",
+            "Das gilt immer für das Drachenviereck",
+            "Das gilt immer für jedes Parallelogramm"
+          ],
+          "correctAnswers": [
+            "Das gilt immer für das Drachenviereck"
+          ],
+          "hint": "Denke an ein Spielzeug, das man im Herbst bei starkem Wind am Himmel steigen lässt.",
+          "placeholder": "Wähle das passende Viereck...",
+          "sampleSolution": "Das gilt immer für das Drachenviereck."
+        },
+        {
+          "id": "lg-m2-fl-06",
+          "prompt": "Jede Raute gehört auch zu einer anderen Vierecksart, weil gegenüberliegende Seiten parallel sind. Wie heißt sie?",
+          "context": "Dieses Wort stand im Heft gemeinsam mit der Raute unter der 5-cm-Figur.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Parallelogramm",
+            "das Parallelogramm",
+            "ein Parallelogramm"
+          ],
+          "hint": "Der Name erinnert daran, dass jeweils zwei Seiten gegenüber im gleichen Abstand laufen.",
+          "placeholder": "Vierecksart eingeben...",
+          "sampleSolution": "Parallelogramm"
+        },
+        {
+          "id": "lg-m2-fl-07",
+          "prompt": "In einen Kreis zeichnest du zwei Durchmesser genau senkrecht zueinander und verbindest ihre vier Endpunkte. Welches Viereck entsteht?",
+          "context": "Stelle dir die vier genau gleich weit vom Mittelpunkt entfernten Ecken vor.",
+          "interactionType": "choice",
+          "options": [
+            "Es entsteht ein Trapez",
+            "Es entsteht ein Quadrat",
+            "Es entsteht ein Dreieck",
+            "Es entsteht ein Fünfeck"
+          ],
+          "correctAnswers": [
+            "Es entsteht ein Quadrat"
+          ],
+          "hint": "Alle vier Verbindungen sind gleich lang und in der Mitte treffen sich die Linien im rechten Winkel.",
+          "placeholder": "Wähle die entstehende Figur...",
+          "sampleSolution": "Es entsteht ein Quadrat (alle 4 Seiten gleich lang, 4 rechte Winkel)."
+        },
+        {
+          "id": "lg-m2-fl-08",
+          "prompt": "Ein Parallelogramm hat die Seitenlängen 6 cm und 3 cm. Wie lang ist der gesamte Rand rundherum?",
+          "context": "Schreibe die Rechnung ins Notizfeld und gib das Ergebnis mit Einheit an.",
+          "interactionType": "rechnung",
+          "correctAnswers": [
+            "18 cm",
+            "18cm",
+            "18",
+            "U = 18 cm",
+            "U = 18cm"
+          ],
+          "hint": "Ein Viereck hat vier Seiten: jede der beiden Längen kommt genau zweimal vor.",
+          "placeholder": "Länge in cm eingeben...",
+          "sampleSolution": "Gegenüberliegende Seiten beim Parallelogramm sind gleich lang:\n2 Seiten mit 6 cm und 2 Seiten mit 3 cm\nRechnung: 6 cm + 3 cm + 6 cm + 3 cm = 18 cm\nAntwort: Der Rand ist 18 cm lang."
+        },
+        {
+          "id": "lg-m2-fl-09",
+          "prompt": "Bringe den Merksatz zum Parallelogramm in die richtige Reihenfolge:",
+          "context": "Ordne alle Wörter zu einer genauen Beschreibung.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "parallel",
+            "sind",
+            "lang",
+            "gleich",
+            "seiten",
+            "und",
+            "parallelogramm",
+            "beim",
+            "gegenüberliegende"
+          ],
+          "correctAnswers": [
+            "beim parallelogramm sind gegenüberliegende seiten parallel und gleich lang",
+            "beim parallelogramm sind gegenüberliegende seiten gleich lang und parallel",
+            "gegenüberliegende seiten sind beim parallelogramm parallel und gleich lang",
+            "gegenüberliegende seiten sind beim parallelogramm gleich lang und parallel",
+            "parallel und gleich lang sind beim parallelogramm gegenüberliegende seiten",
+            "parallel und gleich lang sind gegenüberliegende seiten beim parallelogramm",
+            "gleich lang und parallel sind beim parallelogramm gegenüberliegende seiten",
+            "gleich lang und parallel sind gegenüberliegende seiten beim parallelogramm"
+          ],
+          "hint": "Erkläre, welche Seiten gemeint sind und welche beiden Eigenschaften auf sie zutreffen.",
+          "placeholder": "Merksatz bauen...",
+          "sampleSolution": "beim parallelogramm sind gegenüberliegende seiten parallel und gleich lang"
+        }
+      ]
+    },
+    {
+      "id": "zahlenraum-mathe-m2-kreise-zirkel",
+      "topicSlug": "kreise-zirkel-radius-durchmesser",
+      "date": "02.01.2026",
+      "title": "Kreise & Zirkel: Mittelpunkt, Kreislinie, Radius & Durchmesser",
+      "subject": "Mathematik",
+      "topic": "Geometrie: Kreise & Zirkel",
+      "dateBadge": "Thema 4",
+      "description": "Verwechsle r, d und k nie wieder, rechne sicher mit d = 2 · r und r = d : 2, prüfe deine Messungen und bereite Zirkel-Aufgaben vor.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Kreis & Zirkel ohne Fehler",
+        "content": "Bei Kreisen gibt es vier Buchstaben und zwei ganz wichtige Rechenregeln:\n\n1. Die 4 Zeichen am Kreis:\n   • M = Mittelpunkt (hier stichst du mit der Zirkelspitze ein)\n   • k = Kreislinie (der runde Rand ganz außen)\n   • r = Radius (die Strecke vom Mittelpunkt M bis zur Kreislinie k)\n   • d = Durchmesser (die gerade Strecke von der Kreislinie zur Kreislinie GENAU durch M!)\n\n2. Die zwei Formeln (ganz genau auf das Zeichen achten!):\n   • d = 2 · r  → Der Durchmesser ist DOPPELT so lang wie der Radius.\n   • r = d : 2  → Der Radius ist HALB so lang wie der Durchmesser (GETEILT durch 2, niemals mal 2!).\n\n3. Schlaue Kontrolle beim Messen & Zeichnen:\n   • Hast du r und d mit dem Lineal gemessen? Prüfe sofort nach: Stimmt d = 2 · r?\n     Wenn r = 2,5 cm ist, muss d genau 5,0 cm sein (nicht 4,8 cm!).\n   • Willst du mit dem Zirkel einen Kreis zeichnen, stellst du immer den Radius r zwischen Spitze und Mine ein!\n   • Wenn du den Radius mit dem Zirkel immer wieder auf der Kreislinie abträgst, passen genau 6 gleiche Stücke hinein."
+      },
+      "checklistItems": [
+        {
+          "id": "chk-m2-kr-1",
+          "text": "Ich unterscheide sicher M (Mittelpunkt), k (Kreislinie), r (Radius) und d (Durchmesser).",
+          "category": "Begriffe"
+        },
+        {
+          "id": "chk-m2-kr-2",
+          "text": "Ich rechne r = d : 2 (geteilt durch 2!) und d = 2 · r (mal 2) richtig.",
+          "category": "Formeln"
+        },
+        {
+          "id": "chk-m2-kr-3",
+          "text": "Ich kontrolliere beim Messen immer, ob mein d genau doppelt so groß ist wie mein r.",
+          "category": "Mess-Kontrolle"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-m2-kr-01",
+          "prompt": "Welche Linie verläuft quer durch den Kreis genau durch den Mittelpunkt M und heißt d?",
+          "context": "Verwechsle die innere Strecke d nicht mit dem äußeren Rand k.",
+          "interactionType": "choice",
+          "options": [
+            "Der äußere runde Rand rund um M",
+            "Die kurze Strecke von M zum Rand",
+            "Der Durchmesser von Rand zu Rand",
+            "Die kleine Einstichstelle der Nadel"
+          ],
+          "correctAnswers": [
+            "Der Durchmesser von Rand zu Rand"
+          ],
+          "hint": "Diese Strecke verbindet zwei Punkte der Kreislinie und geht mitten durch das Zentrum.",
+          "placeholder": "Wähle den passenden Begriff...",
+          "sampleSolution": "Der Durchmesser von Rand zu Rand (durch M)."
+        },
+        {
+          "id": "lg-m2-kr-02",
+          "prompt": "Du kennst den Durchmesser d eines Kreises. Wie rechnest du den Radius r aus?",
+          "context": "Achte genau auf das richtige Rechenzeichen!",
+          "interactionType": "choice",
+          "options": [
+            "Man teilt den Durchmesser durch zwei",
+            "Man nimmt den Durchmesser mal zwei",
+            "Man zählt zwei zum Durchmesser dazu",
+            "Man zieht zwei vom Durchmesser ab"
+          ],
+          "correctAnswers": [
+            "Man teilt den Durchmesser durch zwei"
+          ],
+          "hint": "Der Radius geht nur vom Mittelpunkt bis zum Rand — er ist genau die Hälfte von d.",
+          "placeholder": "Wähle die richtige Regel...",
+          "sampleSolution": "Man teilt den Durchmesser durch zwei (r = d : 2)."
+        },
+        {
+          "id": "lg-m2-kr-03",
+          "prompt": "Ein Kreis hat den Radius r = 3,4 cm. Wie lang ist sein Durchmesser d?",
+          "context": "Rechne den Schritt im Notizfeld aus und gib das Ergebnis mit cm ein.",
+          "interactionType": "rechnung",
+          "correctAnswers": [
+            "6,8 cm",
+            "6.8 cm",
+            "6,8cm",
+            "6.8cm",
+            "6,8",
+            "6.8",
+            "d = 6,8 cm",
+            "d = 6.8 cm"
+          ],
+          "hint": "Der Durchmesser reicht einmal komplett quer durch den Kreis und ist doppelt so lang wie r.",
+          "placeholder": "Durchmesser in cm eingeben...",
+          "sampleSolution": "Gegeben: Radius r = 3,4 cm\nFormel: d = 2 · r\nRechnung: d = 2 · 3,4 cm = 6,8 cm\nAntwort: Der Durchmesser beträgt 6,8 cm."
+        },
+        {
+          "id": "lg-m2-kr-04",
+          "prompt": "Ein Kreis hat den Durchmesser d = 7,6 cm. Wie lang ist sein Radius r?",
+          "context": "Nutze die richtige Formel für r im Notizfeld.",
+          "interactionType": "rechnung",
+          "correctAnswers": [
+            "3,8 cm",
+            "3.8 cm",
+            "3,8cm",
+            "3.8cm",
+            "3,8",
+            "3.8",
+            "r = 3,8 cm",
+            "r = 3.8 cm"
+          ],
+          "hint": "Teile den Durchmesser genau in zwei gleich große Hälften.",
+          "placeholder": "Radius in cm eingeben...",
+          "sampleSolution": "Gegeben: Durchmesser d = 7,6 cm\nFormel: r = d : 2\nRechnung: r = 7,6 cm : 2 = 3,8 cm\nAntwort: Der Radius beträgt 3,8 cm."
+        },
+        {
+          "id": "lg-m2-kr-05",
+          "prompt": "Ein Kind misst bei einem Kreis den Radius r = 2,5 cm. Welcher Durchmesser d stimmt bei sauberer Messung?",
+          "context": "Mache sofort den schnellen Check im Kopf!",
+          "interactionType": "choice",
+          "options": [
+            "Der Durchmesser beträgt 1,25 cm",
+            "Der Durchmesser beträgt 2,5 cm",
+            "Der Durchmesser beträgt 4,8 cm",
+            "Der Durchmesser beträgt 5,0 cm"
+          ],
+          "correctAnswers": [
+            "Der Durchmesser beträgt 5,0 cm"
+          ],
+          "hint": "Prüfe sofort nach dem Messen mit der Verdoppelungsregel nach, ob beide Zahlen wirklich zusammenpassen.",
+          "placeholder": "Wähle den stimmigen Wert...",
+          "sampleSolution": "Der Durchmesser beträgt 5,0 cm (denn 2 · 2,5 cm = 5,0 cm, nicht 4,8 cm)."
+        },
+        {
+          "id": "lg-m2-kr-06",
+          "prompt": "Welcher Kreis ist größer: Kreis A mit Radius r = 4 cm oder Kreis B mit Durchmesser d = 7 cm?",
+          "context": "Lass dich nicht von der größeren Zahl 7 täuschen!",
+          "interactionType": "choice",
+          "options": [
+            "Kreis B ist größer, weil sieben größer als vier ist",
+            "Kreis A ist größer, weil sein Durchmesser acht cm ist",
+            "Beide Kreise sind genau gleich groß in der Breite",
+            "Kreis B ist größer, weil der Radius sieben cm misst"
+          ],
+          "correctAnswers": [
+            "Kreis A ist größer, weil sein Durchmesser acht cm ist"
+          ],
+          "hint": "Rechne beide Kreise zuerst auf denselben Wert um, zum Beispiel beide auf den Durchmesser.",
+          "placeholder": "Wähle die richtige Antwort...",
+          "sampleSolution": "Kreis A ist größer, weil sein Durchmesser 8 cm beträgt (Kreis B hat nur 7 cm)."
+        },
+        {
+          "id": "lg-m2-kr-07",
+          "prompt": "Du willst mit dem Zirkel einen Kreis mit dem Durchmesser d = 9 cm zeichnen. Auf wie viele Zentimeter stellst du den Zirkel ein?",
+          "context": "Denke daran, was der Abstand zwischen Zirkelspitze und Bleistiftmine ist.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "4,5",
+            "4.5",
+            "4,5 cm",
+            "4.5 cm",
+            "4,5cm",
+            "4.5cm",
+            "r = 4,5 cm",
+            "r = 4.5 cm"
+          ],
+          "hint": "Zwischen Zirkelspitze und Bleistiftmine misst du immer nur den Radius, also die Hälfte von d.",
+          "placeholder": "Zirkel-Einstellung in cm...",
+          "sampleSolution": "r = 9 cm : 2 = 4,5 cm"
+        },
+        {
+          "id": "lg-m2-kr-08",
+          "prompt": "Du zeichnest einen Kreis mit dem Radius 5 cm und trägst mit dem Zirkel immer 5 cm auf der Kreislinie ab. Wie viele gleiche Abschnitte entstehen?",
+          "context": "Diese besondere Teilung funktioniert bei jedem Kreis mit seinem eigenen Radius.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "6",
+            "6 Abschnitte",
+            "sechs",
+            "sechs Abschnitte"
+          ],
+          "hint": "Mit genau demselben Radius teilst du den Kreis in eine runde Anzahl gleicher Stücke wie bei einem Sechseck.",
+          "placeholder": "Anzahl eingeben...",
+          "sampleSolution": "6 gleiche Abschnitte (es entsteht ein regelmäßiges Sechseck)."
+        },
+        {
+          "id": "lg-m2-kr-09",
+          "prompt": "Bringe den wichtigen Tipp zum Einstellen des Zirkels in die richtige Reihenfolge:",
+          "context": "Ordne alle Wortbausteine zu einem guten Merksatz.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "radius",
+            "halben",
+            "immer",
+            "zirkel",
+            "man",
+            "als",
+            "ein",
+            "stellt",
+            "für",
+            "den",
+            "durchmesser",
+            "den"
+          ],
+          "correctAnswers": [
+            "für den zirkel stellt man immer den halben durchmesser als radius ein",
+            "man stellt für den zirkel immer den halben durchmesser als radius ein",
+            "man stellt den halben durchmesser immer als radius für den zirkel ein",
+            "immer stellt man für den zirkel den halben durchmesser als radius ein",
+            "für den zirkel stellt man den halben durchmesser immer als radius ein",
+            "den halben durchmesser stellt man für den zirkel immer als radius ein",
+            "den halben durchmesser stellt man immer als radius für den zirkel ein",
+            "als radius stellt man für den zirkel immer den halben durchmesser ein"
+          ],
+          "hint": "Überlege zuerst, wofür du den Zirkel einstellst, und welchen Teil vom Durchmesser du nimmst.",
+          "placeholder": "Merksatz bauen...",
+          "sampleSolution": "für den zirkel stellt man immer den halben durchmesser als radius ein"
+        }
+      ]
+    },
+    {
+      "id": "zahlenraum-mathe-m2-schriftlich-rechnen",
+      "topicSlug": "schriftliche-addition-subtraktion",
+      "date": "02.01.2026",
+      "title": "Schriftliche Addition & Subtraktion (mit Ergänzungsverfahren & Kontrolle)",
+      "subject": "Mathematik",
+      "topic": "Schriftlich rechnen",
+      "dateBadge": "Thema 5",
+      "description": "Schreibe große Zahlen sauber stellengerecht untereinander, übe Addition mit Übertrag, Subtraktion im Ergänzungsverfahren (auch über Nullen) und prüfe immer mit der Umkehraufgabe.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Schriftlich Plus & Minus mit Kontrolle",
+        "content": "So passieren dir beim schriftlichen Rechnen bis 100.000 keine Flüchtigkeitsfehler:\n\n1. Immer rechtsbündig untereinander schreiben!\n   Wenn eine Zahl weniger Stellen hat (z. B. 24 638 − 759), richte beide Zahlen rechts an den Einern aus: E unter E, Z unter Z, H unter H!\n\n2. Schriftliche Addition (+):\n   • Starte ganz rechts bei den Einern.\n   • Ist die Summe 10 oder größer (z. B. 6 + 7 = 13), schreibe die 3 unten hin und den Übertrag 1 links darunter.\n   • Vergiss in der nächsten Spalte nicht, den Übertrag 1 mitzuzählen!\n\n3. Schriftliche Subtraktion (−) mit dem Ergänzungsverfahren:\n   • Zähle in jeder Spalte von unten nach oben (z. B. „7 plus wie viel ist 12?“ → 5, Übertrag 1 links unten!).\n   • Denke in der nächsten Spalte zuerst an die untere Ziffer PLUS den Übertrag 1.\n   • Bei einer 0 oben ergänzt du einfach bis 10 und notierst wieder den Übertrag 1.\n\n4. Immer kontrollieren (✓ nicht vergessen!):\n   • Rechne nach dem Minusrechnen von unten nach oben PLUS: Ergebnis + abgezogene Zahl = Startzahl!\n   • Prüfe bei Kopfrechentabellen (wie − 8 über den Zehner) genau den Zehnerübergang (z. B. 342 − 8 = 334)."
+      },
+      "checklistItems": [
+        {
+          "id": "chk-m2-as-1",
+          "text": "Ich schreibe Zahlen immer stellengerecht rechtsbündig untereinander (E unter E).",
+          "category": "Schreibweise"
+        },
+        {
+          "id": "chk-m2-as-2",
+          "text": "Ich beherrsche Überträge bei Plus und das Ergänzungsverfahren bei Nullen.",
+          "category": "Verfahren"
+        },
+        {
+          "id": "chk-m2-as-3",
+          "text": "Ich kontrolliere jede schriftliche Subtraktion am Ende von unten nach oben.",
+          "category": "Kontrolle"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-m2-as-01",
+          "prompt": "Du willst 24 638 − 759 schriftlich untereinander schreiben. Unter welcher Ziffer steht die 7 von 759?",
+          "context": "Achte darauf, welche Stelle die 7 in der Zahl 759 hat.",
+          "interactionType": "choice",
+          "options": [
+            "Sie steht genau unter der 4 bei den Tausendern",
+            "Sie steht genau unter der 6 bei den Hundertern",
+            "Sie steht genau unter der 2 ganz links vorne",
+            "Sie steht genau unter der 3 bei den Zehnern"
+          ],
+          "correctAnswers": [
+            "Sie steht genau unter der 6 bei den Hundertern"
+          ],
+          "hint": "Schreibe Zahlen immer rechtsbündig untereinander: Einer unter Einer, Zehner unter Zehner, Hunderter unter Hunderter.",
+          "placeholder": "Wähle die richtige Spalte...",
+          "sampleSolution": "Sie steht genau unter der 6 bei den Hundertern."
+        },
+        {
+          "id": "lg-m2-as-02",
+          "prompt": "Rechne schriftlich im Notizfeld und schreibe das Ergebnis auf: 28 476 + 15 847",
+          "context": "Schreibe dir die Spalten von rechts nach links sauber ins Notizfeld.",
+          "interactionType": "rechnung",
+          "correctAnswers": [
+            "44323",
+            "44.323",
+            "44 323"
+          ],
+          "hint": "Beginne rechts bei den Einern und vergiss bei keiner Spalte den Übertrag von 10.",
+          "placeholder": "Summe eingeben...",
+          "sampleSolution": "  28 476\n+ 15 847\n  11 11\n--------\n= 44 323\n\nSchrittweise: 6+7=13 (3, Ü 1), 7+4+1=12 (2, Ü 1), 4+8+1=13 (3, Ü 1), 8+5+1=14 (4, Ü 1), 2+1+1=4."
+        },
+        {
+          "id": "lg-m2-as-03",
+          "prompt": "Achte auf die Stellenzahl und rechne schriftlich im Notizfeld: 63 905 + 7 498",
+          "context": "Die zweite Zahl ist nur vierstellig — richte beide rechtsbündig aus.",
+          "interactionType": "rechnung",
+          "correctAnswers": [
+            "71403",
+            "71.403",
+            "71 403"
+          ],
+          "hint": "Die zweite Zahl hat keine Zehntausender — schreibe Einer genau unter Einer und arbeite dich nach links vor.",
+          "placeholder": "Summe eingeben...",
+          "sampleSolution": "  63 905\n+  7 498\n  11 11\n--------\n= 71 403"
+        },
+        {
+          "id": "lg-m2-as-04",
+          "prompt": "Rechne im Kopf oder schrittweise über den Zehner: Wie viel ist 653 − 48?",
+          "context": "Pass gut auf den Sprung unter den nächsten glatten Zehner auf!",
+          "interactionType": "input",
+          "correctAnswers": [
+            "605"
+          ],
+          "hint": "Ziehe zuerst 40 ab und danach vom Ergebnis noch die restlichen 8 über den Zehner zurück.",
+          "placeholder": "Ergebnis eingeben...",
+          "sampleSolution": "653 − 40 = 613; 613 − 8 = 605"
+        },
+        {
+          "id": "lg-m2-as-05",
+          "prompt": "In einer Rechentabelle rechnest du immer minus 8. Welches Ergebnis gehört zu 342 − 8?",
+          "context": "Achte sauber auf den Übergang unter die 340.",
+          "interactionType": "choice",
+          "options": [
+            "Das richtige Ergebnis lautet 334",
+            "Das richtige Ergebnis lautet 344",
+            "Das richtige Ergebnis lautet 350",
+            "Das richtige Ergebnis lautet 326"
+          ],
+          "correctAnswers": [
+            "Das richtige Ergebnis lautet 334"
+          ],
+          "hint": "Gehe von 342 zuerst zwei Schritte zurück bis 340 und dann noch sechs Schritte weiter.",
+          "placeholder": "Wähle das richtige Ergebnis...",
+          "sampleSolution": "342 − 2 = 340; 340 − 6 = 334"
+        },
+        {
+          "id": "lg-m2-as-06",
+          "prompt": "Rechne schriftlich mit dem Ergänzungsverfahren und kontrolliere danach: 4 032 − 867",
+          "context": "Notiere deine Spaltenschritte und die Probe im Notizfeld.",
+          "interactionType": "rechnung",
+          "correctAnswers": [
+            "3165",
+            "3.165",
+            "3 165"
+          ],
+          "hint": "Zähle in jeder Spalte von unten nach oben. Bei einer Null oben ergänzt du bis zehn und notierst links den Übertrag.",
+          "placeholder": "Ergebnis eingeben...",
+          "sampleSolution": "   4 032\n−    867\n   1 11\n--------\n=  3 165\n\nErgänzen von unten nach oben:\nE: 7 + 5 = 12 (5, Ü 1)\nZ: 6+1=7, 7 + 6 = 13 (6, Ü 1)\nH: 8+1=9, 9 + 1 = 10 (1, Ü 1)\nT: 0+1=1, 1 + 3 = 4 (3)\nKontrolle: 3 165 + 867 = 4 032 ✓"
+        },
+        {
+          "id": "lg-m2-as-07",
+          "prompt": "Rechne schriftlich bis 100 000 und prüfe mit der Umkehraufgabe: 50 400 − 16 745",
+          "context": "Achte besonders auf die Nullen am Ende und bei den Tausendern.",
+          "interactionType": "rechnung",
+          "correctAnswers": [
+            "33655",
+            "33.655",
+            "33 655"
+          ],
+          "hint": "Arbeite sauber Spalte für Spalte von rechts nach links und denke an jeden Übertrag bei den Nullen.",
+          "placeholder": "Ergebnis eingeben...",
+          "sampleSolution": "  50 400\n− 16 745\n  11 11\n--------\n= 33 655\n\nKontrolle von unten nach oben: 33 655 + 16 745 = 50 400 ✓"
+        },
+        {
+          "id": "lg-m2-as-08",
+          "prompt": "Du hast schriftlich 8 421 − 3 674 = 4 747 gerechnet. Wie machst du die richtige Kontrolle?",
+          "context": "So machst du am Ende sicher deinen Haken an die Aufgabe.",
+          "interactionType": "choice",
+          "options": [
+            "Man rechnet 8 421 + 3 674 zur Kontrolle",
+            "Man rechnet 4 747 − 3 674 zur Kontrolle",
+            "Man rechnet 8 421 + 4 747 zur Kontrolle",
+            "Man rechnet 4 747 + 3 674 zur Kontrolle"
+          ],
+          "correctAnswers": [
+            "Man rechnet 4 747 + 3 674 zur Kontrolle"
+          ],
+          "hint": "Bei einer Minusaufgabe zählst du das Ergebnis und die abgezogene Zahl von unten nach oben wieder zusammen.",
+          "placeholder": "Wähle die richtige Kontrolle...",
+          "sampleSolution": "Man rechnet 4 747 + 3 674 zur Kontrolle (ergibt 8 421)."
+        },
+        {
+          "id": "lg-m2-as-09",
+          "prompt": "Bei dieser Subtraktion fehlt die abgezogene Zahl: 35 280 − ___ = 18 435. Wie groß ist die fehlende Zahl?",
+          "context": "Schreibe die passende Rechnung ins Notizfeld.",
+          "interactionType": "rechnung",
+          "correctAnswers": [
+            "16845",
+            "16.845",
+            "16 845"
+          ],
+          "hint": "Ziehe das bekannte Ergebnis von der großen Startzahl ab, um die Lücke zu finden.",
+          "placeholder": "Fehlende Zahl eingeben...",
+          "sampleSolution": "Rechnung: 35 280 − 18 435 = 16 845\nKontrolle: 35 280 − 16 845 = 18 435 ✓"
+        },
+        {
+          "id": "lg-m2-as-10",
+          "prompt": "Bringe die Regel zur Kontrolle beim schriftlichen Minusrechnen in die richtige Reihenfolge:",
+          "context": "Ordne alle Wortbausteine zu einem klaren Merksatz.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "oben",
+            "nach",
+            "addiert",
+            "zur",
+            "minus",
+            "unten",
+            "schriftlichen",
+            "man",
+            "von",
+            "kontrolle",
+            "beim"
+          ],
+          "correctAnswers": [
+            "zur kontrolle beim schriftlichen minus addiert man von unten nach oben",
+            "beim schriftlichen minus addiert man zur kontrolle von unten nach oben",
+            "von unten nach oben addiert man zur kontrolle beim schriftlichen minus",
+            "man addiert zur kontrolle beim schriftlichen minus von unten nach oben",
+            "zur kontrolle addiert man beim schriftlichen minus von unten nach oben",
+            "man addiert beim schriftlichen minus zur kontrolle von unten nach oben",
+            "beim schriftlichen minus addiert man von unten nach oben zur kontrolle"
+          ],
+          "hint": "Überlege, was man zur Kontrolle in welcher Richtung zusammenzählt.",
+          "placeholder": "Merksatz bauen...",
+          "sampleSolution": "zur kontrolle beim schriftlichen minus addiert man von unten nach oben"
+        }
+      ]
+    }
+  ]
+}

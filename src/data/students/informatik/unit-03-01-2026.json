@@ -1,0 +1,281 @@
+{
+  "id": "informatik-modul-3",
+  "date": "03.01.2026",
+  "title": "Modul 3: Java-Einstieg kompakt – Ausgaben, Variablen & if-Bedingungen",
+  "description": "Kompakter Einstieg in drei Schritten: Text und Zahlen mit System.out.println() ausgeben, int-Variablen speichern und berechnen sowie erste Entscheidungen mit if-Bedingungen treffen.",
+  "tasks": [
+    {
+      "id": "informatik-java-ausgaben",
+      "topicSlug": "java-ausgaben",
+      "date": "03.01.2026",
+      "title": "Java-Einstieg: Text & Zahlen mit System.out.println() ausgeben",
+      "subject": "Informatik",
+      "topic": "Konsolenausgaben",
+      "dateBadge": "Schritt 1: Ausgaben",
+      "description": "Der allererste Schritt in die Programmierung: Lerne, wie dein Code Befehle ausführt und wie du Textnachrichten und Zahlen auf der Konsole anzeigst.",
+      "type": "input",
+      "readingText": {
+        "title": "Leitfaden: Dein erstes Java-Programm & Konsolenausgaben",
+        "content": "Herzlich willkommen beim Programmieren mit Java! Jedes Computerprogramm besteht aus Befehlen, die der Rechner nacheinander abarbeitet.\n\n1. TEXT AUF DEM BILDSCHIRM AUSGEBEN\n   Mit dem Befehl System.out.println(...) schreibst du eine Nachricht auf die Konsole:\n   System.out.println(\"Hallo Welt!\");\n   • Das \"ln\" steht für \"line\" (Zeile): Nach der Ausgabe springt der Cursor automatisch in eine neue Zeile.\n   • Text steht in Java immer in doppelten Anführungszeichen (\"...\").\n\n2. DAS SEMIKOLON (;) NICHT VERGESSEN\n   Fast jede Anweisung in Java muss mit einem Semikolon (;) abgeschlossen werden – wie ein Punkt am Ende eines deutschen Satzes!\n   Fehlt das Semikolon, weiß Java nicht, wo der Befehl aufhört.\n\n3. REINE ZAHLEN AUSGEBEN\n   Möchtest du einfach nur eine Zahl anzeigen, brauchst du keine Anführungszeichen:\n   System.out.println(42);\n\n4. DER CODE-RAHMEN\n   Dein Programmcode steht immer innerhalb der Hauptmethode (main):\n   public class Main {\n       public static void main(String[] args) {\n           // Hier steht dein Code!\n       }\n   }",
+        "source": "Informatik für Einsteiger • Java-Grundlagen"
+      },
+      "checklistItems": [
+        {
+          "id": "informatik-chk-1",
+          "text": "Ich weiß, dass System.out.println(...) Text auf der Konsole anzeigt.",
+          "category": "Grundlagen"
+        },
+        {
+          "id": "informatik-chk-2",
+          "text": "Ich setze Texte immer in doppelte Anführungszeichen (\"...\").",
+          "category": "Syntax"
+        },
+        {
+          "id": "informatik-chk-3",
+          "text": "Ich schließe Anweisungen mit einem Semikolon (;) ab.",
+          "category": "Syntax"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "informatik-q1",
+          "prompt": "1. Dein erstes Programm: Begrüßung ausgeben",
+          "context": "Gib auf der Konsole den Text „Hallo Welt!“ aus.",
+          "interactionType": "code",
+          "language": "java",
+          "initialCode": "public class Main {\n    public static void main(String[] args) {\n        // Gib hier mit System.out.println den Text \"Hallo Welt!\" aus:\n        \n    }\n}",
+          "expectedOutput": "Hallo Welt!",
+          "correctAnswers": [
+            "Hallo Welt!",
+            "Hallo Welt"
+          ],
+          "placeholder": "Code eingeben und auf Ausführen klicken...",
+          "hint": "Setze den geforderten Grußtext in doppelte Anführungszeichen in die Klammern von System.out.println(...) und schließe mit einem Semikolon ab.",
+          "sampleSolution": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(\"Hallo Welt!\");\n    }\n}\n\n// Erklärung:\n// System.out.println gibt den Text in den Anführungszeichen aus\n// und springt danach automatisch in eine neue Zeile."
+        },
+        {
+          "id": "informatik-q2",
+          "prompt": "2. Persönliche Begrüßung: Einen Namen ausgeben",
+          "context": "Gib auf der Konsole den Satz „Hallo, ich bin Alex!“ aus.",
+          "interactionType": "code",
+          "language": "java",
+          "initialCode": "public class Main {\n    public static void main(String[] args) {\n        // Gib hier den Text \"Hallo, ich bin Alex!\" aus:\n        \n    }\n}",
+          "expectedOutput": "Hallo, ich bin Alex!",
+          "correctAnswers": [
+            "Hallo, ich bin Alex!",
+            "Hallo ich bin Alex!"
+          ],
+          "placeholder": "Code eingeben und ausführen...",
+          "hint": "Schreibe die genaue Begrüßung in doppelte Anführungszeichen innerhalb von println(...).",
+          "sampleSolution": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(\"Hallo, ich bin Alex!\");\n    }\n}"
+        },
+        {
+          "id": "informatik-q3",
+          "prompt": "3. Zwei Zeilen untereinander ausgeben",
+          "context": "Gib zwei Zeilen aus: In der ersten Zeile „Programmieren macht Spass!“, in der zweiten Zeile „Mein erster Code!“.",
+          "interactionType": "code",
+          "language": "java",
+          "initialCode": "public class Main {\n    public static void main(String[] args) {\n        // 1. Erste Zeile ausgeben:\n        \n\n        // 2. Zweite Zeile ausgeben:\n        \n    }\n}",
+          "expectedOutput": "Programmieren macht Spass!\nMein erster Code!",
+          "correctAnswers": [
+            "Programmieren macht Spass!\nMein erster Code!"
+          ],
+          "placeholder": "Zwei println-Befehle schreiben...",
+          "hint": "Schreibe zwei System.out.println(...)-Befehle untereinander – jede Anweisung in eine eigene Zeile mit Semikolon.",
+          "sampleSolution": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(\"Programmieren macht Spass!\");\n        System.out.println(\"Mein erster Code!\");\n    }\n}"
+        },
+        {
+          "id": "informatik-q4",
+          "prompt": "4. Eine Zahl direkt ausgeben",
+          "context": "Reine Zahlen müssen nicht in Anführungszeichen stehen. Gib die Zahl 42 auf der Konsole aus.",
+          "interactionType": "code",
+          "language": "java",
+          "initialCode": "public class Main {\n    public static void main(String[] args) {\n        // Gib die Zahl 42 ohne Anführungszeichen aus:\n        \n    }\n}",
+          "expectedOutput": "42",
+          "correctAnswers": [
+            "42"
+          ],
+          "placeholder": "Code eingeben...",
+          "hint": "Schreibe den Zahlenwert direkt ohne Anführungszeichen in die runden Klammern von System.out.println(...).",
+          "sampleSolution": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(42);\n    }\n}"
+        }
+      ]
+    },
+    {
+      "id": "informatik-java-variablen",
+      "topicSlug": "java-variablen",
+      "date": "03.01.2026",
+      "title": "Variablen & Grundrechenarten: Werte speichern und berechnen",
+      "subject": "Informatik",
+      "topic": "Variablen & Rechnen",
+      "dateBadge": "Schritt 2: Variablen",
+      "description": "Variablen sind wie beschriftete Schachteln im Speicher des Computers. Lerne, ganze Zahlen (int) zu speichern, miteinander zu verrechnen (+, *) und Text mit Zahlen zu verbinden.",
+      "type": "input",
+      "readingText": {
+        "title": "Leitfaden: Was sind Variablen und wie rechnet man damit?",
+        "content": "Wenn du Werte im Programm behalten möchtest, nutzt du Variablen:\n\n1. EINE VARIABLE FÜR GANZE ZAHLEN ANLEGEN (int)\n   int alter = 15;\n   • 'int' ist der Datentyp (Integer = ganze Zahl).\n   • 'alter' ist der Name der Schachtel.\n   • '=' weist der Schachtel den Wert 15 zu.\n   • Am Ende steht wie immer das Semikolon (;).\n\n2. VARIABLE AUF DER KONSOLE AUSGEBEN\n   Möchtest du den Wert einer Variablen anzeigen, schreibst du ihren Namen OHNE Anführungszeichen:\n   System.out.println(alter); // Gibt 15 aus!\n   (Schreibst du \"alter\" in Anführungszeichen, würde das Wort alter ausgegeben.)\n\n3. RECHNEN MIT VARIABLEN\n   In Java gibt es die vertrauten Rechenzeichen:\n   • + (Plus / Addition)\n   • - (Minus / Subtraktion)\n   • * (Stern / Multiplikation)\n   • / (Schrägstrich / Division)\n\n   Beispiel:\n   int a = 10;\n   int b = 5;\n   int ergebnis = a + b; // ergebnis ist jetzt 15\n\n4. TEXT UND VARIABLEN VERBINDEN (String-Verkettung)\n   Mit dem Pluszeichen (+) kannst du Text und Zahlen aneinanderhängen:\n   System.out.println(\"Dein Punktestand: \" + punkte);",
+        "source": "Informatik für Einsteiger • Variablen & Rechnen"
+      },
+      "checklistItems": [
+        {
+          "id": "informatik-chk-v1",
+          "text": "Ich kann eine int-Variable deklarieren und ihr einen Wert zuweisen (int x = 5;).",
+          "category": "Variablen"
+        },
+        {
+          "id": "informatik-chk-v2",
+          "text": "Ich weiß, dass Variablennamen in println ohne Anführungszeichen stehen.",
+          "category": "Ausgabe"
+        },
+        {
+          "id": "informatik-chk-v3",
+          "text": "Ich kann Variablen miteinander addieren (+) und multiplizieren (*).",
+          "category": "Rechnen"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "informatik-q5",
+          "prompt": "1. Eine int-Variable erstellen und ausgeben",
+          "context": "Erstelle eine Variable vom Typ int mit dem Namen punkte und dem Wert 10. Gib den Wert der Variablen auf der Konsole aus.",
+          "interactionType": "code",
+          "language": "java",
+          "initialCode": "public class Main {\n    public static void main(String[] args) {\n        // 1. Variable punkte vom Typ int mit dem Wert 10 anlegen:\n        \n\n        // 2. Die Variable auf der Konsole ausgeben:\n        \n    }\n}",
+          "expectedOutput": "10",
+          "correctAnswers": [
+            "10"
+          ],
+          "placeholder": "Code eingeben...",
+          "hint": "Schreibe zuerst int punkte = 10; und danach System.out.println(punkte);.",
+          "sampleSolution": "public class Main {\n    public static void main(String[] args) {\n        int punkte = 10;\n        System.out.println(punkte);\n    }\n}"
+        },
+        {
+          "id": "informatik-q6",
+          "prompt": "2. Zwei Zahlen addieren",
+          "context": "Gegeben sind zwei Variablen a = 7 und b = 3. Berechne in einer neuen Variablen summe das Gesamtergebnis (a + b) und gib summe aus.",
+          "interactionType": "code",
+          "language": "java",
+          "initialCode": "public class Main {\n    public static void main(String[] args) {\n        int a = 7;\n        int b = 3;\n\n        // 1. Berechne die Summe aus a und b:\n        int summe = \n\n        // 2. Gib summe auf der Konsole aus:\n        \n    }\n}",
+          "expectedOutput": "10",
+          "correctAnswers": [
+            "10"
+          ],
+          "placeholder": "Berechnung und Ausgabe einfügen...",
+          "hint": "Rechne die beiden Variablen mit dem Pluszeichen zusammen: int summe = a + b; und gib summe mit println aus.",
+          "sampleSolution": "public class Main {\n    public static void main(String[] args) {\n        int a = 7;\n        int b = 3;\n        int summe = a + b;\n        System.out.println(summe);\n    }\n}"
+        },
+        {
+          "id": "informatik-q7",
+          "prompt": "3. Rechteckfläche berechnen (Multiplikation)",
+          "context": "Ein Rechteck hat die Breite 5 und die Höhe 4. Berechne die Fläche (flaeche = breite * hoehe) und gib das Ergebnis aus.",
+          "interactionType": "code",
+          "language": "java",
+          "initialCode": "public class Main {\n    public static void main(String[] args) {\n        int breite = 5;\n        int hoehe = 4;\n\n        // 1. Berechne die Fläche (Breite mal Höhe):\n        int flaeche = \n\n        // 2. Gib flaeche auf der Konsole aus:\n        \n    }\n}",
+          "expectedOutput": "20",
+          "correctAnswers": [
+            "20"
+          ],
+          "placeholder": "Multiplikation und Ausgabe...",
+          "hint": "In Java multiplizierst du mit dem Sternchen (*): int flaeche = breite * hoehe;.",
+          "sampleSolution": "public class Main {\n    public static void main(String[] args) {\n        int breite = 5;\n        int hoehe = 4;\n        int flaeche = breite * hoehe;\n        System.out.println(flaeche);\n    }\n}"
+        },
+        {
+          "id": "informatik-q8",
+          "prompt": "4. Text und Variable verbinden",
+          "context": "Verbinde den Text „Punkte: “ mit dem Wert der Variablen punkte (50). Die Ausgabe soll genau „Punkte: 50“ lauten.",
+          "interactionType": "code",
+          "language": "java",
+          "initialCode": "public class Main {\n    public static void main(String[] args) {\n        int punkte = 50;\n\n        // Gib \"Punkte: \" verbunden mit der Variablen punkte aus:\n        \n    }\n}",
+          "expectedOutput": "Punkte: 50",
+          "correctAnswers": [
+            "Punkte: 50"
+          ],
+          "placeholder": "Ausgabe mit String-Verkettung eingeben...",
+          "hint": "Nutze das Pluszeichen (+) zur Verbindung: System.out.println(\"Punkte: \" + punkte);",
+          "sampleSolution": "public class Main {\n    public static void main(String[] args) {\n        int punkte = 50;\n        System.out.println(\"Punkte: \" + punkte);\n    }\n}"
+        }
+      ]
+    },
+    {
+      "id": "informatik-java-bedingungen",
+      "topicSlug": "java-bedingungen",
+      "date": "03.01.2026",
+      "title": "Entscheidungen treffen: Die if-Bedingung",
+      "subject": "Informatik",
+      "topic": "Bedingte Anweisungen",
+      "dateBadge": "Schritt 3: Bedingungen",
+      "description": "Ein Programm wird erst durch Entscheidungen intelligent. Lerne, wie du mit if prüfst, ob eine Bedingung wahr ist, und Code nur dann ausführst.",
+      "type": "input",
+      "readingText": {
+        "title": "Leitfaden: Entscheidungen im Programm mit if",
+        "content": "Manchmal soll ein Befehl nur unter bestimmten Umständen ausgeführt werden – zum Beispiel nur dann, wenn jemand genug Punkte hat:\n\n1. AUFBAU EINER IF-BEDINGUNG\n   if (bedingung) {\n       // Dieser Code wird nur ausgeführt, wenn die Bedingung WAHR (true) ist!\n   }\n\n2. VERGLEICHSOPERATOREN\n   Um Werte zu vergleichen, nutzt Java spezielle Symbole:\n   • >  (größer als)\n   • <  (kleiner als)\n   • >= (größer oder gleich)\n   • <= (kleiner oder gleich)\n   • == (genau gleich – ACHTUNG: immer zwei Gleichheitszeichen!)\n\n3. BEISPIEL:\n   int score = 80;\n   if (score >= 50) {\n       System.out.println(\"Bestanden!\");\n   }\n   Da 80 größer als 50 ist, wird \"Bestanden!\" ausgegeben.",
+        "source": "Informatik für Einsteiger • Kontrollstrukturen"
+      },
+      "checklistItems": [
+        {
+          "id": "informatik-chk-b1",
+          "text": "Ich kenne den Aufbau einer if-Bedingung mit runden und geschweiften Klammern.",
+          "category": "Bedingungen"
+        },
+        {
+          "id": "informatik-chk-b2",
+          "text": "Ich weiß, dass man in Bedingungen zum Vergleichen == nutzt (nicht einfaches =).",
+          "category": "Vergleiche"
+        },
+        {
+          "id": "informatik-chk-b3",
+          "text": "Ich verstehe, dass der Codeblock { } nur ausgeführt wird, wenn die Bedingung wahr ist.",
+          "category": "Ablauf"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "informatik-q9",
+          "prompt": "1. Punktestand prüfen (Größer-Gleich >=)",
+          "context": "Gegeben ist die Variable score = 75. Wenn score >= 50 ist, soll der Text „Bestanden!“ auf der Konsole ausgegeben werden.",
+          "interactionType": "code",
+          "language": "java",
+          "initialCode": "public class Main {\n    public static void main(String[] args) {\n        int score = 75;\n\n        // Prüfe mit if, ob score >= 50 ist:\n        if (score >= 50) {\n            // Gib hier \"Bestanden!\" aus:\n            \n        }\n    }\n}",
+          "expectedOutput": "Bestanden!",
+          "correctAnswers": [
+            "Bestanden!"
+          ],
+          "placeholder": "Befehl im if-Block ergänzen...",
+          "hint": "Schreibe den Befehl System.out.println(...) mit dem Text für das Bestehen in die geschweiften Klammern { }.",
+          "sampleSolution": "public class Main {\n    public static void main(String[] args) {\n        int score = 75;\n        if (score >= 50) {\n            System.out.println(\"Bestanden!\");\n        }\n    }\n}"
+        },
+        {
+          "id": "informatik-q10",
+          "prompt": "2. PIN-Code vergleichen (Gleichheit mit ==)",
+          "context": "Gegeben ist die Variable pin = 1234. Wenn die PIN genau 1234 entspricht (pin == 1234), gib „Zugang gewaehrt!“ aus.",
+          "interactionType": "code",
+          "language": "java",
+          "initialCode": "public class Main {\n    public static void main(String[] args) {\n        int pin = 1234;\n\n        // Prüfe mit if, ob pin == 1234 ist:\n        if (pin == 1234) {\n            // Gib \"Zugang gewaehrt!\" aus:\n            \n        }\n    }\n}",
+          "expectedOutput": "Zugang gewaehrt!",
+          "correctAnswers": [
+            "Zugang gewaehrt!",
+            "Zugang gewährt!"
+          ],
+          "placeholder": "Ausgabe im if-Block ergänzen...",
+          "hint": "Schreibe bei erfüllter Bedingung den println-Befehl mit dem Zugangs-Text zwischen die geschweiften Klammern { }.",
+          "sampleSolution": "public class Main {\n    public static void main(String[] args) {\n        int pin = 1234;\n        if (pin == 1234) {\n            System.out.println(\"Zugang gewaehrt!\");\n        }\n    }\n}"
+        },
+        {
+          "id": "informatik-q11",
+          "prompt": "3. Eine if-Bedingung komplett selbst schreiben",
+          "context": "Gegeben ist die Variable alter = 16. Wenn alter >= 14 ist, gib den Text „Du darfst mitfahren!“ auf der Konsole aus.",
+          "interactionType": "code",
+          "language": "java",
+          "initialCode": "public class Main {\n    public static void main(String[] args) {\n        int alter = 16;\n\n        // Schreibe hier deine if-Bedingung und die Ausgabe:\n        \n    }\n}",
+          "expectedOutput": "Du darfst mitfahren!",
+          "correctAnswers": [
+            "Du darfst mitfahren!"
+          ],
+          "placeholder": "Vollständige if-Bedingung schreiben...",
+          "hint": "Schreibe zuerst if mit der Bedingung in runden Klammern und setze die Ausgabe dann in die geschweiften Klammern { }.",
+          "sampleSolution": "public class Main {\n    public static void main(String[] args) {\n        int alter = 16;\n        if (alter >= 14) {\n            System.out.println(\"Du darfst mitfahren!\");\n        }\n    }\n}"
+        }
+      ]
+    }
+  ]
+}

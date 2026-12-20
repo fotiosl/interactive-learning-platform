@@ -1,0 +1,853 @@
+{
+  "id": "satzglieder-modul-1",
+  "date": "01.01.2026",
+  "title": "Modul 1: Umstellprobe, Adverbiale Bestimmungen & die vier Fälle",
+  "description": "Schrittweiser Einstieg in die Satzglied-Analyse: Umstellprobe, Subjekt & Prädikat, Orts-, Zeit-, Art-und-Weise- sowie Grundangaben (alle 4 adverbialen Bestimmungen) und erste Fallbestimmungen.",
+  "tasks": [
+    {
+      "id": "satzglieder-24-11-t5",
+      "topicSlug": "deutsch-satzglieder-basis-und-ort",
+      "date": "01.01.2026",
+      "dateBadge": "Deutsch 1: Basis & Ort",
+      "title": "Deutsch: Umstellprobe, Subjekt & Prädikat und Ortsangaben",
+      "subject": "Deutsch",
+      "topic": "Deutsch: Satzglieder & Ortsangabe",
+      "description": "Festige zuerst die wichtigsten Grundlagen zu Satzgliedern: die Umstellprobe mit dem Verb an 2. Stelle, Subjekt und Prädikat sicher finden sowie Ortsangaben mit wo?, wohin? und woher? unterscheiden.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Satzglieder, Subjekt, Prädikat & Ortsangabe",
+        "content": "1. Die Umstellprobe:\n• Ein Satz besteht aus Satzgliedern. Wörter, die beim Umstellen zusammenbleiben, bilden ein Satzglied.\n• Goldene Regel im Aussagesatz: Das gebeugte Verb bleibt IMMER an 2. Stelle! Davor darf immer nur EIN Satzglied stehen.\n• Im Fragesatz ohne Fragewort rutscht das gebeugte Verb an die 1. Stelle.\n\n2. Subjekt & Prädikat:\n• Subjekt (Satzgegenstand): Du fragst mit „Wer oder was?“. Es zeigt, wer im Satz handelt.\n• Prädikat (Satzaussage): Du fragst mit „Was tut …?“ oder „Was geschieht?“. Es ist immer das Verb.\n\n3. Ortsangabe (adverbiale Bestimmung des Ortes) – 3 verschiedene Fragen!\n• wo? → Ort, an dem etwas ist (Beispiel: im Garten, im Schwimmbad).\n• wohin? → Richtung oder Ziel (Beispiel: in die Schule, nach Hause).\n• woher? → Herkunft oder Startpunkt (Beispiel: aus Griechenland, vom Fußballplatz)."
+      },
+      "inputQuestions": [
+        {
+          "id": "satzglieder-2411-sg-q1",
+          "interactionType": "choice",
+          "prompt": "Wie viele Satzglieder dürfen in einem deutschen Aussagesatz direkt vor dem gebeugten Verb stehen?",
+          "options": [
+            "Immer genau zwei Satzglieder",
+            "Immer genau ein Satzglied",
+            "Beliebig viele Satzglieder",
+            "Gar kein einziges Satzglied"
+          ],
+          "correctAnswers": [
+            "Immer genau ein Satzglied"
+          ],
+          "hint": "Denke an die Verb-Zweitstellung im Aussagesatz: Auf welchem Platz steht das gebeugte Verb immer?",
+          "sampleSolution": "Im deutschen Aussagesatz steht das gebeugte Verb an 2. Stelle – davor steht also immer genau ein Satzglied."
+        },
+        {
+          "id": "satzglieder-2411-sg-q2",
+          "interactionType": "sentence_builder",
+          "prompt": "Mache die Umstellprobe für einen Aussagesatz: Stelle die Zeitangabe ganz nach vorn und achte darauf, dass das Verb an 2. Stelle steht!",
+          "tiles": [
+            "eine castingshow",
+            "läuft",
+            "heute abend",
+            "im fernsehen"
+          ],
+          "correctAnswers": [
+            "heute abend läuft im fernsehen eine castingshow",
+            "heute abend läuft eine castingshow im fernsehen"
+          ],
+          "hint": "Setze zuerst die Zeitangabe an den Satzanfang und direkt danach das gebeugte Verb an die zweite Stelle.",
+          "sampleSolution": "Heute Abend läuft im Fernsehen eine Castingshow. (oder: Heute Abend läuft eine Castingshow im Fernsehen.)"
+        },
+        {
+          "id": "satzglieder-2411-sg-q3",
+          "interactionType": "sentence_builder",
+          "prompt": "Bilde aus diesen Satzgliedern einen Fragesatz (ohne Fragewort): „Mia geht mit dem Hund am Feld spazieren.“",
+          "tiles": [
+            "mit dem hund",
+            "spazieren",
+            "mia",
+            "am feld",
+            "geht"
+          ],
+          "correctAnswers": [
+            "geht mia mit dem hund am feld spazieren",
+            "geht mia am feld mit dem hund spazieren"
+          ],
+          "hint": "Im Fragesatz rutscht das gebeugte Verb ganz an Position 1, direkt dahinter folgt das Subjekt, und das zweite Verbteil steht ganz am Schluss.",
+          "sampleSolution": "Geht Mia mit dem Hund am Feld spazieren?"
+        },
+        {
+          "id": "satzglieder-2411-sg-q4",
+          "interactionType": "word_select",
+          "prompt": "Klicke im Satz genau auf das Subjekt (Frage: „Wer oder was?“).",
+          "words": [
+            "Kinder",
+            "gehen",
+            "morgens",
+            "in",
+            "ihre",
+            "Klasse"
+          ],
+          "correctAnswers": [
+            "Kinder"
+          ],
+          "placeholder": "Subjekt anklicken...",
+          "hint": "Frage laut: Wer oder was geht morgens dorthin? Verwechsle das handelnde Subjekt nicht mit der Ortsangabe am Ende.",
+          "sampleSolution": "Das Subjekt lautet: Kinder (Wer oder was geht in ihre Klasse? → Kinder)."
+        },
+        {
+          "id": "satzglieder-2411-sg-q5",
+          "interactionType": "word_select",
+          "prompt": "Klicke im Satz auf alle Wörter, die zusammen das vollständige Subjekt bilden.",
+          "words": [
+            "Die",
+            "Eltern",
+            "der",
+            "Kinder",
+            "warten",
+            "vor",
+            "dem",
+            "Tor"
+          ],
+          "correctAnswers": [
+            "Die Eltern der Kinder"
+          ],
+          "placeholder": "Subjekt anklicken...",
+          "hint": "Frage: Wer oder was wartet vor dem Tor? Alle Wörter vor dem Verb gehören hier als ein Satzglied zusammen.",
+          "sampleSolution": "Das vollständige Subjekt lautet: Die Eltern der Kinder."
+        },
+        {
+          "id": "satzglieder-2411-sg-q6",
+          "interactionType": "word_select",
+          "prompt": "Klicke im Satz genau auf das Prädikat (die Satzaussage).",
+          "words": [
+            "Sonja",
+            "sucht",
+            "heute",
+            "ihre",
+            "beste",
+            "Freundin",
+            "Lara"
+          ],
+          "correctAnswers": [
+            "sucht"
+          ],
+          "placeholder": "Prädikat anklicken...",
+          "hint": "Frage nach der Handlung: Was tut Sonja in diesem Satz?",
+          "sampleSolution": "Das Prädikat (Verb) lautet: sucht."
+        },
+        {
+          "id": "satzglieder-2411-sg-q7",
+          "interactionType": "choice",
+          "prompt": "„Ich gehe in die Schule.“ Welches Fragewort passt genau zur Ortsangabe „in die Schule“?",
+          "options": [
+            "Das Fragewort Wo?",
+            "Das Fragewort Woher?",
+            "Das Fragewort Wohin?",
+            "Das Fragewort Wann?"
+          ],
+          "correctAnswers": [
+            "Das Fragewort Wohin?"
+          ],
+          "hint": "Überlege, ob hier ein fester Ort, ein Ziel einer Bewegung oder ein Ausgangspunkt genannt wird.",
+          "sampleSolution": "Wohin gehe ich? → in die Schule (Bewegung auf ein Ziel zu)."
+        },
+        {
+          "id": "satzglieder-2411-sg-q8",
+          "interactionType": "choice",
+          "prompt": "„Meine Freundin kommt heute aus Griechenland zurück.“ Welches Fragewort passt genau zur Ortsangabe „aus Griechenland“?",
+          "options": [
+            "Das Fragewort Woher?",
+            "Das Fragewort Wohin?",
+            "Das Fragewort Wo?",
+            "Das Fragewort Wie?"
+          ],
+          "correctAnswers": [
+            "Das Fragewort Woher?"
+          ],
+          "hint": "Griechenland ist hier der Startpunkt, von dem die Freundin zurückkommt.",
+          "sampleSolution": "Woher kommt meine Freundin zurück? → aus Griechenland (Herkunft)."
+        },
+        {
+          "id": "satzglieder-2411-sg-q9",
+          "interactionType": "word_select",
+          "prompt": "Klicke im Satz auf die vollständige Ortsangabe, nach der man mit „Wo?“ fragt.",
+          "words": [
+            "Die",
+            "Geburtstagsfeier",
+            "findet",
+            "morgen",
+            "im",
+            "Garten",
+            "statt"
+          ],
+          "correctAnswers": [
+            "im Garten"
+          ],
+          "placeholder": "Ortsangabe anklicken...",
+          "hint": "Wähle sowohl das kleine Verhältniswort als auch das Nomen zusammen aus.",
+          "sampleSolution": "Wo findet die Geburtstagsfeier statt? → im Garten."
+        },
+        {
+          "id": "satzglieder-2411-sg-q10",
+          "interactionType": "choice",
+          "prompt": "„Mein Freund und ich kommen vom Fußballplatz und gehen nach Hause.“ Welche beiden Fragewörter passen der Reihe nach zu den zwei Ortsangaben?",
+          "options": [
+            "Zuerst Wo? und danach Woher?",
+            "Zuerst Wohin? und danach Wo?",
+            "Zuerst Wo? und danach Wohin?",
+            "Zuerst Woher? und danach Wohin?"
+          ],
+          "correctAnswers": [
+            "Zuerst Woher? und danach Wohin?"
+          ],
+          "hint": "Prüfe einzeln: Beim ersten Ort startet die Bewegung (vom Fußballplatz), beim zweiten Ort liegt das Ziel (nach Hause).",
+          "sampleSolution": "Woher kommen wir? → vom Fußballplatz. Wohin gehen wir? → nach Hause."
+        }
+      ]
+    },
+    {
+      "id": "satzglieder-24-11-t6",
+      "topicSlug": "deutsch-zeitangabe-und-art-und-weise",
+      "date": "01.01.2026",
+      "dateBadge": "Deutsch 2: Zeit & Art/Weise",
+      "title": "Deutsch: Zeitangaben & Angabe der Art und Weise",
+      "subject": "Deutsch",
+      "topic": "Deutsch: Zeit & Art und Weise",
+      "description": "Mach genau dort weiter, wo du aufgehört hast: Erfrage Zeitangaben mit wann?, wie lange? und wie oft? und begleite Kiron den Schurkenschreck bei der Angabe der Art und Weise (wie?).",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Zeitangabe & Angabe der Art und Weise",
+        "content": "1. Adverbiale Bestimmung der Zeit (Zeitangabe):\n• Fragewörter:\n  – wann? (Zeitpunkt: heute, morgen, nach dem Frühstück, samstags und sonntags)\n  – wie lange? (Zeitdauer: drei Stunden lang, zwanzig Minuten)\n  – wie oft? (Häufigkeit: dreimal, fünfmal, jeden Tag)\n• Wichtiger Profi-Tipp: Übernimm als Satzglied IMMER die genauen Wörter aus dem Satz – nicht mit eigenen Wörtern umschreiben!\n\n2. Adverbiale Bestimmung der Art und Weise:\n• Sie verrät dir, WIE etwas passiert oder getan wird.\n• Fragewörter: wie? und auf welche Art und Weise?\n• Beispiele: laut, pfeilschnell, ängstlich, verwirrt, leise pfeifend, hastig atmend."
+      },
+      "inputQuestions": [
+        {
+          "id": "satzglieder-2411-za-q1",
+          "interactionType": "word_select",
+          "prompt": "Klicke im Satz genau auf die Zeitangabe. Achte darauf, die genauen Wörter aus dem Satz auszuwählen!",
+          "words": [
+            "Samstags",
+            "und",
+            "sonntags",
+            "haben",
+            "wir",
+            "schulfrei"
+          ],
+          "correctAnswers": [
+            "Samstags und sonntags"
+          ],
+          "placeholder": "Zeitangabe anklicken...",
+          "hint": "Frage: Wann haben wir schulfrei? Alle Wörter vor dem Verb gehören zusammen zu dieser Zeitangabe.",
+          "sampleSolution": "Wann haben wir schulfrei? → Samstags und sonntags."
+        },
+        {
+          "id": "satzglieder-2411-za-q2",
+          "interactionType": "choice",
+          "prompt": "„Die Mathearbeit haben wir drei Stunden lang geschrieben.“ Mit welchem Fragewort erfragst du hier genau „drei Stunden lang“?",
+          "options": [
+            "Mit dem Fragewort Wie oft?",
+            "Mit dem Fragewort Wie lange?",
+            "Mit dem Fragewort Woher?",
+            "Mit dem Fragewort Warum?"
+          ],
+          "correctAnswers": [
+            "Mit dem Fragewort Wie lange?"
+          ],
+          "hint": "Überlege: Nennt dieser Satzteil einen einzelnen Zeitpunkt, eine Zeitdauer oder eine Häufigkeit?",
+          "sampleSolution": "Wie lange haben wir die Mathearbeit geschrieben? → drei Stunden lang (Zeitdauer)."
+        },
+        {
+          "id": "satzglieder-2411-za-q3",
+          "interactionType": "word_select",
+          "prompt": "Klicke im Satz auf die vollständige Zeitangabe (Frage nach der Dauer).",
+          "words": [
+            "Der",
+            "Regen",
+            "prasselte",
+            "zwei",
+            "Stunden",
+            "lang",
+            "aufs",
+            "Dach"
+          ],
+          "correctAnswers": [
+            "zwei Stunden lang"
+          ],
+          "placeholder": "Zeitangabe anklicken...",
+          "hint": "Frage: Wie lange prasselte der Regen aufs Dach? Wähle alle drei zusammengehörigen Wörter aus.",
+          "sampleSolution": "Wie lange prasselte der Regen aufs Dach? → zwei Stunden lang."
+        },
+        {
+          "id": "satzglieder-2411-za-q4",
+          "interactionType": "choice",
+          "prompt": "„Ich spielte das Spiel fünfmal.“ Welches Fragewort passt genau zur Zeitangabe „fünfmal“?",
+          "options": [
+            "Das Fragewort Wann?",
+            "Das Fragewort Wie lange?",
+            "Das Fragewort Wohin?",
+            "Das Fragewort Wie oft?"
+          ],
+          "correctAnswers": [
+            "Das Fragewort Wie oft?"
+          ],
+          "hint": "Das Wort verrät dir, wie häufig das Spiel gespielt wurde.",
+          "sampleSolution": "Wie oft spielte ich das Spiel? → fünfmal (Häufigkeit)."
+        },
+        {
+          "id": "satzglieder-2411-za-q5",
+          "interactionType": "word_select",
+          "prompt": "Klicke im Satz auf alle Wörter, die zusammen die Zeitangabe bilden.",
+          "words": [
+            "Nach",
+            "dem",
+            "Frühstück",
+            "mache",
+            "ich",
+            "mich",
+            "auf",
+            "den",
+            "Weg"
+          ],
+          "correctAnswers": [
+            "Nach dem Frühstück"
+          ],
+          "placeholder": "Zeitangabe anklicken...",
+          "hint": "Frage: Wann mache ich mich auf den Weg? Markiere das gesamte erste Satzglied vor dem Verb.",
+          "sampleSolution": "Wann mache ich mich auf den Weg? → Nach dem Frühstück."
+        },
+        {
+          "id": "satzglieder-2411-za-q6",
+          "interactionType": "choice",
+          "prompt": "Welche Wortgruppe enthält ausschließlich Zeitangaben (und keine Nomen oder Verben)?",
+          "options": [
+            "am Abend, gestern, dreimal, jetzt",
+            "am Abend, Sonne, gestern, lachen",
+            "heute, Haus, dreimal, vergleichen",
+            "jetzt, gehen, schulfrei, Sonne"
+          ],
+          "correctAnswers": [
+            "am Abend, gestern, dreimal, jetzt"
+          ],
+          "hint": "Prüfe bei jeder Gruppe, ob sich ein Ding (wie Sonne oder Haus) oder ein Verb (wie lachen oder gehen) eingeschlichen hat.",
+          "sampleSolution": "Nur ‚am Abend, gestern, dreimal, jetzt‘ besteht komplett aus Zeitangaben."
+        },
+        {
+          "id": "satzglieder-2411-za-q7",
+          "interactionType": "word_select",
+          "prompt": "Klicke im Satz aus der Kiron-Geschichte auf die Angabe der Art und Weise.",
+          "words": [
+            "Leise",
+            "pfeifend",
+            "ging",
+            "Kiron",
+            "die",
+            "Hauptstraße",
+            "entlang"
+          ],
+          "correctAnswers": [
+            "Leise pfeifend"
+          ],
+          "placeholder": "Art und Weise anklicken...",
+          "hint": "Frage: Wie oder auf welche Art und Weise ging Kiron die Hauptstraße entlang?",
+          "sampleSolution": "Wie ging Kiron die Hauptstraße entlang? → Leise pfeifend."
+        },
+        {
+          "id": "satzglieder-2411-za-q8",
+          "interactionType": "choice",
+          "prompt": "Welche Ergänzung ist eine passende Angabe der Art und Weise für den Satz „‚Hilfe!‘, japste der Mann ___.“?",
+          "options": [
+            "im großen Park",
+            "am späten Abend",
+            "hastig atmend",
+            "wegen der Kälte"
+          ],
+          "correctAnswers": [
+            "hastig atmend"
+          ],
+          "hint": "Teste jede Antwort mit der Frage „Wie japste der Mann?“. Nur eine beschreibt die Art und Weise statt Ort, Zeit oder Grund.",
+          "sampleSolution": "Wie japste der Mann? → hastig atmend (Art und Weise)."
+        },
+        {
+          "id": "satzglieder-2411-za-q9",
+          "interactionType": "word_select",
+          "prompt": "Klicke im Satz genau auf das Wort, das die Angabe der Art und Weise bildet.",
+          "words": [
+            "Plötzlich",
+            "flitzte",
+            "ein",
+            "Dackel",
+            "pfeilschnell",
+            "aus",
+            "der",
+            "Seitenstraße",
+            "heraus"
+          ],
+          "correctAnswers": [
+            "pfeilschnell"
+          ],
+          "placeholder": "Art und Weise anklicken...",
+          "hint": "Frage: Wie flitzte der Dackel aus der Seitenstraße heraus?",
+          "sampleSolution": "Wie flitzte der Dackel heraus? → pfeilschnell."
+        },
+        {
+          "id": "satzglieder-2411-za-q10",
+          "interactionType": "sentence_builder",
+          "prompt": "Baue aus den Satzgliedern einen richtigen Aussagesatz über Kiron (Verb an 2. Stelle!).",
+          "tiles": [
+            "verwirrt",
+            "dem weglaufenden mann",
+            "hinterher",
+            "sah",
+            "kiron"
+          ],
+          "correctAnswers": [
+            "kiron sah dem weglaufenden mann verwirrt hinterher",
+            "verwirrt sah kiron dem weglaufenden mann hinterher",
+            "dem weglaufenden mann sah kiron verwirrt hinterher"
+          ],
+          "hint": "Das gebeugte Verb gehört an die 2. Stelle und der abgetrennte Verbteil steht ganz am Satzende.",
+          "sampleSolution": "Kiron sah dem weglaufenden Mann verwirrt hinterher. (oder: Verwirrt sah Kiron dem weglaufenden Mann hinterher.)"
+        }
+      ]
+    },
+    {
+      "id": "satzglieder-24-11-t7",
+      "topicSlug": "deutsch-grund-und-adverbiale-mix",
+      "date": "01.01.2026",
+      "dateBadge": "Deutsch 3: Grund & 4er-Mix",
+      "title": "Deutsch: Angabe des Grundes & alle 4 adverbialen Bestimmungen",
+      "subject": "Deutsch",
+      "topic": "Deutsch: Grund & 4er-Mix",
+      "description": "Lerne die Angabe des Grundes (warum? weshalb? wieso?) kennen und übe, alle vier adverbialen Bestimmungen – Ort, Zeit, Art und Weise und Grund – sicher auseinanderzuhalten.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Die 4 adverbialen Bestimmungen auf einen Blick",
+        "content": "1. Adverbiale Bestimmung des Ortes:\n• Fragen: wo? / wohin? / woher?\n• Beispiele: auf dem Rasen, in der Küche, nach Griechenland, dort.\n\n2. Adverbiale Bestimmung der Zeit:\n• Fragen: wann? / wie lange? / wie oft?\n• Beispiele: heute, seit drei Stunden, mittags, dreimal, jetzt.\n\n3. Adverbiale Bestimmung der Art und Weise:\n• Fragen: wie? / auf welche Art und Weise?\n• Beispiele: geheimnisvoll, langsam, lachend, wütend, schnell.\n\n4. Adverbiale Bestimmung des Grundes:\n• Fragen: warum? / weshalb? / wieso?\n• Signalwörter: wegen …, aufgrund …, aus Angst, aus Mitleid, vor Hunger.\n• Beispiel: Aufgrund ihrer Krankheit bleibt Suse zu Hause."
+      },
+      "inputQuestions": [
+        {
+          "id": "satzglieder-2411-gm-q1",
+          "interactionType": "choice",
+          "prompt": "Mit welchen Fragewörtern erfragst du die adverbiale Bestimmung des Grundes?",
+          "options": [
+            "Mit Wo?, Wohin? oder Woher?",
+            "Mit Wann?, Wie lange? oder Wie oft?",
+            "Mit Warum?, Weshalb? oder Wieso?",
+            "Mit Wer?, Wessen? oder Wem?"
+          ],
+          "correctAnswers": [
+            "Mit Warum?, Weshalb? oder Wieso?"
+          ],
+          "hint": "Überlege, welche Frage du stellst, wenn du die Ursache für ein Ereignis wissen möchtest.",
+          "sampleSolution": "Nach der adverbialen Bestimmung des Grundes fragst du mit Warum?, Weshalb? oder Wieso?."
+        },
+        {
+          "id": "satzglieder-2411-gm-q2",
+          "interactionType": "word_select",
+          "prompt": "Klicke im Satz auf die vollständige adverbiale Bestimmung des Grundes.",
+          "words": [
+            "Aufgrund",
+            "ihrer",
+            "Krankheit",
+            "bleibt",
+            "Suse",
+            "heute",
+            "zu",
+            "Hause"
+          ],
+          "correctAnswers": [
+            "Aufgrund ihrer Krankheit"
+          ],
+          "placeholder": "Angabe des Grundes anklicken...",
+          "hint": "Frage: Warum bleibt Suse heute zu Hause? Markiere alle drei zusammengehörigen Wörter am Satzanfang.",
+          "sampleSolution": "Warum bleibt Suse zu Hause? → Aufgrund ihrer Krankheit."
+        },
+        {
+          "id": "satzglieder-2411-gm-q3",
+          "interactionType": "choice",
+          "prompt": "Welche Ergänzung ist eine passende Angabe des Grundes für den Satz „___ geht der Junge nachts noch zum Kühlschrank.“?",
+          "options": [
+            "Wegen seines großen Hungers",
+            "Ganz leise auf Zehenspitzen",
+            "Um genau zwei Uhr morgens",
+            "Direkt neben der Küchentür"
+          ],
+          "correctAnswers": [
+            "Wegen seines großen Hungers"
+          ],
+          "hint": "Suche die Antwort auf „Warum geht der Junge zum Kühlschrank?“ und achte auf typische Signalwörter für einen Grund.",
+          "sampleSolution": "Wegen seines großen Hungers beantwortet die Frage „Warum?“ und ist eine Angabe des Grundes."
+        },
+        {
+          "id": "satzglieder-2411-gm-q4",
+          "interactionType": "word_select",
+          "prompt": "Klicke im Satz genau auf die adverbiale Bestimmung des Grundes.",
+          "words": [
+            "Wegen",
+            "des",
+            "Regens",
+            "gehe",
+            "ich",
+            "jetzt",
+            "nicht",
+            "nach",
+            "draußen"
+          ],
+          "correctAnswers": [
+            "Wegen des Regens"
+          ],
+          "placeholder": "Angabe des Grundes anklicken...",
+          "hint": "Frage: Weshalb gehe ich jetzt nicht nach draußen? Achte auf das erste Satzglied vor dem Verb.",
+          "sampleSolution": "Weshalb gehe ich nicht nach draußen? → Wegen des Regens."
+        },
+        {
+          "id": "satzglieder-2411-gm-q5",
+          "interactionType": "choice",
+          "prompt": "Zu welcher Art von adverbialer Bestimmung gehört die Wortgruppe „aufgrund der Störung“?",
+          "options": [
+            "Adverbiale Bestimmung des Ortes",
+            "Adverbiale Bestimmung der Zeit",
+            "Adverbiale Bestimmung der Art und Weise",
+            "Adverbiale Bestimmung des Grundes"
+          ],
+          "correctAnswers": [
+            "Adverbiale Bestimmung des Grundes"
+          ],
+          "hint": "Mit welcher Frage passt die Antwort „aufgrund der Störung“ (zum Beispiel: „___ fällt der Zug aus?“)?",
+          "sampleSolution": "Warum fällt etwas aus? Aufgrund der Störung → adverbiale Bestimmung des Grundes."
+        },
+        {
+          "id": "satzglieder-2411-gm-q6",
+          "interactionType": "choice",
+          "prompt": "Zu welcher Art von adverbialer Bestimmung gehört „geheimnisvoll“ im Satz „Der Zauberer sieht geheimnisvoll ins Publikum.“?",
+          "options": [
+            "Adverbiale Bestimmung des Ortes",
+            "Adverbiale Bestimmung der Art und Weise",
+            "Adverbiale Bestimmung der Zeit",
+            "Adverbiale Bestimmung des Grundes"
+          ],
+          "correctAnswers": [
+            "Adverbiale Bestimmung der Art und Weise"
+          ],
+          "hint": "Stelle die passende Frage zum Verb „sieht“: Wo, wann, wie oder warum sieht der Zauberer ins Publikum?",
+          "sampleSolution": "Wie sieht der Zauberer ins Publikum? → geheimnisvoll (Art und Weise)."
+        },
+        {
+          "id": "satzglieder-2411-gm-q7",
+          "interactionType": "word_select",
+          "prompt": "Klicke im Satz genau auf die Ortsangabe (lass dich von der Zeitangabe am Anfang nicht ablenken!).",
+          "words": [
+            "Seit",
+            "drei",
+            "Stunden",
+            "spielt",
+            "der",
+            "Tausendfüßler",
+            "auf",
+            "dem",
+            "Rasen",
+            "Fußball"
+          ],
+          "correctAnswers": [
+            "auf dem Rasen"
+          ],
+          "placeholder": "Ortsangabe anklicken...",
+          "hint": "Frage genau mit Wo?: Wo spielt der Tausendfüßler Fußball?",
+          "sampleSolution": "Wo spielt der Tausendfüßler Fußball? → auf dem Rasen."
+        },
+        {
+          "id": "satzglieder-2411-gm-q8",
+          "interactionType": "choice",
+          "prompt": "Zu welcher Art von adverbialer Bestimmung gehört „aus Mitleid“ im Satz „Aus Mitleid leiht sie ihm ihren Schirm.“?",
+          "options": [
+            "Adverbiale Bestimmung des Grundes",
+            "Adverbiale Bestimmung des Ortes",
+            "Adverbiale Bestimmung der Zeit",
+            "Adverbiale Bestimmung der Art und Weise"
+          ],
+          "correctAnswers": [
+            "Adverbiale Bestimmung des Grundes"
+          ],
+          "hint": "Frage dich: Nennt „aus Mitleid“ den Ort, die Zeit, die Art oder die Ursache dafür, dass sie ihm den Schirm leiht?",
+          "sampleSolution": "Warum leiht sie ihm den Schirm? → Aus Mitleid (adverbiale Bestimmung des Grundes)."
+        },
+        {
+          "id": "satzglieder-2411-gm-q9",
+          "interactionType": "word_select",
+          "prompt": "Klicke im Satz genau auf die Angabe der Art und Weise (es stecken noch Grund und Ort im Satz!).",
+          "words": [
+            "Wegen",
+            "meines",
+            "Hungers",
+            "laufe",
+            "ich",
+            "schnell",
+            "nach",
+            "Hause"
+          ],
+          "correctAnswers": [
+            "schnell"
+          ],
+          "placeholder": "Art und Weise anklicken...",
+          "hint": "Frage gezielt mit Wie?: Wie laufe ich nach Hause?",
+          "sampleSolution": "Wie laufe ich nach Hause? → schnell (Art und Weise)."
+        },
+        {
+          "id": "satzglieder-2411-gm-q10",
+          "interactionType": "sentence_builder",
+          "prompt": "Setze alle Satzglieder zu einem richtigen Aussagesatz mit Grund-, Zeit- und Ortsangabe zusammen!",
+          "tiles": [
+            "bleibe ich",
+            "heute",
+            "im kinderzimmer",
+            "wegen des sturms"
+          ],
+          "correctAnswers": [
+            "wegen des sturms bleibe ich heute im kinderzimmer",
+            "heute bleibe ich wegen des sturms im kinderzimmer",
+            "im kinderzimmer bleibe ich heute wegen des sturms",
+            "wegen des sturms bleibe ich im kinderzimmer heute",
+            "heute bleibe ich im kinderzimmer wegen des sturms",
+            "im kinderzimmer bleibe ich wegen des sturms heute"
+          ],
+          "hint": "Stelle genau eine der drei Angaben vor „bleibe ich“ und ordne die anderen beiden dahinter an.",
+          "sampleSolution": "Wegen des Sturms bleibe ich heute im Kinderzimmer."
+        }
+      ]
+    },
+    {
+      "id": "satzglieder-24-11-t8",
+      "topicSlug": "deutsch-vier-faelle-und-detektivcheck",
+      "date": "01.01.2026",
+      "dateBadge": "Deutsch 4: 4 Fälle & Unfall",
+      "title": "Deutsch: Die vier Fälle & Satzglied-Detektiv ‚Der Unfall‘",
+      "subject": "Deutsch",
+      "topic": "Deutsch: 4 Fälle & Detektiv-Check",
+      "description": "Trainiere die vier Fälle (Nominativ, Genitiv, Dativ, Akkusativ) und löse am Ende echte Detektiv- und Polizeifragen zu allen Satzgliedern.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Die vier Fälle (Kasus) sicher unterscheiden",
+        "content": "Ein Nomen (mit seinem Begleiter) kann im Satz in vier verschiedenen Fällen stehen:\n\n• 1. Fall – Nominativ: Frage „Wer oder was?“ (= das Subjekt!)\n  Beispiel: Das Mädchen gibt dem Jungen das Beweisstück des Falles.\n• 2. Fall – Genitiv: Frage „Wessen?“\n  Beispiel: des Falles, des Diebstahls, der Sache.\n• 3. Fall – Dativ: Frage „Wem?“\n  Beispiel: dem Jungen, dem Spieler, seinem Freund, der Frau.\n• 4. Fall – Akkusativ: Frage „Wen oder was?“\n  Beispiel: das Beweisstück, die rote Karte, ihre Jacke.\n\nProfi-Trick gegen Verwechslungen (1. Fall vs. 4. Fall):\nSuche IMMER zuerst das Subjekt (Wer handelt? = 1. Fall). Das andere „Wen oder was?“-Nomen ist dann der 4. Fall (Akkusativ)!"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-jb-de-1",
+          "text": "Bei der Umstellprobe achte ich im Aussagesatz darauf, dass das Verb an 2. Stelle bleibt.",
+          "category": "Umstellprobe"
+        },
+        {
+          "id": "chk-jb-de-2",
+          "text": "Bei Ortsangaben unterscheide ich genau zwischen wo?, wohin? und woher?.",
+          "category": "Ortsangabe"
+        },
+        {
+          "id": "chk-jb-de-3",
+          "text": "Bei Zeitangaben übernehme ich genau die Wörter aus dem Satz (wann?, wie lange?, wie oft?).",
+          "category": "Zeitangabe"
+        },
+        {
+          "id": "chk-jb-de-4",
+          "text": "Ich kann Ort, Zeit, Art und Weise und Grund über ihre Fragewörter sicher auseinanderhalten.",
+          "category": "Adverbiale"
+        },
+        {
+          "id": "chk-jb-de-5",
+          "text": "Ich kenne alle vier Fall-Fragen: Wer/Was (1.), Wessen (2.), Wem (3.), Wen/Was (4.).",
+          "category": "Vier Fälle"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "satzglieder-2411-vf-q1",
+          "interactionType": "choice",
+          "prompt": "Welches Fragewort gehört genau zum 3. Fall (Dativ)?",
+          "options": [
+            "Das Fragewort Wessen?",
+            "Das Fragewort Wem?",
+            "Das Fragewort Wer oder was?",
+            "Das Fragewort Wen oder was?"
+          ],
+          "correctAnswers": [
+            "Das Fragewort Wem?"
+          ],
+          "hint": "Teste es an einem kurzen Beispielsatz wie „Das Auto gehört der Frau“: Wie fragst du nach „der Frau“?",
+          "sampleSolution": "Nach dem 3. Fall (Dativ) fragst du immer mit Wem?."
+        },
+        {
+          "id": "satzglieder-2411-vf-q2",
+          "interactionType": "choice",
+          "prompt": "Welcher Fall wird mit dem Fragewort „Wessen?“ erfragt?",
+          "options": [
+            "Der 1. Fall (Nominativ)",
+            "Der 3. Fall (Dativ)",
+            "Der 4. Fall (Akkusativ)",
+            "Der 2. Fall (Genitiv)"
+          ],
+          "correctAnswers": [
+            "Der 2. Fall (Genitiv)"
+          ],
+          "hint": "Zähle die vier Fälle der Reihe nach durch: Wer/Was, Wessen, Wem, Wen/Was.",
+          "sampleSolution": "Mit Wessen? fragst du nach dem 2. Fall (Genitiv)."
+        },
+        {
+          "id": "satzglieder-2411-vf-q3",
+          "interactionType": "word_select",
+          "prompt": "Klicke im Satz genau auf die Ergänzung im 3. Fall (Dativ – Frage: „Wem?“).",
+          "words": [
+            "Der",
+            "Schiedsrichter",
+            "zeigt",
+            "dem",
+            "Spieler",
+            "die",
+            "rote",
+            "Karte"
+          ],
+          "correctAnswers": [
+            "dem Spieler"
+          ],
+          "placeholder": "3. Fall (Dativ) anklicken...",
+          "hint": "Frage laut: Wem zeigt der Schiedsrichter die rote Karte? Wähle Artikel und Nomen zusammen.",
+          "sampleSolution": "Wem zeigt der Schiedsrichter die rote Karte? → dem Spieler (3. Fall / Dativ)."
+        },
+        {
+          "id": "satzglieder-2411-vf-q4",
+          "interactionType": "word_select",
+          "prompt": "Klicke im Satz genau auf die Ergänzung im 4. Fall (Akkusativ – Frage: „Wen oder was?“).",
+          "words": [
+            "Laureen",
+            "zieht",
+            "im",
+            "Flur",
+            "ihre",
+            "warme",
+            "Jacke",
+            "aus"
+          ],
+          "correctAnswers": [
+            "ihre warme Jacke"
+          ],
+          "placeholder": "4. Fall (Akkusativ) anklicken...",
+          "hint": "Laureen ist das Subjekt (1. Fall). Frage jetzt: Wen oder was zieht Laureen aus?",
+          "sampleSolution": "Wen oder was zieht Laureen aus? → ihre warme Jacke (4. Fall / Akkusativ)."
+        },
+        {
+          "id": "satzglieder-2411-vf-q5",
+          "interactionType": "word_select",
+          "prompt": "Klicke im Satz genau auf die Ergänzung im 2. Fall (Genitiv – Frage: „Wessen?“).",
+          "words": [
+            "Der",
+            "König",
+            "beschuldigte",
+            "die",
+            "Prinzessin",
+            "des",
+            "Diebstahls"
+          ],
+          "correctAnswers": [
+            "des Diebstahls"
+          ],
+          "placeholder": "2. Fall (Genitiv) anklicken...",
+          "hint": "Frage: Wessen beschuldigte der König die Prinzessin? Klicke Begleiter und Nomen zusammen an.",
+          "sampleSolution": "Wessen beschuldigte der König die Prinzessin? → des Diebstahls (2. Fall / Genitiv)."
+        },
+        {
+          "id": "satzglieder-2411-vf-q6",
+          "interactionType": "word_select",
+          "prompt": "Klicke im Satz auf das Satzglied im 3. Fall (Dativ – Frage: „Wem?“).",
+          "words": [
+            "Der",
+            "Junge",
+            "gibt",
+            "seinem",
+            "Freund",
+            "den",
+            "Radiergummi",
+            "zurück"
+          ],
+          "correctAnswers": [
+            "seinem Freund"
+          ],
+          "placeholder": "3. Fall (Dativ) anklicken...",
+          "hint": "Frage: Wem gibt der Junge den Radiergummi zurück?",
+          "sampleSolution": "Wem gibt der Junge den Radiergummi zurück? → seinem Freund (3. Fall / Dativ)."
+        },
+        {
+          "id": "satzglieder-2411-vf-q7",
+          "interactionType": "word_select",
+          "prompt": "Detektiv-Check ‚Der Unfall‘: Klicke im Satz auf die Ortsangabe, die die Polizeifrage „Wo warst du?“ beantwortet.",
+          "words": [
+            "Du",
+            "stehst",
+            "auf",
+            "dem",
+            "Bürgersteig",
+            "und",
+            "beobachtest",
+            "den",
+            "Wagen"
+          ],
+          "correctAnswers": [
+            "auf dem Bürgersteig"
+          ],
+          "placeholder": "Ortsangabe anklicken...",
+          "hint": "Wähle alle drei Wörter, die genau den Standort der beobachtenden Person nennen.",
+          "sampleSolution": "Wo stehst du? → auf dem Bürgersteig (adverbiale Bestimmung des Ortes)."
+        },
+        {
+          "id": "satzglieder-2411-vf-q8",
+          "interactionType": "choice",
+          "prompt": "Detektiv-Check ‚Der Unfall‘: „Der weiße Wagen brettert ungebremst über die rote Ampel.“ Welches Satzglied ist „ungebremst“?",
+          "options": [
+            "Adverbiale Bestimmung der Art und Weise",
+            "Adverbiale Bestimmung des Grundes",
+            "Adverbiale Bestimmung des Ortes",
+            "Adverbiale Bestimmung der Zeit"
+          ],
+          "correctAnswers": [
+            "Adverbiale Bestimmung der Art und Weise"
+          ],
+          "hint": "Überlege, welche Polizeifrage genau zu „ungebremst“ führt: Wo, wann, wie oder warum fuhr der Wagen über die Ampel?",
+          "sampleSolution": "Wie fuhr der Wagen über die rote Ampel? → ungebremst (adverbiale Bestimmung der Art und Weise)."
+        },
+        {
+          "id": "satzglieder-2411-vf-q9",
+          "interactionType": "word_select",
+          "prompt": "Detektiv-Check ‚Der Unfall‘: Klicke im Satz genau auf die Ortsangabe, die die Frage „Woher kam der zweite Wagen?“ beantwortet.",
+          "words": [
+            "Ein",
+            "zweites",
+            "Auto",
+            "kommt",
+            "aus",
+            "der",
+            "Luisenstraße",
+            "auf",
+            "die",
+            "Kreuzung"
+          ],
+          "correctAnswers": [
+            "aus der Luisenstraße"
+          ],
+          "placeholder": "Ortsangabe anklicken...",
+          "hint": "Achte genau auf die Herkunft (Woher?): Welche drei Wörter nennen die Straße, aus der das Auto herauskam?",
+          "sampleSolution": "Woher kommt das zweite Auto? → aus der Luisenstraße (adverbiale Bestimmung des Ortes)."
+        },
+        {
+          "id": "satzglieder-2411-vf-q10",
+          "interactionType": "choice",
+          "prompt": "Detektiv-Check ‚Der Unfall‘: „Aufgrund mangelnder Ausweichmöglichkeiten ist der Fahrer gegen eine Laterne gekracht.“ Welches Satzglied ist „Aufgrund mangelnder Ausweichmöglichkeiten“?",
+          "options": [
+            "Adverbiale Bestimmung der Zeit",
+            "Adverbiale Bestimmung der Art und Weise",
+            "Adverbiale Bestimmung des Grundes",
+            "Adverbiale Bestimmung des Ortes"
+          ],
+          "correctAnswers": [
+            "Adverbiale Bestimmung des Grundes"
+          ],
+          "hint": "Schau auf das Signalwort am Satzanfang: Es erklärt, warum der Fahrer gegen die Laterne gekracht ist.",
+          "sampleSolution": "Warum ist der Fahrer gegen die Laterne gekracht? → Aufgrund mangelnder Ausweichmöglichkeiten (Angabe des Grundes)."
+        }
+      ]
+    }
+  ]
+}

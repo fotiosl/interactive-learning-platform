@@ -1,0 +1,847 @@
+{
+  "id": "zahlenraum-modul-5",
+  "date": "05.01.2026",
+  "title": "Modul 5: Generalprobe 10.000er-Raum, Runden, Rechenwege & Geodreieck",
+  "description": "40 gemischte Übungsaufgaben zu Zahlen bis 10.000 (Bündeln, Zahlwörter), Nachbarzahlen und Zahlenstrahl, Rechenwegen mit Punkt vor Strich, Geometrie mit dem Geodreieck sowie Textaufgaben.",
+  "tasks": [
+    {
+      "id": "zahlenraum-mathe-zahlenraum-10000-final",
+      "topicSlug": "zahlenraum-10000-final",
+      "date": "05.01.2026",
+      "title": "Zahlen bis 10.000: Stellenwerte, Bündeln und Zahlwörter",
+      "subject": "Mathematik",
+      "topic": "Zahlenraum bis 10.000",
+      "dateBadge": "Zahlenraum bis 10.000",
+      "description": "Übe Stellenwerte (T, H, Z, E), Zehner und Hunderter bündeln, die Null als Platzhalter, Plättchenrätsel und Zahlwörter.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Merkbox: Zahlen bis 10.000 und Stellenwerttafel",
+        "content": "Jede vierstellige Zahl setzt sich aus festen Stellenwerten zusammen:\n\n• T (Tausender): 1 Tausender = 1000\n• H (Hunderter): 1 Hunderter = 100\n• Z (Zehner): 1 Zehner = 10\n• E (Einer): 1 Einer = 1\n\n1. Das Zehnersystem & Bündeln:\n   Immer 10 Einheiten einer kleineren Stelle ergeben 1 Einheit der nächstgrößeren Stelle:\n   • 10 Einer = 1 Zehner\n   • 10 Zehner = 1 Hunderter\n   • 10 Hunderter = 1 Tausender\n\n2. Die Null als wichtiger Platzhalter:\n   Kommt ein Stellenwert in einer Zahl nicht vor, schreiben wir an dieser Stelle eine 0.\n   Beispiel: 9 Tausender, 4 Hunderter und 7 Einer heißen nicht 947, sondern 9407!\n\n3. Tauschen und Entbündeln:\n   • 80 Zehner entsprechen genau 8 Hundertern (denn 80 · 10 = 800).\n   • 40 Hunderter entsprechen genau 4 Tausendern (denn 40 · 100 = 4000).",
+        "source": "Mathematik • Zahlenraum bis 10.000"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-zr-f1",
+          "text": "Ich kenne die Spalten T, H, Z und E in der Stellenwerttafel.",
+          "category": "Stellenwerte"
+        },
+        {
+          "id": "chk-zr-f2",
+          "text": "Ich schreibe eine 0 hin, wenn ein Stellenwert leer ist.",
+          "category": "Null-Trick"
+        },
+        {
+          "id": "chk-zr-f3",
+          "text": "Ich tausche Zehner, Hunderter und Tausender sicher um.",
+          "category": "Bündeln"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "zr-f1",
+          "prompt": "Welche vierstellige Zahl besteht aus 9 Tausendern, 4 Hundertern und 7 Einern (ohne Zehner)?",
+          "context": "Trage die Ziffern im Kopf in T – H – Z – E ein.",
+          "interactionType": "choice",
+          "options": [
+            "Die gesuchte Zahl lautet 9470",
+            "Die gesuchte Zahl lautet 9407",
+            "Die gesuchte Zahl lautet 9047",
+            "Die gesuchte Zahl lautet 9740"
+          ],
+          "correctAnswers": [
+            "Die gesuchte Zahl lautet 9407"
+          ],
+          "placeholder": "Passende Zahl auswählen...",
+          "hint": "Achtung: Zehner gibt es keine – dort steht eine 0 als Platzhalter.",
+          "sampleSolution": "Die gesuchte Zahl lautet 9407"
+        },
+        {
+          "id": "zr-f2",
+          "prompt": "Schreibe das Zahlwort als Zahl in Ziffern: achttausendsiebenhundertdrei",
+          "context": "Schreibe die Zahl als Ziffern.",
+          "interactionType": "input",
+          "placeholder": "Zahl in Ziffern eingeben...",
+          "correctAnswers": [
+            "8703",
+            "8.703",
+            "8 703"
+          ],
+          "hint": "Gehe von links nach rechts durch: Tausender, Hunderter, Zehner, Einer.",
+          "sampleSolution": "8703"
+        },
+        {
+          "id": "zr-f3",
+          "prompt": "Wie viele Tausender erhält man, wenn man 80 Hunderterplatten bündelt?",
+          "context": "Immer 10 Hunderter ergeben zusammen 1 Tausender.",
+          "interactionType": "choice",
+          "options": [
+            "Man erhält genau 80 Tausender",
+            "Man erhält genau 18 Tausender",
+            "Man erhält genau 8 Tausender",
+            "Man erhält genau 800 Tausender"
+          ],
+          "correctAnswers": [
+            "Man erhält genau 8 Tausender"
+          ],
+          "placeholder": "Passende Menge auswählen...",
+          "hint": "Immer 10 Hunderter ergeben 1 Tausender. Teile die Hunderteranzahl durch 10.",
+          "sampleSolution": "Man erhält genau 8 Tausender"
+        },
+        {
+          "id": "zr-f4",
+          "prompt": "Welche vierstellige Zahl ergibt sich aus: 6 T + 2 E + 5 Z + 0 H?",
+          "context": "Sortiere zuerst T, H, Z, E.",
+          "interactionType": "input",
+          "placeholder": "Zahl eingeben...",
+          "correctAnswers": [
+            "6052",
+            "6.052",
+            "6 052"
+          ],
+          "hint": "Bringe die Buchstaben in die Reihenfolge T – H – Z – E.",
+          "sampleSolution": "6052"
+        },
+        {
+          "id": "zr-f5",
+          "prompt": "In einer Stellenwerttafel liegen insgesamt genau 5 Plättchen. Welche der folgenden Zahlen kann damit gelegt worden sein?",
+          "context": "Jedes Plättchen steht für 1 – alle Ziffern zusammen müssen 5 ergeben.",
+          "interactionType": "choice",
+          "options": [
+            "Die gelegte Zahl lautet 3200",
+            "Die gelegte Zahl lautet 2011",
+            "Die gelegte Zahl lautet 4101",
+            "Die gelegte Zahl lautet 5100"
+          ],
+          "correctAnswers": [
+            "Die gelegte Zahl lautet 3200"
+          ],
+          "placeholder": "Passende Zahl auswählen...",
+          "hint": "Zähle bei jeder Zahl alle einzelnen Ziffern zusammen – nur eine Zahl ergibt 5.",
+          "sampleSolution": "Die gelegte Zahl lautet 3200 (3 + 2 + 0 + 0 = 5)"
+        },
+        {
+          "id": "zr-f6",
+          "prompt": "Zahlenrätsel: Meine Zahl hat 4 Tausender, 6 Hunderter, halb so viele Zehner wie Hunderter und 1 Einer. Wie heißt die Zahl?",
+          "context": "Lies Hinweis für Hinweis und trage T, H, Z, E ein.",
+          "interactionType": "input",
+          "placeholder": "Zahl eingeben...",
+          "correctAnswers": [
+            "4631",
+            "4.631",
+            "4 631"
+          ],
+          "hint": "Bestimme zuerst die Hälfte von 6 für die Zehner und baue dann die ganze Zahl.",
+          "sampleSolution": "4631"
+        },
+        {
+          "id": "zr-f7",
+          "prompt": "Welches Vergleichszeichen gehört zwischen die beiden Zahlen: 6802 ___ 6820?",
+          "context": "Welches Zeichen (<, > oder =) gehört dazwischen?",
+          "interactionType": "choice",
+          "options": [
+            "Es gehört das Kreuzungszeichen hinein",
+            "Es gehört das Zeichen Größer-als hinein",
+            "Es gehört das Gleichheitszeichen hinein",
+            "Es gehört das Zeichen Kleiner-als hinein"
+          ],
+          "correctAnswers": [
+            "Es gehört das Zeichen Kleiner-als hinein"
+          ],
+          "placeholder": "Passendes Zeichen auswählen...",
+          "hint": "Vergleiche von links nach rechts: Tausender und Hunderter sind gleich, schau auf die Zehner!",
+          "sampleSolution": "Es gehört das Zeichen Kleiner-als hinein"
+        },
+        {
+          "id": "zr-f8",
+          "prompt": "Bringe die Bausteine in die richtige Reihenfolge, um den mathematischen Merksatz zu bilden:",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "einen zehner",
+            "zehn einer",
+            "ergeben immer"
+          ],
+          "correctAnswers": [
+            "zehn einer ergeben immer einen zehner",
+            "immer ergeben zehn einer einen zehner",
+            "einen zehner ergeben immer zehn einer"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Zähle die kleineren Teile zuerst auf: Wie viele Einer machen einen Zehner?",
+          "sampleSolution": "zehn einer ergeben immer einen zehner"
+        }
+      ]
+    },
+    {
+      "id": "zahlenraum-mathe-nachbarzahlen-final",
+      "topicSlug": "nachbarzahlen-final",
+      "date": "05.01.2026",
+      "title": "Nachbarzahlen, Runden und Zahlenstrahl",
+      "subject": "Mathematik",
+      "topic": "Nachbarzahlen & Runden bis 10.000",
+      "dateBadge": "Nachbarzahlen & Runden bis 10.000",
+      "description": "Bestimme sicher Vorgänger (V), Nachfolger (N), Nachbarzehner (NZ), Nachbarhunderter (NH), Nachbartausender (NT) und runde Zahlen richtig.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Merkbox: Nachbarzahlen und Runden",
+        "content": "1. Vorgänger & Nachfolger:\n• V (Vorgänger): Genau um 1 kleiner (Zahl - 1).\n• N (Nachfolger): Genau um 1 größer (Zahl + 1).\n• Achtung beim Tausendersprung: Der Vorgänger von 8000 ist 7999!\n\n2. Glatte Nachbarn:\n• NZ (Nachbarzehner): Endziffer 0 (z. B. bei 6427: kleinerer NZ = 6420, größerer NZ = 6430).\n• NH (Nachbarhunderter): Endziffern 00 (z. B. bei 5834: kleinerer NH = 5800, größerer NH = 5900).\n• NT (Nachbartausender): Endziffern 000 (z. B. bei 7380: kleinerer NT = 7000, größerer NT = 8000).\n\n3. Die Rundungsregeln:\n• Wir betrachten immer die Stelle rechts neben der Rundungsstelle.\n• 0, 1, 2, 3, 4: Es wird abgerundet.\n• 5, 6, 7, 8, 9: Es wird aufgerundet.",
+        "source": "Mathematik • Nachbarzahlen & Runden"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-nb-f1",
+          "text": "Ich finde Vorgänger (-1) und Nachfolger (+1) auch bei großen Zahlen.",
+          "category": "V und N"
+        },
+        {
+          "id": "chk-nb-f2",
+          "text": "Ich finde Nachbarzehner, Nachbarhunderter und Nachbartausender sicher.",
+          "category": "Nachbarn"
+        },
+        {
+          "id": "chk-nb-f3",
+          "text": "Ich wende die Rundungsregel (bei 0-4 abrunden, bei 5-9 aufrunden) sicher an.",
+          "category": "Runden"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "nb-f1",
+          "prompt": "Wie heißt der Vorgänger (V) der Zahl 8000?",
+          "context": "Welche Zahl steht direkt vor 8000?",
+          "interactionType": "input",
+          "placeholder": "Zahl eingeben...",
+          "correctAnswers": [
+            "7999",
+            "7.999",
+            "7 999"
+          ],
+          "hint": "Ziehe 1 ab – du rutschst von 8000 einen Schritt nach unten in den Siebentausender-Bereich.",
+          "sampleSolution": "7999"
+        },
+        {
+          "id": "nb-f2",
+          "prompt": "Wie heißt der Nachfolger (N) der Zahl 3599?",
+          "context": "Welche Zahl kommt direkt nach 3599?",
+          "interactionType": "input",
+          "placeholder": "Zahl eingeben...",
+          "correctAnswers": [
+            "3600",
+            "3.600",
+            "3 600"
+          ],
+          "hint": "Zähle genau 1 dazu und beachte den Sprung zum nächsten vollen Hunderter.",
+          "sampleSolution": "3600"
+        },
+        {
+          "id": "nb-f3",
+          "prompt": "Welcher ist der größere Nachbarzehner (NZ) der Zahl 6427?",
+          "context": "Suche den nächsten vollen Zehner über der Zahl.",
+          "interactionType": "choice",
+          "options": [
+            "Der größere Nachbarzehner ist 6420",
+            "Der größere Nachbarzehner ist 6430",
+            "Der größere Nachbarzehner ist 6500",
+            "Der größere Nachbarzehner ist 6400"
+          ],
+          "correctAnswers": [
+            "Der größere Nachbarzehner ist 6430"
+          ],
+          "placeholder": "Passenden Zehner auswählen...",
+          "hint": "Schau auf die letzten beiden Ziffern und geh weiter nach oben bis zur nächsten Null.",
+          "sampleSolution": "Der größere Nachbarzehner ist 6430"
+        },
+        {
+          "id": "nb-f4",
+          "prompt": "Wie heißt der kleinere Nachbarhunderter (NH) der Zahl 5834?",
+          "context": "Suche den vollen Hunderter direkt vor dieser Zahl.",
+          "interactionType": "input",
+          "placeholder": "Zahl eingeben...",
+          "correctAnswers": [
+            "5800",
+            "5.800",
+            "5 800"
+          ],
+          "hint": "Welcher glatte Hunderter (mit 00 hinten) liegt direkt vor 5834?",
+          "sampleSolution": "5800"
+        },
+        {
+          "id": "nb-f5",
+          "prompt": "Zwischen welchen beiden Nachbartausendern (NT) liegt die Zahl 7380?",
+          "context": "Zwischen welchen zwei glatten Tausendern liegt die Zahl?",
+          "interactionType": "choice",
+          "options": [
+            "Zwischen 6000 und 7000 liegt sie",
+            "Zwischen 7300 und 7400 liegt sie",
+            "Zwischen 7000 und 8000 liegt sie",
+            "Zwischen 7000 und 9000 liegt sie"
+          ],
+          "correctAnswers": [
+            "Zwischen 7000 und 8000 liegt sie"
+          ],
+          "placeholder": "Passende Tausender auswählen...",
+          "hint": "Schau auf die vorderste Ziffer (7 Tausender) und den Tausender direkt danach.",
+          "sampleSolution": "Zwischen 7000 und 8000 liegt sie"
+        },
+        {
+          "id": "nb-f6",
+          "prompt": "Auf welchen vollen Hunderter wird die Zahl 4652 gerundet?",
+          "context": "Schau auf die Zehnerstelle: aufrunden oder abrunden?",
+          "interactionType": "choice",
+          "options": [
+            "Sie wird auf 4700 aufgerundet",
+            "Sie wird auf 4600 abgerundet",
+            "Sie wird auf 4650 aufgerundet",
+            "Sie wird auf 5000 aufgerundet"
+          ],
+          "correctAnswers": [
+            "Sie wird auf 4700 aufgerundet"
+          ],
+          "placeholder": "Gerundete Zahl auswählen...",
+          "hint": "Schau auf die Zehnerziffer (5): Bei 5 bis 9 rundet man immer auf!",
+          "sampleSolution": "Sie wird auf 4700 aufgerundet"
+        },
+        {
+          "id": "nb-f7",
+          "prompt": "Runde die Zahl 8295 auf den nächsten vollen Tausender (NT).",
+          "context": "Für volle Tausender schaust du auf die Hunderterstelle.",
+          "interactionType": "input",
+          "placeholder": "Gerundete Zahl eingeben...",
+          "correctAnswers": [
+            "8000",
+            "8.000",
+            "8 000"
+          ],
+          "hint": "Die Hunderterziffer ist 2: Bei 0, 1, 2, 3 oder 4 wird abgerundet.",
+          "sampleSolution": "8000"
+        },
+        {
+          "id": "nb-f8",
+          "prompt": "Bringe die Bausteine in die richtige Reihenfolge, um die Rundungsregel zu formulieren:",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "wird immer",
+            "abgerundet",
+            "bei den ziffern null bis vier"
+          ],
+          "correctAnswers": [
+            "bei den ziffern null bis vier wird immer abgerundet",
+            "abgerundet wird immer bei den ziffern null bis vier",
+            "bei den ziffern null bis vier wird abgerundet immer"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle die Regel als „Wenn-dann“-Aussage über die kleinen Ziffern zusammen.",
+          "sampleSolution": "bei den ziffern null bis vier wird immer abgerundet"
+        }
+      ]
+    },
+    {
+      "id": "zahlenraum-mathe-rechenverfahren-final",
+      "topicSlug": "rechenverfahren-final",
+      "date": "05.01.2026",
+      "title": "Rechenwege: Schriftlich, halbschriftlich und Punkt vor Strich",
+      "subject": "Mathematik",
+      "topic": "Rechenwege & Regeln",
+      "dateBadge": "Rechenwege & Regeln",
+      "description": "Wiederhole schriftliches Plus und Minus mit Übertrag, halbschriftliches Malnehmen, Teilen mit Rest und Punkt vor Strich mit Klammer.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Merkbox: Schriftlich, halbschriftlich und Vorrangregeln",
+        "content": "1. Schriftliches Rechnen:\n• Zahlen stellengerecht untereinander schreiben (Einer unter Einer, Zehner unter Zehner usw.).\n• Von rechts nach links rechnen und Überträge als kleine Merkziffern notieren.\n\n2. Halbschriftliches Rechnen:\n• Die Aufgabe nebeneinander notieren und in Teilschritte zerlegen.\n• Beispiel: 23 · 4 ➔ 20 · 4 = 80 und 3 · 4 = 12 ➔ 80 + 12 = 92.\n• Division mit Rest: 67 : 8 = 8 R 3 (denn 8 · 8 = 64 und 67 - 64 = 3).\n\n3. Die Regel: „Punkt vor Strich“ & Klammern:\n• Punktrechnungen (· und :) werden IMMER vor Strichrechnungen (+ und -) gerechnet.\n• Steht ein Rechenausdruck in einer Klammer, wird die Klammer IMMER zuerst berechnet!\n  Beispiel: (15 + 5) · 3 = 20 · 3 = 60.",
+        "source": "Mathematik • Rechenverfahren"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-rv-f1",
+          "text": "Ich unterscheide schriftliches Rechnen (untereinander) von Rechnen in Schritten.",
+          "category": "Rechenwege"
+        },
+        {
+          "id": "chk-rv-f2",
+          "text": "Ich rechne immer Punkt vor Strich — und Klammern ganz zuerst.",
+          "category": "Rechenregeln"
+        },
+        {
+          "id": "chk-rv-f3",
+          "text": "Ich rechne plus und minus untereinander sicher mit Übertrag.",
+          "category": "Schriftlich"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "rv-f1",
+          "prompt": "Eine Malaufgabe wie 23 · 4 wird in Schritte zerlegt: erst 20 · 4 = 80, dann 3 · 4 = 12, und am Ende rechnet man beide zusammen. Wie heißt dieser Rechenweg?",
+          "context": "Wie heißt das Zerlegen in kleine Zwischenschritte nebeneinander?",
+          "interactionType": "choice",
+          "options": [
+            "Das Verfahren heißt schriftliches Rechnen",
+            "Das Verfahren heißt geometrisches Rechnen",
+            "Das Verfahren heißt geschätztes Rechnen",
+            "Das Verfahren heißt halbschriftliches Rechnen"
+          ],
+          "correctAnswers": [
+            "Das Verfahren heißt halbschriftliches Rechnen"
+          ],
+          "placeholder": "Passendes Verfahren auswählen...",
+          "hint": "Werden Zahlen in Schritten nebeneinander zerlegt (statt untereinander), nennt man das „halbschriftlich“.",
+          "sampleSolution": "Das Verfahren heißt halbschriftliches Rechnen"
+        },
+        {
+          "id": "rv-f2",
+          "prompt": "Berechne das Ergebnis: 9 + 6 · 7 = ?",
+          "context": "Denk an Punkt vor Strich!",
+          "interactionType": "input",
+          "placeholder": "Ergebnis eingeben...",
+          "correctAnswers": [
+            "51"
+          ],
+          "hint": "Punkt vor Strich: Zuerst malnehmen, danach erst plus rechnen.",
+          "sampleSolution": "51 (6 · 7 = 42, danach 9 + 42 = 51)"
+        },
+        {
+          "id": "rv-f3",
+          "prompt": "Berechne das Ergebnis: 70 - 36 : 4 = ?",
+          "context": "Rechne auch hier erst die Geteilt-Aufgabe!",
+          "interactionType": "input",
+          "placeholder": "Ergebnis eingeben...",
+          "correctAnswers": [
+            "61"
+          ],
+          "hint": "Punkt vor Strich: Zuerst teilen, erst danach abziehen.",
+          "sampleSolution": "61 (36 : 4 = 9, danach 70 - 9 = 61)"
+        },
+        {
+          "id": "rv-f4",
+          "prompt": "Welches Ergebnis hat die Aufgabe mit Klammer: (15 + 5) · 3 = ?",
+          "context": "Klammern rechnet man immer ganz zuerst.",
+          "interactionType": "choice",
+          "options": [
+            "Das Ergebnis lautet genau 30",
+            "Das Ergebnis lautet genau 60",
+            "Das Ergebnis lautet genau 45",
+            "Das Ergebnis lautet genau 50"
+          ],
+          "correctAnswers": [
+            "Das Ergebnis lautet genau 60"
+          ],
+          "placeholder": "Passendes Ergebnis auswählen...",
+          "hint": "Die Klammer hat immer Vorrang! Rechne zuerst das Plus in der Klammer aus.",
+          "sampleSolution": "Das Ergebnis lautet genau 60 (20 · 3 = 60)"
+        },
+        {
+          "id": "rv-f5",
+          "prompt": "Berechne die halbschriftliche Division mit Rest: 67 : 8 = ?",
+          "context": "Schreibe zuerst die ganze Zahl und dahinter R mit dem Rest.",
+          "interactionType": "input",
+          "placeholder": "Zahl R Rest eintippen...",
+          "correctAnswers": [
+            "8 R 3",
+            "8 R3",
+            "8 r 3",
+            "8 r3",
+            "8 Rest 3",
+            "8 Rest3"
+          ],
+          "hint": "Suche die größte Zahl aus der 8er-Reihe unter 67. Der Abstand bis 67 ist der Rest.",
+          "sampleSolution": "8 R 3"
+        },
+        {
+          "id": "rv-f6",
+          "prompt": "Berechne schriftlich: 3584 + 2869 = ?",
+          "context": "Rechne von rechts nach links und denke an den Übertrag.",
+          "interactionType": "input",
+          "placeholder": "Summe eingeben...",
+          "correctAnswers": [
+            "6453",
+            "6.453",
+            "6 453"
+          ],
+          "hint": "Rechne Einer, Zehner, Hunderter, Tausender der Reihe nach zusammen – denke an die kleine Merkzahl!",
+          "sampleSolution": "6453"
+        },
+        {
+          "id": "rv-f7",
+          "prompt": "Berechne schriftlich: 7245 - 3682 = ?",
+          "context": "Rechne sauber von hinten (Einer) nach vorne (Tausender).",
+          "interactionType": "input",
+          "placeholder": "Differenz eingeben...",
+          "correctAnswers": [
+            "3563",
+            "3.563",
+            "3 563"
+          ],
+          "hint": "Ziehe von rechts nach links ab: Erst Einer, dann Zehner, Hunderter, Tausender.",
+          "sampleSolution": "3563"
+        },
+        {
+          "id": "rv-f8",
+          "prompt": "Bringe die Bausteine in die richtige Reihenfolge, um die Rechenregel zu formulieren:",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "strichrechnung gerechnet",
+            "punktrechnung wird immer",
+            "vor"
+          ],
+          "correctAnswers": [
+            "punktrechnung wird immer vor strichrechnung gerechnet",
+            "vor strichrechnung wird immer punktrechnung gerechnet"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Welche Rechnungen kommen immer zuerst? Punkt geht vor Strich!",
+          "sampleSolution": "punktrechnung wird immer vor strichrechnung gerechnet"
+        }
+      ]
+    },
+    {
+      "id": "zahlenraum-mathe-geometrie-final",
+      "topicSlug": "geometrie-final",
+      "date": "05.01.2026",
+      "title": "Geometrie mit dem Geodreieck: Strecke, Gerade, senkrecht und parallel",
+      "subject": "Mathematik",
+      "topic": "Geometrie & Geodreieck",
+      "dateBadge": "Geometrie & Geodreieck",
+      "description": "Unterschied zwischen Strecke und Gerade, senkrechte Linien (90°-Winkel) und parallele Linien sicher erkennen und mit dem Geodreieck zeichnen.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Merkbox: Geometrie mit dem Geodreieck",
+        "content": "1. Strecke vs. Gerade:\n• Eine Strecke verbindet zwei Punkte (A und B). Sie hat einen Anfangspunkt und einen Endpunkt und lässt sich genau mit dem Lineal messen.\n• Eine Gerade hat weder Anfang noch Ende. Sie verläuft in beide Richtungen unendlich weit und kann nicht abgemessen werden.\n\n2. Senkrechte Linien (rechter Winkel):\n• Zwei Linien stehen senkrecht aufeinander, wenn sie sich in einem rechten Winkel von genau 90 Grad schneiden.\n• Auf dem Geodreieck nutzt du die Mittellinie (von der 0 bis zur Spitze), um Senkrechte zu zeichnen.\n\n3. Parallele Linien:\n• Zwei Linien sind parallel, wenn sie überall genau denselben Abstand zueinander haben.\n• Sie schneiden sich niemals – egal wie weit man sie verlängert.\n• Auf dem Geodreieck nutzt du die waagerechten Parallellinien.",
+        "source": "Mathematik • Geometrie"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-geo-f1",
+          "text": "Ich kenne den Unterschied zwischen Strecke (messbar, 2 Endpunkte) und Gerade (endlos).",
+          "category": "Linien"
+        },
+        {
+          "id": "chk-geo-f2",
+          "text": "Ich weiß, dass senkrechte Linien einen rechten Winkel (90°) bilden.",
+          "category": "Senkrecht"
+        },
+        {
+          "id": "chk-geo-f3",
+          "text": "Ich weiß: Parallele Linien haben überall den gleichen Abstand und kreuzen sich nie.",
+          "category": "Parallel"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "geo-f1",
+          "prompt": "Was ist das entscheidende Kennzeichen einer geometrischen Strecke?",
+          "context": "Überlege: Was kann man abmessen und was endet nie?",
+          "interactionType": "choice",
+          "options": [
+            "Sie hat zwei feste Endpunkte und ist messbar",
+            "Sie verläuft ohne jedes Ende in beide Richtungen",
+            "Sie bildet immer einen vollen Kreis um einen Punkt",
+            "Sie hat nur einen Anfangspunkt und kein festes Ende"
+          ],
+          "correctAnswers": [
+            "Sie hat zwei feste Endpunkte und ist messbar"
+          ],
+          "placeholder": "Passendes Merkmal auswählen...",
+          "hint": "Eine Strecke kann man abmessen – sie hat also zwei feste Punkte am Anfang und Ende.",
+          "sampleSolution": "Sie hat zwei feste Endpunkte und ist messbar"
+        },
+        {
+          "id": "geo-f2",
+          "prompt": "Was ist der Unterschied zwischen einer Gerade und einer Strecke?",
+          "context": "Überlege, ob eine Gerade irgendwann aufhört.",
+          "interactionType": "choice",
+          "options": [
+            "Sie endet stets genau am Rand des Blattes",
+            "Sie lässt sich mit dem Lineal exakt messen",
+            "Sie verläuft in beide Richtungen unendlich",
+            "Sie besitzt immer genau zwei feste Endpunkte"
+          ],
+          "correctAnswers": [
+            "Sie verläuft in beide Richtungen unendlich"
+          ],
+          "placeholder": "Passende Eigenschaft auswählen...",
+          "hint": "Eine Gerade hat keinen Punkt als Grenze – sie läuft auf beiden Seiten immer weiter.",
+          "sampleSolution": "Sie verläuft in beide Richtungen unendlich"
+        },
+        {
+          "id": "geo-f3",
+          "prompt": "Zwei Linien stehen senkrecht aufeinander. Wie groß ist der rechte Winkel zwischen ihnen (in Grad)?",
+          "context": "Gib die Gradzahl eines rechten Winkels an.",
+          "interactionType": "input",
+          "placeholder": "Gradzahl eingeben...",
+          "correctAnswers": [
+            "90",
+            "90 Grad",
+            "90°",
+            "90 grad"
+          ],
+          "hint": "Denke an die Spitze deines Geodreiecks oder die Ecke eines Quadrats.",
+          "sampleSolution": "90 Grad"
+        },
+        {
+          "id": "geo-f4",
+          "prompt": "Woran erkennt man zwei Linien, die parallel zueinander sind?",
+          "context": "Wie liegen zwei Schienen zueinander?",
+          "interactionType": "choice",
+          "options": [
+            "Sie schneiden sich immer in genau einem Punkt",
+            "Sie stehen im rechten Winkel zueinander auf dem Papier",
+            "Sie müssen zwingend genau gleich lang gezeichnet sein",
+            "Sie besitzen an jeder Stelle denselben Abstand"
+          ],
+          "correctAnswers": [
+            "Sie besitzen an jeder Stelle denselben Abstand"
+          ],
+          "placeholder": "Zutreffende Eigenschaft auswählen...",
+          "hint": "Denke an Bahngleise: Sie treffen sich nie und haben überall denselben Abstand.",
+          "sampleSolution": "Sie besitzen an jeder Stelle denselben Abstand"
+        },
+        {
+          "id": "geo-f5",
+          "prompt": "Welche Hilfslinie auf dem Geodreieck nutzt man, um eine senkrechte Linie exakt im rechten Winkel zu zeichnen?",
+          "context": "Welche Linie auf dem Geodreieck hilft beim rechten Winkel?",
+          "interactionType": "choice",
+          "options": [
+            "Die äußere Zentimeterskala am Rand",
+            "Die mittlere Nulllinie bis zur Spitze",
+            "Die waagerechten Parallellinien innen",
+            "Die beiden spitzen Ecken des Dreiecks"
+          ],
+          "correctAnswers": [
+            "Die mittlere Nulllinie bis zur Spitze"
+          ],
+          "placeholder": "Passendes Element auswählen...",
+          "hint": "Auf dem Geodreieck führt eine Linie genau von der 0 in der Mitte hoch zur Spitze.",
+          "sampleSolution": "Die mittlere Nulllinie bis zur Spitze"
+        },
+        {
+          "id": "geo-f6",
+          "prompt": "Eisenbahnschienen treffen sich nie und haben überall denselben Abstand. Wie nennt man solche Linien?",
+          "context": "Wie heißt das passende Fachwort?",
+          "interactionType": "input",
+          "placeholder": "Fachbegriff eingeben...",
+          "correctAnswers": [
+            "parallel",
+            "sie sind parallel",
+            "Parallele"
+          ],
+          "hint": "Das Fachwort kennst du von Bahngleisen oder den zwei langen Seiten eines Hefts.",
+          "sampleSolution": "parallel"
+        },
+        {
+          "id": "geo-f7",
+          "prompt": "Bringe die Bausteine in die richtige Reihenfolge, um den Merksatz zu Parallelen zu bilden:",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "niemals",
+            "parallele linien",
+            "schneiden sich"
+          ],
+          "correctAnswers": [
+            "parallele linien schneiden sich niemals",
+            "niemals schneiden sich parallele linien"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle das Subjekt („parallele linien“) vorne hin und erkläre, was sie niemals tun.",
+          "sampleSolution": "parallele linien schneiden sich niemals"
+        },
+        {
+          "id": "geo-f8",
+          "prompt": "Klicke auf das Wort im Satz, das eine begrenzte Verbindung zwischen zwei Punkten bezeichnet:",
+          "interactionType": "word_select",
+          "words": [
+            "Der",
+            "Schüler",
+            "zeichnet",
+            "eine",
+            "Strecke",
+            "mit",
+            "seinem",
+            "spitzen",
+            "Bleistift."
+          ],
+          "correctAnswers": [
+            "Strecke"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Welches Namenwort meint eine Linie mit Anfang und Ende?",
+          "sampleSolution": "Strecke"
+        }
+      ]
+    },
+    {
+      "id": "zahlenraum-mathe-textaufgaben-final",
+      "topicSlug": "textaufgaben-final",
+      "date": "05.01.2026",
+      "title": "Textaufgaben: Genau lesen, rechnen und antworten",
+      "subject": "Mathematik",
+      "topic": "Textaufgaben",
+      "dateBadge": "Textaufgaben",
+      "description": "Lies die Textaufgaben aufmerksam durch, streiche überflüssige Infos, wähle die richtige Rechenart und formuliere einen ganzen Antwortsatz.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Wissensbox: Der 3-Schritte-Plan für jede Textaufgabe",
+        "content": "Schritt 1: Genau lesen & Frage finden\n• Lies den Text zweimal gründlich durch.\n• Welche Frage soll beantwortet werden?\n• Markiere wichtige Zahlen und Signalwörter („insgesamt“, „zusammen“, „Unterschied“, „jeder“, „pro Fahrt“).\n• Achtung: Manchmal stehen im Text Zahlen, die man gar nicht braucht (z. B. Uhrzeiten oder Datumsangaben)!\n\nSchritt 2: Die passende Rechnung aufstellen\n• Kommt etwas dazu oder wird zusammengezählt? ➔ Plus (+)\n• Wird etwas abgezogen, weggenommen oder ein Unterschied gesucht? ➔ Minus (-)\n• Wiederholt sich eine Menge mehrmals (z. B. 7 Reihen mit je 16 Stühlen)? ➔ Mal (·)\n• Wird etwas gleichmäßig aufgeteilt? ➔ Geteilt (:)\n\nSchritt 3: Prüfen & Antwortsatz schreiben\n• Macht das Ergebnis Sinn? (Überschlag im Kopf machen)\n• Vergiss die Einheit nicht (z. B. Euro, Meter, Kinder, Stühle)!\n• Schreibe einen vollständigen Antwortsatz, der genau auf die Frage antwortet.",
+        "source": "Mathematik • Sachrechnen"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-ta-f1",
+          "text": "Ich lese die Sachaufgabe zweimal und markiere alle wichtigen Zahlen.",
+          "category": "Genau lesen"
+        },
+        {
+          "id": "chk-ta-f2",
+          "text": "Ich erkenne unwichtige Zahlen (wie Uhrzeit oder Datum) und rechne nur mit den wichtigen.",
+          "category": "Aussortieren"
+        },
+        {
+          "id": "chk-ta-f3",
+          "text": "Ich finde die richtige Rechnung und schreibe einen ganzen Antwortsatz mit Einheit.",
+          "category": "Antwortsatz"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "ta-f1",
+          "prompt": "Für die Schultheater-Aufführung werden 7 Stuhlreihen aufgebaut. In jeder Reihe stehen genau 16 Stühle. Wie viele Sitzplätze gibt es insgesamt?",
+          "context": "Lies genau, welche Zahlen du malnehmen musst.",
+          "interactionType": "input",
+          "placeholder": "Antwort mit Einheit eingeben...",
+          "correctAnswers": [
+            "112",
+            "112 Stühle",
+            "112 Plätze",
+            "112 stühle",
+            "112 plätze",
+            "112 sitzplätze",
+            "112 Sitzplätze"
+          ],
+          "hint": "Nimm die Anzahl der Stuhlreihen mal die Anzahl der Stühle pro Reihe.",
+          "sampleSolution": "112 Sitzplätze (7 · 16 = 112)"
+        },
+        {
+          "id": "ta-f2",
+          "prompt": "In der Klassenkasse liegen 425 €. Für einen Ausflug in den Tierpark werden 280 € ausgegeben. Wie viel Geld ist nach dem Ausflug noch in der Kasse?",
+          "context": "Wie viel Geld bleibt in der Kasse übrig?",
+          "interactionType": "input",
+          "placeholder": "Betrag mit Einheit (€) eingeben...",
+          "correctAnswers": [
+            "145 €",
+            "145€",
+            "145 Euro",
+            "145 euro",
+            "145"
+          ],
+          "hint": "Ziehe die Ausgaben einfach vom Startgeld in der Klassenkasse ab.",
+          "sampleSolution": "145 € (425 € - 280 € = 145 €)"
+        },
+        {
+          "id": "ta-f3",
+          "prompt": "Sachaufgabe: „Am 14. Oktober wandern 24 Kinder und 2 Lehrkräfte um 9:00 Uhr los. Jedes Kind hat 3 Äpfel im Rucksack.“ Welche Angabe ist für die Frage „Wie viele Äpfel haben die Kinder zusammen dabei?“ völlig überflüssig?",
+          "context": "Welche Info aus der Geschichte brauchst du für die Frage gar nicht?",
+          "interactionType": "choice",
+          "options": [
+            "Die Startzeit 9:00 Uhr am Morgen der Wanderung",
+            "Die Anzahl der 24 Kinder in der Wandergruppe",
+            "Die Anzahl der 3 Äpfel in jedem Schülerrucksack",
+            "Die Gesamtzahl aller Äpfel in den Rucksäcken"
+          ],
+          "correctAnswers": [
+            "Die Startzeit 9:00 Uhr am Morgen der Wanderung"
+          ],
+          "placeholder": "Überflüssige Angabe auswählen...",
+          "hint": "Die Frage sucht nur die Zahl der Äpfel – eine Uhrzeit braucht man dafür nicht.",
+          "sampleSolution": "Die Startzeit 9:00 Uhr am Morgen der Wanderung"
+        },
+        {
+          "id": "ta-f4",
+          "prompt": "Für ein Schulfest werden 53 Muffins gebacken. In jede Schachtel passen genau 6 Muffins. Wie viele Schachteln werden voll und wie viele Muffins bleiben übrig?",
+          "context": "Wie viele Schachteln werden ganz voll und was bleibt übrig?",
+          "interactionType": "input",
+          "placeholder": "Format: Quotient R Rest",
+          "correctAnswers": [
+            "8 R 5",
+            "8 R5",
+            "8 r 5",
+            "8 r5",
+            "8 Rest 5",
+            "8 Rest5",
+            "8 Schachteln, 5 Muffins",
+            "8 Schachteln und 5 Muffins"
+          ],
+          "hint": "Suche die größte Zahl aus der 6er-Reihe unter 53. Was übrig bleibt, ist der Rest.",
+          "sampleSolution": "8 R 5 (8 Schachteln werden voll, 5 Muffins bleiben übrig)"
+        },
+        {
+          "id": "ta-f5",
+          "prompt": "Familie Müller plant eine dreitägige Radtour über insgesamt 180 km. Am ersten Tag fahren sie 65 km, am zweiten Tag 70 km. Wie viele Kilometer müssen sie am dritten Tag noch fahren?",
+          "context": "Wie viele Kilometer fehlen noch bis zum Ziel?",
+          "interactionType": "input",
+          "placeholder": "Strecke mit Einheit eingeben...",
+          "correctAnswers": [
+            "45",
+            "45 km",
+            "45km",
+            "45 Kilometer",
+            "45 kilometer"
+          ],
+          "hint": "Zähle zuerst die Strecken von Tag 1 und Tag 2 zusammen und ziehe sie von den 180 km ab.",
+          "sampleSolution": "45 km (180 km - 135 km = 45 km)"
+        },
+        {
+          "id": "ta-f6",
+          "prompt": "Welche Rechenoperation passt zur Fragestellung: „Ein Gewinn von 240 € soll gleichmäßig auf 6 Kinder aufgeteilt werden“?",
+          "context": "Welche Rechenart passt zum gerechten Aufteilen?",
+          "interactionType": "choice",
+          "options": [
+            "Man rechnet eine Subtraktion: 240 minus 6",
+            "Man rechnet eine Multiplikation: 240 mal 6",
+            "Man rechnet eine Division: 240 geteilt durch 6",
+            "Man rechnet eine Addition: 240 plus 6 dazu"
+          ],
+          "correctAnswers": [
+            "Man rechnet eine Division: 240 geteilt durch 6"
+          ],
+          "placeholder": "Passende Rechenart auswählen...",
+          "hint": "Wenn etwas gerecht auf Kinder verteilt wird, teilt man.",
+          "sampleSolution": "Man rechnet eine Division: 240 geteilt durch 6"
+        },
+        {
+          "id": "ta-f7",
+          "prompt": "Baue aus den Wortbausteinen einen grammatikalisch vollständigen Antwortsatz für eine Sachaufgabe:",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "euro",
+            "kostet",
+            "das neue fahrrad",
+            "dreihundert"
+          ],
+          "correctAnswers": [
+            "das neue fahrrad kostet dreihundert euro",
+            "dreihundert euro kostet das neue fahrrad"
+          ],
+          "placeholder": "Antwortsatz bauen...",
+          "hint": "Suche im Satz nach dem Namenwort mit Artikel vorne („das neue fahrrad...“).",
+          "sampleSolution": "das neue fahrrad kostet dreihundert euro"
+        },
+        {
+          "id": "ta-f8",
+          "prompt": "In der Schulbibliothek stehen 8 Regale mit je 45 Büchern. Wie viele Bücher stehen insgesamt in diesen Regalen?",
+          "context": "Rechne die Gesamtanzahl aller Bücher aus.",
+          "interactionType": "input",
+          "placeholder": "Anzahl mit Einheit eingeben...",
+          "correctAnswers": [
+            "360",
+            "360 Bücher",
+            "360 bücher"
+          ],
+          "hint": "Zerlege die zweistellige Zahl in Zehner und Einer, nimm beide getrennt mal 8 und zähle zusammen.",
+          "sampleSolution": "360 Bücher (8 · 45 = 360)"
+        }
+      ]
+    }
+  ]
+}

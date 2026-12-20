@@ -1,0 +1,790 @@
+{
+  "id": "englisch-modul-3",
+  "date": "03.01.2026",
+  "title": "Modul 3: Off to the Midwest – Geography, History & Speaking Lab",
+  "description": "Drei interaktive Themenbereiche zum Mittleren Westen der USA: Landwirtschaft, Zeitzonen und Industrie, Geschichte und Freilichtmuseen sowie ein strukturiertes Speaking Lab mit 47 gezielten Übungen.",
+  "tasks": [
+    {
+      "id": "englisch-midwest-landscape",
+      "topicSlug": "midwest-landscape",
+      "date": "03.01.2026",
+      "title": "Off to the Midwest: Landscape, Agriculture & Industry",
+      "subject": "Englisch",
+      "topic": "Midwest Geography & Economy",
+      "dateBadge": "Midwest & Natur",
+      "description": "Reise in den Mittleren Westen der USA: Bundesstaat Michigan, Zeitzonen, endlose Getreide- und Sojafelder, Handwerkstradition und Detroits Automobilindustrie.",
+      "type": "input",
+      "inputQuestions": [
+        {
+          "id": "jml-01",
+          "prompt": "Hanna reist ab, um ihre Großeltern in Michigan zu besuchen: \"Hanna is ... Michigan to visit her grandparents.\" Welche englische Wendung aus zwei Wörtern für \"auf dem Weg nach\" fehlt hier?",
+          "interactionType": "input",
+          "placeholder": "Englische Wendung eintragen...",
+          "correctAnswers": [
+            "off to",
+            "off to Michigan"
+          ],
+          "hint": "Denke an die kurze Wendung mit der Präposition \"to\", wenn jemand zu einer Reise aufbricht.",
+          "sampleSolution": "off to"
+        },
+        {
+          "id": "jml-02",
+          "prompt": "Wegen der enormen geografischen Ausdehnung der USA gilt für Michigan: \"They live in a different ... .\" Welcher Begriff bezeichnet diesen Bereich?",
+          "interactionType": "choice",
+          "options": [
+            "weather forecast",
+            "state capital",
+            "time zone",
+            "mountain range"
+          ],
+          "correctAnswers": [
+            "time zone"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Gesucht ist der Begriff für ein Gebiet mit einer einheitlichen Uhrzeit.",
+          "sampleSolution": "time zone"
+        },
+        {
+          "id": "jml-03",
+          "prompt": "Bringe die Satzbausteine über die idyllische Lage des Hauses in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "around it",
+            "in a small town",
+            "their house is",
+            "with lots of agriculture"
+          ],
+          "correctAnswers": [
+            "Their house is in a small town with lots of agriculture around it.",
+            "Their house is with lots of agriculture around it in a small town."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst Subjekt und Verb (wo das Haus steht) und beschreibe dann die Umgebung.",
+          "sampleSolution": "Their house is in a small town with lots of agriculture around it."
+        },
+        {
+          "id": "jml-04",
+          "prompt": "Klicke auf das Adjektiv im Satz, das beschreibt, dass die Felder bis zum Horizont kein Ende nehmen.",
+          "interactionType": "word_select",
+          "words": [
+            "You",
+            "can",
+            "see",
+            "endless",
+            "green",
+            "fields",
+            "along",
+            "the",
+            "road."
+          ],
+          "correctAnswers": [
+            "endless"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche das Wort vor den Nomen, das sich aus dem Nomen für Ende und der Nachsilbe -less zusammensetzt.",
+          "sampleSolution": "endless"
+        },
+        {
+          "id": "jml-05",
+          "prompt": "Auf weiten Feldern im Mittleren Westen wachsen goldene Getreideähren. Welches englische Wort bezeichnet diese Getreideart (\"Weizen\")?",
+          "interactionType": "input",
+          "placeholder": "Englisches Wort eintragen...",
+          "correctAnswers": [
+            "wheat"
+          ],
+          "hint": "Das englische Wort reimt sich klanglich auf \"sweet\" und bezeichnet das klassische Brotgetreide.",
+          "sampleSolution": "wheat"
+        },
+        {
+          "id": "jml-06",
+          "prompt": "Welche berühmte Getreidepflanze mit gelben Kolben bildet riesige Felder im Mittleren Westen der USA?",
+          "interactionType": "choice",
+          "options": [
+            "corn",
+            "peas",
+            "rice",
+            "oats"
+          ],
+          "correctAnswers": [
+            "corn"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Denke an die gelben Kolben, aus denen man auch Popcorn herstellt.",
+          "sampleSolution": "corn"
+        },
+        {
+          "id": "jml-07",
+          "prompt": "Hannas Großeltern bauen im Mittleren Westen bekannte Hülsenfrüchte für Tofu und asiatische Saucen an: \"Hanna's grandparents grow ... .\" Wie heißt diese Pflanze auf Englisch?",
+          "interactionType": "input",
+          "placeholder": "Englisches Wort eintragen...",
+          "correctAnswers": [
+            "soy",
+            "soybeans",
+            "soya"
+          ],
+          "hint": "Das englische Wort hat nur drei Buchstaben und wird oft mit asiatischen Saucen oder Tofu in Verbindung gebracht.",
+          "sampleSolution": "soy"
+        },
+        {
+          "id": "jml-08",
+          "prompt": "Bringe die Satzbausteine über Handwerker auf dem Bauernhof in die richtige Reihenfolge (Übung 2, Satz 5).",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "with their hands",
+            "work",
+            "craftspeople"
+          ],
+          "correctAnswers": [
+            "Craftspeople work with their hands.",
+            "With their hands, craftspeople work.",
+            "With their hands craftspeople work."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle die handelnden Personen nach vorn oder das Mittel, mit dem sie arbeiten.",
+          "sampleSolution": "Craftspeople work with their hands."
+        },
+        {
+          "id": "jml-09",
+          "prompt": "Detroits wirtschaftlicher Ruhm basiert auf der industriellen Fertigung von Fahrzeugen: \"Detroit is famous for its car ... .\" Welches englische Substantiv für Produktion oder Fertigung fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "manufacturing",
+            "production",
+            "car manufacturing"
+          ],
+          "hint": "Überlege, welches englische Substantiv vom Verb \"to manufacture\" abgeleitet ist.",
+          "sampleSolution": "manufacturing"
+        },
+        {
+          "id": "jml-10",
+          "prompt": "Welche Präposition steht im Englischen nach dem Adjektiv \"famous\", wenn jemand für etwas bekannt ist?",
+          "interactionType": "choice",
+          "options": [
+            "famous with",
+            "famous about",
+            "famous from",
+            "famous for"
+          ],
+          "correctAnswers": [
+            "famous for"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Denke an den typischen Ausdruck für \"berühmt sein wegen einer Sache\".",
+          "sampleSolution": "famous for"
+        },
+        {
+          "id": "jml-11",
+          "prompt": "Bringe die Wörter über die Zeitzonen in den Vereinigten Staaten in die richtige Reihenfolge (Übung 2, Satz 2).",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "in the usa",
+            "nine time zones",
+            "there are"
+          ],
+          "correctAnswers": [
+            "There are nine time zones in the USA.",
+            "In the USA, there are nine time zones.",
+            "In the USA there are nine time zones."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle zuerst „Es gibt ...“ auf Englisch voran oder nenne zuerst das Land am Satzanfang (dann mit Komma).",
+          "sampleSolution": "There are nine time zones in the USA."
+        },
+        {
+          "id": "jml-12",
+          "prompt": "Hannas Großvater war früher in einer Autofabrik beschäftigt: \"Her grandpa ... in car manufacturing.\" Welche Konstruktion drückt eine frühere Gewohnheit aus?",
+          "interactionType": "choice",
+          "options": [
+            "is going to work",
+            "used to work",
+            "works always",
+            "had to work"
+          ],
+          "correctAnswers": [
+            "used to work"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Suche die typische Formulierung mit \"used to\" für vergangene regelmäßige Tätigkeiten.",
+          "sampleSolution": "used to work"
+        },
+        {
+          "id": "jml-13",
+          "prompt": "Bringe die Satzbausteine über Hannas Zuneigung zu Michigans Landschaft in die richtige Reihenfolge (Übung 2, Satz 3).",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "of michigan",
+            "the endless fields",
+            "i love"
+          ],
+          "correctAnswers": [
+            "I love the endless fields of Michigan."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst die Person und was sie mag, und hänge dann die Landschaft an.",
+          "sampleSolution": "I love the endless fields of Michigan."
+        },
+        {
+          "id": "jml-14",
+          "prompt": "Bringe den Abschiedsgruß in die richtige Reihenfolge (Übung 2, Satz 4).",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "to maria",
+            "bye",
+            "i'm off"
+          ],
+          "correctAnswers": [
+            "Bye, I'm off to Maria.",
+            "Bye! I'm off to Maria.",
+            "I'm off to Maria, bye.",
+            "I'm off to Maria. Bye!"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle die Verabschiedung voran und hänge dann an, wohin sie geht.",
+          "sampleSolution": "Bye, I'm off to Maria."
+        },
+        {
+          "id": "jml-15",
+          "prompt": "Bringe die Satzbausteine über Detroits Berühmtheit in die richtige Reihenfolge (Übung 2, Satz 1).",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "detroit",
+            "for its car manufacturing",
+            "is famous"
+          ],
+          "correctAnswers": [
+            "Detroit is famous for its car manufacturing.",
+            "For its car manufacturing, Detroit is famous.",
+            "For its car manufacturing Detroit is famous."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle zuerst den Stadtnamen nach vorn oder begründe zuerst, wofür sie bekannt ist.",
+          "sampleSolution": "Detroit is famous for its car manufacturing."
+        },
+        {
+          "id": "jml-16",
+          "prompt": "Schwere Erntemaschinen prägen den Feldeinsatz im Mittleren Westen. Welcher Oberbegriff fasst Ackerbau und Viehzucht im Englischen zusammen?",
+          "interactionType": "choice",
+          "options": [
+            "architecture",
+            "transportation",
+            "agriculture",
+            "entertainment"
+          ],
+          "correctAnswers": [
+            "agriculture"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Suche das englische Fremdwort für Landwirtschaft und Feldanbau.",
+          "sampleSolution": "agriculture"
+        },
+        {
+          "id": "jml-17",
+          "prompt": "Mini-Speaking Drill: Lies den folgenden Satz dreimal laut und flüssig vor: \"Detroit is famous for its car manufacturing, but the countryside is full of endless fields.\" Notiere hier ein bis zwei Stichwörter, welche beiden Gegenpole im Satz genannt werden.",
+          "interactionType": "input",
+          "isOpenEnded": true,
+          "placeholder": "Stichworte auf Deutsch oder Englisch notieren...",
+          "hint": "Achte auf den Kontrast zwischen Industrie (car manufacturing) und Natur (endless fields).",
+          "sampleSolution": "Industrie / Automobilbau (Detroit, car manufacturing) versus Natur / Landwirtschaft (countryside, endless fields)"
+        }
+      ]
+    },
+    {
+      "id": "englisch-midwest-checkin",
+      "topicSlug": "midwest-checkin",
+      "date": "03.01.2026",
+      "title": "Midwest Check-in: History, Dairy Farming & Community",
+      "subject": "Englisch",
+      "topic": "History & Community Life",
+      "dateBadge": "Check-in & Kultur",
+      "description": "Freilichtmuseen, europäische Siedler, Bisonjagd der Ureinwohner, Milchwirtschaft, American Football und Vereinsleben im Mittleren Westen.",
+      "type": "input",
+      "inputQuestions": [
+        {
+          "id": "jmc-01",
+          "prompt": "Hanna möchte neues Wissen über Land und Leute erwerben: \"Hanna wants to ... people in the USA.\" Welches zweiteilige Verb für \"etwas erfahren / dazulernen\" fehlt hier?",
+          "interactionType": "input",
+          "placeholder": "Englisches Verb mit Präposition eintragen...",
+          "correctAnswers": [
+            "learn about"
+          ],
+          "hint": "Überlege, wie man im Englischen \"lernen über\" ausdrückt.",
+          "sampleSolution": "learn about"
+        },
+        {
+          "id": "jmc-02",
+          "prompt": "Ihre Großeltern führen sie an einen historischen Ort, an dem Geschichte erlebbar nachgestellt wird: \"So her grandparents take her to a ... to see how people lived long ago.\" Welcher Begriff aus drei Wörtern bezeichnet dieses Freilichtmuseum?",
+          "interactionType": "choice",
+          "options": [
+            "modern sports ground",
+            "shopping centre store",
+            "living history village",
+            "central railway station"
+          ],
+          "correctAnswers": [
+            "living history village"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Der Begriff setzt sich aus den Wörtern für lebendig, Geschichte und Dorf zusammen.",
+          "sampleSolution": "living history village"
+        },
+        {
+          "id": "jmc-03",
+          "prompt": "Bringe die Satzbausteine über die ersten europäischen Einwanderer in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "about 150 years ago",
+            "the region",
+            "europeans settled"
+          ],
+          "correctAnswers": [
+            "Europeans settled the region about 150 years ago.",
+            "About 150 years ago, Europeans settled the region.",
+            "About 150 years ago Europeans settled the region."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst die Einwanderer oder die Zeitangabe am Satzanfang.",
+          "sampleSolution": "Europeans settled the region about 150 years ago."
+        },
+        {
+          "id": "jmc-04",
+          "prompt": "Neben dem Ackerbau spielt die Milchwirtschaft im Mittleren Westen eine zentrale Rolle: \"Hanna learns about ... too.\" Welcher englische Begriff aus zwei Wörtern steht für Milchproduktion?",
+          "interactionType": "input",
+          "placeholder": "Englischen Begriff eintragen...",
+          "correctAnswers": [
+            "dairy farming"
+          ],
+          "hint": "Denke an den englischen Fachbegriff für Molkereiprodukte und kombiniere ihn mit dem Wort für Landwirtschaft.",
+          "sampleSolution": "dairy farming"
+        },
+        {
+          "id": "jmc-05",
+          "prompt": "Welches kräftige, wilde Huftier jagten die indigenen Ureinwohner Nordamerikas als Nahrung und für Kleidung?",
+          "interactionType": "choice",
+          "options": [
+            "bison",
+            "deer",
+            "wolf",
+            "bear"
+          ],
+          "correctAnswers": [
+            "bison"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Das Wort für das mächtige Wildrind wird im Englischen genauso wie im Deutschen geschrieben.",
+          "sampleSolution": "bison"
+        },
+        {
+          "id": "jmc-06",
+          "prompt": "Bringe die Satzbausteine über Hannas Verwandtschaft in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "is a corn farmer",
+            "her uncle"
+          ],
+          "correctAnswers": [
+            "Her uncle is a corn farmer."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst das Familienmitglied als Subjekt.",
+          "sampleSolution": "Her uncle is a corn farmer."
+        },
+        {
+          "id": "jmc-07",
+          "prompt": "Klicke auf die beliebte amerikanische Mannschaftssportart im Satz.",
+          "interactionType": "word_select",
+          "words": [
+            "All",
+            "her",
+            "cousins",
+            "play",
+            "American football",
+            "together."
+          ],
+          "correctAnswers": [
+            "American football"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche den Sportbegriff vor dem Wort für gemeinsam.",
+          "sampleSolution": "American football"
+        },
+        {
+          "id": "jmc-08",
+          "prompt": "Das Team der Cousins war im Vereinsturnier erfolgreich: \"Their team ... the club competition last week.\" Welches unregelmäßige Past-Tense-Verb für siegen oder gewinnen fehlt?",
+          "interactionType": "input",
+          "placeholder": "Unregelmäßige Vergangenheitsform eintragen...",
+          "correctAnswers": [
+            "won",
+            "has won"
+          ],
+          "hint": "Denke an das Simple Past des Verbs \"to win\".",
+          "sampleSolution": "won"
+        },
+        {
+          "id": "jmc-09",
+          "prompt": "Der leitende Vereinsvorstand feierte den Erfolg persönlich mit der Mannschaft: \"The club's ... was there to celebrate with them.\" Welches englische Wort für Vereinsvorstand oder Vorsitzender fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "president",
+            "the president"
+          ],
+          "hint": "Das Wort wird im Englischen fast wie der politische Bundespräsident oder Staatschef geschrieben.",
+          "sampleSolution": "president"
+        },
+        {
+          "id": "jmc-10",
+          "prompt": "Odd one out: Welches Tier tanzt aus der Reihe und passt nicht zu den anderen drei Lebewesen?",
+          "interactionType": "choice",
+          "options": [
+            "bison",
+            "goat",
+            "cow",
+            "dinosaur"
+          ],
+          "correctAnswers": [
+            "dinosaur"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Drei Tiere sind lebende Säugetiere auf Bauernhöfen oder in der Natur, eines ist seit Jahrmillionen ausgestorben.",
+          "sampleSolution": "dinosaur"
+        },
+        {
+          "id": "jmc-11",
+          "prompt": "Odd one out: Welcher Begriff passt inhaltlich nicht in die Reihe: \"car manufacturing | American football | farm agriculture | clothing fashion\"?",
+          "interactionType": "choice",
+          "options": [
+            "car manufacturing",
+            "American football",
+            "farm agriculture",
+            "clothing fashion"
+          ],
+          "correctAnswers": [
+            "American football"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Gesucht ist die Sportart, während die übrigen drei Begriffe Industrie- und Wirtschaftszweige darstellen.",
+          "sampleSolution": "American football"
+        },
+        {
+          "id": "jmc-12",
+          "prompt": "Odd one out: Welcher Begriff gehört nicht zur gleichen pflanzlichen Kategorie: \"wheat crops | soybean fields | dairy farming | cornfields\"?",
+          "interactionType": "choice",
+          "options": [
+            "wheat crops",
+            "soybean fields",
+            "dairy farming",
+            "cornfields"
+          ],
+          "correctAnswers": [
+            "dairy farming"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Drei Begriffe sind angebautes Getreide bzw. Nutzpflanzen auf dem Feld, einer bezeichnet die Tierhaltung.",
+          "sampleSolution": "dairy farming"
+        },
+        {
+          "id": "jmc-13",
+          "prompt": "Odd one out: Welches Wort weicht grammatikalisch ab: \"won | farmer | president | teacher\"?",
+          "interactionType": "choice",
+          "options": [
+            "won",
+            "farmer",
+            "president",
+            "teacher"
+          ],
+          "correctAnswers": [
+            "won"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Suche das Verb in der Vergangenheitsform, während die anderen drei Wörter Berufs- bzw. Personenbezeichnungen sind.",
+          "sampleSolution": "won"
+        },
+        {
+          "id": "jmc-14",
+          "prompt": "Welches Wort passt zur Erklärung: \"a person who grows plants or keeps animals for food\"?",
+          "interactionType": "choice",
+          "options": [
+            "teacher",
+            "builder",
+            "driver",
+            "farmer"
+          ],
+          "correctAnswers": [
+            "farmer"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Gesucht ist die englische Berufsbezeichnung für Landwirt.",
+          "sampleSolution": "farmer"
+        },
+        {
+          "id": "jmc-15",
+          "prompt": "Welches Wort passt zur Definition: \"leave your home to live in a new place\"?",
+          "interactionType": "choice",
+          "options": [
+            "travel",
+            "settle",
+            "visit",
+            "arrive"
+          ],
+          "correctAnswers": [
+            "settle"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Gesucht ist das englische Verb für sich niederlassen oder siedeln.",
+          "sampleSolution": "settle"
+        },
+        {
+          "id": "jmc-16",
+          "prompt": "Vervollständige die Definition: \"A living history village is a place where you can learn about how people lived in the ... .\" Welches Wort für Vergangenheit fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Wort eintragen...",
+          "correctAnswers": [
+            "past",
+            "the past"
+          ],
+          "hint": "Suche das englische Gegenstück zu \"future\" oder \"present\".",
+          "sampleSolution": "past"
+        },
+        {
+          "id": "jmc-17",
+          "prompt": "Bringe die Satzbausteine für die Erklärung von Milchwirtschaft in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "milk is made",
+            "where",
+            "dairy farming is farming"
+          ],
+          "correctAnswers": [
+            "Dairy farming is farming where milk is made."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst den Fachbegriff und erkläre ihn dann mit einem Relativsatz („where ...“).",
+          "sampleSolution": "Dairy farming is farming where milk is made."
+        },
+        {
+          "id": "jmc-18",
+          "prompt": "Welches Wort entspricht der Erklärung: \"find out something new\"?",
+          "interactionType": "choice",
+          "options": [
+            "learn about",
+            "dream about",
+            "think about",
+            "talk about"
+          ],
+          "correctAnswers": [
+            "learn about"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Denke an die Wendung, die Hanna verwendet, um Neues über die Menschen in den USA zu erfahren.",
+          "sampleSolution": "learn about"
+        },
+        {
+          "id": "jmc-19",
+          "prompt": "Bringe die Satzbausteine über das imposante nordamerikanische Huftier in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "in the centre of the usa",
+            "that lives",
+            "a bison is a big brown animal"
+          ],
+          "correctAnswers": [
+            "A bison is a big brown animal that lives in the centre of the USA."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Erkläre zuerst, was für ein Tier es ist, und hänge dann den Relativsatz mit „that“ zum Lebensraum an.",
+          "sampleSolution": "A bison is a big brown animal that lives in the centre of the USA."
+        }
+      ]
+    },
+    {
+      "id": "englisch-speaking-lab",
+      "topicSlug": "speaking-lab-midwest",
+      "date": "03.01.2026",
+      "title": "Speaking Lab: Speak Up in English Class! (Mündliche Mitarbeit & Redetraining)",
+      "subject": "Englisch",
+      "topic": "Speaking & Oral Communication",
+      "dateBadge": "Sprechtraining & Redekompetenz",
+      "description": "Gezieltes Training für mehr mündliche Beteiligung im Englischunterricht: Schnelle Satzstarter, die 3-Satz-Regel für souveräne Wortmeldungen, Bildbeschreibungen und Mini-Präsentationen zum Mittleren Westen.",
+      "type": "input",
+      "readingText": {
+        "title": "My Classroom Speaking Toolkit – 5 Power-Tricks to Speak Up in Class",
+        "content": "Warum zögern viele beim Melden im Englischunterricht? Oft will man erst die perfekte Grammatik im Kopf durchdenken – und verpasst den Moment.\nHier sind 5 praxiserprobte Tricks, mit denen du sofort flüssig und sicher auf Englisch sprichst:\n\n1. DIE 3-SATZ-REGEL (Der Königsweg für gute Wortmeldungen):\n   Sage nicht nur ein einzelnes Wort, sondern immer drei verbundene Sätze:\n   - Satz 1 (Deine Aussage / Answer): \"I think Detroit is famous for its car manufacturing.\"\n   - Satz 2 (Deine Begründung / Reason mit 'because'): \"This is because many huge car companies were founded there.\"\n   - Satz 3 (Ein konkretes Detail oder Beispiel / Example): \"For instance, my grandpa used to work in a car factory.\"\n\n2. DIE BESTEN SATZSTARTER (Chunking – keine Denkpausen mehr):\n   Gewöhne dir feste Satzanfänge an, dann musst du nicht lange überlegen:\n   - \"In my opinion, ...\" (Meiner Meinung nach...)\n   - \"First of all, I think that ...\" (Zunächst einmal denke ich, dass...)\n   - \"If you look at the pictures, you can see ...\" (Wenn man sich die Bilder ansieht, erkennt man...)\n   - \"Compared to a big city, life on a farm is ...\" (Verglichen mit einer Großstadt ist das Leben...)\n\n3. ZEIT GEWINNEN (\"Buying Time\"):\n   Wenn die Lehrkraft dich aufruft und du 2 Sekunden Nachdenkzeit brauchst, sage entspannt:\n   - \"Well, that is a very interesting question...\"\n   - \"Let me think about that for a second...\"\n   Das klingt wie ein Native Speaker und nimmt jeden Druck weg!\n\n4. GEDANKEN VERBINDEN (Connectors):\n   Verbinde deine Sätze mit:\n   - \"because / since\" (weil / da)\n   - \"however\" (jedoch / allerdings)\n   - \"for example / for instance\" (zum Beispiel)\n   - \"on the one hand ... on the other hand\" (einerseits ... andererseits)\n\n5. FLUENCY BEFORE PERFECTION:\n   Die Lehrkraft will hören, dass du dich traust zu sprechen! Wenn dir mal eine Endung nicht einfällt: einfach weitersprechen oder das Wort umschreiben. Mut zum Sprechen wird belohnt!",
+        "source": "Speaking Guide: Active Classroom Participation in English"
+      },
+      "checklistItems": [
+        {
+          "id": "spk-chk-1",
+          "text": "Ich melde mich in der nächsten Englischstunde mindestens zwei- bis dreimal freiwillig."
+        },
+        {
+          "id": "spk-chk-2",
+          "text": "Ich wende die 3-Satz-Regel an (Aussage + Begründung + Beispiel), statt nur ein einzelnes Wort zu sagen."
+        },
+        {
+          "id": "spk-chk-3",
+          "text": "Ich nutze einen festen Satzstarter wie \"In my opinion...\" oder \"If you look at the pictures...\"."
+        },
+        {
+          "id": "spk-chk-4",
+          "text": "Ich spreche laut und deutlich, sodass mich die Lehrkraft und die ganze Klasse gut hören können."
+        },
+        {
+          "id": "spk-chk-5",
+          "text": "Keine Angst vor kleinen Fehlern: Ich spreche einfach flüssig weiter!"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "jspk-01",
+          "prompt": "Welcher Baustein fehlt in einer überzeugenden 3-Satz-Wortmeldung: 1. Kernaussage, 2. Begründung (\"because...\"), 3. ... ?",
+          "interactionType": "choice",
+          "options": [
+            "Ankündigung einer langen Pause",
+            "Konkretes Beispiel oder Detail",
+            "Deutsche Übersetzung des Satzes",
+            "Wiederholung des ersten Wortes"
+          ],
+          "correctAnswers": [
+            "Konkretes Beispiel oder Detail"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Überlege, womit man eine allgemeine Aussage anschaulich belegt (z. B. mit \"for example...\").",
+          "sampleSolution": "Konkretes Beispiel oder Detail"
+        },
+        {
+          "id": "jspk-02",
+          "prompt": "Bringe den klassischen Satzstarter für eine begründete persönliche Meinung in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "life in the midwest",
+            "in my opinion,",
+            "is very peaceful"
+          ],
+          "correctAnswers": [
+            "In my opinion, life in the Midwest is very peaceful.",
+            "Life in the Midwest is very peaceful, in my opinion.",
+            "Life in the Midwest is, in my opinion, very peaceful."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle zuerst die feste Wendung für deine eigene Meinung (mit Komma) nach vorn.",
+          "sampleSolution": "In my opinion, life in the Midwest is very peaceful."
+        },
+        {
+          "id": "jspk-03",
+          "prompt": "Speaking Challenge 1 – Bildbeschreibung im Unterricht (Landwirtschaft im Mittleren Westen):\nStell dir vor, deine Lehrkraft zeigt Fotos von Feldern und Erntemaschinen im Mittleren Westen und fragt: \"Can you describe what farming in the Midwest looks like?\"\n\nSprich deine Antwort jetzt ZUERST laut aus (mindestens 3 Sätze):\n1. Was siehst du auf den Bildern? (endless fields, corn, wheat, big machines)\n2. Welche Arbeit wird dort gemacht? (farming, harvesting crops)\n3. Wie wirkt diese Landschaft auf dich? (fascinating, peaceful, huge)\n\nNotiere anschließend deine gesprochenen Sätze hier im Textfeld:",
+          "interactionType": "input",
+          "isOpenEnded": true,
+          "placeholder": "Sprich zuerst laut auf Englisch! Schreibe danach deine Sätze auf...",
+          "hint": "Nutze Formulierungen wie \"If you look at the pictures of the Midwest, you can see...\", \"Farmers grow...\" und \"In my opinion, the landscape is...\".",
+          "sampleSolution": "Muster-Wortmeldung für den Unterricht:\n\"If you look at the pictures of the Midwest, you can see large and endless fields of wheat and corn. In the fields, there is a big machine which farmers use for agriculture and harvesting the crops. In my opinion, the landscape in the Midwest looks very impressive and peaceful because there is so much nature around the towns.\""
+        },
+        {
+          "id": "jspk-04",
+          "prompt": "Welcher englische Satzstarter eignet sich am besten, um im Unterricht höflich zwei bis drei Sekunden Bedenkzeit zu gewinnen?",
+          "interactionType": "choice",
+          "options": [
+            "I have completely forgotten everything",
+            "Please do not ask me any questions now",
+            "Well, that is a very interesting question",
+            "Nobody in this room really understands it"
+          ],
+          "correctAnswers": [
+            "Well, that is a very interesting question"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Suche die souveräne und freundliche Wendung, die auch englische Muttersprachler nutzen.",
+          "sampleSolution": "Well, that is a very interesting question"
+        },
+        {
+          "id": "jspk-05",
+          "prompt": "Speaking Challenge 2 – Spontane Antwort nach der 3-Satz-Regel:\nDeine Lehrkraft fragt überraschend: \"What are Michigan and Detroit famous for?\"\n\nAntworte sofort mit der 3-Satz-Regel – sprich laut:\n- Satz 1 (Aussage): Nenne die beiden Highlights (Detroit = car manufacturing; Michigan = endless fields & agriculture).\n- Satz 2 (Begründung mit \"This is because...\"): Erkläre kurz einen Grund.\n- Satz 3 (Detail mit \"For example...\" oder \"Furthermore...\"): Füge ein spannendes Detail hinzu.\n\nTrage danach deine gesprochene Antwort ein:",
+          "interactionType": "input",
+          "isOpenEnded": true,
+          "placeholder": "Zuerst laut sprechen! Danach deine Sätze hier eintragen...",
+          "hint": "Denke an die Wörter \"famous for\", \"car manufacturing\", \"agriculture\" und \"wheat and corn\".",
+          "sampleSolution": "Muster-Wortmeldung:\n\"Detroit is famous for its car manufacturing, while the rest of Michigan is known for agriculture and endless fields. This is because many huge car companies were built in Detroit, but outside the city there is a lot of open land. For example, farmers in Michigan grow large fields of corn, wheat and soy.\""
+        },
+        {
+          "id": "jspk-06",
+          "prompt": "Bringe die Satzbausteine für einen Vergleich zwischen Stadt- und Landleben in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "is completely different from",
+            "living on a quiet farm",
+            "life in a busy car city"
+          ],
+          "correctAnswers": [
+            "Living on a quiet farm is completely different from life in a busy car city.",
+            "Life in a busy car city is completely different from living on a quiet farm."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst das ruhige Landleben und vergleiche es dann mit dem Leben in der Großstadt.",
+          "sampleSolution": "Living on a quiet farm is completely different from life in a busy car city."
+        },
+        {
+          "id": "jspk-07",
+          "prompt": "Speaking Challenge 3 – Deine persönliche Meinung begründen:\nDeine Lehrkraft leitet eine Diskussionsrunde: \"Would you rather spend a holiday on a traditional farm in the Midwest or explore a big industrial city like Detroit? Why?\"\n\nSprich deine Meinung laut aus (3-4 Sätze):\n- Starte mit: \"Personally, I would prefer to...\" oder \"If you ask me, I would rather...\"\n- Gib mindestens zwei Begründungen mit \"because...\" oder \"on the one hand ... on the other hand\".\n- Schließe mit einem kurzen Fazit ab.\n\nSchreibe deine Antwort danach auf:",
+          "interactionType": "input",
+          "isOpenEnded": true,
+          "placeholder": "Sprich frei und deutlich auf Englisch! Trage deine Gedanken anschließend hier ein...",
+          "hint": "Überlege, was dir mehr Spaß macht: Tiere, Natur und frische Luft auf dem Bauernhof oder Museen, Technik und Autos in Detroit.",
+          "sampleSolution": "Muster-Wortmeldung:\n\"Personally, I would rather spend my holiday on a traditional farm in Michigan. This is because I really enjoy being in nature, and I think it is fascinating to see endless fields of corn and help with dairy farming. On the other hand, visiting car factories in Detroit sounds interesting too, but relaxing in the countryside is more exciting for a holiday.\""
+        },
+        {
+          "id": "jspk-08",
+          "prompt": "Mit welchem Verbindungswort drückt man im Englischen einen eleganten Gegensatz aus (\"jedoch / allerdings\")?",
+          "interactionType": "choice",
+          "options": [
+            "because",
+            "further",
+            "besides",
+            "however"
+          ],
+          "correctAnswers": [
+            "however"
+          ],
+          "placeholder": "Wähle die passende Option...",
+          "hint": "Das Wort wird oft durch ein Komma abgetrennt und steht für einen Einwand.",
+          "sampleSolution": "however"
+        },
+        {
+          "id": "jspk-09",
+          "prompt": "Speaking Challenge 4 – Ein Freilichtmuseum vorstellen (Living History Village):\nStell dir vor, du hältst ein 45-Sekunden-Kurzreferat über ein Freilichtmuseum im Mittleren Westen.\n\nSprich deinen Mini-Vortrag jetzt laut (3-5 Sätze):\n- Erkläre, was ein \"living history village\" ist (a place where you learn how people lived in the past).\n- Erzähle, was Besucher dort sehen können (old houses, craftspeople working with their hands, traditional farming, Native American history with bison).\n- Sag, warum ein Besuch spannend ist (fascinating to see life without modern machines).\n\nNotiere deine gesprochenen Sätze hier:",
+          "interactionType": "input",
+          "isOpenEnded": true,
+          "placeholder": "Sprich deinen Mini-Vortrag laut im Raum! Notiere deine Sätze danach hier...",
+          "hint": "Nutze diese passenden Vokabeln: \"living history village\", \"learn about\", \"settled\", \"craftspeople\", \"without modern machines\".",
+          "sampleSolution": "Muster-Kurzreferat:\n\"Today I would like to talk about a living history village. It is a special open-air museum where you can learn about how people lived 150 years ago. In this village, you can watch craftspeople work with their hands and see how early Europeans settled in the Midwest. In my opinion, it is fascinating to visit because you can experience daily life without modern machines or smartphones.\""
+        },
+        {
+          "id": "jspk-10",
+          "prompt": "Bringe die Bausteine für eine freundliche Rückfrage an die Lehrkraft in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "what this word means",
+            "could you please explain",
+            "in english"
+          ],
+          "correctAnswers": [
+            "Could you please explain what this word means in English?",
+            "In English, could you please explain what this word means?",
+            "Could you please explain in English what this word means?"
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle die höfliche Bitte nach vorn und frage dann nach der Bedeutung des Wortes.",
+          "sampleSolution": "Could you please explain what this word means in English?"
+        },
+        {
+          "id": "jspk-11",
+          "prompt": "Speaking Challenge 5 – Community & Sports (Freies Sprechen):\nNach einem wichtigen Spiel feiert ein American-Football-Team den Turniersieg mit dem Vereinspräsidenten. Im Mittleren Westen schweißen Sportvereine ganze Gemeinden zusammen.\n\nSprich laut vor dich hin (mindestens 3 Sätze):\n1. Welcher Sport oder welches Hobby ist in deiner Stadt oder an deiner Schule besonders beliebt?\n2. Warum bringt dieser Sport Menschen zusammen? (\"It brings people together because...\")\n3. Spielst du selbst in einem Team oder machst du einen Einzelsport?\n\nTrage deine Gedanken anschließend hier ein:",
+          "interactionType": "input",
+          "isOpenEnded": true,
+          "placeholder": "Sprich frei und laut! Halte deine Gedanken danach stichpunktartig oder in ganzen Sätzen fest...",
+          "hint": "Formuliere einfache, klare Sätze: \"In my hometown, football is very popular.\", \"People love to watch matches...\", \"I personally enjoy playing in a team...\".",
+          "sampleSolution": "Muster-Wortmeldung:\n\"In my hometown, football and tennis are very popular among young people. Sports clubs bring people together because friends train together every week and families come to support the matches on weekends. I personally love playing in a team because you win and celebrate together.\""
+        }
+      ]
+    }
+  ]
+}

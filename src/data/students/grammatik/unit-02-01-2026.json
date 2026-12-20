@@ -1,0 +1,1189 @@
+{
+  "id": "grammatik-modul-2",
+  "date": "02.01.2026",
+  "title": "Modul 2: Genaues Lesen, Zeitformen, Rechtschreibstrategien & wörtliche Rede",
+  "description": "Aufgaben genau lesen und prüfen, Nomen und Verben begründen, Zeitformen (Präsens, Präteritum, Perfekt), Rechtschreib-Tricks (Ableiten, Verlängern, ß/ss) sowie Zeichensetzung der wörtlichen Rede.",
+  "tasks": [
+    {
+      "id": "grammatik-deutsch-aufgabenlesen-sinncheck",
+      "topicSlug": "aufgabenlesen-sinncheck",
+      "date": "02.01.2026",
+      "title": "Aufgaben genau lesen, Wörter nutzen & Sinn-Check",
+      "subject": "Deutsch",
+      "topic": "Lesestrategie & Kontrolle",
+      "dateBadge": "Thema 1",
+      "description": "Lies Aufgaben mit zwei Aufträgen ganz genau, benutze die vorgegebenen Wörter und prüfe am Schluss, ob dein Satz wirklich Sinn ergibt.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: 3-Schritte-Check gegen Flüchtigkeitsfehler",
+        "content": "Viele Punkte gehen verloren, weil man zu schnell losschreibt. Mit diesen 3 Schritten passiert dir das nicht:\n\n1. Alle Teile der Aufgabe erledigen:\n   • Oft will eine Aufgabe zwei Dinge auf einmal: „Kreise das falsche Wort ein UND schreibe es richtig auf.“ Oder sie fragt nur nach einem Wortteil wie dem Bestimmungswort.\n   • Prüfe ganz am Schluss: Habe ich wirklich ALLES gemacht, was da steht?\n\n2. Vorgegebene Wörter genau abschreiben:\n   • Wenn in der Aufgabe Wörter stehen, nimm genau diese Wörter (z. B. „eine Kiste für Werkzeuge“ → Werkzeugkiste, nicht Bastelkiste!).\n   • Achte auf den letzten Buchstaben beim Abschreiben (z. B. „Unsere Mannschaft“, nicht „Unser Mannschaft“).\n\n3. Der Sinn-Check beim Lückentext:\n   • Lies den ganzen Satz nach dem Einsetzen noch einmal leise im Kopf durch.\n   • Frage dich: Klingt das richtig? Macht der Satz Sinn? Passen Zeitform und Einzahl/Mehrzahl?"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-d-as-1",
+          "text": "Ich lese jede Aufgabe bis zum Ende und achte darauf, ob zwei Dinge verlangt sind.",
+          "category": "Genau lesen"
+        },
+        {
+          "id": "chk-d-as-2",
+          "text": "Ich benutze genau die Wörter aus der Aufgabe und schreibe die Endungen richtig ab.",
+          "category": "Genauigkeit"
+        },
+        {
+          "id": "chk-d-as-3",
+          "text": "Ich lese jeden fertigen Satz noch einmal durch und prüfe, ob er Sinn ergibt.",
+          "category": "Sinn-Check"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-d-as-01",
+          "prompt": "Die Aufgabe heißt: „Kreise das Verb im Satz ein und schreibe es in der Grundform auf.“ Auf der Linie steht schon „gehen“, aber im Satz wurde nichts eingekreist. Was fehlt noch?",
+          "context": "Schau dir genau an, welche beiden Aufträge in der Aufgabe stehen.",
+          "interactionType": "choice",
+          "options": [
+            "Es fehlt eine zweite Grundform auf der Linie",
+            "Es fehlt die Vergangenheitsform hinter dem Verb",
+            "Es fehlt das Einkreisen des Verbs direkt im Satz",
+            "Es fehlt ein passendes Adjektiv vor dem Nomen"
+          ],
+          "correctAnswers": [
+            "Es fehlt das Einkreisen des Verbs direkt im Satz"
+          ],
+          "hint": "Zähle die zwei Dinge in der Aufgabe nach und überlege, was davon noch nicht gemacht wurde.",
+          "placeholder": "Wähle, was fehlt...",
+          "sampleSolution": "Es fehlt das Einkreisen des Verbs direkt im Satz (zweiter Teilauftrag!)."
+        },
+        {
+          "id": "lg-d-as-02",
+          "prompt": "Bilde ein zusammengesetztes Nomen GENAU aus den Wörtern im Satz: „Eine Höhle, in der ein Drache lebt, ist eine ...“",
+          "context": "Nimm nur die beiden Nomen, die schon im Satz stehen.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Drachenhöhle",
+            "eine Drachenhöhle"
+          ],
+          "hint": "Setze die beiden Nomen aus dem Satz zusammen, ohne ein neues Wort zu erfinden.",
+          "placeholder": "Zusammengesetztes Nomen...",
+          "sampleSolution": "Drachenhöhle"
+        },
+        {
+          "id": "lg-d-as-03",
+          "prompt": "Sinn-Check! Welcher ganze Satz passt vom Sinn her wirklich zusammen?",
+          "context": "Lies alle vier Sätze ganz durch und schau genau auf das Verb.",
+          "interactionType": "choice",
+          "options": [
+            "Danach aßen wir auf dem Picknickplatz unsere belegten Brote.",
+            "Danach fraßen wir auf dem Picknickplatz unsere belegten Brote.",
+            "Danach streichelten wir auf dem Picknickplatz unsere belegten Brote.",
+            "Danach pflückten wir auf dem Picknickplatz unsere belegten Brote."
+          ],
+          "correctAnswers": [
+            "Danach aßen wir auf dem Picknickplatz unsere belegten Brote."
+          ],
+          "hint": "Überlege bei jedem Satz, was Menschen mit belegten Broten wirklich machen.",
+          "placeholder": "Wähle den richtigen Satz...",
+          "sampleSolution": "Danach aßen wir auf dem Picknickplatz unsere belegten Brote."
+        },
+        {
+          "id": "lg-d-as-04",
+          "prompt": "Beim Abschreiben wurde ein Buchstabe vergessen. Eigentlich heißt der Satz: „Unsere Klasse hat das letzte Turnier gewonnen.“ Klicke auf das Wort, bei dem ein Buchstabe fehlt:",
+          "context": "Prüfe Wort für Wort von links nach rechts.",
+          "interactionType": "word_select",
+          "words": [
+            "Unser",
+            "Klasse",
+            "hat",
+            "das",
+            "letzte",
+            "Turnier",
+            "gewonnen."
+          ],
+          "correctAnswers": [
+            "Unser"
+          ],
+          "hint": "Schau dir das Ende jedes Wortes ganz genau an und vergleiche es mit dem Satz in der Frage.",
+          "sampleSolution": "Unser (richtig: Unsere Klasse)"
+        },
+        {
+          "id": "lg-d-as-05",
+          "prompt": "Lies ganz genau: „Zu welcher Wortart gehört nur das unterstrichene Bestimmungswort in: der Buntspecht?“ Wonach wird hier gefragt?",
+          "context": "Achte darauf, welcher Teil vom Wort untersucht wird.",
+          "interactionType": "choice",
+          "options": [
+            "Sie fragt nach dem Artikel vor dem Gesamtwort",
+            "Sie fragt nach dem hinteren Wortteil Specht",
+            "Sie fragt nach der Wortart des ganzen Nomens",
+            "Sie fragt nach der Wortart des vorderen Wortteils bunt"
+          ],
+          "correctAnswers": [
+            "Sie fragt nach der Wortart des vorderen Wortteils bunt"
+          ],
+          "hint": "Das Bestimmungswort steht bei einem zusammengesetzten Wort immer vorne.",
+          "placeholder": "Wähle die richtige Antwort...",
+          "sampleSolution": "Sie fragt nach der Wortart des vorderen Wortteils bunt (Adjektiv), nicht nach dem ganzen Nomen."
+        },
+        {
+          "id": "lg-d-as-06",
+          "prompt": "Bilde das zusammengesetzte Nomen genau aus den vorgegebenen Nomen: „Ein Korb, in dem frisches Obst liegt, ist ein ...“",
+          "context": "Verwende nur die beiden Nomen aus dem Satz.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Obstkorb",
+            "ein Obstkorb"
+          ],
+          "hint": "Das erste Nomen erklärt genauer, das zweite Nomen steht am Ende.",
+          "placeholder": "Zusammengesetztes Nomen...",
+          "sampleSolution": "Obstkorb"
+        },
+        {
+          "id": "lg-d-as-07",
+          "prompt": "Sinn-Check! In welchem Satz ergibt das Wort „erhielten“ (bekamen) wirklich Sinn?",
+          "context": "Ersetze „erhielten“ im Kopf durch „bekamen“ und lies jeden Satz zu Ende.",
+          "interactionType": "choice",
+          "options": [
+            "Am Eingang erhielten wir mit dem Bus zwanzig Minuten.",
+            "Am Eingang erhielten wir vom Tierpfleger kleine Hefte.",
+            "Am Eingang erhielten wir den lauten Löwen im Gehege.",
+            "Am Eingang erhielten wir auf der Wiese einen Ball."
+          ],
+          "correctAnswers": [
+            "Am Eingang erhielten wir vom Tierpfleger kleine Hefte."
+          ],
+          "hint": "Schau nach, wo jemand wirklich einen Gegenstand geschenkt oder gegeben bekommt.",
+          "placeholder": "Wähle den sinnvollen Satz...",
+          "sampleSolution": "Am Eingang erhielten wir vom Tierpfleger kleine Hefte."
+        },
+        {
+          "id": "lg-d-as-08",
+          "prompt": "Bringe diese wichtige Regel für Lückentexte in die richtige Reihenfolge:",
+          "context": "Setze die Wörter zu einem guten Tipp zusammen.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "durch",
+            "ganzen",
+            "einsetzen",
+            "ich",
+            "dem",
+            "satz",
+            "nach",
+            "noch",
+            "den",
+            "lese",
+            "einmal"
+          ],
+          "correctAnswers": [
+            "nach dem einsetzen lese ich den ganzen satz noch einmal durch",
+            "ich lese den ganzen satz nach dem einsetzen noch einmal durch",
+            "den ganzen satz lese ich nach dem einsetzen noch einmal durch",
+            "ich lese nach dem einsetzen den ganzen satz noch einmal durch"
+          ],
+          "hint": "Überlege zuerst, wann du liest, und setze das Verb an die zweite Stelle im Satz.",
+          "placeholder": "Satz zusammenbauen..."
+        }
+      ]
+    },
+    {
+      "id": "grammatik-deutsch-nomen-verben-begruenden",
+      "topicSlug": "nomen-verben-begruenden",
+      "date": "02.01.2026",
+      "title": "Nomen & Verben im Satz erkennen und begründen",
+      "subject": "Deutsch",
+      "topic": "Nomen & Verben erkennen",
+      "dateBadge": "Thema 2",
+      "description": "Unterscheide im Satz genau zwischen Verb und Nomen (z. B. „essen“ oder „das Essen“) und übe verschiedene Erklärungen für Nomen und Verben.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Nomen & Verben sicher begründen",
+        "content": "1. Falle im Satz: „essen“ oder „Essen“? Schau auf den ganzen Satz!\n   Viele Wörter gibt es als Verb UND als Nomen:\n   • Die Kinder essen gerne Obst. → Sie tun gerade etwas (Personalform „sie essen“, kein Begleiter davor) → Verb (kleinschreiben!).\n   • Das Essen schmeckt heute gut. → Es steht ein Begleiter/Artikel („Das“) davor → Nomen (großschreiben!).\n\n2. Vier verschiedene Proben für Nomen (wechsle beim Begründen ab!):\n   • Artikelprobe: Man kann einen Begleiter davorsetzen (der Erfolg, eine Gefahr, die Richtung).\n   • Mehrzahlprobe: Man kann das Wort in die Mehrzahl setzen (die Erfolge, die Gefahren, die Richtungen).\n   • Adjektivprobe: Man kann ein Wie-Wort (Adjektiv) dazwischensetzen (ein großer Erfolg).\n   • Nomen-Endung: Typische Endungen wie -ung, -heit, -keit, -nis oder -schaft zeigen sofort ein Nomen (Richt-ung).\n\n3. Vier gute Erklärungen für Verben (nicht nur „weil man es tut“!):\n   • Personalprobe: Man kann es anpassen an ich, du, wir ... (ich renne, du rennst, wir rennen).\n   • Zeitformprobe: Man kann es in die Vergangenheit setzen (sie rennen → sie rannten).\n   • Grundform: Es gibt eine Grundform auf -en oder -n (rennen).\n   • Satzaufgabe: Es sagt, was jemand tut oder was passiert."
+      },
+      "checklistItems": [
+        {
+          "id": "chk-d-nv-1",
+          "text": "Ich prüfe bei Wörtern wie „essen“ im Satz, ob man es tut (Verb) oder ob ein Begleiter davorsteht (Nomen).",
+          "category": "Im Satz prüfen"
+        },
+        {
+          "id": "chk-d-nv-2",
+          "text": "Ich kenne vier verschiedene Erklärungen für Nomen (Artikel, Mehrzahl, Adjektiv, Endung).",
+          "category": "Nomenproben"
+        },
+        {
+          "id": "chk-d-nv-3",
+          "text": "Ich kann Verben mit ich/du/wir, mit der Zeitform und mit der Grundform begründen.",
+          "category": "Verbenproben"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-d-nv-01",
+          "prompt": "Klicke im Satz auf ALLE Wörter, die großgeschrieben werden (denke an Satzanfang, Nomen und Wörter mit Artikel davor – Verben und Adjektive bleiben klein):",
+          "context": "Prüfe jedes Wort genau im Zusammenhang des Satzes.",
+          "interactionType": "word_select",
+          "words": [
+            "die",
+            "meisten",
+            "kinder",
+            "und",
+            "erwachsenen",
+            "trinken",
+            "gerne",
+            "kalte",
+            "limonade."
+          ],
+          "correctAnswers": [
+            "die kinder erwachsenen limonade"
+          ],
+          "hint": "Denke an das erste Wort im Satz und alle Wörter, vor die ein Begleiter (der, die, das) passt. Lass Verben, die eine Tätigkeit zeigen, aus!",
+          "sampleSolution": "Die, Kinder, Erwachsenen, Limonade (‚trinken‘ ist ein Verb und bleibt klein)"
+        },
+        {
+          "id": "lg-d-nv-02",
+          "prompt": "„Am Abend lesen die Geschwister spannende Comics.“ Warum schreibt man „lesen“ hier klein, obwohl es auch „das Lesen“ gibt?",
+          "context": "Schau dir genau an, was „lesen“ in diesem Satz macht.",
+          "interactionType": "choice",
+          "options": [
+            "Weil es nach einem Mehrzahl-Nomen immer kleingeschrieben wird",
+            "Weil es in der Vergangenheit steht und keinen Begleiter braucht",
+            "Weil es hier eine Tätigkeit der Geschwister ausdrückt und ein Verb ist",
+            "Weil es hinter einem Adjektiv steht und deshalb kleinbleibt"
+          ],
+          "correctAnswers": [
+            "Weil es hier eine Tätigkeit der Geschwister ausdrückt und ein Verb ist"
+          ],
+          "hint": "Steht hier ein Begleiter (der/die/das) vor „lesen“, oder tun die Geschwister gerade etwas?",
+          "placeholder": "Wähle die richtige Erklärung...",
+          "sampleSolution": "Weil es hier eine Tätigkeit der Geschwister ausdrückt und ein Verb ist."
+        },
+        {
+          "id": "lg-d-nv-03",
+          "prompt": "Für „Erfolg“ wurde schon die Artikelprobe („der Erfolg“) benutzt. Welche ANDERE Erklärung beweist, dass „Gefahr“ ein Nomen ist?",
+          "context": "Nimm diesmal eine andere Probe, nicht schon wieder „der, die, das“!",
+          "interactionType": "choice",
+          "options": [
+            "Man kann es in die Mehrzahl setzen: die Gefahren.",
+            "Man kann ‚die‘ davorsetzen: die Gefahr.",
+            "Man kann ein Fragewort davorsetzen: welche Gefahr.",
+            "Man kann das Wort beugen: ich gefahre, du gefahrst."
+          ],
+          "correctAnswers": [
+            "Man kann es in die Mehrzahl setzen: die Gefahren."
+          ],
+          "hint": "Suche die Antwort, bei der mehr als eine „Gefahr“ vorkommt.",
+          "placeholder": "Wähle eine neue Begründung...",
+          "sampleSolution": "Man kann es in die Mehrzahl setzen: die Gefahren (Mehrzahlprobe)."
+        },
+        {
+          "id": "lg-d-nv-04",
+          "prompt": "Welche dritte Erklärung beweist ganz ohne Artikel und Mehrzahl, dass „Richtung“ ein Nomen ist?",
+          "context": "Schau dir das Ende vom Wort „Richtung“ ganz genau an.",
+          "interactionType": "choice",
+          "options": [
+            "Es kann nach der Person gebeugt werden: wir richtungen.",
+            "Es lässt sich wie ein Adjektiv steigern: richtunger.",
+            "Es beschreibt eine sportliche Bewegung auf dem Hof.",
+            "Es trägt die typische Nomen-Nachsilbe -ung am Wortende."
+          ],
+          "correctAnswers": [
+            "Es trägt die typische Nomen-Nachsilbe -ung am Wortende."
+          ],
+          "hint": "Achte auf die letzten drei Buchstaben am Wortende.",
+          "placeholder": "Wähle die richtige Erklärung...",
+          "sampleSolution": "Es trägt die typische Nomen-Nachsilbe -ung am Wortende."
+        },
+        {
+          "id": "lg-d-nv-05",
+          "prompt": "„Die Kinder klettern mutig auf das Gerüst.“ Welche Erklärung beweist am besten, warum „klettern“ ein Verb ist?",
+          "context": "Wähle eine echte Grammatik-Probe statt nur „weil man etwas tut“.",
+          "interactionType": "choice",
+          "options": [
+            "Man kann einen Artikel vor das Wort setzen und es steigern.",
+            "Man kann es nach Person und Zeitform beugen: ich klettere, wir kletterten.",
+            "Man kann die Mehrzahl bilden und es am Satzende großschreiben.",
+            "Man kann es als zusammengesetztes Wort mit einer Vorsilbe verlängern."
+          ],
+          "correctAnswers": [
+            "Man kann es nach Person und Zeitform beugen: ich klettere, wir kletterten."
+          ],
+          "hint": "Mit Verben kannst du Formen für „ich“, „du“, „wir“ und für verschiedene Zeiten bilden.",
+          "placeholder": "Wähle die beste Erklärung...",
+          "sampleSolution": "Man kann es nach Person und Zeitform beugen: ich klettere, wir kletterten."
+        },
+        {
+          "id": "lg-d-nv-06",
+          "prompt": "Klicke in diesem Satz auf ALLE Wörter, die großgeschrieben werden müssen:",
+          "context": "Lies den kompletten Satz bis zum Schluss, damit kein Wort übersehen wird.",
+          "interactionType": "word_select",
+          "words": [
+            "in",
+            "vielen",
+            "märchen",
+            "begegnen",
+            "helden",
+            "einem",
+            "gemeinen",
+            "ungeheuer."
+          ],
+          "correctAnswers": [
+            "in märchen helden ungeheuer"
+          ],
+          "hint": "Denke an den Satzanfang und an jedes Wort, vor das „der, die, das“ passt.",
+          "sampleSolution": "In, Märchen, Helden, Ungeheuer"
+        },
+        {
+          "id": "lg-d-nv-07",
+          "prompt": "Was passt richtig in die Lücke: „Bei dem ___ meiner Freunde muss ich immer sofort mitmachen.“?",
+          "context": "Schau dir das kleine Wort genau vor der Lücke an!",
+          "interactionType": "choice",
+          "options": [
+            "‚lachen‘ – kleingeschrieben, weil es immer ein Verb bleibt",
+            "‚lachend‘ – kleingeschrieben, weil es wie ein Adjektiv wirkt",
+            "‚Lachen‘ – großgeschrieben, weil ein Artikel davorsteht",
+            "‚Lacht‘ – großgeschrieben, weil es am Satzende steht"
+          ],
+          "correctAnswers": [
+            "‚Lachen‘ – großgeschrieben, weil ein Artikel davorsteht"
+          ],
+          "hint": "Steht vor der Lücke ein Artikel (Begleiter)? Dann wird aus dem Verb ein Nomen!",
+          "placeholder": "Wähle die richtige Schreibweise...",
+          "sampleSolution": "‚Lachen‘ – großgeschrieben, weil ein Artikel (dem) davorsteht."
+        },
+        {
+          "id": "lg-d-nv-08",
+          "prompt": "Personalprobe: Setze das Verb „rufen“ passend zu „du“ in die Gegenwart ein.",
+          "context": "Passe das Verb an „du“ an.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "du rufst",
+            "rufst"
+          ],
+          "hint": "Wie sagst du: „du ... laut“? Hänge die passende Endung für „du“ an.",
+          "placeholder": "Verbform eingeben...",
+          "sampleSolution": "du rufst"
+        },
+        {
+          "id": "lg-d-nv-09",
+          "prompt": "Bilde einen Merksatz über die Adjektivprobe (Wie-Wort-Probe) für Nomen:",
+          "context": "Ordne die Wörter zu einem richtigen Merksatz.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "setzen",
+            "man",
+            "artikel",
+            "das",
+            "nomen",
+            "ein",
+            "zwischen",
+            "adjektiv",
+            "den",
+            "kann",
+            "und"
+          ],
+          "correctAnswers": [
+            "zwischen den artikel und das nomen kann man ein adjektiv setzen",
+            "man kann zwischen den artikel und das nomen ein adjektiv setzen",
+            "man kann ein adjektiv zwischen den artikel und das nomen setzen"
+          ],
+          "hint": "Überlege, wohin das Wie-Wort zwischen Artikel und Nomen gesetzt wird.",
+          "placeholder": "Merksatz bauen..."
+        }
+      ]
+    },
+    {
+      "id": "grammatik-deutsch-zeitformen-praesens-praeteritum-perfekt",
+      "topicSlug": "zeitformen-praesens-praeteritum-perfekt",
+      "date": "02.01.2026",
+      "title": "Zeitformen: Präsens, Präteritum & Perfekt",
+      "subject": "Deutsch",
+      "topic": "Zeitformen der Verben",
+      "dateBadge": "Thema 3",
+      "description": "Unterscheide Gegenwart (Präsens), schriftliche Vergangenheit (Präteritum) und gesprochene Vergangenheit (Perfekt) und bilde die richtigen Verbformen.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Die 3 Zeitformen einfach erklärt",
+        "content": "1. Präsens = Gegenwart (was gerade passiert oder immer so ist):\n   • Beispiel: Paula malt ein Bild. Wölfe leben im Wald.\n   • Das Verb besteht aus einem Wort und zeigt das Jetzt.\n\n2. Präteritum = schriftliche Vergangenheit (Erzählzeit in Büchern):\n   • Beispiel: Leyla malte gestern einen Schmetterling. Wir fuhren mit dem Bus.\n   • Warum „schriftlich“? Diese Zeit benutzt man in Geschichten, Märchen und Berichten. Das Verb hat nur EIN Wort!\n   • Aufpassen bei starken Verben: Hier ändert sich der Selbstlaut in der Mitte — hänge KEIN -te an!\n     – schwimmen → es schwamm (nicht: schwimmte!)\n     – essen → wir aßen | fahren → wir fuhren | gehen → er ging | sein → wir waren | dürfen → wir durften\n   • Schwache Verben bekommen -te, Pünktchen (ä, ö, ü) bleiben da: füttern → wir fütterten.\n\n3. Perfekt = gesprochene Vergangenheit (Erzählzeit beim Sprechen):\n   • Beispiel: Ich habe ein schönes Bild gemalt. Wir sind nach Hause gefahren.\n   • Warum „gesprochen“? So reden wir miteinander! Das Verb besteht aus ZWEI Teilen: Hilfsverb (haben oder sein) + zweiter Teil ganz am Satzende!"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-d-zt-1",
+          "text": "Ich weiß: Präsens = Jetzt, Präteritum = Erzählzeit im Buch (1 Wort), Perfekt = beim Reden (2 Teile).",
+          "category": "Zeitformen"
+        },
+        {
+          "id": "chk-d-zt-2",
+          "text": "Ich hänge bei starken Verben in der Vergangenheit kein -te an („schwamm“ statt „schwimmte“).",
+          "category": "Starke Verben"
+        },
+        {
+          "id": "chk-d-zt-3",
+          "text": "Ich vergesse bei „wir fütterten“ keine ü-Pünktchen und weiß, dass „wir durften“ kein ü hat.",
+          "category": "Pünktchen"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-d-zt-01",
+          "prompt": "Welcher Satz steht im Präteritum (schriftliche Vergangenheit für Geschichten und Berichte)?",
+          "context": "Prüfe, welcher Satz Vergangenheit ist UND wie viele Verbteile er hat.",
+          "interactionType": "choice",
+          "options": [
+            "Der kleine Biber baut heute einen Damm am Fluss.",
+            "Der kleine Biber baute gestern einen Damm am Fluss.",
+            "Der kleine Biber hat gestern einen Damm gebaut.",
+            "Der kleine Biber wird morgen einen Damm bauen."
+          ],
+          "correctAnswers": [
+            "Der kleine Biber baute gestern einen Damm am Fluss."
+          ],
+          "hint": "Suche einen Satz über gestern, bei dem das Verb aus genau EINEM Wort besteht.",
+          "placeholder": "Wähle den Satz im Präteritum...",
+          "sampleSolution": "Der kleine Biber baute gestern einen Damm am Fluss."
+        },
+        {
+          "id": "lg-d-zt-02",
+          "prompt": "Woran erkennst du das Perfekt (gesprochene Vergangenheit) in einem Satz sofort?",
+          "context": "Zähle die Verbteile in der gesprochenen Vergangenheit.",
+          "interactionType": "choice",
+          "options": [
+            "Das Verb steht im Satz immer an letzter Stelle als Grundform.",
+            "Das Verb besteht aus genau einem Wort mit der Endung -te.",
+            "Das Verb beschreibt etwas, das genau jetzt in diesem Moment passiert.",
+            "Das Verb besteht aus zwei Teilen: einem Hilfsverb und einem zweiten Verbteil."
+          ],
+          "correctAnswers": [
+            "Das Verb besteht aus zwei Teilen: einem Hilfsverb und einem zweiten Verbteil."
+          ],
+          "hint": "Denke an den Satz „Ich habe ein Bild gemalt“ — aus wie vielen Teilen besteht das Verb?",
+          "placeholder": "Wähle die richtige Antwort...",
+          "sampleSolution": "Das Verb besteht aus zwei Teilen: einem Hilfsverb (haben/sein) und einem zweiten Verbteil."
+        },
+        {
+          "id": "lg-d-zt-03",
+          "prompt": "Setze „schwimmen“ ins Präteritum (schriftliche Vergangenheit): „Der Junge ___ sehr schnell durch das Becken.“",
+          "context": "Achtung: Starkes Verb!",
+          "interactionType": "input",
+          "correctAnswers": [
+            "schwamm",
+            "er schwamm",
+            "der Junge schwamm"
+          ],
+          "hint": "Verändere den Selbstlaut in der Mitte (aus i wird a). Hänge kein -te an!",
+          "placeholder": "Verbform eingeben...",
+          "sampleSolution": "schwamm (nicht: schwimmte!)"
+        },
+        {
+          "id": "lg-d-zt-04",
+          "prompt": "In welchem Satz steht das Verb im Präsens (Gegenwart)?",
+          "context": "Suche nach einem Verb für jetzt oder jeden Tag.",
+          "interactionType": "choice",
+          "options": [
+            "Emma liest jeden Abend ein Kapitel in ihrem Buch.",
+            "Emma las gestern Abend ein Kapitel in ihrem Buch.",
+            "Emma hat gestern Abend zwei Kapitel im Buch gelesen.",
+            "Emma hatte am Wochenende drei Kapitel im Buch gelesen."
+          ],
+          "correctAnswers": [
+            "Emma liest jeden Abend ein Kapitel in ihrem Buch."
+          ],
+          "hint": "Prüfe, welches Verb etwas zeigt, das regelmäßig heute passiert.",
+          "placeholder": "Wähle den Satz im Präsens...",
+          "sampleSolution": "Emma liest jeden Abend ein Kapitel in ihrem Buch."
+        },
+        {
+          "id": "lg-d-zt-05",
+          "prompt": "Setze „füttern“ passend zu „wir“ ins Präteritum: „Im Tierpark ___ wir die kleinen Ziegen.“",
+          "context": "Achte beim Schreiben auf das ü!",
+          "interactionType": "input",
+          "correctAnswers": [
+            "fütterten",
+            "wir fütterten"
+          ],
+          "hint": "Hier hängt man einfach -te an (wir ...-ten). Vergiss die zwei Pünktchen auf dem ü nicht!",
+          "placeholder": "Verbform eingeben...",
+          "sampleSolution": "fütterten (Umlaut-Pünktchen auf dem ü bleiben erhalten!)"
+        },
+        {
+          "id": "lg-d-zt-06",
+          "prompt": "Klicke in diesem Perfekt-Satz (gesprochene Vergangenheit) auf beide Teile des Verbs:",
+          "context": "Markiere sowohl das Hilfsverb als auch den zweiten Verbteil am Satzende.",
+          "interactionType": "word_select",
+          "words": [
+            "Am",
+            "Sonntag",
+            "sind",
+            "wir",
+            "mit",
+            "dem",
+            "Zug",
+            "ans",
+            "Meer",
+            "gefahren."
+          ],
+          "correctAnswers": [
+            "sind gefahren"
+          ],
+          "hint": "Der erste Teil (Hilfsverb) steht an Stelle 2, der zweite Teil ganz am Ende des Satzes.",
+          "sampleSolution": "sind ... gefahren"
+        },
+        {
+          "id": "lg-d-zt-07",
+          "prompt": "Setze „dürfen“ ins Präteritum: „Am Nachmittag ___ wir die Seehunde bei der Fütterung beobachten.“",
+          "context": "Schreibe die normale Vergangenheitsform ohne Pünktchen über dem u!",
+          "interactionType": "input",
+          "correctAnswers": [
+            "durften",
+            "wir durften"
+          ],
+          "hint": "In der Vergangenheit ohne „-te“-Fehler verliert „dürfen“ die beiden Pünktchen und wird zu u.",
+          "placeholder": "Verbform eingeben...",
+          "sampleSolution": "durften (ohne Umlaut: wir durften)"
+        },
+        {
+          "id": "lg-d-zt-08",
+          "prompt": "Bleibe bei derselben Vergangenheitsform im Bericht: „Damals fuhren wir mit dem Bus und ___ lange unterwegs.“",
+          "context": "„fuhren“ steht im Präteritum. Welche Form von „sein“ passt dazu?",
+          "interactionType": "choice",
+          "options": [
+            "und sind lange unterwegs",
+            "und werden lange unterwegs",
+            "und waren lange unterwegs",
+            "und seien lange unterwegs"
+          ],
+          "correctAnswers": [
+            "und waren lange unterwegs"
+          ],
+          "hint": "Wähle genau die Vergangenheitsform von „sein“, die zu „damals“ und „fuhren“ passt.",
+          "placeholder": "Wähle die richtige Form...",
+          "sampleSolution": "und waren lange unterwegs (Präteritum von ‚sein‘)"
+        },
+        {
+          "id": "lg-d-zt-09",
+          "prompt": "Bilde einen Merksatz darüber, wann wir das Perfekt meistens benutzen:",
+          "context": "Ordne alle Wörter zu einem richtigen Satz.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "im",
+            "man",
+            "vor",
+            "benutzt",
+            "beim",
+            "alltag",
+            "perfekt",
+            "sprechen",
+            "allem",
+            "das"
+          ],
+          "correctAnswers": [
+            "das perfekt benutzt man vor allem beim sprechen im alltag",
+            "beim sprechen im alltag benutzt man vor allem das perfekt",
+            "man benutzt das perfekt vor allem beim sprechen im alltag",
+            "vor allem beim sprechen im alltag benutzt man das perfekt"
+          ],
+          "hint": "Denke daran, dass wir diese Zeitform besonders oft beim Reden verwenden.",
+          "placeholder": "Merksatz zusammenbauen..."
+        }
+      ]
+    },
+    {
+      "id": "grammatik-deutsch-rechtschreibstrategien-merkwort-auslaut",
+      "topicSlug": "rechtschreibstrategien-merkwort-auslaut",
+      "date": "02.01.2026",
+      "title": "Rechtschreib-Tricks: Ableiten, Verlängern, Merken & ß/ss",
+      "subject": "Deutsch",
+      "topic": "Rechtschreibung & Strategien",
+      "dateBadge": "Thema 4",
+      "description": "Unterscheide Ableiten, Verlängern und Merkwörter (z. B. „Träne“ und „Jäger“), vermeide „-ich“ bei „hungrig“ und wende ß/ss und ck richtig an.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Die 4 besten Rechtschreib-Tricks",
+        "content": "1. Ableiten (ä / äu) oder Merken?\n   • Ableiten: Gibt es ein verwandtes Wort mit a oder au?\n     der Jäger ← jagen | die Mäntel ← Mantel | er träumt ← Traum | bräunlich ← braun\n   • Merken: Gibt es KEIN verwandtes Wort mit a oder au? Dann ist es ein Merkwort!\n     die Träne (Achtung: „traurig“ hat au, kein a!) | der Käfer\n\n2. Verlängern (Endung -ig und Wortenden b/p, d/t, g/k):\n   • Am Wortende klingt -ig oft wie „-ich“, g wie k, b wie p und d wie t.\n   • Verlängere das Wort mit einem -e oder -en:\n     hungrig → hungrige (nicht hungrich!) | durstig → durstige | er tobt → toben | der Berg → Berge.\n\n3. Kurzer oder langer Selbstlaut (ß/ss, ck, t/tt)?\n   • Nach einem KURZEN Selbstlaut (a, e, i, o, u) folgen zwei Mitlaute (ss, ck, tt): ihr wisst, müssen, ausspucken.\n   • Nach einem LANGEN Selbstlaut oder Zwielaut (ei, au, äu) steht ß oder nur ein einzelner Mitlaut: ich weiß, wir aßen (nicht assen!), Teig kneten (nicht knetten!).\n\n4. Der Pünktchen-Check am Schluss:\n   Prüfe ganz am Ende bei jedem Wort alle ä-, ö-, ü- und i-Pünktchen!"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-d-rs-1",
+          "text": "Ich schaue bei ä/äu nach einem Wort mit a/au (Jäger ← jagen). Wenn keins da ist, ist es ein Merkwort (Träne).",
+          "category": "Ableiten vs. Merken"
+        },
+        {
+          "id": "chk-d-rs-2",
+          "text": "Ich verlängere Wörter auf -ig im Kopf (hungrig → hungrige), damit ich -ig und -ich nicht verwechsle.",
+          "category": "Verlängern"
+        },
+        {
+          "id": "chk-d-rs-3",
+          "text": "Ich unterscheide ß (nach langem Laut: wir aßen, ich weiß) von ss/ck (nach kurzem Laut: ihr wisst, ausspucken).",
+          "category": "Laute & Zeichen"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-d-rs-01",
+          "prompt": "Warum schreibt man „die Träne“ mit „ä“ und welcher Trick hilft dabei?",
+          "context": "Prüfe genau, ob es ein verwandtes Wort mit „a“ gibt.",
+          "interactionType": "choice",
+          "options": [
+            "Strategie verlängern: man bildet die Mehrzahl ‚die Tränen‘",
+            "Strategie ableiten: man leitet es vom Wort ‚traurig‘ ab",
+            "Strategie merken: es gibt kein Wort mit a, also ein Merkwort",
+            "Strategie beugen: man setzt das Wort in eine Personalform"
+          ],
+          "correctAnswers": [
+            "Strategie merken: es gibt kein Wort mit a, also ein Merkwort"
+          ],
+          "hint": "Schau dir „traurig“ genau an: Dort steht ein „au“, aber kein einzelnes „a“!",
+          "placeholder": "Wähle die passende Antwort...",
+          "sampleSolution": "Strategie merken: Es gibt kein verwandtes Wort mit a, also ist ‚Träne‘ ein Merkwort."
+        },
+        {
+          "id": "lg-d-rs-02",
+          "prompt": "Schreibe das gesuchte Nomen in der Einzahl mit dem richtigen Umlaut: „Wenn man weint, rollt eine ___ über die Wange.“",
+          "context": "Achte genau auf die zwei Pünktchen über dem Buchstaben.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Träne",
+            "die Träne",
+            "eine Träne"
+          ],
+          "hint": "Das Wort gehört zu den Merkwörtern und hat am Anfang „Tr“ und ein ä.",
+          "placeholder": "Wort eingeben...",
+          "sampleSolution": "Träne"
+        },
+        {
+          "id": "lg-d-rs-03",
+          "prompt": "Welcher Trick und welches Hilfswort zeigen dir, dass man „der Jäger“ mit ä schreibt?",
+          "context": "Überlege, woher das ä in „Jäger“ kommt.",
+          "interactionType": "choice",
+          "options": [
+            "Strategie ableiten mit dem Wort ‚jagen‘",
+            "Strategie merken mit dem Wort ‚Jager‘",
+            "Strategie verlängern mit ‚Jägerinnen‘",
+            "Strategie beugen mit ‚sie jagten‘"
+          ],
+          "correctAnswers": [
+            "Strategie ableiten mit dem Wort ‚jagen‘"
+          ],
+          "hint": "Suche ein Verb aus derselben Wortfamilie, in dem man ein deutliches „a“ hört.",
+          "placeholder": "Wähle Trick und Hilfswort...",
+          "sampleSolution": "Strategie ableiten mit dem Wort ‚jagen‘."
+        },
+        {
+          "id": "lg-d-rs-04",
+          "prompt": "Was ist richtig bei: „Der ___ Fuchs sucht nach Futter.“?",
+          "context": "Verlängere das Wort am Ende mit einem -e!",
+          "interactionType": "choice",
+          "options": [
+            "hungrich – weil es von ‚Hunger‘ abgeleitet wird",
+            "hungrich – weil man ‚hungriche‘ deutlich hört",
+            "hungrig – weil ‚Hunger‘ in der Mehrzahl steht",
+            "hungrig – weil man beim Verlängern ‚hungrige‘ hört"
+          ],
+          "correctAnswers": [
+            "hungrig – weil man beim Verlängern ‚hungrige‘ hört"
+          ],
+          "hint": "Hänge gedanklich ein -e an (der ... Fuchs). Welchen Buchstaben hörst du dann deutlich: ch oder g?",
+          "placeholder": "Wähle die richtige Erklärung...",
+          "sampleSolution": "hungrig – weil man beim Verlängern ‚hungrige‘ hört."
+        },
+        {
+          "id": "lg-d-rs-05",
+          "prompt": "Setze die Vergangenheit von „essen“ (Präteritum) mit ß oder ss ein: „Danach ___ wir auf dem Schulhof unsere Äpfel.“",
+          "context": "Sprich das „a“ am Anfang laut: Wird es lang oder kurz gesprochen?",
+          "interactionType": "input",
+          "correctAnswers": [
+            "aßen",
+            "wir aßen"
+          ],
+          "hint": "Sprich das erste a lange aus („aa...“) und wähle danach ß oder ss.",
+          "placeholder": "Verbform eingeben...",
+          "sampleSolution": "aßen (langes a → ß, nicht ‚assen‘!)"
+        },
+        {
+          "id": "lg-d-rs-06",
+          "prompt": "In welchem Satz sind sowohl „ß“ als auch „ss“ (von „wissen“) richtig geschrieben?",
+          "context": "Sprich beide Verben laut und höre auf „ei“ und auf das kurze „i“.",
+          "interactionType": "choice",
+          "options": [
+            "Ich weiss es genau, doch ihr wißt noch nichts.",
+            "Ich weiß es genau, doch ihr wisst noch nichts.",
+            "Ich weiß es genau, doch ihr wißt noch nichts.",
+            "Ich weiss es genau, doch ihr wisst noch nichts."
+          ],
+          "correctAnswers": [
+            "Ich weiß es genau, doch ihr wisst noch nichts."
+          ],
+          "hint": "Nach „ei“ steht immer ß. Nach einem ganz kurzen „i“ steht das doppelte s (ss).",
+          "placeholder": "Wähle den fehlerfreien Satz...",
+          "sampleSolution": "Ich weiß es genau, doch ihr wisst noch nichts."
+        },
+        {
+          "id": "lg-d-rs-07",
+          "prompt": "Klicke in diesem Satz auf die beiden falsch geschriebenen Wörter:",
+          "context": "Prüfe bei jedem Wort die Länge des Selbstlauts vor den Mitlauten.",
+          "interactionType": "word_select",
+          "words": [
+            "Die",
+            "Bäcker",
+            "knetten",
+            "den",
+            "Teig",
+            "und",
+            "müsen",
+            "früh",
+            "aufstehen."
+          ],
+          "correctAnswers": [
+            "knetten müsen"
+          ],
+          "hint": "Sprich die Selbstlaute in allen Verben laut: Wo steht ein Doppel-Mitlaut zu viel und wo fehlt einer?",
+          "sampleSolution": "knetten (richtig: kneten) und müsen (richtig: müssen)"
+        },
+        {
+          "id": "lg-d-rs-08",
+          "prompt": "Schreibe das Wort „ausspuken“ nach dem kurzen „u“ richtig auf:",
+          "context": "Wie schreibt man den k-Laut nach einem kurzen Selbstlaut?",
+          "interactionType": "input",
+          "correctAnswers": [
+            "ausspucken"
+          ],
+          "hint": "Nach einem kurzen u schreibt man kein einzelnes k, sondern die bekannte Buchstabenverbindung mit c.",
+          "placeholder": "Richtiges Verb eingeben...",
+          "sampleSolution": "ausspucken (mit ck nach kurzem u)"
+        },
+        {
+          "id": "lg-d-rs-09",
+          "prompt": "Schreibe das Wort „durstig“ verlängert passend zu „der ___ Wolf“ auf:",
+          "context": "Hänge das -e ans Ende von „durstig“ an.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "durstige",
+            "der durstige Wolf"
+          ],
+          "hint": "Wenn du ein -e anhängst, hörst du den Buchstaben g vor dem e ganz deutlich.",
+          "placeholder": "Verlängerte Form eingeben...",
+          "sampleSolution": "durstige (Verlängern zeigt deutlich das g!)"
+        },
+        {
+          "id": "lg-d-rs-10",
+          "prompt": "Bringe die Regel zum Trick „Ableiten“ in die richtige Reihenfolge:",
+          "context": "Setze die Wörter zu einem klaren Merksatz zusammen.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "hilft",
+            "a",
+            "von",
+            "grundwort",
+            "ableiten",
+            "ä",
+            "beim",
+            "ein",
+            "mit",
+            "verwandtes"
+          ],
+          "correctAnswers": [
+            "ein verwandtes grundwort mit a hilft beim ableiten von ä",
+            "beim ableiten von ä hilft ein verwandtes grundwort mit a"
+          ],
+          "hint": "Erkläre zuerst, was man von einem anderen Wort ableiten kann.",
+          "placeholder": "Merksatz bauen..."
+        }
+      ]
+    },
+    {
+      "id": "grammatik-deutsch-woertliche-rede-zeichensetzung",
+      "topicSlug": "woertliche-rede-zeichensetzung",
+      "date": "02.01.2026",
+      "title": "Wörtliche Rede: Doppelpunkt, Anführungszeichen & Komma",
+      "subject": "Deutsch",
+      "topic": "Zeichensetzung",
+      "dateBadge": "Thema 5",
+      "description": "Setze Doppelpunkt, Gänsefüßchen unten und oben und das Komma richtig — egal ob der Begleitsatz vorne oder hinten steht.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Die 2 Muster der wörtlichen Rede",
+        "content": "Bei der wörtlichen Rede stehen die Anführungszeichen (Gänsefüßchen) immer ZUERST unten („) und am Schluss oben (“)!\n\nMuster 1: Der Begleitsatz steht VORNE\n   Karl sagt: „Ich habe große Lust auf einen Lolli.“\n   1. Nach dem Begleitsatz steht ein Doppelpunkt (:).\n   2. Was jemand sagt, fängt mit Anführungszeichen unten („) an.\n   3. Am Schluss kommt ZUERST das Satzzeichen (., !, ?), DANACH die Anführungszeichen oben (“).\n\nMuster 2: Der Begleitsatz steht HINTEN\n   „Sind Lollis in der Schule verboten?“, fragt Lisa.\n   „Ich mag Erdbeereis“, ruft Ben.\n   1. Die wörtliche Rede steht ganz vorne und fängt immer mit „ an (nie vergessen!).\n   2. Ein ? oder ! bleibt vor “ stehen. Bei einem normalen Aussagesatz fällt der Punkt vor “ aber weg!\n   3. Direkt nach “ steht ein Komma (,), danach kommt kleingeschrieben der Begleitsatz (fragt Lisa.) — ohne Anführungszeichen ganz am Ende!"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-d-wr-1",
+          "text": "Wenn der Begleitsatz vorne steht, kommt immer ein Doppelpunkt (:) vor „.",
+          "category": "Begleitsatz vorne"
+        },
+        {
+          "id": "chk-d-wr-2",
+          "text": "Am Anfang der wörtlichen Rede stehen die Gänsefüßchen unten („), am Ende oben (“).",
+          "category": "Gänsefüßchen"
+        },
+        {
+          "id": "chk-d-wr-3",
+          "text": "Steht der Begleitsatz hinten, endet die Rede mit “, danach kommt ein Komma (,) und der Begleitsatz.",
+          "category": "Begleitsatz hinten"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-d-wr-01",
+          "prompt": "Welcher Satz (mit Begleitsatz vorne) hat alle Satzzeichen genau richtig?",
+          "context": "Prüfe Doppelpunkt, „ unten, “ oben und wo der Punkt steht.",
+          "interactionType": "choice",
+          "options": [
+            "Karl sagt, „Ich habe große Lust auf einen Apfel.“",
+            "Karl sagt: “Ich habe große Lust auf einen Apfel.„",
+            "Karl sagt: „Ich habe große Lust auf einen Apfel.“",
+            "Karl sagt: „Ich habe große Lust auf einen Apfel“."
+          ],
+          "correctAnswers": [
+            "Karl sagt: „Ich habe große Lust auf einen Apfel.“"
+          ],
+          "hint": "Schau dir drei Dinge an: Zeichen nach „sagt“, wo die Gänsefüßchen sitzen und was am Satzende zuerst steht.",
+          "placeholder": "Wähle den fehlerfreien Satz...",
+          "sampleSolution": "Karl sagt: „Ich habe große Lust auf einen Apfel.“"
+        },
+        {
+          "id": "lg-d-wr-02",
+          "prompt": "Welcher Fragesatz (mit Begleitsatz hinten) hat alle Satzzeichen richtig?",
+          "context": "Achte darauf, wo die gesprochene Frage beginnt, wo sie endet und welches Zeichen vor „fragt“ steht.",
+          "interactionType": "choice",
+          "options": [
+            "„Sind Kaugummis im Unterricht verboten?“, fragt Lisa.",
+            "Sind Kaugummis im Unterricht verboten? „fragt Lisa.“",
+            "„Sind Kaugummis im Unterricht verboten?“ fragt Lisa.",
+            "„Sind Kaugummis im Unterricht verboten?“, fragt Lisa.“"
+          ],
+          "correctAnswers": [
+            "„Sind Kaugummis im Unterricht verboten?“, fragt Lisa."
+          ],
+          "hint": "Nur das, was Lisa spricht, steht zwischen „ und “. Vor „fragt Lisa.“ steht ein Komma.",
+          "placeholder": "Wähle den fehlerfreien Satz...",
+          "sampleSolution": "„Sind Kaugummis im Unterricht verboten?“, fragt Lisa."
+        },
+        {
+          "id": "lg-d-wr-03",
+          "prompt": "Achte auf den normalen Aussagesatz, wenn der Begleitsatz hinten steht. Welcher Satz stimmt?",
+          "context": "Überlege, was mit dem Punkt am Ende der wörtlichen Rede passiert.",
+          "interactionType": "choice",
+          "options": [
+            "„Mein Heft liegt noch zu Hause.“, erklärt Tom.",
+            "Mein Heft liegt noch zu Hause“, erklärt Tom.",
+            "„Mein Heft liegt noch zu Hause,“ erklärt Tom.",
+            "„Mein Heft liegt noch zu Hause“, erklärt Tom."
+          ],
+          "correctAnswers": [
+            "„Mein Heft liegt noch zu Hause“, erklärt Tom."
+          ],
+          "hint": "Bei einem normalen Aussagesatz vor dem Begleitsatz fällt der Punkt in den Gänsefüßchen weg. Das Komma steht draußen dahinter.",
+          "placeholder": "Wähle den fehlerfreien Satz...",
+          "sampleSolution": "„Mein Heft liegt noch zu Hause“, erklärt Tom."
+        },
+        {
+          "id": "lg-d-wr-04",
+          "prompt": "In welchem Ausrufesatz (mit Begleitsatz vorne) stimmen alle Satzzeichen?",
+          "context": "Prüfe den ganzen Satz von links nach rechts.",
+          "interactionType": "choice",
+          "options": [
+            "Mia ruft begeistert „Was für ein tolles Tor!“",
+            "Mia ruft begeistert: „Was für ein tolles Tor!“",
+            "Mia ruft begeistert: „Was für ein tolles Tor“!",
+            "Mia ruft begeistert: “Was für ein tolles Tor!“"
+          ],
+          "correctAnswers": [
+            "Mia ruft begeistert: „Was für ein tolles Tor!“"
+          ],
+          "hint": "Nach dem Begleitsatz kommt ein Doppelpunkt. Das Ausrufezeichen steht NOCH vor den Gänsefüßchen oben.",
+          "placeholder": "Wähle den fehlerfreien Satz...",
+          "sampleSolution": "Mia ruft begeistert: „Was für ein tolles Tor!“"
+        },
+        {
+          "id": "lg-d-wr-05",
+          "prompt": "Wo endet die wörtliche Rede mit den oberen Gänsefüßchen und dem Komma? Klicke auf das letzte Wort der wörtlichen Rede:",
+          "context": "Trenne die gesprochene Aussage vom nachgestellten Begleitsatz.",
+          "interactionType": "word_select",
+          "words": [
+            "Wir",
+            "besuchen",
+            "morgen",
+            "den",
+            "Tierpark",
+            "antwortet",
+            "Lina",
+            "freudig."
+          ],
+          "correctAnswers": [
+            "Tierpark"
+          ],
+          "hint": "Überlege, welches Wort Lina als letztes selbst spricht, bevor „antwortet Lina“ kommt.",
+          "sampleSolution": "Tierpark („Wir besuchen morgen den Tierpark“, antwortet Lina freudig.)"
+        },
+        {
+          "id": "lg-d-wr-06",
+          "prompt": "Welcher Ausrufesatz mit Begleitsatz hinten ist ganz richtig geschrieben?",
+          "context": "Achte auf Ausrufezeichen, Komma und das Ende der Gänsefüßchen.",
+          "interactionType": "choice",
+          "options": [
+            "„Pass auf der glatten Treppe auf!“, ruft Max.“",
+            "„Pass auf der glatten Treppe auf“, ruft Max!",
+            "„Pass auf der glatten Treppe auf!“, ruft Max.",
+            "„Pass auf der glatten Treppe auf!“ ruft Max."
+          ],
+          "correctAnswers": [
+            "„Pass auf der glatten Treppe auf!“, ruft Max."
+          ],
+          "hint": "Das Ausrufezeichen bleibt in der Rede stehen. Nach den Gänsefüßchen folgt ein Komma und der Begleitsatz ohne extra Gänsefüßchen am Ende.",
+          "placeholder": "Wähle den fehlerfreien Satz...",
+          "sampleSolution": "„Pass auf der glatten Treppe auf!“, ruft Max."
+        },
+        {
+          "id": "lg-d-wr-07",
+          "prompt": "Begleitsatz vorne: Klicke auf das letzte Wort des Begleitsatzes, hinter dem ein Doppelpunkt stehen muss:",
+          "context": "Finde die Grenze zwischen Begleitsatz und wörtlicher Rede.",
+          "interactionType": "word_select",
+          "words": [
+            "Der",
+            "nette",
+            "Lehrer",
+            "erklärt",
+            "Heute",
+            "üben",
+            "wir",
+            "die",
+            "Satzzeichen."
+          ],
+          "correctAnswers": [
+            "erklärt"
+          ],
+          "hint": "Suche das Verb des Begleitsatzes direkt bevor das Gesprochene anfängt.",
+          "sampleSolution": "erklärt (Der nette Lehrer erklärt: „Heute üben wir die Satzzeichen.“)"
+        },
+        {
+          "id": "lg-d-wr-08",
+          "prompt": "Bilde die Regel dafür, wo die ersten Anführungszeichen stehen:",
+          "context": "Ordne alle Wörter zu einem klaren Merksatz.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "unten",
+            "anfang",
+            "die",
+            "immer",
+            "stehen",
+            "am",
+            "anführungszeichen"
+          ],
+          "correctAnswers": [
+            "die anführungszeichen stehen am anfang immer unten",
+            "am anfang stehen die anführungszeichen immer unten",
+            "immer unten stehen die anführungszeichen am anfang"
+          ],
+          "hint": "Überlege zuerst, worum es geht (die Anführungszeichen), und dann, wo sie stehen.",
+          "placeholder": "Merksatz bauen..."
+        }
+      ]
+    },
+    {
+      "id": "grammatik-deutsch-wortstamm-bestimmungswort-satzglieder",
+      "topicSlug": "wortstamm-bestimmungswort-satzglieder",
+      "date": "02.01.2026",
+      "title": "Wortstamm, Bestimmungswort & Satzglieder",
+      "subject": "Deutsch",
+      "topic": "Wortbau & Satzglieder",
+      "dateBadge": "Thema 6",
+      "description": "Finde den kurzen Wortstamm ohne Vorsilbe und Endung, trenne Bestimmungswort und Grundwort und erkenne ganze Satzglieder mit der Umstellprobe.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Wortstamm, Bestimmungswort & Satzglieder",
+        "content": "1. Den reinen Wortstamm finden:\n   Der Wortstamm ist der feste Kern einer Wortfamilie — ohne Vorsilben (ab-, mit-, ge-, ver-, un-, ein-) und ohne Endungen (-en, -er, -t, -st, -lich)!\n   • abgefahren → ab-ge- weg, -en weg → Wortstamm: fahr\n   • Mitfahrer → Mit- weg, -er weg → Wortstamm: fahr\n   • sie fährt → -t weg → Wortstamm: fähr (mit ä)\n\n2. Bestimmungswort und Grundwort bei zusammengesetzten Nomen:\n   • Hinten steht das Grundwort (immer ein Nomen, es bestimmt den Artikel: der Buntspecht → der Specht).\n   • Vorne steht das Bestimmungswort und erklärt genauer. Es kann sein:\n     – ein Nomen: der Vogelkäfig → Vogel (Nomen)\n     – ein Adjektiv: der Buntspecht → bunt (Adjektiv)\n     – ein Verb: das Schwimmbad → schwimmen (Verb)\n\n3. Satzglieder mit der Umstellprobe finden:\n   Ein Satzglied besteht oft aus mehreren Wörtern. Alle Wörter, die beim Umstellen zusammen an den Anfang wandern, sind zusammen EIN Satzglied!\n   • [Der kleine Hund] | [spielt] | [mit seinem Ball] | [auf der Wiese].\n   • Probe: [Auf der Wiese] | [spielt] | [der kleine Hund] | [mit seinem Ball]. → 4 Satzglieder!"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-d-ws-1",
+          "text": "Beim Wortstamm schneide ich Vorsilben vorne und Endungen hinten komplett weg (z. B. „fahr“).",
+          "category": "Wortstamm"
+        },
+        {
+          "id": "chk-d-ws-2",
+          "text": "Bei zusammengesetzten Nomen unterscheide ich das Bestimmungswort vorne vom Grundwort hinten.",
+          "category": "Wortteile"
+        },
+        {
+          "id": "chk-d-ws-3",
+          "text": "Mit der Umstellprobe finde ich ganze Satzglieder und lasse zusammengehörige Wörter zusammen.",
+          "category": "Satzglieder"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-d-ws-01",
+          "prompt": "Wie heißt der reine Wortstamm (ohne Vorsilbe und ohne Endung) von „abgefahren“?",
+          "context": "Schneide alle Teile vorne und hinten ab.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "fahr"
+          ],
+          "hint": "Nimm vorne „ab-“ und „ge-“ weg und hinten „-en“. Was bleibt als Kern übrig?",
+          "placeholder": "Wortstamm eingeben...",
+          "sampleSolution": "fahr (ab-ge-fahr-en)"
+        },
+        {
+          "id": "lg-d-ws-02",
+          "prompt": "Was ist der reine Wortstamm in „Mitspieler – verspielt – sie spielen“?",
+          "context": "Lass Vorsilben und Endungen komplett weg.",
+          "interactionType": "choice",
+          "options": [
+            "Mitspiel",
+            "spiel",
+            "spielen",
+            "spieler"
+          ],
+          "correctAnswers": [
+            "spiel"
+          ],
+          "hint": "Welcher kleine Wortteil steckt in genau allen drei Wörtern?",
+          "placeholder": "Wähle den Wortstamm...",
+          "sampleSolution": "spiel"
+        },
+        {
+          "id": "lg-d-ws-03",
+          "prompt": "Wie heißt der reine Wortstamm (ohne Vorsilbe und ohne Endung) von „unfreundlich“?",
+          "context": "Schneide den Teil vorne und die Endung hinten ab.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "freund"
+          ],
+          "hint": "Streiche vorne „un-“ und hinten „-lich“ weg.",
+          "placeholder": "Wortstamm eingeben...",
+          "sampleSolution": "freund (un-freund-lich)"
+        },
+        {
+          "id": "lg-d-ws-04",
+          "prompt": "„das Lesebuch“ – Wie heißt hier das Bestimmungswort und zu welcher Wortart gehört es?",
+          "context": "Schau nur auf den vorderen Teil vom Wort.",
+          "interactionType": "choice",
+          "options": [
+            "das Buch – es gehört zur Wortart Nomen",
+            "das Lesen – es gehört zur Wortart Nomen",
+            "der Leser – es gehört zur Wortart Nomen",
+            "lesen – es gehört zur Wortart Verb"
+          ],
+          "correctAnswers": [
+            "lesen – es gehört zur Wortart Verb"
+          ],
+          "hint": "Was tut man mit dem Buch? Bringe den vorderen Teil in die Grundform!",
+          "placeholder": "Wähle Bestimmungswort & Wortart...",
+          "sampleSolution": "lesen – es gehört zur Wortart Verb."
+        },
+        {
+          "id": "lg-d-ws-05",
+          "prompt": "„das Rotkehlchen“ – Zu welcher Wortart gehört das Bestimmungswort (vorne) in diesem Nomen?",
+          "context": "Schau auf den ersten Wortteil und frage: Wie ist die Kehle?",
+          "interactionType": "choice",
+          "options": [
+            "Es ist ein Adjektiv (rot)",
+            "Es ist ein Nomen (Kehlchen)",
+            "Es ist ein Pronomen (das)",
+            "Es ist ein Verb (röten)"
+          ],
+          "correctAnswers": [
+            "Es ist ein Adjektiv (rot)"
+          ],
+          "hint": "Frage nach der Eigenschaft: Wie sieht die Kehle vom Vogel aus?",
+          "placeholder": "Wähle die Wortart...",
+          "sampleSolution": "Es ist ein Adjektiv (rot)."
+        },
+        {
+          "id": "lg-d-ws-06",
+          "prompt": "Satzglieder finden: Klicke auf ALLE Wörter, die zusammen das erste Satzglied (Wer oder was?) bilden:",
+          "context": "Achte darauf, welche Wörter bei der Umstellprobe zusammenbleiben müssen.",
+          "interactionType": "word_select",
+          "words": [
+            "Der",
+            "flinke",
+            "Fuchs",
+            "jagt",
+            "im",
+            "Wald",
+            "eine",
+            "kleine",
+            "Maus."
+          ],
+          "correctAnswers": [
+            "Der flinke Fuchs"
+          ],
+          "hint": "Frage „Wer oder was jagt?“ — Artikel, Adjektiv und Nomen gehören hier fest zusammen.",
+          "sampleSolution": "Der flinke Fuchs"
+        },
+        {
+          "id": "lg-d-ws-07",
+          "prompt": "Klicke im Satz auf ALLE Wörter, die zusammen das Satzglied für die Ortsangabe (Wo?) bilden:",
+          "context": "Frage ‚Wo?‘ und markiere die komplette Wortgruppe.",
+          "interactionType": "word_select",
+          "words": [
+            "Die",
+            "Kinder",
+            "bauen",
+            "heute",
+            "auf",
+            "dem",
+            "Sandplatz",
+            "eine",
+            "große",
+            "Burg."
+          ],
+          "correctAnswers": [
+            "auf dem Sandplatz"
+          ],
+          "hint": "Frage „Wo?“ und prüfe mit der Umstellprobe, welche drei Wörter zusammen an den Satzanfang wandern können.",
+          "sampleSolution": "auf dem Sandplatz"
+        },
+        {
+          "id": "lg-d-ws-08",
+          "prompt": "Wie viele Satzglieder hat der Satz „Am Nachmittag malt Mia mit ihren Buntstiften ein Bild.“?",
+          "context": "Stelle die Wortgruppen im Kopf um und zähle sie.",
+          "interactionType": "choice",
+          "options": [
+            "Er besteht aus genau 3 Satzgliedern",
+            "Er besteht aus genau 4 Satzgliedern",
+            "Er besteht aus genau 5 Satzgliedern",
+            "Er besteht aus genau 6 Satzgliedern"
+          ],
+          "correctAnswers": [
+            "Er besteht aus genau 5 Satzgliedern"
+          ],
+          "hint": "Zähle die Stücke mit den Fragen: Wann? Was tut? Wer? Womit? Was?",
+          "placeholder": "Wähle die Anzahl...",
+          "sampleSolution": "Er besteht aus exakt 5 Satzgliedern: [Am Nachmittag] | [malt] | [Mia] | [mit ihren Buntstiften] | [ein Bild]."
+        },
+        {
+          "id": "lg-d-ws-09",
+          "prompt": "Mach die Umstellprobe! Baue aus den Satzgliedern einen richtigen Satz (das Verb bleibt an Stelle 2):",
+          "context": "Schiebe die zusammengehörigen Wörter in eine neue Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "ball",
+            "kleine",
+            "im",
+            "spielt",
+            "seinem",
+            "garten",
+            "hund",
+            "der",
+            "mit"
+          ],
+          "correctAnswers": [
+            "der kleine hund spielt mit seinem ball im garten",
+            "der kleine hund spielt im garten mit seinem ball",
+            "im garten spielt der kleine hund mit seinem ball",
+            "mit seinem ball spielt der kleine hund im garten",
+            "im garten spielt mit seinem ball der kleine hund",
+            "mit seinem ball spielt im garten der kleine hund"
+          ],
+          "hint": "Lasse Artikel, Adjektiv und Nomen (und die Ortsangabe) zusammen und stelle das Verb auf den zweiten Platz.",
+          "placeholder": "Satz durch Umstellen bauen..."
+        }
+      ]
+    }
+  ]
+}

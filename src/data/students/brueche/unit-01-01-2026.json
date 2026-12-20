@@ -1,0 +1,586 @@
+{
+  "id": "brueche-modul-1",
+  "date": "01.01.2026",
+  "title": "Modul 1: Stellenwerttafel, Dezimalbrüche, Zehnerbrüche & Kürzen",
+  "description": "Grundlagen zu Brüchen und Dezimalbrüchen: Stellenwerttafel mit Nachkommastellen, Dezimalbrüche als Brüche schreiben, Zehnerbrüche und gemischte Zahlen umwandeln, vollständig kürzen sowie am Zahlenstrahl vergleichen.",
+  "tasks": [
+    {
+      "id": "brueche-10-11-t1",
+      "topicSlug": "stellenwerttafel-und-stellenwerte",
+      "date": "01.01.2026",
+      "dateBadge": "Themenbereich 1: Stellenwerttafel",
+      "title": "Stellenwerttafel und Dezimalstellen",
+      "subject": "Mathematik",
+      "topic": "Stellenwerttafel und Stellenwerte",
+      "description": "Schau dir die Stellen nach dem Komma an (Zehntel, Hundertstel, Tausendstel), wie man sie spricht und was Nullen am Ende bedeuten.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "inputQuestions": [
+        {
+          "id": "brueche-sw-q1",
+          "interactionType": "choice",
+          "prompt": "Wofür steht der Buchstabe 'h' in der Stellenwerttafel direkt rechts neben den Zehnteln ('z')?",
+          "options": [
+            "Er steht für die Hundertstel-Stelle.",
+            "Er steht für die Tausendstel-Stelle.",
+            "Er steht für die Zehntausendstel-Stelle.",
+            "Er steht für die Hunderter-Ganzzahlstelle."
+          ],
+          "correctAnswers": [
+            "Er steht für die Hundertstel-Stelle."
+          ],
+          "hint": "Überlege, welcher Stellenwert nach den Zehnteln kommt, wenn man durch 10 teilt.",
+          "sampleSolution": "In der Stellenwerttafel folgt nach den Zehnteln (z) die Hundertstel-Stelle (h)."
+        },
+        {
+          "id": "brueche-sw-q2",
+          "prompt": "Welche Dezimalzahl entsteht aus den Stellenwerten: 1 Einer, 4 Zehntel und 5 Hundertstel?",
+          "placeholder": "Dezimalzahl eingeben",
+          "hint": "Setze den Einer vor das Komma, die Zehntel an die erste und die Hundertstel an die zweite Stelle nach dem Komma.",
+          "correctAnswers": [
+            "1,45",
+            "1.45"
+          ],
+          "sampleSolution": "1 Einer und 4 Zehntel sowie 5 Hundertstel ergeben als Dezimalzahl 1,45."
+        },
+        {
+          "id": "brueche-sw-q3",
+          "prompt": "Bestimme die Dezimalzahl für: 2 Zehner, 8 Einer, 3 Zehntel, 2 Hundertstel und 7 Tausendstel.",
+          "placeholder": "Dezimalzahl eingeben",
+          "hint": "Schreibe die Zehner und Einer vor das Komma und danach Zehntel, Hundertstel und Tausendstel der Reihe nach.",
+          "correctAnswers": [
+            "28,327",
+            "28.327"
+          ],
+          "sampleSolution": "Vor dem Komma steht die 28, danach folgen 3 Zehntel, 2 Hundertstel und 7 Tausendstel, also 28,327."
+        },
+        {
+          "id": "brueche-sw-q4",
+          "prompt": "In einer Stellenwerttafel stehen 0 Einer, keine Zehntel, keine Hundertstel und 8 Tausendstel. Wie lautet die zugehörige Kommazahl?",
+          "placeholder": "Dezimalzahl eingeben",
+          "hint": "Achte auf Nullen als Platzhalter an der Einer-, Zehntel- und Hundertstelstelle.",
+          "correctAnswers": [
+            "0,008",
+            "0.008"
+          ],
+          "sampleSolution": "Da Zehntel und Hundertstel nicht besetzt sind, müssen dort Nullen stehen: 0,008."
+        },
+        {
+          "id": "brueche-sw-q5",
+          "interactionType": "choice",
+          "prompt": "Wie spricht man die Dezimalzahl 22,63 in der Mathematik richtig aus?",
+          "options": [
+            "zweiundzwanzig Komma dreiundsechzig",
+            "zweiundzwanzig Komma sechs drei",
+            "zweiundzwanzig Ganzes dreiundsechzig",
+            "zweiundzwanzig Punkt sechs drei"
+          ],
+          "correctAnswers": [
+            "zweiundzwanzig Komma sechs drei"
+          ],
+          "hint": "Nach dem Komma liest man die Ziffern einzeln vor, nicht als ganze Zahl.",
+          "sampleSolution": "Dezimalstellen werden einzeln gesprochen: zweiundzwanzig Komma sechs drei."
+        },
+        {
+          "id": "brueche-sw-q6",
+          "interactionType": "choice",
+          "prompt": "Was passiert mit dem Wert einer Zahl wie 22,6, wenn man hinten nach dem Komma Nullen anhängt (22,60)?",
+          "options": [
+            "Die Zahl wird zehnmal größer als vorher.",
+            "Die Zahl wird um genau ein Zehntel kleiner.",
+            "Der Wert der Zahl verändert sich überhaupt nicht.",
+            "Die Zahl wird dadurch automatisch negativ."
+          ],
+          "correctAnswers": [
+            "Der Wert der Zahl verändert sich überhaupt nicht."
+          ],
+          "hint": "Überlege: Sind 6 Zehntel und 60 Hundertstel genau gleich viel?",
+          "sampleSolution": "Endnullen hinter dem Komma verändern den Wert eines Dezimalbruchs nicht, da 6/10 = 60/100 ist."
+        },
+        {
+          "id": "brueche-sw-q7",
+          "interactionType": "sentence_builder",
+          "prompt": "Bringe die Satzteile in die richtige Reihenfolge: Wie heißen die Stellen nach dem Komma?",
+          "hint": "Nenne zuerst die Ziffern nach dem Komma und dann die drei Stellenwerte der Reihe nach.",
+          "tiles": [
+            "nach dem komma",
+            "zehntel hundertstel und tausendstel",
+            "heißen von links nach rechts",
+            "die ziffern"
+          ],
+          "correctAnswers": [
+            "die ziffern nach dem komma heißen von links nach rechts zehntel hundertstel und tausendstel"
+          ],
+          "sampleSolution": "Die Ziffern nach dem Komma heißen von links nach rechts Zehntel, Hundertstel und Tausendstel."
+        }
+      ]
+    },
+    {
+      "id": "brueche-10-11-t2",
+      "topicSlug": "dezimalbrueche-in-brueche",
+      "date": "01.01.2026",
+      "dateBadge": "Themenbereich 2: Umwandlung in Brüche",
+      "title": "Dezimalbrüche als Brüche schreiben",
+      "subject": "Mathematik",
+      "topic": "Dezimalbrüche in Brüche umwandeln",
+      "description": "Wandle Dezimalbrüche mit einer, zwei oder drei Nachkommastellen in Zehnerbrüche mit den Nennern 10, 100 oder 1000 um.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "inputQuestions": [
+        {
+          "id": "brueche-d2b-q1",
+          "prompt": "Schreibe die Dezimalzahl 0,7 als Bruch mit Nenner 10.",
+          "placeholder": "Bruch eingeben (Zähler/Nenner)",
+          "hint": "Eine Ziffer nach dem Komma steht für Zehntel, also wählst du 10 als Nenner.",
+          "correctAnswers": [
+            "7/10",
+            "7 / 10"
+          ],
+          "sampleSolution": "0,7 hat eine Nachkommastelle, also 7 Zehntel = 7/10."
+        },
+        {
+          "id": "brueche-d2b-q2",
+          "prompt": "Schreibe die Dezimalzahl 0,17 als Bruch.",
+          "placeholder": "Bruch eingeben (Zähler/Nenner)",
+          "hint": "Zwei Nachkommastellen entsprechen Hundertsteln, also dem Nenner 100.",
+          "correctAnswers": [
+            "17/100",
+            "17 / 100"
+          ],
+          "sampleSolution": "0,17 bedeutet 17 Hundertstel = 17/100."
+        },
+        {
+          "id": "brueche-d2b-q3",
+          "prompt": "Schreibe die Dezimalzahl 0,03 als Bruch.",
+          "placeholder": "Bruch eingeben (Zähler/Nenner)",
+          "hint": "Zähle die Nachkommastellen: Die 3 steht an der zweiten Stelle nach dem Komma.",
+          "correctAnswers": [
+            "3/100",
+            "3 / 100"
+          ],
+          "sampleSolution": "0,03 sind 3 Hundertstel = 3/100."
+        },
+        {
+          "id": "brueche-d2b-q4",
+          "prompt": "Schreibe die Zahl 0,101 als Bruch mit Nenner 1000.",
+          "placeholder": "Bruch eingeben (Zähler/Nenner)",
+          "hint": "Drei Stellen nach dem Komma sind Tausendstel.",
+          "correctAnswers": [
+            "101/1000",
+            "101 / 1000"
+          ],
+          "sampleSolution": "0,101 hat drei Dezimalstellen, entspricht also 101/1000."
+        },
+        {
+          "id": "brueche-d2b-q5",
+          "prompt": "Schreibe die Dezimalzahl 0,097 als Bruch.",
+          "placeholder": "Bruch eingeben (Zähler/Nenner)",
+          "hint": "Drei Stellen nach dem Komma bedeuten den Nenner 1000.",
+          "correctAnswers": [
+            "97/1000",
+            "97 / 1000"
+          ],
+          "sampleSolution": "0,097 sind 97 Tausendstel, also 97/1000."
+        },
+        {
+          "id": "brueche-d2b-q6",
+          "interactionType": "choice",
+          "prompt": "Welcher Bruch entspricht der Dezimalzahl 0,003?",
+          "options": [
+            "3/10",
+            "30/1000",
+            "3/1000",
+            "3/100"
+          ],
+          "correctAnswers": [
+            "3/1000"
+          ],
+          "hint": "Die Ziffer 3 steht an der dritten Stelle hinter dem Komma.",
+          "sampleSolution": "Die dritte Nachkommastelle steht für Tausendstel, daher ist 0,003 = 3/1000."
+        }
+      ]
+    },
+    {
+      "id": "brueche-10-11-t3",
+      "topicSlug": "brueche-in-dezimalbrueche",
+      "date": "01.01.2026",
+      "dateBadge": "Themenbereich 3: Umwandlung in Dezimalbrüche",
+      "title": "Zehnerbrüche und gemischte Zahlen als Dezimalbruch",
+      "subject": "Mathematik",
+      "topic": "Brüche in Dezimalbrüche umwandeln",
+      "description": "Wandle Zehnerbrüche mit Nenner 10, 100, 1000 sowie gemischte Zahlen in die Dezimalschreibweise um.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "inputQuestions": [
+        {
+          "id": "brueche-b2d-q1",
+          "prompt": "Schreibe den Bruch 5/10 als Dezimalbruch.",
+          "placeholder": "Dezimalzahl eingeben",
+          "hint": "Der Nenner 10 bedeutet eine Stelle nach dem Komma.",
+          "correctAnswers": [
+            "0,5",
+            "0.5"
+          ],
+          "sampleSolution": "5 Zehntel entsprechen 0,5."
+        },
+        {
+          "id": "brueche-b2d-q2",
+          "prompt": "Schreibe den Bruch 13/100 als Dezimalbruch.",
+          "placeholder": "Dezimalzahl eingeben",
+          "hint": "Der Nenner 100 bedeutet zwei Stellen nach dem Komma.",
+          "correctAnswers": [
+            "0,13",
+            "0.13"
+          ],
+          "sampleSolution": "13 Hundertstel entsprechen 0,13."
+        },
+        {
+          "id": "brueche-b2d-q3",
+          "prompt": "Schreibe den Bruch 247/1000 als Dezimalbruch.",
+          "placeholder": "Dezimalzahl eingeben",
+          "hint": "Der Nenner 1000 bedeutet drei Ziffern nach dem Komma.",
+          "correctAnswers": [
+            "0,247",
+            "0.247"
+          ],
+          "sampleSolution": "247 Tausendstel ergeben 0,247."
+        },
+        {
+          "id": "brueche-b2d-q4",
+          "prompt": "Welche Dezimalzahl passt zu 33/1000? Achte auf die richtige Anzahl an Stellen nach dem Komma.",
+          "placeholder": "Dezimalzahl eingeben",
+          "hint": "33 hat nur zwei Ziffern, du brauchst aber drei Stellen nach dem Komma. Setze eine Null an die Zehntelstelle.",
+          "correctAnswers": [
+            "0,033",
+            "0.033"
+          ],
+          "sampleSolution": "33 Tausendstel benötigen drei Nachkommastellen, also 0,033."
+        },
+        {
+          "id": "brueche-b2d-q5",
+          "prompt": "Wandle die gemischte Zahl 2 9/10 in einen Dezimalbruch um.",
+          "placeholder": "Dezimalzahl eingeben",
+          "hint": "Die 2 Ganzen stehen vor dem Komma, die 9 Zehntel an der ersten Stelle danach.",
+          "correctAnswers": [
+            "2,9",
+            "2.9"
+          ],
+          "sampleSolution": "2 Ganze und 9 Zehntel ergeben 2,9."
+        },
+        {
+          "id": "brueche-b2d-q6",
+          "prompt": "Wandle die gemischte Zahl 15 14/100 in einen Dezimalbruch um.",
+          "placeholder": "Dezimalzahl eingeben",
+          "hint": "Die 15 Ganzen stehen vor dem Komma, die 14 Hundertstel dahinter.",
+          "correctAnswers": [
+            "15,14",
+            "15.14"
+          ],
+          "sampleSolution": "15 Ganze und 14 Hundertstel entsprechen 15,14."
+        },
+        {
+          "id": "brueche-b2d-q7",
+          "prompt": "Wandle die gemischte Zahl 64 176/1000 in eine Dezimalzahl um.",
+          "placeholder": "Dezimalzahl eingeben",
+          "hint": "Schreibe 64 vor das Komma und die 176 Tausendstel als drei Ziffern dahinter.",
+          "correctAnswers": [
+            "64,176",
+            "64.176"
+          ],
+          "sampleSolution": "64 Ganze und 176 Tausendstel ergeben 64,176."
+        }
+      ]
+    },
+    {
+      "id": "brueche-10-11-t4",
+      "topicSlug": "brueche-kuerzen",
+      "date": "01.01.2026",
+      "dateBadge": "Themenbereich 4: Vollständig kürzen",
+      "title": "Dezimalbrüche schreiben und vollständig kürzen",
+      "subject": "Mathematik",
+      "topic": "Dezimalbrüche in Brüche umwandeln und kürzen",
+      "description": "Schreibe Dezimalbrüche zuerst als Zehnerbruch und kürze Zähler und Nenner anschließend so weit wie möglich.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "inputQuestions": [
+        {
+          "id": "brueche-kuerzen-q1",
+          "prompt": "Schreibe 0,4 als Bruch und kürze so weit wie möglich.",
+          "placeholder": "Gekürzten Bruch eingeben (Zähler/Nenner)",
+          "hint": "Schreibe zuerst 4 Zehntel als Bruch und teile Zähler und Nenner durch ihren gemeinsamen Teiler 2.",
+          "correctAnswers": [
+            "2/5",
+            "2 / 5"
+          ],
+          "sampleSolution": "0,4 = 4/10. Gekürzt mit 2 ergibt das 2/5."
+        },
+        {
+          "id": "brueche-kuerzen-q2",
+          "prompt": "Schreibe 0,12 als Bruch und kürze vollständig.",
+          "placeholder": "Gekürzten Bruch eingeben (Zähler/Nenner)",
+          "hint": "Schreibe 12 Hundertstel und kürze Zähler und Nenner durch 4.",
+          "correctAnswers": [
+            "3/25",
+            "3 / 25"
+          ],
+          "sampleSolution": "0,12 = 12/100. Gekürzt mit 4 ergibt das 3/25."
+        },
+        {
+          "id": "brueche-kuerzen-q3",
+          "prompt": "Schreibe 0,08 als Bruch und kürze vollständig.",
+          "placeholder": "Gekürzten Bruch eingeben (Zähler/Nenner)",
+          "hint": "Schreibe 8 Hundertstel und teile beide Zahlen durch 4.",
+          "correctAnswers": [
+            "2/25",
+            "2 / 25"
+          ],
+          "sampleSolution": "0,08 = 8/100. Gekürzt mit 4 ergibt das 2/25."
+        },
+        {
+          "id": "brueche-kuerzen-q4",
+          "prompt": "Schreibe 0,25 als Bruch und kürze vollständig.",
+          "placeholder": "Gekürzten Bruch eingeben (Zähler/Nenner)",
+          "hint": "Beide Zahlen (25 und 100) lassen sich direkt durch 25 teilen.",
+          "correctAnswers": [
+            "1/4",
+            "1 / 4"
+          ],
+          "sampleSolution": "0,25 = 25/100. Gekürzt mit 25 ergibt das 1/4."
+        },
+        {
+          "id": "brueche-kuerzen-q5",
+          "prompt": "Schreibe 0,84 als Bruch und kürze vollständig.",
+          "placeholder": "Gekürzten Bruch eingeben (Zähler/Nenner)",
+          "hint": "Teile 84 und 100 jeweils durch 4.",
+          "correctAnswers": [
+            "21/25",
+            "21 / 25"
+          ],
+          "sampleSolution": "0,84 = 84/100. Gekürzt mit 4 ergibt das 21/25."
+        },
+        {
+          "id": "brueche-kuerzen-q6",
+          "prompt": "Schreibe 0,125 als Bruch und kürze so weit wie möglich.",
+          "placeholder": "Gekürzten Bruch eingeben (Zähler/Nenner)",
+          "hint": "125 ist ein Teiler von 1000. Überlege, wie oft 125 in 1000 hineinpasst.",
+          "correctAnswers": [
+            "1/8",
+            "1 / 8"
+          ],
+          "sampleSolution": "0,125 = 125/1000. Gekürzt mit 125 ergibt das 1/8."
+        },
+        {
+          "id": "brueche-kuerzen-q7",
+          "prompt": "Schreibe 0,005 als Bruch und kürze vollständig.",
+          "placeholder": "Gekürzten Bruch eingeben (Zähler/Nenner)",
+          "hint": "Schreibe 5 Tausendstel und teile Zähler und Nenner jeweils durch 5.",
+          "correctAnswers": [
+            "1/200",
+            "1 / 200"
+          ],
+          "sampleSolution": "0,005 = 5/1000. Gekürzt mit 5 ergibt das 1/200."
+        }
+      ]
+    },
+    {
+      "id": "brueche-10-11-t5",
+      "topicSlug": "zahlenstrahl-und-groessenvergleich",
+      "date": "01.01.2026",
+      "dateBadge": "Themenbereich 5: Zahlenstrahl & Vergleich",
+      "title": "Zahlenstrahl und Dezimalbrüche vergleichen",
+      "subject": "Mathematik",
+      "topic": "Zahlenstrahl und Größenvergleich",
+      "description": "Vergleiche Dezimalzahlen mithilfe der Stellenwerte und auf dem Zahlenstrahl.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "inputQuestions": [
+        {
+          "id": "brueche-zs-q1",
+          "interactionType": "choice",
+          "prompt": "Warum ist 0,63 größer als 0,6 auf dem Zahlenstrahl?",
+          "options": [
+            "Weil 0,63 weiter links liegt und mehr Ziffern die Zahl kleiner machen.",
+            "Weil 0,63 weiter rechts liegt und 63 Hundertstel mehr sind als 60 Hundertstel.",
+            "Weil Zahlen mit mehr Nachkommastellen immer kleiner sind.",
+            "Weil 0,6 genau sechs Ganze sind und 0,63 nur ein kleiner Teil davon ist."
+          ],
+          "correctAnswers": [
+            "Weil 0,63 weiter rechts liegt und 63 Hundertstel mehr sind als 60 Hundertstel."
+          ],
+          "hint": "Hänge an 0,6 gedanklich eine Null an (0,60) und vergleiche die Position auf dem Zahlenstrahl.",
+          "sampleSolution": "0,6 entspricht 0,60. 63 Hundertstel sind mehr als 60 Hundertstel, daher liegt 0,63 weiter rechts."
+        },
+        {
+          "id": "brueche-zs-q2",
+          "interactionType": "choice",
+          "prompt": "Welches Vergleichszeichen passt in die Lücke: 0,4 ___ 0,38?",
+          "options": [
+            ">",
+            "<",
+            "=",
+            "≈"
+          ],
+          "correctAnswers": [
+            ">"
+          ],
+          "hint": "Ergänze 0,4 zu 0,40 und vergleiche 40 Hundertstel mit 38 Hundertsteln.",
+          "sampleSolution": "0,40 > 0,38, da 4 Zehntel mehr sind als 3 Zehntel."
+        },
+        {
+          "id": "brueche-zs-q3",
+          "interactionType": "choice",
+          "prompt": "Welches Vergleichszeichen passt in die Lücke: 0,7 ___ 0,70?",
+          "options": [
+            "<",
+            "=",
+            ">",
+            "≠"
+          ],
+          "correctAnswers": [
+            "="
+          ],
+          "hint": "Denke an die Regel für Nullen ganz am Ende nach dem Komma.",
+          "sampleSolution": "Endnullen ändern den Wert nicht: 0,7 = 7/10 = 70/100 = 0,70."
+        },
+        {
+          "id": "brueche-zs-q4",
+          "interactionType": "choice",
+          "prompt": "Welches Vergleichszeichen passt in die Lücke: 0,097 ___ 0,1?",
+          "options": [
+            ">",
+            "=",
+            "<",
+            "≈"
+          ],
+          "correctAnswers": [
+            "<"
+          ],
+          "hint": "Vergleiche die Zehntelstelle: 0 Zehntel bei 0,097 gegenüber 1 Zehntel bei 0,100.",
+          "sampleSolution": "0,097 ist kleiner als 0,100, weil an der Zehntelstelle 0 < 1 gilt."
+        },
+        {
+          "id": "brueche-zs-q5",
+          "prompt": "Bei einem Weltrekord sprang oder stieß Natalja Lissowskaja zuerst 22,6 m weit und dann 22,63 m. Um wie viele Meter hat sie sich verbessert?",
+          "placeholder": "Dezimalzahl eingeben",
+          "hint": "Schreibe 22,6 als 22,60 und ziehe 22,60 von 22,63 ab.",
+          "correctAnswers": [
+            "0,03",
+            "0.03",
+            "0,03 m",
+            "0.03 m"
+          ],
+          "sampleSolution": "22,63 m - 22,60 m = 0,03 m (also 3 Zentimeter)."
+        },
+        {
+          "id": "brueche-zs-q6",
+          "interactionType": "sentence_builder",
+          "prompt": "Bringe die Satzteile in die richtige Reihenfolge: Welcher Dezimalbruch ist auf dem Zahlenstrahl größer?",
+          "hint": "Vergleiche zwei Dezimalbrüche und erkläre, welcher am Zahlenstrahl weiter rechts steht.",
+          "tiles": [
+            "weiter rechts steht",
+            "der am zahlenstrahl",
+            "von zwei dezimalbrüchen",
+            "ist derjenige größer"
+          ],
+          "correctAnswers": [
+            "von zwei dezimalbrüchen ist derjenige größer der am zahlenstrahl weiter rechts steht"
+          ],
+          "sampleSolution": "Von zwei Dezimalbrüchen ist derjenige größer, der am Zahlenstrahl weiter rechts steht."
+        }
+      ]
+    },
+    {
+      "id": "brueche-10-11-t6",
+      "topicSlug": "begriffe-und-nachgedacht",
+      "date": "01.01.2026",
+      "dateBadge": "Themenbereich 6: Sprachverständnis & Sachbezug",
+      "title": "Fachbegriffe und Sprachverständnis: Brüche & Dezimalbrüche",
+      "subject": "Mathematik",
+      "topic": "Fachbegriffe und Sachkontexte",
+      "description": "Übe Fachbegriffe (gemeine Brüche und Dezimalbrüche) und was Cent und Zentimeter mit 100 zu tun haben.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "inputQuestions": [
+        {
+          "id": "brueche-fach-q1",
+          "interactionType": "choice",
+          "prompt": "Wie nennt man Brüche wie 1/3 oder 3/4, um sie von Dezimalbrüchen zu unterscheiden?",
+          "options": [
+            "reine Brüche",
+            "ganze Brüche",
+            "gemeine Brüche",
+            "stetige Brüche"
+          ],
+          "correctAnswers": [
+            "gemeine Brüche"
+          ],
+          "hint": "Das gesuchte Wort bedeutet hier „normal“ oder „gewöhnlich“.",
+          "sampleSolution": "Gewöhnliche Brüche werden zur Unterscheidung auch gemeine Brüche genannt."
+        },
+        {
+          "id": "brueche-fach-q2",
+          "interactionType": "choice",
+          "prompt": "Was verbindet die Alltagswörter Cent und Zentimeter mathematisch mit der Zahl 100?",
+          "options": [
+            "Beide kommen vom lateinischen Wort für 100 und bedeuten ein Hundertstel.",
+            "Beide Wörter bedeuten das Hundertfache einer normalen Maßeinheit.",
+            "Beide Namen wurden erst vor wenigen Jahren extra für den Sport erfunden.",
+            "Beide Einheiten darf man in der Mathematik niemals mit Komma schreiben."
+          ],
+          "correctAnswers": [
+            "Beide kommen vom lateinischen Wort für 100 und bedeuten ein Hundertstel."
+          ],
+          "hint": "Denke an das lateinische Wort „centum“ (hundert): Wie viele Cent sind 1 Euro, und wie viele Zentimeter sind 1 Meter?",
+          "sampleSolution": "Cent und Centi stammen vom lateinischen centum (hundert) und bezeichnen jeweils ein Hundertstel (1/100) der Basiseinheit."
+        },
+        {
+          "id": "brueche-fach-q3",
+          "prompt": "Welcher Bruchteil eines Euro ist genau 1 Cent? Gib das Ergebnis als Bruch an.",
+          "placeholder": "Bruch eingeben (Zähler/Nenner)",
+          "hint": "Ein Euro besteht aus 100 Cent. Setze 1 in den Zähler und 100 in den Nenner.",
+          "correctAnswers": [
+            "1/100",
+            "1 / 100"
+          ],
+          "sampleSolution": "1 Cent ist der hundertste Teil eines Euro, also 1/100 Euro."
+        },
+        {
+          "id": "brueche-fach-q4",
+          "prompt": "Welcher Bruchteil eines Meters ist genau 1 Zentimeter? Gib das Ergebnis als Dezimalbruch in Metern an.",
+          "placeholder": "Dezimalzahl eingeben",
+          "hint": "Ein Zentimeter ist ein Hundertstel Meter. Wandle 1/100 in eine Kommazahl um.",
+          "correctAnswers": [
+            "0,01",
+            "0.01",
+            "0,01 m",
+            "0.01 m"
+          ],
+          "sampleSolution": "1 cm = 1/100 m = 0,01 m."
+        },
+        {
+          "id": "brueche-fach-q5",
+          "interactionType": "word_select",
+          "prompt": "Klicke im Satz auf die beiden Wörter, die zusammen den Fachbegriff für Brüche wie ein Drittel bilden.",
+          "words": [
+            "Gewöhnliche",
+            "Brüche",
+            "wie",
+            "ein",
+            "Drittel",
+            "werden",
+            "auch",
+            "gemeine",
+            "Brüche",
+            "genannt"
+          ],
+          "correctAnswers": [
+            "gemeine Brüche"
+          ],
+          "placeholder": "Wörter auswählen",
+          "hint": "Suche das Eigenschaftswort und das Nomen, die zusammen diese Bruchart benennen.",
+          "sampleSolution": "Der Fachbegriff lautet: gemeine Brüche."
+        }
+      ]
+    }
+  ]
+}

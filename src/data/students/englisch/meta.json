@@ -1,0 +1,18 @@
+{
+  "slug": "englisch-new-york",
+  "name": "Englisch: USA – New York, Midwest, High School & West Coast",
+  "grade": "Mittelstufe • Wortschatz & Speaking",
+  "schoolType": "Wortschatz, Landeskunde & Speaking",
+  "subject": "Englisch",
+  "avatarLetter": "E",
+  "notesForTeacher": "Didaktischer Schwerpunkt: Themenwortschatz & Landeskunde USA – New York City (Reise, Hotel, Skyline, Opposites), The Amish & Immigration, Off to the Midwest, US High School Life & Electives, School Events & Farm Blog, Thanksgiving Traditions sowie Going to the West (Fahrenheit/Celsius, Kalifornien, Silicon Valley, Natur & Wetter) inklusive fünf strukturierter Speaking Labs.",
+  "units": [
+    "unit-01-01-2026.json",
+    "unit-02-01-2026.json",
+    "unit-03-01-2026.json",
+    "unit-04-01-2026.json",
+    "unit-05-01-2026.json",
+    "unit-06-01-2026.json",
+    "unit-07-01-2026.json"
+  ]
+}

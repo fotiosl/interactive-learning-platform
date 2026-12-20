@@ -1,0 +1,560 @@
+{
+  "id": "mathematik-modul-2",
+  "date": "02.01.2026",
+  "title": "Modul 2: Pythagoras-Anwendungen, Rationale Zahlen & Klapustri",
+  "description": "Strukturierte Rechenaufgaben (Interaktionstyp rechnung mit Symbol-Tastatur, Formel-Menü und Rechenweg) zum Satz des Pythagoras an Figuren und Alltagsbeispielen, zu rationalen Zahlen sowie zu Termberechnungen nach Klapustri.",
+  "tasks": [
+    {
+      "id": "mathematik-pythagoras-figuren-vierecke",
+      "topicSlug": "pythagoras-figuren-vierecke",
+      "date": "02.01.2026",
+      "title": "Pythagoras in Dreiecken & Vierecken",
+      "subject": "Mathematik",
+      "topic": "Geometrie: Dreiecke & Vierecke",
+      "dateBadge": "Geometrie: Dreiecke & Vierecke",
+      "description": "Berechne Höhen, Seiten und Diagonalen bei gleichschenkligen und gleichseitigen Dreiecken sowie bei Rechteck, Trapez und Raute.",
+      "type": "rechnung",
+      "hideSampleSolution": false,
+      "inputQuestions": [
+        {
+          "id": "m2-fig-01",
+          "prompt": "Ein gleichschenkliges Dreieck hat die Schenkellänge a = 10 cm und die Basislänge c = 12 cm. Berechne die Höhe auf die Basis hc.",
+          "interactionType": "rechnung",
+          "placeholder": "Höhe mit Einheit eingeben...",
+          "correctAnswers": [
+            "8 cm",
+            "8cm",
+            "8",
+            "hc = 8 cm",
+            "hc = 8cm"
+          ],
+          "hint": "Zeichne die Höhe genau durch die Mitte bis zur Basis: Sie steht im rechten Winkel auf der Basis und halbiert sie genau. Im halben Dreieck ist der Schenkel die Hypotenuse – zieh also die halbe Basis zum Quadrat vom Schenkelquadrat ab.",
+          "sampleSolution": "Gegeben: a = 10 cm, c = 12 cm -> c/2 = 6 cm.\nFormel: hc = sqrt(a^2 - (c/2)^2) = sqrt(10^2 - 6^2) = sqrt(100 - 36) = sqrt(64) = 8 cm.\nDie Höhe hc beträgt 8 cm."
+        },
+        {
+          "id": "m2-fig-02",
+          "prompt": "Ein gleichschenkliges Dreieck besitzt die Basis c = 14 cm und die dazugehörige Höhe hc = 9 cm. Berechne den Flächeninhalt A.",
+          "interactionType": "rechnung",
+          "placeholder": "Flächeninhalt mit Einheit eingeben...",
+          "correctAnswers": [
+            "63 cm²",
+            "63cm²",
+            "63 cm^2",
+            "63cm^2",
+            "63 cm2",
+            "63cm2",
+            "63",
+            "A = 63 cm²",
+            "A = 63 cm^2",
+            "A = 63 cm2"
+          ],
+          "hint": "Ein Dreieck ist immer genau halb so groß wie ein Rechteck (oder Parallelogramm) mit derselben Grundseite und Höhe – deshalb rechnest du Grundseite mal Höhe geteilt durch 2.",
+          "sampleSolution": "Gegeben: c = 14 cm, hc = 9 cm.\nFormel: A = (c * hc) / 2 = (14 * 9) / 2 = 126 / 2 = 63 cm².\nDer Flächeninhalt beträgt 63 cm²."
+        },
+        {
+          "id": "m2-fig-03",
+          "prompt": "Ein gleichseitiges Dreieck hat die Seitenlänge a = 6 cm. Berechne die Höhe h auf zwei Dezimalstellen gerundet.",
+          "interactionType": "rechnung",
+          "placeholder": "Höhe auf 2 Kommastellen...",
+          "correctAnswers": [
+            "5,20 cm",
+            "5.20 cm",
+            "5,20cm",
+            "5.20cm",
+            "5,2 cm",
+            "5.2 cm",
+            "5,2cm",
+            "5.2cm",
+            "5,20",
+            "5.20",
+            "5,2",
+            "5.2",
+            "h = 5,20 cm",
+            "h = 5.20 cm",
+            "h = 5,2 cm"
+          ],
+          "hint": "Teile das gleichseitige Dreieck mit der Höhe genau in zwei gleiche rechtwinklige Dreiecke: Die ganze Seite a ist die Hypotenuse, die halbe Seite a/2 ist die kleine Kathete. Zieh also (a/2)² von a² ab und zieh die Wurzel.",
+          "sampleSolution": "Gegeben: a = 6 cm -> a/2 = 3 cm.\nFormel: h = sqrt(6^2 - 3^2) = sqrt(36 - 9) = sqrt(27) ≈ 5,20 cm.\nDie Höhe beträgt gerundet 5,20 cm."
+        },
+        {
+          "id": "m2-fig-04",
+          "prompt": "Mit welcher Formel berechnet man die Höhe h in jedem gleichseitigen Dreieck mit Seite a?",
+          "interactionType": "choice",
+          "options": [
+            "h = (a * sqrt(2)) / 2",
+            "h = (a * sqrt(5)) / 2",
+            "h = (a * sqrt(3)) / 4",
+            "h = (a * sqrt(3)) / 2"
+          ],
+          "correctAnswers": [
+            "h = (a * sqrt(3)) / 2"
+          ],
+          "hint": "Halbiere das gleichseitige Dreieck mit der Höhe: Seite a ist die Hypotenuse, a/2 die untere Kathete. Ziehst du ein Viertel von a² vom ganzen a² ab, bleiben drei Viertel von a² übrig – was entsteht, wenn du daraus die Wurzel ziehst?",
+          "sampleSolution": "Im gleichseitigen Dreieck gilt: h^2 = a^2 - (a/2)^2 = a^2 - a^2/4 = (3/4) * a^2.\nZieht man die Wurzel, erhält man h = (a * sqrt(3)) / 2."
+        },
+        {
+          "id": "m2-fig-05",
+          "prompt": "Ein Rechteck hat die Seiten a = 15 cm und b = 8 cm. Berechne die Länge der Diagonale d.",
+          "interactionType": "rechnung",
+          "placeholder": "Diagonale mit Einheit eingeben...",
+          "correctAnswers": [
+            "17 cm",
+            "17cm",
+            "17",
+            "d = 17 cm",
+            "d = 17cm"
+          ],
+          "hint": "In jedem Rechteck stehen die Seiten an den Ecken im 90°-Winkel aufeinander (Katheten). Die Diagonale liegt genau gegenüber als Hypotenuse.",
+          "sampleSolution": "Gegeben: a = 15 cm, b = 8 cm.\nFormel: d = sqrt(a^2 + b^2) = sqrt(15^2 + 8^2) = sqrt(225 + 64) = sqrt(289) = 17 cm.\nDie Diagonale d beträgt 17 cm."
+        },
+        {
+          "id": "m2-fig-06",
+          "prompt": "Gleichschenkliges Trapez: Die parallelen Seiten sind a = 16 cm und c = 6 cm. Wie lang ist eines der beiden äußeren Stücke x auf der Grundseite a?",
+          "interactionType": "rechnung",
+          "placeholder": "Abschnitt x mit Einheit eingeben...",
+          "correctAnswers": [
+            "5 cm",
+            "5cm",
+            "5",
+            "x = 5 cm",
+            "x = 5cm"
+          ],
+          "hint": "Zieh von den beiden oberen Ecken senkrechte Linien nach unten: In der Mitte bleibt genau die Länge c stehen. Der Rest (a minus c) teilt sich gleichmäßig auf das linke und das rechte Stück x auf.",
+          "sampleSolution": "Gegeben: a = 16 cm, c = 6 cm.\nFormel: x = (a - c) / 2 = (16 - 6) / 2 = 10 / 2 = 5 cm.\nEin seitlicher Abschnitt x beträgt 5 cm."
+        },
+        {
+          "id": "m2-fig-07",
+          "prompt": "Gleichschenkliges Trapez: Die schräge Seite ist b = 15 cm lang, das äußere Stück unten misst x = 9 cm. Wie hoch ist die Trapezhöhe h?",
+          "interactionType": "rechnung",
+          "placeholder": "Höhe mit Einheit eingeben...",
+          "correctAnswers": [
+            "12 cm",
+            "12cm",
+            "12",
+            "h = 12 cm",
+            "h = 12cm"
+          ],
+          "hint": "Außen entsteht durch die Höhe ein rechtwinkliges Dreieck: Die schräge Seite b liegt dem 90°-Winkel gegenüber (Hypotenuse), x und h sind die Katheten. Zieh also x² von b² ab und zieh die Wurzel.",
+          "sampleSolution": "Gegeben: b = 15 cm, x = 9 cm.\nFormel: h = sqrt(b^2 - x^2) = sqrt(15^2 - 9^2) = sqrt(225 - 81) = sqrt(144) = 12 cm.\nDie Trapezhöhe h beträgt 12 cm."
+        },
+        {
+          "id": "m2-fig-08",
+          "prompt": "Eine Raute hat die Diagonalen e = 24 cm und f = 10 cm. Berechne den Umfang U der Raute.",
+          "interactionType": "rechnung",
+          "placeholder": "Umfang mit Einheit eingeben...",
+          "correctAnswers": [
+            "52 cm",
+            "52cm",
+            "52",
+            "U = 52 cm",
+            "U = 52cm"
+          ],
+          "hint": "Die beiden Diagonalen in der Raute schneiden sich im rechten Winkel und halbieren sich genau. Mit den beiden halben Diagonalen als Katheten rechnest du eine Seite a aus – danach einfach mal 4 für den ganzen Umfang.",
+          "sampleSolution": "Gegeben: e = 24 cm -> e/2 = 12 cm, f = 10 cm -> f/2 = 5 cm.\nSeitenlänge: a = sqrt((e/2)^2 + (f/2)^2) = sqrt(12^2 + 5^2) = sqrt(144 + 25) = sqrt(169) = 13 cm.\nUmfang: U = 4 * a = 4 * 13 cm = 52 cm.\nDer Umfang der Raute beträgt 52 cm."
+        }
+      ]
+    },
+    {
+      "id": "mathematik-alltags-berufsbeispiele-pythagoras",
+      "topicSlug": "alltags-berufsbeispiele-pythagoras",
+      "date": "02.01.2026",
+      "title": "Alltags- & Berufsbeispiele: Umfang & Fläche",
+      "subject": "Mathematik",
+      "topic": "Geometrie: Alltags- & Berufsbeispiele",
+      "dateBadge": "Geometrie: Alltags- & Berufsbeispiele",
+      "description": "Rechne Aufgaben aus Handwerk und Alltag durch: Dachstuhl, Giebel, Förderband, geknickter Baum, Bildschirm, Zaun um ein Grundstück und Gartengrundstück.",
+      "type": "rechnung",
+      "hideSampleSolution": false,
+      "inputQuestions": [
+        {
+          "id": "m2-alltag-01",
+          "prompt": "Dachstuhl: Ein gleichmäßiges Dach ist unten 8 m breit und in der Mitte 3 m hoch. Wie lang ist ein schräger Dachbalken (Sparrenlänge s)?",
+          "interactionType": "rechnung",
+          "placeholder": "Sparrenlänge mit Einheit eingeben...",
+          "correctAnswers": [
+            "5 m",
+            "5m",
+            "5",
+            "s = 5 m",
+            "s = 5m"
+          ],
+          "hint": "Schau von vorne auf das Dachdreieck: Die senkrechte Höhe genau in der Mitte teilt das Dach in zwei rechtwinklige Dreiecke. Halbe Hausbreite und Höhe sind die Katheten, der schräge Balken ist die Hypotenuse.",
+          "sampleSolution": "Gegeben: halbe Spannweite b = 8 m / 2 = 4 m, Firsthöhe h = 3 m.\nFormel: s = sqrt(b^2 + h^2) = sqrt(4^2 + 3^2) = sqrt(16 + 9) = sqrt(25) = 5 m.\nDie Sparrenlänge beträgt 5 m."
+        },
+        {
+          "id": "m2-alltag-02",
+          "prompt": "Giebelwand: Ein dreieckiger Hausgiebel ist 10 m breit und 4 m hoch. Berechne die Fläche A des Giebels.",
+          "interactionType": "rechnung",
+          "placeholder": "Giebelfläche mit Einheit eingeben...",
+          "correctAnswers": [
+            "20 m²",
+            "20m²",
+            "20 m^2",
+            "20m^2",
+            "20 m2",
+            "20m2",
+            "20",
+            "A = 20 m²",
+            "A = 20 m^2",
+            "A = 20 m2"
+          ],
+          "hint": "Verdopple das Dreieck im Kopf zu einem Rechteck aus Breite und Höhe und nimm davon wieder die Hälfte.",
+          "sampleSolution": "Gegeben: g = 10 m, h = 4 m.\nFormel: A = (g * h) / 2 = (10 * 4) / 2 = 40 / 2 = 20 m².\nDie Giebelfläche beträgt 20 m²."
+        },
+        {
+          "id": "m2-alltag-03",
+          "prompt": "Baustelle: Ein Förderband überbrückt 12 m waagrecht am Boden und steigt 9 m hoch. Wie lang ist das Band L?",
+          "interactionType": "rechnung",
+          "placeholder": "Länge mit Einheit eingeben...",
+          "correctAnswers": [
+            "15 m",
+            "15m",
+            "15",
+            "L = 15 m",
+            "L = 15m"
+          ],
+          "hint": "Zeichne ein rechtwinkliges Dreieck unter das Förderband: Waagrechte Strecke und Höhe stehen senkrecht aufeinander (Katheten), das gespannte Band ist die Hypotenuse.",
+          "sampleSolution": "Gegeben: a = 12 m, b = 9 m.\nFormel: L = sqrt(12^2 + 9^2) = sqrt(144 + 81) = sqrt(225) = 15 m.\nDas Förderband ist 15 m lang."
+        },
+        {
+          "id": "m2-alltag-04",
+          "prompt": "Sturmschaden: Ein 18 m hoher Baum knickt so um, dass die Spitze 6 m vom Stamm entfernt auf dem Boden liegt. In welcher Höhe h ist er geknickt?",
+          "interactionType": "rechnung",
+          "placeholder": "Knickhöhe mit Einheit eingeben...",
+          "correctAnswers": [
+            "8 m",
+            "8m",
+            "8",
+            "h = 8 m",
+            "h = 8m"
+          ],
+          "hint": "Der ganze Baum bleibt in zwei Teilen erhalten: Stehender Rest h plus schräges abgeknicktes Stück (Hypotenuse) sind zusammen genau 18 m. Die Hypotenuse heißt also (18 minus h). Setz das in Pythagoras mit der 6 m Bodenstrecke ein und löse nach h auf.",
+          "sampleSolution": "Gegeben: Gesamthöhe = 18 m -> abgeknickter Teil = 18 - h, Bodenabstand = 6 m.\nPythagoras: h^2 + 6^2 = (18 - h)^2\nh^2 + 36 = 324 - 36h + h^2\n36 = 324 - 36h -> 36h = 288 -> h = 8 m.\nDer Baum ist in 8 m Höhe abgeknickt (der umgeknickte Teil misst 10 m)."
+        },
+        {
+          "id": "m2-alltag-05",
+          "prompt": "Monitor: Ein Bildschirm ist 48 cm breit und 36 cm hoch. Wie lang ist die Bildschirmdiagonale d?",
+          "interactionType": "rechnung",
+          "placeholder": "Diagonale mit Einheit eingeben...",
+          "correctAnswers": [
+            "60 cm",
+            "60cm",
+            "60",
+            "d = 60 cm",
+            "d = 60cm"
+          ],
+          "hint": "An den Ecken vom Monitor ist immer ein 90°-Winkel: Breite und Höhe sind die Katheten, die Diagonale ist die Hypotenuse.",
+          "sampleSolution": "Gegeben: b = 48 cm, h = 36 cm.\nFormel: d = sqrt(48^2 + 36^2) = sqrt(2304 + 1296) = sqrt(3600) = 60 cm.\nDie Bildschirmdiagonale misst 60 cm."
+        },
+        {
+          "id": "m2-alltag-06",
+          "prompt": "Zaunbau: Ein rechteckiges Grundstück ist 24 m lang und hat eine Diagonale von 26 m. Wie viele Meter Zaun (Umfang U) braucht man rundherum?",
+          "interactionType": "rechnung",
+          "placeholder": "Umfang mit Einheit eingeben...",
+          "correctAnswers": [
+            "68 m",
+            "68m",
+            "68",
+            "U = 68 m",
+            "U = 68m"
+          ],
+          "hint": "Rechne in zwei Schritten: Mit Länge und Diagonale (Hypotenuse) berechnest du über Pythagoras zuerst die fehlende Breite. Danach zählst du zweimal Länge plus zweimal Breite für den Umfang zusammen.",
+          "sampleSolution": "Gegeben: Länge a = 24 m, Diagonale d = 26 m.\n1. Breite: b = sqrt(d^2 - a^2) = sqrt(26^2 - 24^2) = sqrt(676 - 576) = sqrt(100) = 10 m.\n2. Umfang: U = 2 * (a + b) = 2 * (24 m + 10 m) = 68 m.\nFür die gesamte Umzäunung werden 68 m Zaun benötigt."
+        },
+        {
+          "id": "m2-alltag-07",
+          "prompt": "Garten: Ein trapezförmiger Garten hat parallele Seiten von a = 15 m und c = 9 m und ist h = 6 m hoch. Wie groß ist die Gartenfläche A?",
+          "interactionType": "rechnung",
+          "placeholder": "Fläche mit Einheit eingeben...",
+          "correctAnswers": [
+            "72 m²",
+            "72m²",
+            "72 m^2",
+            "72m^2",
+            "72 m2",
+            "72m2",
+            "72",
+            "A = 72 m²",
+            "A = 72 m^2",
+            "A = 72 m2"
+          ],
+          "hint": "So kommst du auf die Trapezformel: Nimm den Durchschnitt der beiden ungleich langen Parallelseiten (a plus c, durch 2) und multipliziere diesen Mittelwert mit der Höhe.",
+          "sampleSolution": "Gegeben: a = 15 m, c = 9 m, h = 6 m.\nFormel: A = ((a + c) / 2) * h = ((15 + 9) / 2) * 6 = 12 * 6 = 72 m².\nDer Flächeninhalt des Gartens beträgt 72 m²."
+        },
+        {
+          "id": "m2-alltag-08",
+          "prompt": "Warum nehmen Bauarbeiter beim Abmessen einer Hausecke oft Schnüre von 3 m, 4 m und 5 m Länge?",
+          "interactionType": "choice",
+          "options": [
+            "Weil 3² + 4² = 5² gilt und so ohne Winkelmesser ein exakt rechter Winkel entsteht",
+            "Weil diese Längen den durchschnittlichen Raummaßen moderner Wohngebäude entsprechen",
+            "Weil Maurerschnüre traditionell in genormten Einheiten von 12 m verkauft werden",
+            "Weil das Dreieck mit diesen Seitenlängen die größtmögliche Windstabilität besitzt"
+          ],
+          "correctAnswers": [
+            "Weil 3² + 4² = 5² gilt und so ohne Winkelmesser ein exakt rechter Winkel entsteht"
+          ],
+          "hint": "Dreh den Satz des Pythagoras einfach um: Nur wenn die Quadrate der beiden kürzeren Schnüre zusammen genau das Quadrat der langen Schnur ergeben, entsteht ein exakter 90°-Winkel.",
+          "sampleSolution": "Da 3² + 4² = 9 + 16 = 25 = 5² gilt, bildet das Dreieck nach der Umkehrung des Satzes des Pythagoras exakt einen 90°-Winkel (pythagoreisches Zahlentripel)."
+        }
+      ]
+    },
+    {
+      "id": "mathematik-rationale-zahlen-rechenregeln",
+      "topicSlug": "rationale-zahlen-rechenregeln",
+      "date": "02.01.2026",
+      "title": "Rationale Zahlen: Plus-, Minus- & Rechenregeln",
+      "subject": "Mathematik",
+      "topic": "Arithmetik: Rationale Zahlen",
+      "dateBadge": "Arithmetik: Rationale Zahlen",
+      "description": "Rechne sicher mit Plus- und Minuszahlen: Vorzeichenregeln, Gegenzahl-Trick und Ausmultiplizieren.",
+      "type": "rechnung",
+      "hideSampleSolution": false,
+      "inputQuestions": [
+        {
+          "id": "m2-rat-01",
+          "prompt": "Welches Vorzeichen hat das Ergebnis, wenn man eine negative Zahl mit einer anderen negativen Zahl malnimmt?",
+          "interactionType": "choice",
+          "options": [
+            "Das Produkt hat stets ein negatives Vorzeichen",
+            "Das Vorzeichen hängt vom Betrag der Zahlen ab",
+            "Das Produkt hat stets ein positives Vorzeichen",
+            "Das Vorzeichen wird durch die größere Zahl bestimmt"
+          ],
+          "correctAnswers": [
+            "Das Produkt hat stets ein positives Vorzeichen"
+          ],
+          "hint": "Stell dir das Vorzeichen als Richtungswechsel vor: Das erste Minus dreht die Richtung einmal um, das zweite Minus dreht noch einmal um – schon bist du wieder im Plus!",
+          "sampleSolution": "Regel: Minus mal Minus ergibt Plus. Das Produkt zweier negativer Zahlen ist stets positiv."
+        },
+        {
+          "id": "m2-rat-02",
+          "prompt": "Berechne: 14 - (-9)",
+          "interactionType": "rechnung",
+          "placeholder": "Ergebnis eingeben...",
+          "correctAnswers": [
+            "23",
+            "+23"
+          ],
+          "hint": "Denk bei Minus-Minus ans Geld: Wenn dir jemand 9 € Schulden wegnimmt, hast du am Schluss 9 € mehr – Minus minus Minus wird zu Plus.",
+          "sampleSolution": "Rechnung: 14 - (-9) = 14 + 9 = 23.\nDas Ergebnis lautet 23."
+        },
+        {
+          "id": "m2-rat-03",
+          "prompt": "Berechne: (-18) + (-27)",
+          "interactionType": "rechnung",
+          "placeholder": "Ergebnis eingeben...",
+          "correctAnswers": [
+            "-45",
+            "- 45"
+          ],
+          "hint": "Denk an Temperatur oder Schulden: Es geht schon ins Minus, und es kommt noch mehr Minus dazu. Zähle die beiden Beträge einfach zusammen und behalte das Minus davor.",
+          "sampleSolution": "Rechnung: (-18) + (-27) = -(18 + 27) = -45.\nDas Ergebnis lautet -45."
+        },
+        {
+          "id": "m2-rat-04",
+          "prompt": "Berechne: (-7) * 8",
+          "interactionType": "rechnung",
+          "placeholder": "Ergebnis eingeben...",
+          "correctAnswers": [
+            "-56",
+            "- 56"
+          ],
+          "hint": "Das heißt einfach: 8-mal hintereinander -7 Schritte gehen. Bei Minus mal Plus bleibt das Ergebnis negativ.",
+          "sampleSolution": "Rechnung: (-7) * 8 = -(7 * 8) = -56.\nDas Ergebnis lautet -56."
+        },
+        {
+          "id": "m2-rat-05",
+          "prompt": "Berechne: (-84) : (-7)",
+          "interactionType": "rechnung",
+          "placeholder": "Ergebnis eingeben...",
+          "correctAnswers": [
+            "12",
+            "+12"
+          ],
+          "hint": "Bei Geteilt gelten genau die gleichen Vorzeichenregeln wie bei Mal: Minus geteilt durch Minus ergibt Plus.",
+          "sampleSolution": "Rechnung: (-84) : (-7) = +(84 : 7) = 12.\nDas Ergebnis lautet 12."
+        },
+        {
+          "id": "m2-rat-06",
+          "prompt": "Bringe diese Vorzeichenregel beim Malnehmen in die richtige Reihenfolge:",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "ist",
+            "zahlen",
+            "das",
+            "positiv",
+            "negativer",
+            "zweier",
+            "stets",
+            "produkt"
+          ],
+          "correctAnswers": [
+            "das produkt zweier negativer zahlen ist stets positiv",
+            "stets positiv ist das produkt zweier negativer zahlen"
+          ],
+          "hint": "Überlege zuerst, worum es geht (das Produkt von zwei negativen Zahlen), und dann, welches Vorzeichen herauskommt.",
+          "sampleSolution": "das produkt zweier negativer zahlen ist stets positiv"
+        },
+        {
+          "id": "m2-rat-07",
+          "prompt": "Berechne geschickt (mit dem Distributivgesetz oder indem du zuerst die Klammer ausrechnest): (-6) * (30 - 4)",
+          "interactionType": "rechnung",
+          "placeholder": "Ergebnis eingeben...",
+          "correctAnswers": [
+            "-156",
+            "- 156"
+          ],
+          "hint": "Beide Wege bringen dich ans Ziel: Entweder rechnest du zuerst die Klammer aus und nimmst dann mal -6, oder du verteilst den Faktor -6 auf die 30 und die -4 in der Klammer.",
+          "sampleSolution": "Variante 1 (Klammer zuerst): 30 - 4 = 26 -> (-6) * 26 = -156.\nVariante 2 (Distributivgesetz): (-6) * 30 - (-6) * 4 = -180 - (-24) = -180 + 24 = -156."
+        },
+        {
+          "id": "m2-rat-08",
+          "prompt": "Berechne die Plus-Aufgabe mit Kommazahlen: (-3,6) + (-5,8)",
+          "interactionType": "rechnung",
+          "placeholder": "Ergebnis eingeben...",
+          "correctAnswers": [
+            "-9,4",
+            "-9.4",
+            "- 9,4",
+            "- 9.4"
+          ],
+          "hint": "Beide Zahlen liegen links unter der Null. Zähle beide Abstände ordentlich mit Komma zusammen und schreib das gemeinsame Minus wieder davor.",
+          "sampleSolution": "Rechnung: (-3,6) + (-5,8) = -(3,6 + 5,8) = -9,4.\nDas Ergebnis lautet -9,4."
+        }
+      ]
+    },
+    {
+      "id": "mathematik-klapustri-termrechnungen",
+      "topicSlug": "klapustri-termrechnungen",
+      "date": "02.01.2026",
+      "title": "Klapustri: Rechenreihenfolge richtig einhalten",
+      "subject": "Mathematik",
+      "topic": "Arithmetik: Klapustri",
+      "dateBadge": "Arithmetik: Klapustri",
+      "description": "Rechne Terme in der richtigen Reihenfolge: erst Klammern, dann Punkt (Mal/Geteilt), dann Strich (Plus/Minus) – auch mit doppelten Klammern und Potenzen.",
+      "type": "rechnung",
+      "hideSampleSolution": false,
+      "inputQuestions": [
+        {
+          "id": "m2-kla-01",
+          "prompt": "Welche Reihenfolge meint das Merkwort „Klapustri“?",
+          "interactionType": "choice",
+          "options": [
+            "Punktrechnung vor Klammern vor Strichrechnung",
+            "Strichrechnung vor Punktrechnung vor Klammern",
+            "Klammern vor Strichrechnung vor Punktrechnung",
+            "Klammern vor Punktrechnung vor Strichrechnung"
+          ],
+          "correctAnswers": [
+            "Klammern vor Punktrechnung vor Strichrechnung"
+          ],
+          "hint": "Lies „Kla-pu-stri“ einfach Stück für Stück von links nach rechts: erst Klammern, dann Punktrechnungen, dann Strichrechnungen.",
+          "sampleSolution": "Klapustri steht für: 1. Klammern auflösen, 2. Punktrechnungen (Multiplikation, Division), 3. Strichrechnungen (Addition, Subtraktion)."
+        },
+        {
+          "id": "m2-kla-02",
+          "prompt": "Berechne den Term unter Beachtung von Klapustri: 24 - 6 * (-3)",
+          "interactionType": "rechnung",
+          "placeholder": "Ergebnis eingeben...",
+          "correctAnswers": [
+            "42",
+            "+42"
+          ],
+          "hint": "Trenn zuerst im Kopf Strich und Punkt: Mal bindet stärker als Minus! Rechne zuerst 6 mal (-3) mit Minuszeichen und denk danach bei minus (-18) an „Minus vor Minus wird zu Plus“.",
+          "sampleSolution": "Punktrechnung zuerst: 6 * (-3) = -18.\nStrichrechnung: 24 - (-18) = 24 + 18 = 42.\nDas Ergebnis lautet 42."
+        },
+        {
+          "id": "m2-kla-03",
+          "prompt": "Berechne den Term mit zwei Punktrechnungen: (-45) : (-9) + (-8) * 4",
+          "interactionType": "rechnung",
+          "placeholder": "Ergebnis eingeben...",
+          "correctAnswers": [
+            "-27",
+            "- 27"
+          ],
+          "hint": "Das Plus in der Mitte wartet bis ganz zum Schluss! Rechne zuerst links (-45) : (-9) und rechts (-8) * 4 getrennt aus, und zähle erst danach beide Ergebnisse zusammen.",
+          "sampleSolution": "1. Punktrechnung: (-45) : (-9) = 5.\n2. Punktrechnung: (-8) * 4 = -32.\nAddition: 5 + (-32) = 5 - 32 = -27.\nDas Ergebnis lautet -27."
+        },
+        {
+          "id": "m2-kla-04",
+          "prompt": "Bringe die Klapustri-Regel in die richtige Reihenfolge:",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "vor",
+            "klammer",
+            "strich",
+            "immer",
+            "klapustri",
+            "bei",
+            "punkt",
+            "vor",
+            "gilt"
+          ],
+          "correctAnswers": [
+            "bei klapustri gilt immer klammer vor punkt vor strich",
+            "immer gilt bei klapustri klammer vor punkt vor strich",
+            "klammer vor punkt vor strich gilt immer bei klapustri",
+            "bei klapustri gilt klammer vor punkt vor strich immer"
+          ],
+          "hint": "Nenne zuerst das Merkwort und dann die drei Rechenschritte in der richtigen Reihenfolge.",
+          "sampleSolution": "bei klapustri gilt immer klammer vor punkt vor strich"
+        },
+        {
+          "id": "m2-kla-05",
+          "prompt": "Berechne den Term mit verschachtelten Klammern: 18 - [10 - (14 - 19)]",
+          "interactionType": "rechnung",
+          "placeholder": "Ergebnis eingeben...",
+          "correctAnswers": [
+            "3",
+            "+3"
+          ],
+          "hint": "Bei doppelten Klammern arbeitest du dich wie beim Zwiebelschälen von ganz innen nach außen vor: Erst (14 - 19), dann die eckige Klammer, erst ganz am Ende von 18 abziehen.",
+          "sampleSolution": "Innere runde Klammer: 14 - 19 = -5.\nEckige Klammer: 10 - (-5) = 10 + 5 = 15.\nGesamter Term: 18 - 15 = 3.\nDas Ergebnis lautet 3."
+        },
+        {
+          "id": "m2-kla-06",
+          "prompt": "Berechne den Term mit Potenz und Klammer: (-3)^2 - 5 * (2 - 6)",
+          "interactionType": "rechnung",
+          "placeholder": "Ergebnis eingeben...",
+          "correctAnswers": [
+            "29",
+            "+29"
+          ],
+          "hint": "Hochzahlen und Klammern kommen noch vor dem Malnehmen! Rechne zuerst (-3)^2 (mit eingeklammertem Minus!) und (2 - 6) aus, dann malnehmen, erst ganz zum Schluss minus.",
+          "sampleSolution": "Potenz: (-3)^2 = (-3) * (-3) = 9.\nKlammer: 2 - 6 = -4.\nMultiplikation: 5 * (-4) = -20.\nSubtraktion: 9 - (-20) = 9 + 20 = 29.\nDas Ergebnis lautet 29."
+        },
+        {
+          "id": "m2-kla-07",
+          "prompt": "Worin liegt der Unterschied zwischen (-4)^2 und -4^2?",
+          "interactionType": "choice",
+          "options": [
+            "(-4)^2 = -16 (Basis bleibt negativ); -4^2 = 16 (jede Quadratzahl ist positiv)",
+            "(-4)^2 = 16 (durch Klammerung positiv); -4^2 = -16 (Vorzeichen bleibt vor Potenz)",
+            "(-4)^2 = -8 (Basis mal Exponent); -4^2 = 8 (Vorzeichenwechsel bei geradem Exponent)",
+            "(-4)^2 = 16 (gleicher Wert); -4^2 = 16 (jede Potenz mit Hochzahl 2 ist positiv)"
+          ],
+          "correctAnswers": [
+            "(-4)^2 = 16 (durch Klammerung positiv); -4^2 = -16 (Vorzeichen bleibt vor Potenz)"
+          ],
+          "hint": "Schau genau auf die Klammer: Nur eine Klammer zieht das Minus mit in die Hochzahl hinein. Ohne Klammer rechnet man zuerst 4² aus, und das einzelne Minus bleibt einfach davor stehen!",
+          "sampleSolution": "(-4)^2 = (-4) * (-4) = +16, da die Klammer das Vorzeichen einschließt.\nBei -4^2 bindet die Potenz stärker als das Minus-Vorzeichen: -(4 * 4) = -16."
+        },
+        {
+          "id": "m2-kla-08",
+          "prompt": "Berechne den Term mit rationalen Dezimalzahlen: 4,5 * (-2) + 16,8 : (-4)",
+          "interactionType": "rechnung",
+          "placeholder": "Ergebnis eingeben...",
+          "correctAnswers": [
+            "-13,2",
+            "-13.2",
+            "- 13,2",
+            "- 13.2"
+          ],
+          "hint": "Das Plus in der Mitte trennt zwei Teile: Rechne zuerst links mal und rechts geteilt sauber mit Komma und richtigem Vorzeichen aus, und zähle erst am Ende beide Zahlen zusammen.",
+          "sampleSolution": "1. Punktrechnung: 4,5 * (-2) = -9.\n2. Punktrechnung: 16,8 : (-4) = -4,2.\nAddition: -9 + (-4,2) = -13,2.\nDas Ergebnis lautet -13,2."
+        }
+      ]
+    }
+  ]
+}

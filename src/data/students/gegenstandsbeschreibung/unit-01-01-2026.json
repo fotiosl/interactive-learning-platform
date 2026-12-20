@@ -1,0 +1,594 @@
+{
+  "id": "gegenstandsbeschreibung-modul-1",
+  "date": "01.01.2026",
+  "title": "Gegenstandsbeschreibung & Suchanzeige: Regeln, Fachausdrücke & Aufbau",
+  "description": "Schritt für Schritt zur genauen Gegenstandsbeschreibung und Suchanzeige: sachlicher Schreibstil im Präsens, sinnvolle Reihenfolge von außen nach innen, treffende Fachausdrücke, Satzanfänge sowie alle fünf Pflichtangaben einer Suchanzeige.",
+  "tasks": [
+    {
+      "id": "beschreibung-au-regeln-sachlich",
+      "topicSlug": "gegenstand-beschreiben-regeln",
+      "date": "01.01.2026",
+      "title": "Regeln für die Gegenstandsbeschreibung: Sachlich, Präsens & Reihenfolge",
+      "subject": "Deutsch",
+      "topic": "Regeln & Aufbau",
+      "dateBadge": "Schritt 1",
+      "description": "Prüfe alle wichtigen Regeln für eine gute Gegenstandsbeschreibung: dreiteiliger Aufbau, sinnvolle Reihenfolge von außen nach innen, Präsens und sachlicher Schreibstil.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Die 6 goldenen Regeln für die Gegenstandsbeschreibung",
+        "content": "Mit diesen 6 Regeln vergisst du beim Beschreiben keinen einzigen wichtigen Punkt:\n\n1. Drei klare Teile (Gliederung):\n   • Einleitung: Nenne genau, um welchen Gegenstand es geht.\n   • Hauptteil: Beschreibe Form, Größe, Farbe, Material, Einzelteile/Zweck und Besonderheiten.\n   • Schluss: Runde den Text kurz ab (z. B. wofür der Gegenstand genutzt wird oder eine auffällige Besonderheit).\n\n2. Sinnvolle Reihenfolge einhalten:\n   • Beschreibe immer geordnet – am besten von außen nach innen (oder von oben nach unten), nicht wild durcheinander!\n\n3. Zeitstufe ist IMMER das Präsens (die Gegenwart):\n   • Richtig: „Die Tasche ist dunkelblau und hat zwei Griffe.“\n   • Falsch: „Die Tasche war dunkelblau und hatte zwei Griffe.“\n\n4. Sachlich bleiben (wichtig!):\n   • KEINE Gefühle („Ich finde die Tasche toll“, „Ich bin traurig“).\n   • KEINE Erlebnisse („Gestern war ich beim Training“).\n   • KEINE Fragen („Hast du sie gesehen?“), KEINE Ausrufe („Super!“) und KEINE wörtliche Rede!\n\n5. Genau beschreiben:\n   • Nutze passende Adjektive und echte Fachausdrücke statt „Dings“.\n\n6. Abwechslungsreiche Satzanfänge:\n   • Nicht jeden Satz mit „Sie hat … Sie ist …“ beginnen; verbinde kurze Sätze mit „und“ oder „aber“."
+      },
+      "checklistItems": [
+        {
+          "id": "chk-au-rg-1",
+          "text": "Ich teile meinen Text sauber in Einleitung, Hauptteil (von außen nach innen) und Schluss ein.",
+          "category": "Aufbau"
+        },
+        {
+          "id": "chk-au-rg-2",
+          "text": "Ich schreibe die gesamte Gegenstandsbeschreibung im Präsens (Gegenwart).",
+          "category": "Zeitform"
+        },
+        {
+          "id": "chk-au-rg-3",
+          "text": "Ich bleibe sachlich: keine Gefühle, keine Erlebnisse, keine Fragen, keine Ausrufe und keine wörtliche Rede.",
+          "category": "Sachlichkeit"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "bs-au-rg-01",
+          "prompt": "In welcher Zeitstufe schreibst du eine Gegenstandsbeschreibung?",
+          "context": "Wähle die richtige Zeitform aus.",
+          "interactionType": "choice",
+          "options": [
+            "Immer in der 1. Vergangenheit",
+            "Immer in der 2. Vergangenheit",
+            "Immer in der Gegenwart (Präsens)",
+            "Immer in der Zukunft (Futur)"
+          ],
+          "correctAnswers": [
+            "Immer in der Gegenwart (Präsens)"
+          ],
+          "hint": "Überlege: Der Gegenstand sieht jetzt so aus, nicht nur früher.",
+          "placeholder": "Wähle die Zeitform...",
+          "sampleSolution": "Immer in der Gegenwart (Präsens)"
+        },
+        {
+          "id": "bs-au-rg-02",
+          "prompt": "Welcher Satz gehört NICHT in eine sachliche Gegenstandsbeschreibung?",
+          "context": "Suche den Satz mit einem Gefühl oder Erlebnis.",
+          "interactionType": "choice",
+          "options": [
+            "Ich liebe meinen coolen Füller total!",
+            "Der Füller besteht aus festem Kunststoff.",
+            "Die Kappe ist glänzend und silberfarben.",
+            "Am Griff befindet sich eine weiche Mulde."
+          ],
+          "correctAnswers": [
+            "Ich liebe meinen coolen Füller total!"
+          ],
+          "hint": "In einer sachlichen Beschreibung sind Gefühle und Ausrufezeichen verboten.",
+          "placeholder": "Wähle den unsachlichen Satz...",
+          "sampleSolution": "Ich liebe meinen coolen Füller total! (enthält Gefühl + Ausruf)"
+        },
+        {
+          "id": "bs-au-rg-03",
+          "prompt": "Hier steht ein Satz in der falschen Zeitform. Klicke auf das Wort, das nicht im Präsens steht:",
+          "context": "Prüfe das Verb ganz genau.",
+          "interactionType": "word_select",
+          "words": [
+            "Der",
+            "kleine",
+            "Rucksack",
+            "hatte",
+            "zwei",
+            "breite",
+            "Träger",
+            "aus",
+            "Stoff."
+          ],
+          "correctAnswers": [
+            "hatte"
+          ],
+          "hint": "Suche das gebeugte Verb und prüfe, ob es in der Gegenwart steht.",
+          "sampleSolution": "hatte (richtig im Präsens: hat)"
+        },
+        {
+          "id": "bs-au-rg-04",
+          "prompt": "Welche Reihenfolge ist beim Beschreiben einer Tasche oder Federmappe besonders sinnvoll?",
+          "context": "Denke an die Regel für den geordneten Hauptteil.",
+          "interactionType": "choice",
+          "options": [
+            "Zuerst den Inhalt und dann zufällig Farben nennen",
+            "Alle Details ohne feste Ordnung durcheinander schreiben",
+            "Erst ein langes Erlebnis und danach die Größe nennen",
+            "Geordnet von außen nach innen genau beschreiben"
+          ],
+          "correctAnswers": [
+            "Geordnet von außen nach innen genau beschreiben"
+          ],
+          "hint": "Überlege, was man an einer geschlossenen Tasche zuerst sieht und was man erst nach dem Öffnen entdeckt.",
+          "placeholder": "Wähle die beste Reihenfolge...",
+          "sampleSolution": "Geordnet von außen nach innen genau beschreiben"
+        },
+        {
+          "id": "bs-au-rg-05",
+          "prompt": "Wie heißt der Fachbegriff für die Gegenwartsform, die man in einer Gegenstandsbeschreibung nutzt?",
+          "context": "Schreibe den Fachbegriff oder das deutsche Wort auf.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Präsens",
+            "das Präsens",
+            "Gegenwart",
+            "die Gegenwart"
+          ],
+          "hint": "Du kennst dieses Wort schon aus dem Zeitformen-Training bei den Verben.",
+          "placeholder": "Zeitform eingeben...",
+          "sampleSolution": "Präsens (Gegenwart)"
+        },
+        {
+          "id": "bs-au-rg-06",
+          "prompt": "In diesem Satz steckt ein unsachliches Gefühlswort. Klicke darauf:",
+          "context": "Finde das Wort, das eine eigene Meinung statt einer Tatsache zeigt.",
+          "interactionType": "word_select",
+          "words": [
+            "Der",
+            "wunderschöne",
+            "Trinkbecher",
+            "besteht",
+            "aus",
+            "hellem",
+            "Metall",
+            "und",
+            "Kunststoff."
+          ],
+          "correctAnswers": [
+            "wunderschöne"
+          ],
+          "hint": "Welches Adjektiv verrät nur, wie sehr der Schreiber den Becher mag, statt wie er genau aussieht?",
+          "sampleSolution": "wunderschöne (Meinung/Gefühl – sachlich wäre eine Farbe oder Form)"
+        },
+        {
+          "id": "bs-au-rg-07",
+          "prompt": "Welcher Satz passt gut in die Einleitung einer Gegenstandsbeschreibung?",
+          "context": "In der Einleitung wird der Gegenstand klar benannt.",
+          "interactionType": "choice",
+          "options": [
+            "Gestern habe ich mit meinem Freund Fußball gespielt.",
+            "Ich beschreibe heute meinen neuen Fahrradhelm genau.",
+            "Wer hat eigentlich diesen tollen Fahrradhelm gesehen?",
+            "Hinten am Helm klebt ein winziger Kratzer am Rand."
+          ],
+          "correctAnswers": [
+            "Ich beschreibe heute meinen neuen Fahrradhelm genau."
+          ],
+          "hint": "Eine gute Einleitung nennt kurz und sachlich den Gegenstand, ohne schon winzige Details oder Fragen vorwegzunehmen.",
+          "placeholder": "Wähle die passende Einleitung...",
+          "sampleSolution": "Ich beschreibe heute meinen neuen Fahrradhelm genau."
+        },
+        {
+          "id": "bs-au-rg-08",
+          "prompt": "Setze die Bausteine zu einem sachlichen Beschreibungssatz im Präsens zusammen:",
+          "context": "Ordne alle Kacheln zu einem sauberen Aussagesatz.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "aus hellem holz",
+            "ist",
+            "eckig und spitz",
+            "der bleistift",
+            "und besteht"
+          ],
+          "correctAnswers": [
+            "der bleistift ist eckig und spitz und besteht aus hellem holz"
+          ],
+          "hint": "Beginne mit dem Gegenstand, nenne zuerst Form und danach das Material.",
+          "placeholder": "Ordne die Satzbausteine...",
+          "sampleSolution": "Der Bleistift ist eckig und spitz und besteht aus hellem Holz."
+        },
+        {
+          "id": "bs-au-rg-09",
+          "prompt": "Welcher dieser vier Sätze erfüllt wirklich ALLE Regeln einer Gegenstandsbeschreibung?",
+          "context": "Prüfe Zeitform, Sachlichkeit und Satzzeichen ganz genau.",
+          "interactionType": "choice",
+          "options": [
+            "Die Brotdose war rot und ich fand sie richtig super!",
+            "„Wo ist meine Dose?“, fragte Ben heute Morgen laut.",
+            "Die eckige Brotdose besteht aus rotem Kunststoff.",
+            "Gestern fiel die rote Brotdose leider auf den Boden."
+          ],
+          "correctAnswers": [
+            "Die eckige Brotdose besteht aus rotem Kunststoff."
+          ],
+          "hint": "Sortiere alles aus, was in der Vergangenheit steht, wörtliche Rede enthält oder Gefühle und Erlebnisse zeigt.",
+          "placeholder": "Wähle den regelgerechten Satz...",
+          "sampleSolution": "Die eckige Brotdose besteht aus rotem Kunststoff."
+        }
+      ]
+    },
+    {
+      "id": "beschreibung-au-woerter-satzanfaenge",
+      "topicSlug": "fachausdruecke-adjektive-satzanfaenge",
+      "date": "01.01.2026",
+      "title": "Genau beschreiben: Fachausdrücke, Adjektive & gute Satzanfänge",
+      "subject": "Deutsch",
+      "topic": "Wortwahl & Satzbau",
+      "dateBadge": "Schritt 2",
+      "description": "Nutze genaue Fachausdrücke statt „Dings“, wähle anschauliche Adjektive für Form, Größe, Farbe und Material und verbinde kurze Sätze geschickt mit „und“ oder „aber“.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Treffende Wörter & abwechslungsreiche Satzanfänge",
+        "content": "So klingt deine Beschreibung richtig genau und spannend zu lesen:\n\n1. Fachausdrücke verwenden (statt „Teil“ oder „Dings“!):\n   • Fahrrad: Rahmen, Lenker, Sattel, Pedal, Bremse, Kette, Kettenschutz, Schutzblech, Speiche, Reflektoren, Rücklicht, Dynamo, Klingel, Gangschaltung.\n   • Tasche / Federmappe: Reißverschluss, Umhängegurt, Tragegriff, Extrafach, Netzfach, Kappe, Griffmulde, Namensschild.\n\n2. Anschauliche Adjektive für die 5 Bereiche:\n   • Form: rund, eckig, oval, länglich, schmal, spitz, gebogen\n   • Größe (mit Vergleich!): winzig, handgroß, so groß wie ein Tennisball, etwa 20 cm lang\n   • Farbe & Muster: hellgrün, dunkelblau, rot gestreift, gepunktet, glänzend\n   • Material: Kunststoff, Leder, Stoff, Holz, Metall, Glas, Gummi\n   • Besonderheit: ein kleiner Kratzer, ein Aufkleber an der Seite, eine fehlende Ecke\n\n3. Satzanfänge abwechseln & Sätze verbinden:\n   • Langweilig: „Das Rad hat eine Klingel. Das Rad hat ein Rücklicht. Das Rad hat keinen Korb.“\n   • Stark: „Am Lenker befindet sich eine Klingel und hinten sitzt ein rotes Rücklicht. Das Rad besitzt zwar Schutzbleche, aber keinen Korb.“\n   • Gute Satzanfänge: Oben …, An der rechten Seite …, Vorne …, Innen …, Besonders auffällig ist …, Außerdem …"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-au-ws-1",
+          "text": "Ich benenne Einzelteile mit genauen Fachausdrücken statt mit ungenauen Wörtern wie „Dings“.",
+          "category": "Fachausdrücke"
+        },
+        {
+          "id": "chk-au-ws-2",
+          "text": "Ich nutze treffende Adjektive für Form, Größe, Farbe, Material und Besonderheiten.",
+          "category": "Adjektive"
+        },
+        {
+          "id": "chk-au-ws-3",
+          "text": "Ich wechsle meine Satzanfänge ab und verbinde passende Sätze mit „und“ oder „aber“.",
+          "category": "Satzbau"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "bs-au-ws-01",
+          "prompt": "Welcher dieser vier Begriffe passt NICHT zur Beschreibung eines Fahrrads?",
+          "context": "Einer der Begriffe gehört eigentlich zu einem Auto.",
+          "interactionType": "choice",
+          "options": [
+            "das Schutzblech",
+            "die Kupplung",
+            "die Gangschaltung",
+            "der Kettenschutz"
+          ],
+          "correctAnswers": [
+            "die Kupplung"
+          ],
+          "hint": "Überlege, welches Teil man nur im Auto mit dem linken Fuß tritt, aber an keinem Fahrrad findet.",
+          "placeholder": "Wähle den falschen Begriff...",
+          "sampleSolution": "die Kupplung (gehört zum Auto, nicht zum Fahrrad)"
+        },
+        {
+          "id": "bs-au-ws-02",
+          "prompt": "Wie heißt der genaue Fachausdruck für das gebogene Teil über einem Fahrradreifen, das vor Spritzwasser schützt?",
+          "context": "Schreibe das zusammengesetzte Nomen auf.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Schutzblech",
+            "das Schutzblech",
+            "ein Schutzblech"
+          ],
+          "hint": "Das Wort setzt sich aus „Schutz“ und dem dünnen Metallteil „Blech“ zusammen.",
+          "placeholder": "Fachausdruck eingeben...",
+          "sampleSolution": "das Schutzblech"
+        },
+        {
+          "id": "bs-au-ws-03",
+          "prompt": "Welches Adjektiv beschreibt das MATERIAL oder die OBERFLÄCHE eines Gegenstands statt nur einer Meinung?",
+          "context": "Suche das wirklich genaue, sachliche Wie-Wort.",
+          "interactionType": "choice",
+          "options": [
+            "besonders hübsch",
+            "richtig super",
+            "ziemlich toll",
+            "glatt und glänzend"
+          ],
+          "correctAnswers": [
+            "glatt und glänzend"
+          ],
+          "hint": "Stelle dir vor, du siehst oder fühlst den Gegenstand – welche Angabe kann jeder genau so prüfen?",
+          "placeholder": "Wähle die sachliche Angabe...",
+          "sampleSolution": "glatt und glänzend"
+        },
+        {
+          "id": "bs-au-ws-04",
+          "prompt": "In dieser Wortliste haben sich drei Begriffe eingeschlichen, die NICHT zum Fahrrad gehören. Klicke alle drei an:",
+          "context": "Prüfe jedes Wort genau: Fahrrad oder Auto?",
+          "interactionType": "word_select",
+          "words": [
+            "Rahmen",
+            "Lenkrad",
+            "Pedal",
+            "Kupplung",
+            "Kette",
+            "Blinker",
+            "Klingel"
+          ],
+          "correctAnswers": [
+            "Lenkrad Kupplung Blinker"
+          ],
+          "hint": "Am Fahrrad hat man einen Lenker, aber kein rundes Rad zum Steuern und auch keine gelben Abbiegelichter.",
+          "sampleSolution": "Lenkrad, Kupplung, Blinker"
+        },
+        {
+          "id": "bs-au-ws-05",
+          "prompt": "Welcher kleine Text vermeidet langweilige Wiederholungen am Satzanfang am besten?",
+          "context": "Vergleiche die Satzanfänge der vier Texte genau.",
+          "interactionType": "choice",
+          "options": [
+            "Der Rahmen ist rot. Vorne leuchtet eine helle Lampe.",
+            "Das Rad ist rot. Das Rad hat vorne eine helle Lampe.",
+            "Es ist rot. Es hat vorne eine helle Lampe. Es fährt.",
+            "Mein Rad ist rot. Mein Rad hat eine Lampe. Mein Rad rollt."
+          ],
+          "correctAnswers": [
+            "Der Rahmen ist rot. Vorne leuchtet eine helle Lampe."
+          ],
+          "hint": "Achte darauf, dass nicht jeder Satz mit demselben Wort oder Pronomen losgeht.",
+          "placeholder": "Wähle den abwechslungsreichen Text...",
+          "sampleSolution": "Der Rahmen ist rot. Vorne leuchtet eine helle Lampe."
+        },
+        {
+          "id": "bs-au-ws-06",
+          "prompt": "Verbinde zwei Aussagen über ein Fahrrad mit „und“ zu einem flüssigen Satz:",
+          "context": "Bringe alle Bausteine in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "und besitzt",
+            "hat einen roten rahmen",
+            "zwei orange reflektoren",
+            "das stadtrad"
+          ],
+          "correctAnswers": [
+            "das stadtrad hat einen roten rahmen und besitzt zwei orange reflektoren"
+          ],
+          "hint": "Nenne zuerst das Fahrrad mit seinem Rahmen und hänge den zweiten Teil mit „und“ an.",
+          "placeholder": "Ordne die Satzbausteine...",
+          "sampleSolution": "Das Stadtrad hat einen roten Rahmen und besitzt zwei orange Reflektoren."
+        },
+        {
+          "id": "bs-au-ws-07",
+          "prompt": "Welches kurze Verbindewort passt für den Gegensatz in die Lücke? „Der Füller ist fast neu, ... auf der Kappe ist ein kleiner Kratzer.“",
+          "context": "Wähle zwischen „und“ oder „aber“.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "aber"
+          ],
+          "hint": "Der zweite Teil nennt eine kleine Einschränkung zum ersten Teil – welches Bindewort drückt einen Gegensatz aus?",
+          "placeholder": "Verbindewort eingeben...",
+          "sampleSolution": "aber"
+        },
+        {
+          "id": "bs-au-ws-08",
+          "prompt": "Du vergleichst ein Rennrad mit einem Stadtrad. Welcher Satz beschreibt einen Unterschied besonders genau?",
+          "context": "Achte auf präzise Fachausdrücke statt ungenauer Wörter.",
+          "interactionType": "choice",
+          "options": [
+            "Das eine Rad hat halt mehr Dings hinten drauf.",
+            "Das zweite Rad sieht irgendwie ganz anders aus.",
+            "Das Stadtrad hat eine gelbe Tasche und Schutzbleche.",
+            "Beide Fahrräder sind voll schön zum Fahren."
+          ],
+          "correctAnswers": [
+            "Das Stadtrad hat eine gelbe Tasche und Schutzbleche."
+          ],
+          "hint": "Suche den Satz mit klaren Farben, echten Fachausdrücken und ohne persönliche Bewertung.",
+          "placeholder": "Wähle die genaueste Aussage...",
+          "sampleSolution": "Das Stadtrad hat eine gelbe Tasche und Schutzbleche."
+        },
+        {
+          "id": "bs-au-ws-09",
+          "prompt": "Verbinde zwei Aussagen mit einem Gegensatz („aber“) zu einem richtigen Satz:",
+          "context": "Achte genau auf die Position des Kommas.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "aber keine klingel",
+            "einen gebogenen lenker,",
+            "das rennrad",
+            "hat"
+          ],
+          "correctAnswers": [
+            "das rennrad hat einen gebogenen lenker, aber keine klingel"
+          ],
+          "hint": "Nach dem Gegenstand und dem Verb kommt zuerst das Teil mit dem Komma und danach der Gegensatz.",
+          "placeholder": "Ordne die Satzbausteine...",
+          "sampleSolution": "Das Rennrad hat einen gebogenen Lenker, aber keine Klingel."
+        }
+      ]
+    },
+    {
+      "id": "beschreibung-au-suchanzeige",
+      "topicSlug": "suchanzeige-richtig-schreiben",
+      "date": "01.01.2026",
+      "title": "Suchanzeige schreiben: Alle Infos + genaue Beschreibung",
+      "subject": "Deutsch",
+      "topic": "Suchanzeige",
+      "dateBadge": "Schritt 3",
+      "description": "Verstehe, wie Suchanzeige und Gegenstandsbeschreibung zusammenhängen, und prüfe alle fünf Extra-Infos: Wer, Wo, Wann, Abgabeort und Belohnung.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Was gehört in eine vollständige Suchanzeige?",
+        "content": "Eine Suchanzeige besteht im Hauptteil aus einer GENAUEN GEGENSTANDSBESCHREIBUNG! Dazu kommen diese 5 wichtigen Informationen:\n\n1. Wer hat etwas verloren? (Name des Besitzers)\n2. Wo ging der Gegenstand verloren? (z. B. in der Sporthalle, auf dem Schulhof, im Bus)\n3. Wann ging er verloren? (Tag und ungefähre Uhrzeit, z. B. am Montagmorgen)\n4. Bei wem oder wo kann der gefundene Gegenstand abgegeben werden? (z. B. beim Hausmeister, im Sekretariat oder unter einer Telefonnummer)\n5. Belohnung: Oft verspricht man am Ende eine kleine Belohnung (Finderlohn) als Dankeschön.\n\nSo gliederst du eine Suchanzeige:\n• Überschrift (kurz & deutlich: „Sporttasche vermisst!“)\n• Einleitung: Wer hat wann und wo was verloren?\n• Hauptteil: Genaue Gegenstandsbeschreibung (im Präsens, sachlich, von außen nach innen!)\n• Schluss: Wo / bei wem abgeben + Kontakt + kleine Belohnung."
+      },
+      "checklistItems": [
+        {
+          "id": "chk-au-su-1",
+          "text": "Ich weiß, dass der Hauptteil einer Suchanzeige eine genaue Gegenstandsbeschreibung im Präsens ist.",
+          "category": "Zusammenhang"
+        },
+        {
+          "id": "chk-au-su-2",
+          "text": "Ich nenne in der Einleitung immer Wer, Wo und Wann der Gegenstand verloren ging.",
+          "category": "W-Fragen"
+        },
+        {
+          "id": "chk-au-su-3",
+          "text": "Ich vergesse im Schluss weder den Abgabeort (bei wem/wo) noch eine kleine Belohnung.",
+          "category": "Schluss"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "bs-au-su-01",
+          "prompt": "Was bildet immer das Herzstück (den Hauptteil) einer guten Suchanzeige?",
+          "context": "Denke an den Zusammenhang zwischen beiden Textsorten.",
+          "interactionType": "choice",
+          "options": [
+            "Eine erfundene Geschichte mit viel Spannung",
+            "Ein langer Brief über das letzte Wochenende",
+            "Eine genaue Beschreibung des gesuchten Gegenstands",
+            "Eine Liste mit fünf Fragen an den Finder"
+          ],
+          "correctAnswers": [
+            "Eine genaue Beschreibung des gesuchten Gegenstands"
+          ],
+          "hint": "Nur wenn der Finder genau erkennt, wie das verlorene Stück aussieht, kann er es zurückbringen.",
+          "placeholder": "Wähle den richtigen Hauptteil...",
+          "sampleSolution": "Eine genaue Beschreibung des gesuchten Gegenstands"
+        },
+        {
+          "id": "bs-au-su-02",
+          "prompt": "Lies diese Suchanzeige: „Ich heiße Tom und habe meine rote Mütze in der Turnhalle verloren. Sie ist aus Wolle und hat einen weißen Bommel. Bitte gebt sie beim Hausmeister ab. Es gibt eine kleine Belohnung.“ Welche wichtige Info fehlt?",
+          "context": "Prüfe alle fünf Extra-Infos einer Suchanzeige!",
+          "interactionType": "choice",
+          "options": [
+            "Es fehlt, WANN die Mütze verloren ging",
+            "Es fehlt, WER die Mütze verloren hat",
+            "Es fehlt, WO man sie abgeben kann",
+            "Es fehlt eine kleine Belohnung am Ende"
+          ],
+          "correctAnswers": [
+            "Es fehlt, WANN die Mütze verloren ging"
+          ],
+          "hint": "Gehe die Liste Schritt für Schritt durch: Name (Tom), Ort (Turnhalle), Abgabe (Hausmeister), Belohnung – was fehlt noch?",
+          "placeholder": "Wähle die fehlende Info...",
+          "sampleSolution": "Es fehlt, WANN die Mütze verloren ging (Tag / Uhrzeit)."
+        },
+        {
+          "id": "bs-au-su-03",
+          "prompt": "Was kannst du am Ende einer Suchanzeige als Dankeschön für den ehrlichen Finder anbieten?",
+          "context": "Nenne das passende Nomen aus dem Spickzettel.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Belohnung",
+            "eine Belohnung",
+            "Finderlohn",
+            "einen Finderlohn",
+            "kleine Belohnung",
+            "eine kleine Belohnung"
+          ],
+          "hint": "Es ist ein kleines Dankeschön, das Menschen oft zusätzlich zum Abgabeort ganz am Schluss nennen.",
+          "placeholder": "Nomen eingeben...",
+          "sampleSolution": "eine Belohnung (oder Finderlohn)"
+        },
+        {
+          "id": "bs-au-su-04",
+          "prompt": "Klicke in diesem Einleitungssatz auf das Wort, das die Frage „Wo ging der Gegenstand verloren?“ beantwortet:",
+          "context": "Suche genau den Verlustort.",
+          "interactionType": "word_select",
+          "words": [
+            "Am",
+            "Dienstagnachmittag",
+            "hat",
+            "Mia",
+            "ihre",
+            "grüne",
+            "Trinkflasche",
+            "auf",
+            "dem",
+            "Sportplatz",
+            "verloren."
+          ],
+          "correctAnswers": [
+            "Sportplatz"
+          ],
+          "hint": "Frage nach dem Ort: Wo genau hat Mia die Flasche liegen lassen?",
+          "sampleSolution": "Sportplatz"
+        },
+        {
+          "id": "bs-au-su-05",
+          "prompt": "Welche Angabe gehört unbedingt in den Schlussteil einer Suchanzeige?",
+          "context": "Überlege, was der Finder wissen muss, wenn er den Gegenstand entdeckt hat.",
+          "interactionType": "choice",
+          "options": [
+            "Wie teuer der Gegenstand im Geschäft war",
+            "Welche Lieblingsfarbe der Besitzer am liebsten mag",
+            "Was der Besitzer am Wochenende gespielt hat",
+            "Bei wem oder wo der Gegenstand abgegeben werden kann"
+          ],
+          "correctAnswers": [
+            "Bei wem oder wo der Gegenstand abgegeben werden kann"
+          ],
+          "hint": "Ohne diese Info weiß ein ehrlicher Finder überhaupt nicht, wohin er die gefundene Sache bringen soll.",
+          "placeholder": "Wähle die richtige Schluss-Info...",
+          "sampleSolution": "Bei wem oder wo der Gegenstand abgegeben werden kann"
+        },
+        {
+          "id": "bs-au-su-06",
+          "prompt": "Setze die Bausteine zu einer vollständigen Einleitung für eine Suchanzeige zusammen:",
+          "context": "In der Einleitung stehen Wer, Wann, Wo und Was.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "verloren",
+            "am montag",
+            "auf dem pausenhof",
+            "habe ich",
+            "meinen blauen schal"
+          ],
+          "correctAnswers": [
+            "am montag habe ich meinen blauen schal auf dem pausenhof verloren",
+            "am montag habe ich auf dem pausenhof meinen blauen schal verloren",
+            "auf dem pausenhof habe ich am montag meinen blauen schal verloren",
+            "auf dem pausenhof habe ich meinen blauen schal am montag verloren",
+            "meinen blauen schal habe ich am montag auf dem pausenhof verloren",
+            "meinen blauen schal habe ich auf dem pausenhof am montag verloren"
+          ],
+          "hint": "Das Hilfsverb mit „ich“ steht direkt nach dem ersten Satzglied, und „verloren“ steht ganz am Satzende.",
+          "placeholder": "Ordne die Satzbausteine...",
+          "sampleSolution": "Am Montag habe ich meinen blauen Schal auf dem Pausenhof verloren."
+        },
+        {
+          "id": "bs-au-su-07",
+          "prompt": "Wodurch unterscheidet sich eine Suchanzeige von einer normalen Gegenstandsbeschreibung?",
+          "context": "Wähle die genau passende Erklärung.",
+          "interactionType": "choice",
+          "options": [
+            "In einer Suchanzeige muss man den Gegenstand nicht beschreiben.",
+            "In einer Suchanzeige kommen Wer, Wo, Wann, Abgabeort und Belohnung dazu.",
+            "In einer Suchanzeige beschreibt man den Gegenstand immer in der Zukunft.",
+            "In einer Suchanzeige darf man keine Fachausdrücke oder Farben nennen."
+          ],
+          "correctAnswers": [
+            "In einer Suchanzeige kommen Wer, Wo, Wann, Abgabeort und Belohnung dazu."
+          ],
+          "hint": "Die genaue Beschreibung bleibt gleich wichtig, aber es fehlen noch die praktischen Infos zum Wiederfinden.",
+          "placeholder": "Wähle den richtigen Unterschied...",
+          "sampleSolution": "In einer Suchanzeige kommen Wer, Wo, Wann, Abgabeort und Belohnung dazu."
+        },
+        {
+          "id": "bs-au-su-08",
+          "prompt": "Klicke auf die beiden Wörter, die genau beantworten, WANN der Gegenstand verloren ging:",
+          "context": "Suche die Zeitangabe am Satzanfang.",
+          "interactionType": "word_select",
+          "words": [
+            "Am",
+            "Freitagmorgen",
+            "verlor",
+            "Luca",
+            "seinen",
+            "Schlüsselbund",
+            "vor",
+            "der",
+            "Bäckerei."
+          ],
+          "correctAnswers": [
+            "Am Freitagmorgen"
+          ],
+          "hint": "Frage: Wann genau ist der Schlüsselbund verschwunden?",
+          "sampleSolution": "Am Freitagmorgen"
+        }
+      ]
+    }
+  ]
+}

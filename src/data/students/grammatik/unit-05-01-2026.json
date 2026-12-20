@@ -1,0 +1,2323 @@
+{
+  "id": "grammatik-modul-5",
+  "date": "05.01.2026",
+  "title": "Modul 5: Intensivtraining – Wortarten, Mehrzahl, Steigerung & Nachsilben",
+  "description": "Große Übungsrunde mit 140 Fragen zu allen Wortarten: Nomen (Einzahl & Mehrzahl), Verben an Personen anpassen, Adjektive steigern, zusammengesetzte Nomen, Nachsilben (-heit, -keit, -ung, -nis, -schaft) sowie Pronomen im Satz.",
+  "tasks": [
+    {
+      "id": "grammatik-deutsch-wortarten",
+      "topicSlug": "wortarten-finden",
+      "date": "05.01.2026",
+      "title": "Wortarten finden: Nomen, Verben, Adjektive & Pronomen",
+      "subject": "Deutsch",
+      "topic": "Wortarten",
+      "dateBadge": "Thema 1",
+      "description": "Lerne die vier wichtigsten Wortarten kennen: Erkenne Nomen, Verben, Adjektive und Pronomen im Satz.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Die vier wichtigsten Wortarten",
+        "content": "Jedes Wort im Satz hat eine eigene Aufgabe. Diese vier Wortarten solltest du kennen:\n\n1. Nomen (Namenwörter):\n   • Sie nennen Menschen, Tiere, Pflanzen, Dinge oder Gefühle (z. B. Kind, Hund, Blume, Tisch, Freude).\n   • Man schreibt sie immer groß, und oft passt ein Begleiter davor (der, die, das oder ein, eine).\n\n2. Verben (Tuwörter / Zeitwörter):\n   • Sie zeigen, was jemand tut oder was passiert (z. B. rennen, schlafen, wachsen).\n   • Man schreibt sie klein, und sie ändern sich je nach Person (ich lerne, du lernst, wir lernen).\n\n3. Adjektive (Wie-Wörter):\n   • Sie beschreiben, wie etwas ist oder aussieht (z. B. schnell, blau, leise, freundlich).\n   • Man kann sie steigern (hell, heller, am hellsten).\n\n4. Pronomen (Fürwörter):\n   • Sie stehen anstelle eines Nomens oder begleiten es, damit man Namen nicht dauernd wiederholt (z. B. ich, du, er, sie, es, wir, ihr, sie, mein, dein)."
+      },
+      "checklistItems": [
+        {
+          "id": "chk-w1",
+          "text": "Ich erkenne Nomen daran, dass sie großgeschrieben sind und ein Begleiter davor passt.",
+          "category": "Nomen"
+        },
+        {
+          "id": "chk-w2",
+          "text": "Ich erkenne Verben als Tuwörter und kann sie an ich, du, wir anpassen.",
+          "category": "Verben"
+        },
+        {
+          "id": "chk-w3",
+          "text": "Ich finde Adjektive (Wie-Wörter), indem ich frage: Wie ist etwas?",
+          "category": "Adjektive"
+        },
+        {
+          "id": "chk-w4",
+          "text": "Ich weiß, dass Pronomen (Fürwörter) als Platzhalter für ein Nomen stehen.",
+          "category": "Pronomen"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-w-01",
+          "prompt": "Welche Wortart ist das Wort „Gartenhaus“?",
+          "interactionType": "choice",
+          "options": [
+            "ein Verb",
+            "ein Nomen",
+            "ein Adjektiv",
+            "ein Pronomen"
+          ],
+          "correctAnswers": [
+            "ein Nomen"
+          ],
+          "hint": "Schau auf die Großschreibung und überlege: Passt „das“ davor?",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-w-02",
+          "prompt": "Klicke auf das Verb in diesem Satz:",
+          "interactionType": "word_select",
+          "words": [
+            "Der",
+            "Hund",
+            "bellt",
+            "laut",
+            "im",
+            "Garten."
+          ],
+          "correctAnswers": [
+            "bellt"
+          ],
+          "hint": "Welches Wort zeigt, was das Tier gerade tut?"
+        },
+        {
+          "id": "lg-w-03",
+          "prompt": "Klicke auf das Adjektiv im Satz:",
+          "interactionType": "word_select",
+          "words": [
+            "Meine",
+            "Tante",
+            "backt",
+            "einen",
+            "saftigen",
+            "Kuchen."
+          ],
+          "correctAnswers": [
+            "saftigen"
+          ],
+          "hint": "Frage: Wie ist der Kuchen?"
+        },
+        {
+          "id": "lg-w-04",
+          "prompt": "Zu welcher Wortart gehört „klettern“?",
+          "interactionType": "choice",
+          "options": [
+            "Adjektiv",
+            "Pronomen",
+            "Nomen",
+            "Verb"
+          ],
+          "correctAnswers": [
+            "Verb"
+          ],
+          "hint": "Überlege: Zeigt dieses Wort etwas, das man tun kann?",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-w-05",
+          "prompt": "Zu welcher Wortart gehört das Gefühlswort „Freude“?",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Nomen",
+            "Substantiv",
+            "Namenwort",
+            "das Nomen"
+          ],
+          "hint": "Dieses Wort wird großgeschrieben und hat den Begleiter „die“.",
+          "placeholder": "Wortart eintragen..."
+        },
+        {
+          "id": "lg-w-06",
+          "prompt": "Klicke auf das Pronomen im Satz:",
+          "interactionType": "word_select",
+          "words": [
+            "Er",
+            "balanciert",
+            "vorsichtig",
+            "über",
+            "den",
+            "schmalen",
+            "Balken."
+          ],
+          "correctAnswers": [
+            "Er"
+          ],
+          "hint": "Welches kurze Wort steht am Anfang für einen Jungen?"
+        },
+        {
+          "id": "lg-w-07",
+          "prompt": "Welches dieser vier Wörter ist ein Adjektiv (Wie-Wort)?",
+          "interactionType": "choice",
+          "options": [
+            "Wasser",
+            "springen",
+            "mutig",
+            "wir"
+          ],
+          "correctAnswers": [
+            "mutig"
+          ],
+          "hint": "Suche das Wie-Wort, mit dem du beschreiben kannst, wie jemand ist.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-w-08",
+          "prompt": "Klicke auf das Nomen, das ein Tier im Wald nennt:",
+          "interactionType": "word_select",
+          "words": [
+            "Im",
+            "dichten",
+            "Wald",
+            "sucht",
+            "der",
+            "Igel",
+            "nach",
+            "Beeren."
+          ],
+          "correctAnswers": [
+            "Igel"
+          ],
+          "hint": "Achte auf den Tiernamen mit seinem Begleiter im Satz."
+        },
+        {
+          "id": "lg-w-09",
+          "prompt": "Baue aus den Wortkarten einen richtigen Satz:",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "schnurrt",
+            "katze",
+            "die",
+            "zufrieden"
+          ],
+          "correctAnswers": [
+            "die katze schnurrt zufrieden",
+            "zufrieden schnurrt die katze"
+          ],
+          "hint": "Überlege zuerst, welches Tier im Satz vorkommt und was es tut."
+        },
+        {
+          "id": "lg-w-10",
+          "prompt": "Welche Wortart ist das groß gedruckte Wort: „Gestern habt IHR lange geübt“?",
+          "interactionType": "choice",
+          "options": [
+            "ein Adjektiv",
+            "ein Pronomen",
+            "ein Nomen",
+            "ein Zeitwort"
+          ],
+          "correctAnswers": [
+            "ein Pronomen"
+          ],
+          "hint": "Dieses Wort spricht mehrere Kinder direkt an und ersetzt ihre Namen.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-w-11",
+          "prompt": "Zu welcher Wortart gehört „lachen“?",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Verb",
+            "Zeitwort",
+            "Tuwort",
+            "ein Verb"
+          ],
+          "hint": "Es zeigt etwas Fröhliches, das man selbst tun kann.",
+          "placeholder": "Wortart eintragen..."
+        },
+        {
+          "id": "lg-w-12",
+          "prompt": "Klicke auf das Adjektiv (Wie-Wort) in diesem Satz:",
+          "interactionType": "word_select",
+          "words": [
+            "Draußen",
+            "weht",
+            "ein",
+            "eisiger",
+            "Wind",
+            "durch",
+            "die",
+            "Gassen."
+          ],
+          "correctAnswers": [
+            "eisiger"
+          ],
+          "hint": "Frage: Wie ist der Wind?"
+        },
+        {
+          "id": "lg-w-13",
+          "prompt": "Welches Wort ist ein Fürwort (Pronomen)?",
+          "interactionType": "choice",
+          "options": [
+            "weinen",
+            "blau",
+            "Baum",
+            "sie"
+          ],
+          "correctAnswers": [
+            "sie"
+          ],
+          "hint": "Suche das kleine Wort, das für ein Mädchen oder eine Frau steht.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-w-14",
+          "prompt": "Zu welcher Wortart gehört „Wahrheit“?",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Nomen",
+            "Substantiv",
+            "Namenwort",
+            "das Nomen"
+          ],
+          "hint": "Denke an die Großschreibung und die Endung -heit am Schluss.",
+          "placeholder": "Wortart eintragen..."
+        },
+        {
+          "id": "lg-w-15",
+          "prompt": "Klicke auf das Verb im Satz:",
+          "interactionType": "word_select",
+          "words": [
+            "Plötzlich",
+            "stolpert",
+            "der",
+            "Wanderer",
+            "über",
+            "eine",
+            "Wurzel."
+          ],
+          "correctAnswers": [
+            "stolpert"
+          ],
+          "hint": "Welches Wort beschreibt, was beim Laufen passiert ist?"
+        },
+        {
+          "id": "lg-w-16",
+          "prompt": "Ordne die Wörter zu einem sinnvollen Satz:",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "schleicht",
+            "durch",
+            "wald",
+            "fuchs",
+            "der",
+            "den"
+          ],
+          "correctAnswers": [
+            "der fuchs schleicht durch den wald",
+            "durch den wald schleicht der fuchs"
+          ],
+          "hint": "Überlege, welches Tier aus dem Wald sich leise bewegt."
+        },
+        {
+          "id": "lg-w-17",
+          "prompt": "Welche Wortart ist das Wort „nass“?",
+          "interactionType": "choice",
+          "options": [
+            "Verb",
+            "Pronomen",
+            "Adjektiv",
+            "Nomen"
+          ],
+          "correctAnswers": [
+            "Adjektiv"
+          ],
+          "hint": "Es beschreibt, wie etwas nach starkem Regen aussieht oder sich anfühlt.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-w-18",
+          "prompt": "Klicke auf das Fürwort (Pronomen) im Satz:",
+          "interactionType": "word_select",
+          "words": [
+            "Wir",
+            "malen",
+            "im",
+            "Kunstunterricht",
+            "ein",
+            "buntes",
+            "Gemälde."
+          ],
+          "correctAnswers": [
+            "Wir"
+          ],
+          "hint": "Welches kleine Wort meint dich und andere Kinder zusammen?"
+        },
+        {
+          "id": "lg-w-19",
+          "prompt": "Welche Wortart schreibt man im Deutschen immer groß?",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Nomen",
+            "Substantiv",
+            "Namenwörter",
+            "Substantive",
+            "die Nomen"
+          ],
+          "hint": "Dazu gehören Namen von Menschen, Tieren, Dingen und Gefühlen.",
+          "placeholder": "Wortart eintragen..."
+        },
+        {
+          "id": "lg-w-20",
+          "prompt": "In welchem Satz ist das groß gedruckte Wort ein Adjektiv (Wie-Wort)?",
+          "interactionType": "choice",
+          "options": [
+            "Der Himmel ist BLAU.",
+            "Der VOGEL singt laut.",
+            "WIR gehen nach Hause.",
+            "Kinder SPIELEN draußen."
+          ],
+          "correctAnswers": [
+            "Der Himmel ist BLAU."
+          ],
+          "hint": "Suche die Eigenschaft, die beschreibt, wie der Himmel aussieht.",
+          "placeholder": "Wähle die passende Antwort..."
+        }
+      ]
+    },
+    {
+      "id": "grammatik-deutsch-nomen-einzahl-mehrzahl",
+      "topicSlug": "nomen-einzahl-mehrzahl",
+      "date": "05.01.2026",
+      "title": "Nomen in Einzahl und Mehrzahl",
+      "subject": "Deutsch",
+      "topic": "Nomen: Singular & Plural",
+      "dateBadge": "Thema 2",
+      "description": "Übe den Wechsel zwischen Einzahl (genau 1) und Mehrzahl (viele) und lerne die verschiedenen Endungen und Umlaute kennen.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Einzahl und Mehrzahl bei Nomen",
+        "content": "Nomen können in der Einzahl oder in der Mehrzahl stehen:\n\n1. Einzahl (genau 1):\n   • Es gibt nur ein Ding, ein Tier oder eine Person.\n   • Begleiter: ein, eine oder der, die, das (z. B. ein Stuhl, die Tasche).\n\n2. Mehrzahl (viele):\n   • Es sind zwei oder noch mehr Dinge, Tiere oder Personen.\n   • Begleiter: immer „die“ (z. B. viele Stühle, die Taschen).\n\n3. So verändert sich das Wort in der Mehrzahl:\n   • Endung -e: der Hund → die Hunde\n   • Endung -er mit Umlaut: das Buch → die Bücher\n   • Endung -en / -n: die Rose → die Rosen, die Uhr → die Uhren\n   • Endung -s: das Foto → die Fotos\n   • Neuer Umlaut (ä, ö, ü): der Apfel → die Äpfel"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-n1",
+          "text": "Ich erkenne, ob ein Nomen in der Einzahl (1) oder Mehrzahl (viele) steht.",
+          "category": "Erkennen"
+        },
+        {
+          "id": "chk-n2",
+          "text": "Ich kenne die Mehrzahl-Endungen -e, -er, -en, -n und -s.",
+          "category": "Endungen"
+        },
+        {
+          "id": "chk-n3",
+          "text": "Ich denke an die Pünktchen in der Mehrzahl (a→ä, o→ö, u→ü, au→äu).",
+          "category": "Umlaute"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-n-01",
+          "prompt": "Wie heißt die Mehrzahl von „das Buch“? Schreibe mit Begleiter:",
+          "interactionType": "input",
+          "correctAnswers": [
+            "die Bücher",
+            "Bücher"
+          ],
+          "hint": "Aus „u“ wird in der Mehrzahl ein „ü“, und hinten kommt -er dran.",
+          "placeholder": "Mehrzahl eingeben..."
+        },
+        {
+          "id": "lg-n-02",
+          "prompt": "Was ist die richtige Mehrzahl von „der Apfel“?",
+          "interactionType": "choice",
+          "options": [
+            "die Apfels",
+            "die Äpfel",
+            "die Apfeln",
+            "die Äpfeln"
+          ],
+          "correctAnswers": [
+            "die Äpfel"
+          ],
+          "hint": "Aus dem A am Anfang wird ein Ä. Hinten kommt nichts weiter dazu.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-n-03",
+          "prompt": "Wie heißt die Einzahl zu „die Blumen“? Schreibe mit Begleiter:",
+          "interactionType": "input",
+          "correctAnswers": [
+            "die Blume",
+            "Blume",
+            "eine Blume"
+          ],
+          "hint": "Nimm das -n am Wortende weg.",
+          "placeholder": "Einzahl eingeben..."
+        },
+        {
+          "id": "lg-n-04",
+          "prompt": "Welches dieser vier Nomen steht in der Einzahl?",
+          "interactionType": "choice",
+          "options": [
+            "die Freunde",
+            "die Gedanken",
+            "der Gedanke",
+            "die Taschen"
+          ],
+          "correctAnswers": [
+            "der Gedanke"
+          ],
+          "hint": "Achte auf den Begleiter für genau eine Sache (hier passt „der“).",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-n-05",
+          "prompt": "Schreibe die Mehrzahl von „das Geheimnis“ mit Begleiter auf:",
+          "interactionType": "input",
+          "correctAnswers": [
+            "die Geheimnisse",
+            "Geheimnisse"
+          ],
+          "hint": "Bei Wörtern auf -nis kommen in der Mehrzahl zwei s und ein -e dazu.",
+          "placeholder": "Mehrzahl eingeben..."
+        },
+        {
+          "id": "lg-n-06",
+          "prompt": "Klicke auf das Nomen in der Mehrzahl im Satz:",
+          "interactionType": "word_select",
+          "words": [
+            "Im",
+            "Garten",
+            "blühen",
+            "viele",
+            "bunte",
+            "Rosen",
+            "am",
+            "Zaun."
+          ],
+          "correctAnswers": [
+            "Rosen"
+          ],
+          "hint": "Welche Pflanzen kommen hier gleich mehrmals vor?"
+        },
+        {
+          "id": "lg-n-07",
+          "prompt": "Bei welchem Nomen entsteht in der Mehrzahl ein Umlaut (ä, ö, ü oder äu)?",
+          "interactionType": "choice",
+          "options": [
+            "der Baum",
+            "der Tisch",
+            "das Auto",
+            "das Heft"
+          ],
+          "correctAnswers": [
+            "der Baum"
+          ],
+          "hint": "Aus „au“ wird in der Mehrzahl „äu“.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-n-08",
+          "prompt": "Wie lautet die Mehrzahl von „der Wald“? Schreibe mit Artikel:",
+          "interactionType": "input",
+          "correctAnswers": [
+            "die Wälder",
+            "Wälder"
+          ],
+          "hint": "Aus a wird ä, und am Schluss kommt -er dazu.",
+          "placeholder": "Mehrzahl eingeben..."
+        },
+        {
+          "id": "lg-n-09",
+          "prompt": "Bilde aus den Kärtchen einen korrekten Satz:",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "auf",
+            "zweigen",
+            "vögel",
+            "den",
+            "viele",
+            "singen"
+          ],
+          "correctAnswers": [
+            "viele vögel singen auf den zweigen",
+            "auf den zweigen singen viele vögel"
+          ],
+          "hint": "Überlege, wer singt und wie man das aufschreibt."
+        },
+        {
+          "id": "lg-n-10",
+          "prompt": "Wie heißt die richtige Mehrzahl von „das Foto“?",
+          "interactionType": "choice",
+          "options": [
+            "die Fotoren",
+            "die Fotoe",
+            "die Fotone",
+            "die Fotos"
+          ],
+          "correctAnswers": [
+            "die Fotos"
+          ],
+          "hint": "An dieses Wort hängt man in der Mehrzahl einfach ein s an.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-n-11",
+          "prompt": "Wie lautet die Einzahl von „die Häuser“? Schreibe mit Artikel:",
+          "interactionType": "input",
+          "correctAnswers": [
+            "das Haus",
+            "Haus",
+            "ein Haus"
+          ],
+          "hint": "Aus „äu“ wird in der Einzahl wieder „au“, und -er fällt weg.",
+          "placeholder": "Einzahl eingeben..."
+        },
+        {
+          "id": "lg-n-12",
+          "prompt": "Welches Nomen steht in der Mehrzahl?",
+          "interactionType": "choice",
+          "options": [
+            "der Koffer",
+            "die Koffer",
+            "ein Koffer",
+            "des Koffers"
+          ],
+          "correctAnswers": [
+            "die Koffer"
+          ],
+          "hint": "Vor der Mehrzahl steht hier der Begleiter „die“.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-n-13",
+          "prompt": "Wie lautet die Mehrzahl von „der Arzt“? Schreibe mit Artikel:",
+          "interactionType": "input",
+          "correctAnswers": [
+            "die Ärzte",
+            "Ärzte"
+          ],
+          "hint": "Aus A wird Ä und am Ende kommt ein -e dazu.",
+          "placeholder": "Mehrzahl eingeben..."
+        },
+        {
+          "id": "lg-n-14",
+          "prompt": "Klicke auf das Nomen in der Mehrzahl:",
+          "interactionType": "word_select",
+          "words": [
+            "Auf",
+            "dem",
+            "Dachboden",
+            "stapeln",
+            "sich",
+            "schwere",
+            "Kisten",
+            "voll",
+            "Bücher."
+          ],
+          "correctAnswers": [
+            "Kisten"
+          ],
+          "hint": "Welche Dinge zum Einpacken stehen hier in der Mehrzahl?"
+        },
+        {
+          "id": "lg-n-15",
+          "prompt": "Was ist die richtige Mehrzahl von „das Fahrrad“?",
+          "interactionType": "choice",
+          "options": [
+            "die Fahrraden",
+            "die Fahrrade",
+            "die Fahrräder",
+            "die Fahrrads"
+          ],
+          "correctAnswers": [
+            "die Fahrräder"
+          ],
+          "hint": "Das zweite Wort „Rad“ wird in der Mehrzahl zu „Räder“.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-n-16",
+          "prompt": "Wie lautet die Einzahl von „die Nüsse“? Schreibe mit Artikel:",
+          "interactionType": "input",
+          "correctAnswers": [
+            "die Nuss",
+            "Nuss",
+            "eine Nuss"
+          ],
+          "hint": "Denke an die Einzahl von „die Nüsse“: Am Ende stehen zwei s!",
+          "placeholder": "Einzahl eingeben..."
+        },
+        {
+          "id": "lg-n-17",
+          "prompt": "Ordne die Wörter zu einem vollständigen Satz:",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "bäume",
+            "ihre",
+            "blätter",
+            "verlieren",
+            "im",
+            "die",
+            "herbst"
+          ],
+          "correctAnswers": [
+            "im herbst verlieren die bäume ihre blätter",
+            "die bäume verlieren im herbst ihre blätter"
+          ],
+          "hint": "Überlege, welche Wörter zum Anfang des Satzes passen und was mit den Blättern passiert."
+        },
+        {
+          "id": "lg-n-18",
+          "prompt": "Welches Wort gibt es bei uns fast nur in der Mehrzahl?",
+          "interactionType": "choice",
+          "options": [
+            "die Stunde",
+            "die Schule",
+            "die Klasse",
+            "die Ferien"
+          ],
+          "correctAnswers": [
+            "die Ferien"
+          ],
+          "hint": "Es meint die schöne schulfreie Zeit zum Ausruhen.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-n-19",
+          "prompt": "Wie lautet die Mehrzahl von „die Maus“? Schreibe mit Artikel:",
+          "interactionType": "input",
+          "correctAnswers": [
+            "die Mäuse",
+            "Mäuse"
+          ],
+          "hint": "Aus au wird äu, und am Ende kommt ein -e dazu.",
+          "placeholder": "Mehrzahl eingeben..."
+        },
+        {
+          "id": "lg-n-20",
+          "prompt": "Was ist die richtige Einzahl zu „die Geschenke“?",
+          "interactionType": "choice",
+          "options": [
+            "das Geschenk",
+            "der Geschenk",
+            "die Geschenk",
+            "dem Geschenk"
+          ],
+          "correctAnswers": [
+            "das Geschenk"
+          ],
+          "hint": "Welcher Begleiter gehört zu einem einzelnen Geschenk: der, die oder das?",
+          "placeholder": "Wähle die passende Antwort..."
+        }
+      ]
+    },
+    {
+      "id": "grammatik-deutsch-verben-personalformen",
+      "topicSlug": "verben-personalformen",
+      "date": "05.01.2026",
+      "title": "Verben an Personen anpassen",
+      "subject": "Deutsch",
+      "topic": "Verben & Personalformen",
+      "dateBadge": "Thema 3",
+      "description": "Passe Verben an ich, du, er/sie/es, wir, ihr und sie an – auch bei Verben, bei denen sich der Buchstabe in der Mitte ändert.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Verben an Personen anpassen",
+        "content": "Verben stehen im Satz fast nie in der Grundform (lachen, rennen). Sie verändern sich je nach Person:\n\n1. Die Endungen in der Gegenwart:\n   • ich lach-e\n   • du lach-st\n   • er / sie / es lach-t\n   • wir lach-en\n   • ihr lach-t\n   • sie lach-en\n\n2. Verben mit Buchstabenwechsel in der Mitte:\n   Bei „du“ und „er / sie / es“ ändert sich manchmal der Selbstlaut in der Mitte:\n   • e wird zu i oder ie:\n     helfen → du hilfst, er hilft\n     sehen → du siehst, er sieht\n     nehmen → du nimmst, er nimmt\n   • a wird zu ä:\n     fahren → du fährst, er fährt\n     laufen → du läufst, er läuft"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-v1",
+          "text": "Ich kenne die passenden Endungen (-e, -st, -t, -en, -t, -en) für jede Person.",
+          "category": "Endungen"
+        },
+        {
+          "id": "chk-v2",
+          "text": "Ich denke bei „du“ und „er“ daran, dass aus e manchmal i oder ie wird.",
+          "category": "Buchstabenwechsel"
+        },
+        {
+          "id": "chk-v3",
+          "text": "Ich kann aus einem angepassten Verb wieder die Grundform machen.",
+          "category": "Grundform"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-v-01",
+          "prompt": "Wie heißt die Verbform von „lachen“ für „du“ (jetzt gerade)?",
+          "interactionType": "input",
+          "correctAnswers": [
+            "lachst",
+            "du lachst"
+          ],
+          "hint": "Hänge die passende Endung für „du“ an den Wortstamm.",
+          "placeholder": "Verbform eintragen..."
+        },
+        {
+          "id": "lg-v-02",
+          "prompt": "Welche Form passt zu „wir“ beim Verb „nehmen“?",
+          "interactionType": "choice",
+          "options": [
+            "wir nimmst",
+            "wir nehmt",
+            "wir nehmen",
+            "wir nahm"
+          ],
+          "correctAnswers": [
+            "wir nehmen"
+          ],
+          "hint": "Bei „wir“ klingt das Verb meistens genauso wie die Grundform.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-v-03",
+          "prompt": "Wie heißt die Verbform von „helfen“ für „er“?",
+          "interactionType": "input",
+          "correctAnswers": [
+            "hilft",
+            "er hilft"
+          ],
+          "hint": "Achte darauf: Aus „e“ in der Mitte wird ein „i“!",
+          "placeholder": "Verbform eintragen..."
+        },
+        {
+          "id": "lg-v-04",
+          "prompt": "Welche Form gehört zu „du“ bei „laufen“?",
+          "interactionType": "choice",
+          "options": [
+            "du läufst",
+            "du lauft",
+            "du liefst",
+            "du laufe"
+          ],
+          "correctAnswers": [
+            "du läufst"
+          ],
+          "hint": "Aus „au“ wird bei „du“ ein „äu“.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-v-05",
+          "prompt": "Klicke auf das angepasste Verb im Satz:",
+          "interactionType": "word_select",
+          "words": [
+            "Jeden",
+            "Morgen",
+            "rennt",
+            "Felix",
+            "schnell",
+            "zum",
+            "Bus."
+          ],
+          "correctAnswers": [
+            "rennt"
+          ],
+          "hint": "Finde das Wort, das zur Person passt und zeigt, was passiert."
+        },
+        {
+          "id": "lg-v-06",
+          "prompt": "Wie heißt die Verbform von „lesen“ für „du“?",
+          "interactionType": "input",
+          "correctAnswers": [
+            "liest",
+            "du liest"
+          ],
+          "hint": "Aus „e“ wird hier ein langes „ie“.",
+          "placeholder": "Verbform eintragen..."
+        },
+        {
+          "id": "lg-v-07",
+          "prompt": "Welche Form passt zu „ihr“ bei „springen“?",
+          "interactionType": "choice",
+          "options": [
+            "ihr springst",
+            "ihr springen",
+            "ihr sprangt",
+            "ihr springt"
+          ],
+          "correctAnswers": [
+            "ihr springt"
+          ],
+          "hint": "Bei „ihr“ steht am Schluss immer ein „t“.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-v-08",
+          "prompt": "Baue aus den Wörtern einen Satz mit passender Verbform:",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "zielsicher",
+            "den",
+            "ball",
+            "du",
+            "wirfst",
+            "ins",
+            "tor"
+          ],
+          "correctAnswers": [
+            "du wirfst den ball zielsicher ins tor",
+            "zielsicher wirfst du den ball ins tor"
+          ],
+          "hint": "Überlege zuerst, wer im Satz etwas tut, und baue dann die anderen Wörter dazu."
+        },
+        {
+          "id": "lg-v-09",
+          "prompt": "Wie heißt die Verbform von „sprechen“ für „sie“ (ein Mädchen)?",
+          "interactionType": "input",
+          "correctAnswers": [
+            "spricht",
+            "sie spricht"
+          ],
+          "hint": "Denke wieder daran: Aus „e“ wird ein „i“.",
+          "placeholder": "Verbform eintragen..."
+        },
+        {
+          "id": "lg-v-10",
+          "prompt": "Bei welchem Verb wird bei „du“ aus e ein i?",
+          "interactionType": "choice",
+          "options": [
+            "malen",
+            "geben",
+            "turnen",
+            "lachen"
+          ],
+          "correctAnswers": [
+            "geben"
+          ],
+          "hint": "Probiere im Kopf: „du ... mir das Buch“.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-v-11",
+          "prompt": "Wie heißt die Verbform von „fahren“ für „er“?",
+          "interactionType": "input",
+          "correctAnswers": [
+            "fährt",
+            "er fährt"
+          ],
+          "hint": "Aus dem „a“ werden zwei Pünktchen über dem a (ä).",
+          "placeholder": "Verbform eintragen..."
+        },
+        {
+          "id": "lg-v-12",
+          "prompt": "Klicke auf das angepasste Verb im Satz:",
+          "interactionType": "word_select",
+          "words": [
+            "Gemeinsam",
+            "tragen",
+            "wir",
+            "die",
+            "schweren",
+            "Kisten",
+            "hinein."
+          ],
+          "correctAnswers": [
+            "tragen"
+          ],
+          "hint": "Was tun die Personen gemeinsam?"
+        },
+        {
+          "id": "lg-v-13",
+          "prompt": "Welche Form passt zu „ihr“ bei „sehen“?",
+          "interactionType": "choice",
+          "options": [
+            "ihr sehen",
+            "ihr sieht",
+            "ihr seht",
+            "ihr saht"
+          ],
+          "correctAnswers": [
+            "ihr seht"
+          ],
+          "hint": "Aufpassen: Bei „ihr“ bleibt das normale „e“ da — kein i!",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-v-14",
+          "prompt": "Wie heißt die Verbform von „vergessen“ für „du“?",
+          "interactionType": "input",
+          "correctAnswers": [
+            "vergisst",
+            "du vergisst"
+          ],
+          "hint": "Aus e wird i, und am Ende steht Doppel-s plus t.",
+          "placeholder": "Verbform eintragen..."
+        },
+        {
+          "id": "lg-v-15",
+          "prompt": "Bilde aus den Satzteilen einen vollständigen Satz:",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "lecker",
+            "schmeckt",
+            "das",
+            "dem",
+            "essen",
+            "gast"
+          ],
+          "correctAnswers": [
+            "das essen schmeckt dem gast lecker",
+            "dem gast schmeckt das essen lecker"
+          ],
+          "hint": "Überlege, wer im Satz vorkommt und was gemacht wird."
+        },
+        {
+          "id": "lg-v-16",
+          "prompt": "Welche Verbform passt in die Lücke: „Die Kinder ______ um die Wette.“?",
+          "interactionType": "choice",
+          "options": [
+            "rennen",
+            "rennst",
+            "renne",
+            "rennt"
+          ],
+          "correctAnswers": [
+            "rennen"
+          ],
+          "hint": "„Die Kinder“ sind mehrere (sie) — welche Endung passt?",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-v-17",
+          "prompt": "Wie heißt die Grundform von „er schwimmt“?",
+          "interactionType": "input",
+          "correctAnswers": [
+            "schwimmen"
+          ],
+          "hint": "Die Grundform endet auf die Buchstaben -en.",
+          "placeholder": "Grundform eingeben..."
+        },
+        {
+          "id": "lg-v-18",
+          "prompt": "Klicke auf das Verb im Satz:",
+          "interactionType": "word_select",
+          "words": [
+            "Am",
+            "Abend",
+            "liest",
+            "der",
+            "Vater",
+            "eine",
+            "Geschichte",
+            "vor."
+          ],
+          "correctAnswers": [
+            "liest"
+          ],
+          "hint": "Finde das Tuwort im Satz."
+        },
+        {
+          "id": "lg-v-19",
+          "prompt": "Welche Form passt zu „wir“ bei „gehen“?",
+          "interactionType": "choice",
+          "options": [
+            "wir gingt",
+            "wir geht",
+            "wir gehst",
+            "wir gehen"
+          ],
+          "correctAnswers": [
+            "wir gehen"
+          ],
+          "hint": "Bei „wir“ sieht das Wort genauso aus wie die Grundform.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-v-20",
+          "prompt": "Wie heißt die Verbform von „treffen“ für „du“?",
+          "interactionType": "input",
+          "correctAnswers": [
+            "triffst",
+            "du triffst"
+          ],
+          "hint": "Aus e wird i, und das doppelte f bleibt vor dem -st stehen.",
+          "placeholder": "Verbform eintragen..."
+        }
+      ]
+    },
+    {
+      "id": "grammatik-deutsch-adjektive-steigerung",
+      "topicSlug": "adjektive-steigerung",
+      "date": "05.01.2026",
+      "title": "Adjektive: Vergleichen & Steigern",
+      "subject": "Deutsch",
+      "topic": "Adjektive & Steigerung",
+      "dateBadge": "Thema 4",
+      "description": "Vergleiche Dinge mit Adjektiven und übe die drei Stufen: Grundstufe, Höherstufe und Höchststufe.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Adjektive richtig steigern",
+        "content": "Mit Adjektiven können wir Personen und Dinge vergleichen. Es gibt drei Stufen:\n\n1. Grundstufe (wie etwas ist):\n   • schnell, hell, mutig.\n\n2. Höherstufe (zwei Dinge vergleichen, oft mit „als“):\n   • Man hängt einfach -er an.\n   • Beispiel: schneller, heller, mutiger.\n\n3. Höchststufe (ganz oben):\n   • Man setzt „am“ davor und hängt -(e)sten an.\n   • Beispiel: am schnellsten, am hellsten, am mutigsten.\n\n4. Besondere Wörter zum Merken:\n   • gut → besser → am besten\n   • viel → mehr → am meisten\n   • hoch → höher → am höchsten\n   • nah → näher → am nächsten\n   • Manchmal kommen Pünktchen dazu: warm → wärmer → am wärmsten; groß → größer → am größten."
+      },
+      "checklistItems": [
+        {
+          "id": "chk-a1",
+          "text": "Ich kann Adjektive in alle drei Stufen setzen (schnell – schneller – am schnellsten).",
+          "category": "Steigern"
+        },
+        {
+          "id": "chk-a2",
+          "text": "Ich kenne besondere Wörter wie gut – besser – am besten.",
+          "category": "Besondere Wörter"
+        },
+        {
+          "id": "chk-a3",
+          "text": "Ich denke beim Steigern an die Umlaut-Pünktchen (warm – wärmer – am wärmsten).",
+          "category": "Umlaute"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-a-01",
+          "prompt": "Wie heißt die Höherstufe von „hell“?",
+          "interactionType": "input",
+          "correctAnswers": [
+            "heller"
+          ],
+          "hint": "Hänge einfach die Endung -er an „hell“.",
+          "placeholder": "Höherstufe eintragen..."
+        },
+        {
+          "id": "lg-a-02",
+          "prompt": "Was ist die Höchststufe von „schlau“?",
+          "interactionType": "choice",
+          "options": [
+            "am schlauersten",
+            "am schläusten",
+            "schlauer",
+            "am schlausten"
+          ],
+          "correctAnswers": [
+            "am schlausten"
+          ],
+          "hint": "Bei „schlau“ bleibt das au genau so — es bekommt kein äu!",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-a-03",
+          "prompt": "Wie lautet die Höchststufe von „nass“?",
+          "interactionType": "input",
+          "correctAnswers": [
+            "am nassesten",
+            "am nässesten"
+          ],
+          "hint": "Nach dem Doppel-s am Ende von „nass“ klingt ein -est besser (und bekommt Pünktchen).",
+          "placeholder": "Höchststufe eintragen..."
+        },
+        {
+          "id": "lg-a-04",
+          "prompt": "Was ist die Höherstufe von „gut“?",
+          "interactionType": "choice",
+          "options": [
+            "guter",
+            "besser",
+            "am besten",
+            "am gutsten"
+          ],
+          "correctAnswers": [
+            "besser"
+          ],
+          "hint": "Dieses Wort ändert sich ganz besonders: gut → ... → am besten.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-a-05",
+          "prompt": "Wie heißt die Grundstufe von „schneller“?",
+          "interactionType": "input",
+          "correctAnswers": [
+            "schnell"
+          ],
+          "hint": "Nimm die Endung -er einfach wieder weg.",
+          "placeholder": "Grundstufe eintragen..."
+        },
+        {
+          "id": "lg-a-06",
+          "prompt": "Klicke auf das Adjektiv in der Höherstufe im Satz:",
+          "interactionType": "word_select",
+          "words": [
+            "Dieser",
+            "Wanderweg",
+            "ist",
+            "viel",
+            "steiler",
+            "als",
+            "die",
+            "Straße."
+          ],
+          "correctAnswers": [
+            "steiler"
+          ],
+          "hint": "Suche das Wort mit der Endung -er, mit dem verglichen wird."
+        },
+        {
+          "id": "lg-a-07",
+          "prompt": "Was ist die Höchststufe von „hoch“?",
+          "interactionType": "choice",
+          "options": [
+            "am hochsten",
+            "am höchten",
+            "am höchsten",
+            "am höhersten"
+          ],
+          "correctAnswers": [
+            "am höchsten"
+          ],
+          "hint": "Aus o wird ö, und am Ende heißt es -chsten.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-a-08",
+          "prompt": "Wie lautet die Höherstufe von „mutig“?",
+          "interactionType": "input",
+          "correctAnswers": [
+            "mutiger"
+          ],
+          "hint": "Hänge die Endung -er an „mutig“ an.",
+          "placeholder": "Höherstufe eintragen..."
+        },
+        {
+          "id": "lg-a-09",
+          "prompt": "Baue aus den Wortkarten einen vollständigen Vergleichssatz:",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "ein",
+            "rennt",
+            "gepard",
+            "pferd",
+            "der",
+            "als",
+            "schneller"
+          ],
+          "correctAnswers": [
+            "der gepard rennt schneller als ein pferd",
+            "schneller als ein pferd rennt der gepard"
+          ],
+          "hint": "Überlege, welches Tier verglichen wird und wie der Satz richtig klingt."
+        },
+        {
+          "id": "lg-a-10",
+          "prompt": "Welche Steigerungsreihe ist komplett richtig geschrieben?",
+          "interactionType": "choice",
+          "options": [
+            "groß – größer – am größten",
+            "groß – groser – am grosten",
+            "groß – mehr groß – am großten",
+            "groß – grösser – am größtest"
+          ],
+          "correctAnswers": [
+            "groß – größer – am größten"
+          ],
+          "hint": "Achte auf das ö und das ß in allen drei Stufen!",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-a-11",
+          "prompt": "Wie lautet die Höchststufe von „viel“?",
+          "interactionType": "input",
+          "correctAnswers": [
+            "am meisten",
+            "meisten"
+          ],
+          "hint": "Überlege: viel – mehr – am ...",
+          "placeholder": "Höchststufe eintragen..."
+        },
+        {
+          "id": "lg-a-12",
+          "prompt": "Was ist die richtige Höherstufe von „nah“?",
+          "interactionType": "choice",
+          "options": [
+            "nächster",
+            "naher",
+            "am nächsten",
+            "näher"
+          ],
+          "correctAnswers": [
+            "näher"
+          ],
+          "hint": "Aus „a“ wird „ä“, und dann kommt -er dazu.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-a-13",
+          "prompt": "Klicke auf das Adjektiv in der Höchststufe:",
+          "interactionType": "word_select",
+          "words": [
+            "Der",
+            "Mount",
+            "Everest",
+            "ist",
+            "der",
+            "höchste",
+            "Berg",
+            "unserer",
+            "Erde."
+          ],
+          "correctAnswers": [
+            "höchste"
+          ],
+          "hint": "Welches Wort sagt, dass kein anderer Berg noch höher ist?"
+        },
+        {
+          "id": "lg-a-14",
+          "prompt": "Wie lautet die Höherstufe von „dunkel“?",
+          "interactionType": "input",
+          "correctAnswers": [
+            "dunkler",
+            "dunkeler"
+          ],
+          "hint": "Aufpassen: Beim Anhängen von -er verschwindet das kleine „e“ vor dem „l“.",
+          "placeholder": "Höherstufe eintragen..."
+        },
+        {
+          "id": "lg-a-15",
+          "prompt": "Ordne die Wörter zu einem Satz mit Superlativ:",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "sind",
+            "am",
+            "nächte",
+            "winter",
+            "die",
+            "kältesten",
+            "im"
+          ],
+          "correctAnswers": [
+            "im winter sind die nächte am kältesten",
+            "die nächte sind im winter am kältesten"
+          ],
+          "hint": "Setze die Wörter so zusammen, dass sie zur Jahreszeit ‚Winter‘ passen."
+        },
+        {
+          "id": "lg-a-16",
+          "prompt": "Welches Adjektiv steht noch in der Grundstufe?",
+          "interactionType": "choice",
+          "options": [
+            "freundlicher",
+            "freundlich",
+            "am freundlichsten",
+            "am frechsten"
+          ],
+          "correctAnswers": [
+            "freundlich"
+          ],
+          "hint": "Suche das einfache Wort ganz ohne -er oder -sten.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-a-17",
+          "prompt": "Wie heißt die Höchststufe von „gut“?",
+          "interactionType": "input",
+          "correctAnswers": [
+            "am besten",
+            "besten"
+          ],
+          "hint": "gut – besser – am ...",
+          "placeholder": "Höchststufe eintragen..."
+        },
+        {
+          "id": "lg-a-18",
+          "prompt": "Was ist die Höherstufe von „warm“?",
+          "interactionType": "choice",
+          "options": [
+            "wärmer",
+            "warmer",
+            "am wärmsten",
+            "wärmste"
+          ],
+          "correctAnswers": [
+            "wärmer"
+          ],
+          "hint": "Aus „a“ wird ein „ä“, mit der Endung -er.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-a-19",
+          "prompt": "Wie heißt die Grundstufe von „am kleinsten“?",
+          "interactionType": "input",
+          "correctAnswers": [
+            "klein"
+          ],
+          "hint": "Lass das „am“ und das -sten einfach weg.",
+          "placeholder": "Grundstufe eintragen..."
+        },
+        {
+          "id": "lg-a-20",
+          "prompt": "Welches dieser vier Adjektive sieht beim Steigern ganz anders aus?",
+          "interactionType": "choice",
+          "options": [
+            "mutig",
+            "hell",
+            "gut",
+            "schlau"
+          ],
+          "correctAnswers": [
+            "gut"
+          ],
+          "hint": "Bei einem Wort werden die Stufen zu „... – besser – am besten“.",
+          "placeholder": "Wähle die passende Antwort..."
+        }
+      ]
+    },
+    {
+      "id": "grammatik-deutsch-zusammengesetzte-woerter",
+      "topicSlug": "zusammengesetzte-woerter",
+      "date": "05.01.2026",
+      "title": "Zusammengesetzte Nomen: Zwei Wörter werden eins",
+      "subject": "Deutsch",
+      "topic": "Zusammengesetzte Wörter",
+      "dateBadge": "Thema 5",
+      "description": "Setze zwei Wörter zu einem neuen Nomen zusammen und finde heraus, welche Wortarten darin stecken.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Zusammengesetzte Nomen",
+        "content": "Man kann zwei Wörter zu einem neuen Nomen zusammenkleben:\n\n1. Wie sind zusammengesetzte Nomen aufgebaut?\n   • Vorne steht das Bestimmungswort: Es erklärt genauer (was für eine Tasche?).\n   • Hinten steht das Grundwort: Es nennt die Hauptsache und gibt den Begleiter (der, die oder das) vor!\n   • Beispiel: die Schule + die Tasche = die Schultasche.\n\n2. Welche Wortarten können vorne stehen?\n   • Nomen + Nomen: die Sahne + die Torte = die Sahnetorte\n   • Verb + Nomen: kleben + der Stoff = der Klebstoff (das -en fällt weg)\n   • Verb + Nomen: lesen + das Buch = das Lesebuch\n   • Verb + Nomen: fahren + das Rad = das Fahrrad\n   • Adjektiv + Nomen: bunt + das Papier = das Buntpapier\n   • Adjektiv + Nomen: schnell + der Zug = der Schnellzug"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-k1",
+          "text": "Ich weiß, dass immer das letzte Wort hinten über der, die oder das entscheidet.",
+          "category": "Begleiter-Regel"
+        },
+        {
+          "id": "chk-k2",
+          "text": "Ich kann aus zwei Wörtern (Nomen, Verb oder Adjektiv) ein neues Nomen kleben.",
+          "category": "Zusammensetzen"
+        },
+        {
+          "id": "chk-k3",
+          "text": "Ich kann zusammengesetzte Nomen wieder in ihre zwei Teile trennen.",
+          "category": "Aufteilen"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-k-01",
+          "prompt": "Setze zu einem Nomen zusammen: „die Sahne“ + „die Torte“ = (mit Artikel)",
+          "interactionType": "input",
+          "correctAnswers": [
+            "die Sahnetorte",
+            "Sahnetorte"
+          ],
+          "hint": "Klebe beide Nomen zusammen zu einem langen Wort.",
+          "placeholder": "Neues Nomen eintragen..."
+        },
+        {
+          "id": "lg-k-02",
+          "prompt": "Aus welchen zwei Wörtern besteht das Nomen „der Klebstoff“?",
+          "interactionType": "choice",
+          "options": [
+            "kleben + der Stoff",
+            "kleben + stoffig",
+            "der Kleber + stoff",
+            "kleben + der Stopper"
+          ],
+          "correctAnswers": [
+            "kleben + der Stoff"
+          ],
+          "hint": "Überlege: Aus welchem Verb (Tuwort) und welchem Nomen entsteht dieses Wort?",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-k-03",
+          "prompt": "Setze zusammen: „radieren“ + „das Gummi“ = (mit Artikel)",
+          "interactionType": "input",
+          "correctAnswers": [
+            "das Radiergummi",
+            "der Radiergummi",
+            "Radiergummi"
+          ],
+          "hint": "Vom Verb fällt die Endung -en weg.",
+          "placeholder": "Neues Nomen eintragen..."
+        },
+        {
+          "id": "lg-k-04",
+          "prompt": "Welche zwei Wortarten verbinden sich im Nomen „der Schnellzug“?",
+          "interactionType": "choice",
+          "options": [
+            "Nomen + Verb",
+            "Verb + Nomen",
+            "Adjektiv + Nomen",
+            "Nomen + Adjektiv"
+          ],
+          "correctAnswers": [
+            "Adjektiv + Nomen"
+          ],
+          "hint": "„schnell“ ist ein Wie-Wort (Adjektiv), „Zug“ ist ein Nomen.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-k-05",
+          "prompt": "Setze zusammen: „bunt“ + „das Papier“ = (mit Artikel)",
+          "interactionType": "input",
+          "correctAnswers": [
+            "das Buntpapier",
+            "Buntpapier"
+          ],
+          "hint": "Verbinde das Wie-Wort mit dem Nomen dahinter.",
+          "placeholder": "Neues Nomen eintragen..."
+        },
+        {
+          "id": "lg-k-06",
+          "prompt": "Klicke auf das zusammengesetzte Nomen im Satz:",
+          "interactionType": "word_select",
+          "words": [
+            "Im",
+            "Flur",
+            "steht",
+            "ein",
+            "großer",
+            "Regenschirm",
+            "neben",
+            "der",
+            "Tür."
+          ],
+          "correctAnswers": [
+            "Regenschirm"
+          ],
+          "hint": "Was nimmt man mit, wenn es regnet?"
+        },
+        {
+          "id": "lg-k-07",
+          "prompt": "Aus welchen Wortarten setzt sich „das Fahrrad“ zusammen?",
+          "interactionType": "choice",
+          "options": [
+            "Nomen + Nomen",
+            "Verb + Nomen",
+            "Adjektiv + Nomen",
+            "Verb + Verb"
+          ],
+          "correctAnswers": [
+            "Verb + Nomen"
+          ],
+          "hint": "Der erste Teil kommt vom Verb „fahren“.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-k-08",
+          "prompt": "Setze zusammen: „lesen“ + „das Buch“ = (mit Artikel)",
+          "interactionType": "input",
+          "correctAnswers": [
+            "das Lesebuch",
+            "Lesebuch"
+          ],
+          "hint": "Vom Verb fällt die Endung -n weg.",
+          "placeholder": "Neues Nomen eintragen..."
+        },
+        {
+          "id": "lg-k-09",
+          "prompt": "Bilde aus den Wortkarten einen vollständigen Satz:",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "warme",
+            "herbst",
+            "gummistiefel",
+            "wir",
+            "im",
+            "tragen"
+          ],
+          "correctAnswers": [
+            "im herbst tragen wir warme gummistiefel",
+            "wir tragen im herbst warme gummistiefel"
+          ],
+          "hint": "Achte auf das lange zusammengesetzte Wort für Schuhe gegen Regen."
+        },
+        {
+          "id": "lg-k-10",
+          "prompt": "Welcher Teil bestimmt bei einem zusammengesetzten Nomen immer den Begleiter (der, die, das)?",
+          "interactionType": "choice",
+          "options": [
+            "das längere Wort",
+            "das vordere Wort",
+            "das kürzere Wort",
+            "das hintere Grundwort"
+          ],
+          "correctAnswers": [
+            "das hintere Grundwort"
+          ],
+          "hint": "Schau immer auf das letzte Wort ganz hinten.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-k-11",
+          "prompt": "Welches Nomen entsteht aus „der Apfel“ + „der Baum“? (mit Artikel)",
+          "interactionType": "input",
+          "correctAnswers": [
+            "der Apfelbaum",
+            "Apfelbaum"
+          ],
+          "hint": "Schreibe beide Wörter direkt zusammen ohne Lücke.",
+          "placeholder": "Neues Nomen eintragen..."
+        },
+        {
+          "id": "lg-k-12",
+          "prompt": "Aus welchen Wortarten besteht das Nomen „die Grünpflanze“?",
+          "interactionType": "choice",
+          "options": [
+            "Adjektiv + Nomen",
+            "Verb + Nomen",
+            "Nomen + Nomen",
+            "Nomen + Adjektiv"
+          ],
+          "correctAnswers": [
+            "Adjektiv + Nomen"
+          ],
+          "hint": "„grün“ beschreibt eine Farbe (Wie-Wort), „Pflanze“ ist ein Nomen.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-k-13",
+          "prompt": "Setze zusammen: „schwimmen“ + „das Bad“ = (mit Artikel)",
+          "interactionType": "input",
+          "correctAnswers": [
+            "das Schwimmbad",
+            "Schwimmbad"
+          ],
+          "hint": "Lass das -en von „schwimmen“ weg und hänge „Bad“ an.",
+          "placeholder": "Neues Nomen eintragen..."
+        },
+        {
+          "id": "lg-k-14",
+          "prompt": "Klicke auf das zusammengesetzte Nomen für die Box mit dem Pausenbrot:",
+          "interactionType": "word_select",
+          "words": [
+            "Felix",
+            "packt",
+            "seine",
+            "blaue",
+            "Brotdose",
+            "in",
+            "die",
+            "Schultasche."
+          ],
+          "correctAnswers": [
+            "Brotdose"
+          ],
+          "hint": "Es besteht aus Brot und Dose."
+        },
+        {
+          "id": "lg-k-15",
+          "prompt": "Welches Wort ist ein zusammengesetztes Nomen aus zwei Nomen?",
+          "interactionType": "choice",
+          "options": [
+            "die Kühltruhe",
+            "das Schnellboot",
+            "der Schreibtisch",
+            "der Hausschlüssel"
+          ],
+          "correctAnswers": [
+            "der Hausschlüssel"
+          ],
+          "hint": "Sowohl das erste Wort als auch das zweite Wort sind Nomen.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-k-16",
+          "prompt": "Teile das Wort „die Zuckerdose“ auf: Welches Grundwort fehlt bei Zucker + ... ?",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Dose",
+            "die Dose"
+          ],
+          "hint": "Dieses Wort hinten bestimmt auch den Begleiter „die“.",
+          "placeholder": "Fehlendes Grundwort..."
+        },
+        {
+          "id": "lg-k-17",
+          "prompt": "Baue aus den Wörtern einen guten Satz:",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "uns",
+            "beim",
+            "sturz",
+            "der",
+            "schützt",
+            "fahrradhelm"
+          ],
+          "correctAnswers": [
+            "der fahrradhelm schützt uns beim sturz",
+            "beim sturz schützt uns der fahrradhelm"
+          ],
+          "hint": "Überlege, was der Fahrradhelm macht und wann er hilft."
+        },
+        {
+          "id": "lg-k-18",
+          "prompt": "Was passiert mit dem Verb „schreiben“, wenn wir es mit „der Tisch“ zusammensetzen?",
+          "interactionType": "choice",
+          "options": [
+            "das Verb bleibt unverändert",
+            "die Endung -en fällt weg",
+            "ein Fugen-s wird angehängt",
+            "der Wortstamm wird gebeugt"
+          ],
+          "correctAnswers": [
+            "die Endung -en fällt weg"
+          ],
+          "hint": "Aus schreiben + Tisch wird Schreibtisch.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-k-19",
+          "prompt": "Setze zusammen: „kühlen“ + „der Schrank“ = (mit Artikel)",
+          "interactionType": "input",
+          "correctAnswers": [
+            "der Kühlschrank",
+            "Kühlschrank"
+          ],
+          "hint": "Nimm das -en von „kühlen“ weg. Der Begleiter richtet sich nach „Schrank“.",
+          "placeholder": "Neues Nomen eintragen..."
+        },
+        {
+          "id": "lg-k-20",
+          "prompt": "Welches zusammengesetzte Wort hat vorne ein Adjektiv (Wie-Wort)?",
+          "interactionType": "choice",
+          "options": [
+            "das Spielzeug",
+            "das Flugzeug",
+            "das Blaulicht",
+            "das Baumhaus"
+          ],
+          "correctAnswers": [
+            "das Blaulicht"
+          ],
+          "hint": "Suche das Wort, dessen vorderer Teil eine Farbe nennt.",
+          "placeholder": "Wähle die passende Antwort..."
+        }
+      ]
+    },
+    {
+      "id": "grammatik-deutsch-woerter-verzaubern",
+      "topicSlug": "woerter-verzaubern",
+      "date": "05.01.2026",
+      "title": "Wörter verzaubern: Nachsilben & Signalwörter",
+      "subject": "Deutsch",
+      "topic": "Nachsilben & Signalwörter",
+      "dateBadge": "Thema 6",
+      "description": "Zaubere aus Wörtern mit Nachsilben neue Nomen oder Adjektive und erkenne Signalwörter, nach denen ein Wort großgeschrieben wird.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Wörter verzaubern",
+        "content": "Mit kleinen Endungen und Signalwörtern kannst du Wörter in eine neue Wortart verwandeln:\n\n1. Nomen zaubern mit Nachsilben:\n   Wörter mit -heit, -keit, -ung, -nis sind IMMER Nomen und werden großgeschrieben:\n   • sicher → die Sicherheit\n   • sauber → die Sauberkeit\n   • wandern → die Wanderung\n   • erleben → das Erlebnis, das Geheimnis\n\n2. Adjektive zaubern mit Nachsilben:\n   Wörter mit -ig, -lich, -haft, -los, -bar, -voll sind Adjektive (kleingeschrieben):\n   • Durst → durstig\n   • Traum → traumhaft\n   • Sinn → sinnlos oder sinnvoll\n   • hören → hörbar\n\n3. Verben und Adjektive großschreiben mit Signalwörtern:\n   Steht so ein Signalwort direkt davor, wird das nächste Wort zum Nomen und GROSSGESCHRIEBEN:\n   • Begleiter: das Lesen, das Lachen\n   • Kleine Wörter wie beim, zum, vom: beim Schwimmen, zum Turnen, vom Schlafen\n   • Wörter wie etwas, viel, wenig, alles: etwas Leckeres, viel Schönes, alles Gute"
+      },
+      "checklistItems": [
+        {
+          "id": "chk-z1",
+          "text": "Ich weiß: Wörter mit -heit, -keit, -ung und -nis sind immer Nomen (großgeschrieben).",
+          "category": "Nomen-Endungen"
+        },
+        {
+          "id": "chk-z2",
+          "text": "Ich kenne die Adjektiv-Endungen -ig, -lich, -haft, -los, -bar und -voll.",
+          "category": "Adjektiv-Endungen"
+        },
+        {
+          "id": "chk-z3",
+          "text": "Ich erkenne Signalwörter wie beim, zum, das, etwas oder viel vor einem großgeschriebenen Wort.",
+          "category": "Signalwörter"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-z-01",
+          "prompt": "Zaubere aus dem Adjektiv „sicher“ ein Nomen mit einer passenden Nachsilbe: (mit Artikel)",
+          "interactionType": "input",
+          "correctAnswers": [
+            "die Sicherheit",
+            "Sicherheit"
+          ],
+          "hint": "Hänge die Nachsilbe -heit an „sicher“ an.",
+          "placeholder": "Nomen eintragen..."
+        },
+        {
+          "id": "lg-z-02",
+          "prompt": "Welche Nachsilbe macht aus dem Verb „wandern“ ein Nomen?",
+          "interactionType": "choice",
+          "options": [
+            "-heit",
+            "-ung",
+            "-keit",
+            "-nis"
+          ],
+          "correctAnswers": [
+            "-ung"
+          ],
+          "hint": "Überlege: Es heißt die Wander...?",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-z-03",
+          "prompt": "Zaubere aus dem Adjektiv „sauber“ ein Nomen: (mit Artikel)",
+          "interactionType": "input",
+          "correctAnswers": [
+            "die Sauberkeit",
+            "Sauberkeit"
+          ],
+          "hint": "Verwende die Nachsilbe -keit.",
+          "placeholder": "Nomen eintragen..."
+        },
+        {
+          "id": "lg-z-04",
+          "prompt": "Welche Nachsilbe passt zu „erlauben“, damit ein Nomen entsteht?",
+          "interactionType": "choice",
+          "options": [
+            "-keit",
+            "-ung",
+            "-heit",
+            "-nis"
+          ],
+          "correctAnswers": [
+            "-nis"
+          ],
+          "hint": "Überlege: Es heißt „die Erlaub...“ — welche Endung passt ans Ende?",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-z-05",
+          "prompt": "Bilde aus „der Durst“ ein Adjektiv mit einer typischen Nachsilbe:",
+          "interactionType": "input",
+          "correctAnswers": [
+            "durstig"
+          ],
+          "hint": "Hänge die Endung -ig an „Durst“ an und schreibe es klein.",
+          "placeholder": "Adjektiv eintragen..."
+        },
+        {
+          "id": "lg-z-06",
+          "prompt": "Klicke auf das Verb, das hier durch das Signalwort davor großgeschrieben wird:",
+          "interactionType": "word_select",
+          "words": [
+            "Beim",
+            "Schwimmen",
+            "trainiert",
+            "Felix",
+            "seine",
+            "Kondition."
+          ],
+          "correctAnswers": [
+            "Schwimmen"
+          ],
+          "hint": "Welches Tuwort steht direkt nach „Beim“?"
+        },
+        {
+          "id": "lg-z-07",
+          "prompt": "Welche Nachsilbe macht aus dem Nomen „der Traum“ ein Adjektiv?",
+          "interactionType": "choice",
+          "options": [
+            "-haft",
+            "-ung",
+            "-nis",
+            "-heit"
+          ],
+          "correctAnswers": [
+            "-haft"
+          ],
+          "hint": "Es bedeutet: so schön wie in einem Traum.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-z-08",
+          "prompt": "Zaubere aus „gesund“ ein Nomen: (mit Artikel)",
+          "interactionType": "input",
+          "correctAnswers": [
+            "die Gesundheit",
+            "Gesundheit"
+          ],
+          "hint": "Verwende die Endung -heit.",
+          "placeholder": "Nomen eintragen..."
+        },
+        {
+          "id": "lg-z-09",
+          "prompt": "Baue aus den Wörtern einen Satz mit großgeschriebenem Verb:",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "in",
+            "felix",
+            "taucht",
+            "lesen",
+            "beim",
+            "geschichten",
+            "spannende",
+            "ein"
+          ],
+          "correctAnswers": [
+            "beim lesen taucht felix in spannende geschichten ein",
+            "felix taucht beim lesen in spannende geschichten ein"
+          ],
+          "hint": "Achte auf das Signalwort direkt vor dem großgeschriebenen Verb."
+        },
+        {
+          "id": "lg-z-10",
+          "prompt": "Welches Signalwort sorgt im Satz „Wir wünschen dir alles Gute!“ für die Großschreibung von „Gute“?",
+          "interactionType": "choice",
+          "options": [
+            "dir",
+            "wünschen",
+            "alles",
+            "wir"
+          ],
+          "correctAnswers": [
+            "alles"
+          ],
+          "hint": "Es ist ein kurzes Wort für eine Menge direkt vor „Gute“.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-z-11",
+          "prompt": "Zaubere aus „erleben“ ein Nomen mit der Endung -nis: (mit Artikel)",
+          "interactionType": "input",
+          "correctAnswers": [
+            "das Erlebnis",
+            "Erlebnis"
+          ],
+          "hint": "Nimm den Begleiter „das“ und hänge -nis an das Verb.",
+          "placeholder": "Nomen eintragen..."
+        },
+        {
+          "id": "lg-z-12",
+          "prompt": "Welches Wort ist ein Nomen mit der Endung -keit?",
+          "interactionType": "choice",
+          "options": [
+            "die Wanderung",
+            "die Freundlichkeit",
+            "das Geheimnis",
+            "die Gesundheit"
+          ],
+          "correctAnswers": [
+            "die Freundlichkeit"
+          ],
+          "hint": "Es leitet sich vom Adjektiv „freundlich“ ab.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-z-13",
+          "prompt": "Mache aus dem Nomen „der Mut“ ein Adjektiv mit der Endung -ig:",
+          "interactionType": "input",
+          "correctAnswers": [
+            "mutig"
+          ],
+          "hint": "Schreibe das Wie-Wort klein.",
+          "placeholder": "Adjektiv eintragen..."
+        },
+        {
+          "id": "lg-z-14",
+          "prompt": "Klicke auf das großgeschriebene Verb nach dem Signalwort:",
+          "interactionType": "word_select",
+          "words": [
+            "Zum",
+            "Turnen",
+            "zieht",
+            "sie",
+            "bequeme",
+            "Sportschuhe",
+            "an."
+          ],
+          "correctAnswers": [
+            "Turnen"
+          ],
+          "hint": "Welcher Sport steht direkt nach dem Signalwort „Zum“?"
+        },
+        {
+          "id": "lg-z-15",
+          "prompt": "Ordne die Wörter zu einem richtigen Satz:",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "speiseplan",
+            "leckeres",
+            "auf",
+            "steht",
+            "etwas",
+            "dem",
+            "heute"
+          ],
+          "correctAnswers": [
+            "etwas leckeres steht heute auf dem speiseplan",
+            "heute steht etwas leckeres auf dem speiseplan"
+          ],
+          "hint": "Achte auf das kleine Signalwort ‚etwas‘."
+        },
+        {
+          "id": "lg-z-16",
+          "prompt": "Welche Nachsilbe bedeutet „ohne etwas“?",
+          "interactionType": "choice",
+          "options": [
+            "-los",
+            "-voll",
+            "-haft",
+            "-lich"
+          ],
+          "correctAnswers": [
+            "-los"
+          ],
+          "hint": "Denke an „ohne Mut“ oder „ohne Sinn“.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-z-17",
+          "prompt": "Mache aus „die Hoffnung“ ein Adjektiv mit der Endung -voll:",
+          "interactionType": "input",
+          "correctAnswers": [
+            "hoffnungsvoll"
+          ],
+          "hint": "Schreibe beide Teile zusammen und denke an das kleine Wort am Ende (kleinschreiben!).",
+          "placeholder": "Adjektiv eintragen..."
+        },
+        {
+          "id": "lg-z-18",
+          "prompt": "Warum wird „Spielen“ im Satz „Das laute Spielen macht Spaß“ großgeschrieben?",
+          "interactionType": "choice",
+          "options": [
+            "weil es ein gebeugtes Verb ist",
+            "weil es am Satzanfang steht",
+            "weil es in der Mehrzahl ist",
+            "weil ein Begleiter davorsteht"
+          ],
+          "correctAnswers": [
+            "weil ein Begleiter davorsteht"
+          ],
+          "hint": "Das Wort „Das“ vorne macht aus dem Verb ein Nomen.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-z-19",
+          "prompt": "Zaubere aus dem Adjektiv „faul“ ein Nomen mit der Endung -heit: (mit Artikel)",
+          "interactionType": "input",
+          "correctAnswers": [
+            "die Faulheit",
+            "Faulheit"
+          ],
+          "hint": "Setze den Begleiter „die“ davor.",
+          "placeholder": "Nomen eintragen..."
+        },
+        {
+          "id": "lg-z-20",
+          "prompt": "Welches Nomen wurde aus einem Verb durch die Nachsilbe -ung gebildet?",
+          "interactionType": "choice",
+          "options": [
+            "die Eitelkeit",
+            "die Dunkelheit",
+            "die Umleitung",
+            "das Hindernis"
+          ],
+          "correctAnswers": [
+            "die Umleitung"
+          ],
+          "hint": "Es stammt vom Verb „umleiten“.",
+          "placeholder": "Wähle die passende Antwort..."
+        }
+      ]
+    },
+    {
+      "id": "grammatik-deutsch-pronomen",
+      "topicSlug": "pronomen",
+      "date": "05.01.2026",
+      "title": "Pronomen: Fürwörter im Satz richtig nutzen",
+      "subject": "Deutsch",
+      "topic": "Pronomen",
+      "dateBadge": "Thema 7",
+      "description": "Setze Fürwörter richtig im Satz ein: Wörter wie ich, du, wir, mein, dein, unser und sich.",
+      "type": "input",
+      "hideSampleSolution": true,
+      "readingText": {
+        "title": "Spickzettel: Die wichtigsten Fürwörter",
+        "content": "Pronomen (Fürwörter) ersetzen ein Nomen oder zeigen, wem etwas gehört:\n\n1. Persönliche Fürwörter (statt eines Namens):\n   • Wer?: ich, du, er, sie, es, wir, ihr, sie.\n   • Wem?: mir, dir, ihm, ihr, uns, euch, ihnen.\n   • Wen?: mich, dich, ihn, sie, es, uns, euch, sie.\n\n2. Besitzanzeigende Fürwörter (wem gehört es?):\n   • mein / meine (gehört mir)\n   • dein / deine (gehört dir)\n   • sein / seine (gehört ihm / es)\n   • ihr / ihre (gehört ihr / ihnen)\n   • unser / unsere (gehört uns)\n   • euer / eure (gehört euch)\n\n3. Rückbezügliche Fürwörter (für sich selbst):\n   • ich freue mich, du freust dich, er freut sich, wir freuen uns, ihr freut euch, sie freuen sich."
+      },
+      "checklistItems": [
+        {
+          "id": "chk-p1",
+          "text": "Ich kann ein Nomen durch ein passendes Fürwort (er, sie, es, wir ...) ersetzen.",
+          "category": "Fürwörter"
+        },
+        {
+          "id": "chk-p2",
+          "text": "Ich benutze mein, dein, sein, ihr, unser und euer richtig.",
+          "category": "Besitz"
+        },
+        {
+          "id": "chk-p3",
+          "text": "Ich setze Wörter wie mich, dich, sich, uns und euch passend zur Person ein.",
+          "category": "Sich / uns / euch"
+        }
+      ],
+      "inputQuestions": [
+        {
+          "id": "lg-p-01",
+          "prompt": "Setze das richtige Fürwort ein: „Peter freut sich. ______ hat eine tolle Note bekommen.“",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Er",
+            "er"
+          ],
+          "hint": "Welches kurze Wort steht am Satzanfang anstelle von „Peter“?",
+          "placeholder": "Fürwort eingeben..."
+        },
+        {
+          "id": "lg-p-02",
+          "prompt": "Welches Fürwort ersetzt „meine Schwester und ich“?",
+          "interactionType": "choice",
+          "options": [
+            "sie",
+            "ihr",
+            "wir",
+            "uns"
+          ],
+          "correctAnswers": [
+            "wir"
+          ],
+          "hint": "Wenn du selbst dabei bist und noch jemand, seid ihr zusammen ...",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-p-03",
+          "prompt": "Setze das passende Fürwort ein: „Ich putze meine Zähne, du putzt ______ Zähne.“",
+          "interactionType": "input",
+          "correctAnswers": [
+            "deine"
+          ],
+          "hint": "Welches Wort zeigt, dass die Zähne dir („du“) gehören?",
+          "placeholder": "Fürwort eingeben..."
+        },
+        {
+          "id": "lg-p-04",
+          "prompt": "Welches Wort passt in die Lücke: „Wir freuen ______ riesig auf die Ferien.“?",
+          "interactionType": "choice",
+          "options": [
+            "uns",
+            "euch",
+            "sich",
+            "mich"
+          ],
+          "correctAnswers": [
+            "uns"
+          ],
+          "hint": "Das Wort gehört direkt zu „Wir“.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-p-05",
+          "prompt": "Klicke auf das Fürwort im Satz:",
+          "interactionType": "word_select",
+          "words": [
+            "Die",
+            "Lehrerin",
+            "fragt",
+            "Luca,",
+            "aber",
+            "er",
+            "weiß",
+            "die",
+            "Antwort",
+            "nicht."
+          ],
+          "correctAnswers": [
+            "er"
+          ],
+          "hint": "Welches kleine Wort ersetzt den Jungen im zweiten Teil des Satzes?"
+        },
+        {
+          "id": "lg-p-06",
+          "prompt": "Ergänze das fehlende Fürwort: „Er putzt ______ Zähne.“",
+          "interactionType": "input",
+          "correctAnswers": [
+            "seine"
+          ],
+          "hint": "Die Zähne gehören ihm („er“).",
+          "placeholder": "Fürwort eingeben..."
+        },
+        {
+          "id": "lg-p-07",
+          "prompt": "Welches Fürwort passt in die Lücke: „Sonja kauft sich ein Buch. ______ bezahlt es selbst.“?",
+          "interactionType": "choice",
+          "options": [
+            "Er",
+            "Sie",
+            "Es",
+            "Ihr"
+          ],
+          "correctAnswers": [
+            "Sie"
+          ],
+          "hint": "Welches Wort steht am Satzanfang für „Sonja“?",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-p-08",
+          "prompt": "Baue aus den Wörtern einen richtigen Satz:",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "auf",
+            "freuen",
+            "wir",
+            "uns",
+            "den",
+            "ausflug"
+          ],
+          "correctAnswers": [
+            "wir freuen uns auf den ausflug",
+            "auf den ausflug freuen wir uns"
+          ],
+          "hint": "Achte auf die Reihenfolge von ‚wir‘, dem Verb und dem kleinen ‚uns‘."
+        },
+        {
+          "id": "lg-p-09",
+          "prompt": "Ergänze das fehlende Wort: „Ich ärgere mich, du ärgerst ______.“",
+          "interactionType": "input",
+          "correctAnswers": [
+            "dich"
+          ],
+          "hint": "Welches Wort passt hier zu „du“?",
+          "placeholder": "Wort eingeben..."
+        },
+        {
+          "id": "lg-p-10",
+          "prompt": "Welches Wort zeigt an, wem etwas gehört?",
+          "interactionType": "choice",
+          "options": [
+            "fröhlich",
+            "laufen",
+            "gestern",
+            "unser"
+          ],
+          "correctAnswers": [
+            "unser"
+          ],
+          "hint": "Es zeigt, dass etwas uns zusammen gehört.",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-p-11",
+          "prompt": "Setze das passende Wort ein: „Könnt ______ mir bitte kurz helfen?“, fragt die Mutter die Kinder.",
+          "interactionType": "input",
+          "correctAnswers": [
+            "ihr"
+          ],
+          "hint": "Die Mutter spricht mehrere Kinder direkt an.",
+          "placeholder": "Fürwort eingeben..."
+        },
+        {
+          "id": "lg-p-12",
+          "prompt": "Welches Wort passt in die Lücke: „Die Kinder ärgern ______ über den Regen.“?",
+          "interactionType": "choice",
+          "options": [
+            "euch",
+            "uns",
+            "sich",
+            "mich"
+          ],
+          "correctAnswers": [
+            "sich"
+          ],
+          "hint": "Es geht um mehrere Kinder („sie“ ärgern ...).",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-p-13",
+          "prompt": "Klicke auf das besitzanzeigende Fürwort im Satz:",
+          "interactionType": "word_select",
+          "words": [
+            "Morgen",
+            "besuchen",
+            "wir",
+            "unsere",
+            "Großeltern",
+            "auf",
+            "dem",
+            "Bauernhof."
+          ],
+          "correctAnswers": [
+            "unsere"
+          ],
+          "hint": "Welches kleine Wort zeigt an, zu wem die Großeltern gehören?"
+        },
+        {
+          "id": "lg-p-14",
+          "prompt": "Setze das passende Fürwort ein: „Das neue Fahrrad ist toll. ______ steht jetzt in der Garage.“",
+          "interactionType": "input",
+          "correctAnswers": [
+            "Es",
+            "es"
+          ],
+          "hint": "Das Wort steht für „das Fahrrad“ (es heißt DAS Fahrrad).",
+          "placeholder": "Fürwort eingeben..."
+        },
+        {
+          "id": "lg-p-15",
+          "prompt": "Ordne die Wörter zu einem vollständigen Satz:",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "ihm",
+            "leiht",
+            "sie",
+            "ein",
+            "spannendes",
+            "buch"
+          ],
+          "correctAnswers": [
+            "sie leiht ihm ein spannendes buch",
+            "ein spannendes buch leiht sie ihm"
+          ],
+          "hint": "Achte gut auf die beiden kleinen Fürwörter „sie“ und „ihm“ im Satz."
+        },
+        {
+          "id": "lg-p-16",
+          "prompt": "Welches Wort ersetzt „die Kinder“ im Satz: „Die Lehrerin ruft ______ zum Pausenhof.“?",
+          "interactionType": "choice",
+          "options": [
+            "ihn",
+            "sie",
+            "ihm",
+            "ihr"
+          ],
+          "correctAnswers": [
+            "sie"
+          ],
+          "hint": "Frage: Wen ruft die Lehrerin?",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-p-17",
+          "prompt": "Ergänze das fehlende Fürwort: „Wir putzen ______ Zähne.“",
+          "interactionType": "input",
+          "correctAnswers": [
+            "unsere"
+          ],
+          "hint": "Die Zähne gehören uns („wir“).",
+          "placeholder": "Fürwort eingeben..."
+        },
+        {
+          "id": "lg-p-18",
+          "prompt": "Welches Wort im Satz „Toni kauft Schuhe, denn sie gefallen ihm“ beantwortet die Frage „Wem gefallen sie?“?",
+          "interactionType": "choice",
+          "options": [
+            "ihm",
+            "sie",
+            "denn",
+            "Toni"
+          ],
+          "correctAnswers": [
+            "ihm"
+          ],
+          "hint": "Frage laut: Wem gefallen die Schuhe?",
+          "placeholder": "Wähle die passende Antwort..."
+        },
+        {
+          "id": "lg-p-19",
+          "prompt": "Ergänze das fehlende Wort: „Ihr ärgert ______ über den verpassten Zug.“",
+          "interactionType": "input",
+          "correctAnswers": [
+            "euch"
+          ],
+          "hint": "Das Wort passt genau zu „ihr“.",
+          "placeholder": "Wort eingeben..."
+        },
+        {
+          "id": "lg-p-20",
+          "prompt": "Welche Wortart vertritt ein Nomen, damit man es nicht dauernd wiederholen muss?",
+          "interactionType": "choice",
+          "options": [
+            "das Vollverb",
+            "das Adjektiv",
+            "die Präposition",
+            "das Pronomen"
+          ],
+          "correctAnswers": [
+            "das Pronomen"
+          ],
+          "hint": "Dieses Wort bedeutet übersetzt einfach „für ein Nomen“.",
+          "placeholder": "Wähle die passende Antwort..."
+        }
+      ]
+    }
+  ]
+}

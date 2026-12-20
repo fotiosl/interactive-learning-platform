@@ -1,0 +1,949 @@
+{
+  "id": "englisch-modul-7",
+  "date": "07.01.2026",
+  "title": "Modul 7: Going to the West – Climate, California, Nature & Speaking Lab",
+  "description": "Temperaturskalen in Fahrenheit und Celsius, Vulkane und Wüsten, das multikulturelle Kalifornien und Silicon Valley, Natur und Wetter an der Westküste sowie freies Sprechtraining im Speaking Lab.",
+  "tasks": [
+    {
+      "id": "englisch-west-temperatures-volcanoes",
+      "topicSlug": "west-temperatures-volcanoes",
+      "date": "07.01.2026",
+      "title": "Going to the West: Temperatures, Volcanoes & Deserts",
+      "subject": "Englisch",
+      "topic": "Temperatures, Volcanoes & Deserts",
+      "dateBadge": "West Coast & Climate",
+      "description": "Temperaturen in Grad Fahrenheit und Grad Celsius, die Erfinder Daniel Fahrenheit und Anders Celsius sowie extreme Orte im amerikanischen Westen – von Alaska über Hawaii bis in die Wüste von Arizona.",
+      "type": "input",
+      "inputQuestions": [
+        {
+          "id": "jwt-01",
+          "prompt": "In den USA nutzt man für Temperaturangaben eine andere Skala als in Deutschland. Welche Aussage stimmt?",
+          "interactionType": "choice",
+          "options": [
+            "People in the USA use degrees Celsius to tell the temperature.",
+            "People in the USA use degrees Fahrenheit to tell the temperature.",
+            "People in Europe use degrees Fahrenheit to tell the temperature.",
+            "People in Alaska only use degrees Kelvin to tell the temperature."
+          ],
+          "correctAnswers": [
+            "People in the USA use degrees Fahrenheit to tell the temperature."
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Überlege, welche Temperaturskala mit dem Kürzel °F im amerikanischen Alltag verwendet wird.",
+          "sampleSolution": "People in the USA use degrees Fahrenheit to tell the temperature."
+        },
+        {
+          "id": "jwt-02",
+          "prompt": "Bei welcher Temperatur auf der Fahrenheit-Skala gefriert Wasser (0 °C): 'Water freezes at ... , which is 0°C.'? Trage die Gradzahl in °F ein.",
+          "interactionType": "input",
+          "placeholder": "Temperatur in °F eintragen...",
+          "correctAnswers": [
+            "32°F",
+            "32 °F",
+            "32F",
+            "32 F",
+            "32 degrees Fahrenheit",
+            "32"
+          ],
+          "hint": "Auf der Fahrenheit-Skala gefriert Wasser erst zweiunddreißig Grad über null.",
+          "sampleSolution": "32°F"
+        },
+        {
+          "id": "jwt-03",
+          "prompt": "Klicke auf das englische Nomen im Satz, das feurige Berge bezeichnet, die über 1.000 °F heiß werden können:",
+          "interactionType": "word_select",
+          "words": [
+            "Active",
+            "volcanoes",
+            "on",
+            "Pacific",
+            "islands",
+            "can",
+            "get",
+            "over",
+            "1,000°F",
+            "hot."
+          ],
+          "correctAnswers": [
+            "volcanoes"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche das Nomen im Plural direkt hinter dem Adjektiv 'Active'.",
+          "sampleSolution": "volcanoes"
+        },
+        {
+          "id": "jwt-04",
+          "prompt": "Im Südwesten der USA wird es im Sommer extrem heiß: 'The Arizona ... can get very hot too, sometimes over 110°F in the summer.' Welches englische Wort für 'Wüste' fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "desert",
+            "a desert",
+            "the desert"
+          ],
+          "hint": "Achte genau auf die Schreibung: Für die trockene Landschaft brauchst du nur ein einzelnes 's' in der Mitte (mit zwei 's' wäre es der Nachtisch).",
+          "sampleSolution": "desert"
+        },
+        {
+          "id": "jwt-05",
+          "prompt": "Daniel Fahrenheit legte vier feste Punkte auf seiner Skala fest. Welcher Wert entspricht genau 100 °C (dem Siedepunkt von Wasser)?",
+          "interactionType": "choice",
+          "options": [
+            "0°F is equal to 100°C.",
+            "32°F is equal to 100°C.",
+            "212°F is equal to 100°C.",
+            "100°F is equal to 100°C."
+          ],
+          "correctAnswers": [
+            "212°F is equal to 100°C."
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Gesucht ist der höchste der vier Grundpunkte auf Fahrenheits Skala – deutlich über zweihundert Grad.",
+          "sampleSolution": "212°F is equal to 100°C."
+        },
+        {
+          "id": "jwt-06",
+          "prompt": "Bringe die Satzbausteine über die winterlichen Temperaturen in Alaska in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "can go down",
+            "in alaska",
+            "to 0°f",
+            "temperatures"
+          ],
+          "correctAnswers": [
+            "In Alaska, temperatures can go down to 0°F.",
+            "In Alaska temperatures can go down to 0°F.",
+            "Temperatures can go down to 0°F in Alaska."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Verbinde das Subjekt mit dem Verb für absinken sowie der tiefen Gradzahl und dem Bundesstaat.",
+          "sampleSolution": "In Alaska, temperatures can go down to 0°F."
+        },
+        {
+          "id": "jwt-07",
+          "prompt": "Auf einer berühmten Inselgruppe im Pazifik gibt es 15 Vulkane: 'There are 15 volcanoes on the ... islands.' Welches großgeschriebene englische Adjektiv für 'hawaiianisch' fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Adjektiv eintragen...",
+          "correctAnswers": [
+            "Hawaiian",
+            "hawaiian"
+          ],
+          "hint": "Leite das Herkunftsadjektiv direkt vom Namen Hawaii ab und hänge die Endung -an an.",
+          "sampleSolution": "Hawaiian"
+        },
+        {
+          "id": "jwt-08",
+          "prompt": "Welche Aussage über die beiden Wissenschaftler Daniel Fahrenheit (1714) und Anders Celsius (1742) stimmt laut dem Text 'The Temperature Men'?",
+          "interactionType": "choice",
+          "options": [
+            "Daniel Fahrenheit came from Poland, and Anders Celsius invented the degree Celsius in 1742.",
+            "Daniel Fahrenheit came from Hawaii, and Anders Celsius discovered fifteen volcanoes in 1742.",
+            "Daniel Fahrenheit invented the degree Celsius in 1714, and Anders Celsius named Fahrenheit.",
+            "Daniel Fahrenheit came from Alaska, and Anders Celsius lived in the Arizona desert in 1742."
+          ],
+          "correctAnswers": [
+            "Daniel Fahrenheit came from Poland, and Anders Celsius invented the degree Celsius in 1742."
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Prüfe genau, aus welchem europäischen Land Daniel Fahrenheit stammte und welche Skala Anders Celsius 1742 erfand.",
+          "sampleSolution": "Daniel Fahrenheit came from Poland, and Anders Celsius invented the degree Celsius in 1742."
+        },
+        {
+          "id": "jwt-09",
+          "prompt": "Vervollständige den Satz über die in Europa gebräuchliche Skala: 'In 1742, another European scientist, Anders Celsius, invented the ... .' Welcher zweigliedrige englische Ausdruck für 'Grad Celsius' fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englischen Ausdruck aus zwei Wörtern eintragen...",
+          "correctAnswers": [
+            "degree Celsius",
+            "degrees Celsius"
+          ],
+          "hint": "Verbinde das englische Wort für Grad mit dem Nachnamen des Wissenschaftlers aus dem Satz.",
+          "sampleSolution": "degree Celsius"
+        },
+        {
+          "id": "jwt-10",
+          "prompt": "Klicke im Satz auf das englische Verb, das beschreibt, dass Wasser bei 32 °F zu Eis wird:",
+          "interactionType": "word_select",
+          "words": [
+            "When",
+            "cold",
+            "water",
+            "reaches",
+            "32°F,",
+            "it",
+            "freezes",
+            "and",
+            "quickly",
+            "turns",
+            "into",
+            "ice."
+          ],
+          "correctAnswers": [
+            "freezes"
+          ],
+          "placeholder": "Klicke auf das passende Verb...",
+          "hint": "Suche das Verb für gefrieren direkt hinter dem Pronomen 'it'.",
+          "sampleSolution": "freezes"
+        },
+        {
+          "id": "jwt-11",
+          "prompt": "Rechtschreib-Falle! In welchem englischen Satz wird das Wort für 'Wüste' richtig geschrieben und sinnvoll verwendet?",
+          "interactionType": "choice",
+          "options": [
+            "The Arizona dessert gets over 110°F hot in the summer.",
+            "We ate a hot volcano in the Arizona desert for lunch.",
+            "Many tourists eat sweet desert after dinner in winter.",
+            "The Arizona desert can get over 110°F hot in the summer."
+          ],
+          "correctAnswers": [
+            "The Arizona desert can get over 110°F hot in the summer."
+          ],
+          "placeholder": "Passenden Satz auswählen...",
+          "hint": "Merke dir: 'desert' (ein s) ist die heiße Wüste, 'dessert' (zwei s) ist die süße Nachspeise.",
+          "sampleSolution": "The Arizona desert can get over 110°F hot in the summer."
+        },
+        {
+          "id": "jwt-12",
+          "prompt": "Vervollständige den Faktensatz aus 'The Temperature Men': 'Did you know that the temperature in Hawaiian ... can be over 1,000°F?' Trage den englischen Plural von 'Vulkan' ein.",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen im Plural eintragen...",
+          "correctAnswers": [
+            "volcanoes",
+            "volcanos"
+          ],
+          "hint": "Achte auf die typische Pluralendung -oes wie bei 'potatoes' oder 'tomatoes'.",
+          "sampleSolution": "volcanoes"
+        },
+        {
+          "id": "jwt-13",
+          "prompt": "Bringe die Satzbausteine über die normale Körpertemperatur nach Fahrenheit in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "is the normal",
+            "body temperature",
+            "in fahrenheit",
+            "100°f"
+          ],
+          "correctAnswers": [
+            "100°F is the normal body temperature in Fahrenheit.",
+            "In Fahrenheit, 100°F is the normal body temperature.",
+            "In Fahrenheit 100°F is the normal body temperature."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Setze die Temperaturangabe mit dem Verb 'is' zusammen und ergänze dann die Körpertemperatur und die Skala.",
+          "sampleSolution": "100°F is the normal body temperature in Fahrenheit."
+        },
+        {
+          "id": "jwt-14",
+          "prompt": "Welcher Satz fasst die extremsten Temperaturen im amerikanischen Westen sachlich richtig zusammen?",
+          "interactionType": "choice",
+          "options": [
+            "Water boils at 0°F, and Hawaiian volcanoes can get down to 32°F.",
+            "Alaska can drop to 0°F, and Hawaiian volcanoes can get over 1,000°F.",
+            "Normal body temperature is 212°F, and the Arizona desert freezes at 100°F.",
+            "Alaska reaches 212°F in winter, and water becomes ice at 1,000°F."
+          ],
+          "correctAnswers": [
+            "Alaska can drop to 0°F, and Hawaiian volcanoes can get over 1,000°F."
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Vergleiche die sehr niedrige Wintertemperatur in Alaska mit der extremen Hitze in Vulkanen.",
+          "sampleSolution": "Alaska can drop to 0°F, and Hawaiian volcanoes can get over 1,000°F."
+        }
+      ]
+    },
+    {
+      "id": "englisch-california-culture-economy",
+      "topicSlug": "california-culture-economy",
+      "date": "07.01.2026",
+      "title": "California Check-in: Multicultural Life, Silicon Valley & Fruit",
+      "subject": "Englisch",
+      "topic": "California Culture & Silicon Valley",
+      "dateBadge": "Culture & Economy",
+      "description": "Das vielfältige Leben in Kalifornien rund um Sofia in Santa Ana: multikulturelle Städte, tiefe Schluchten (canyons), Start-ups im Silicon Valley, führende Unternehmen sowie kalifornisches Obst wie Birnen und Trauben.",
+      "type": "input",
+      "inputQuestions": [
+        {
+          "id": "jce-01",
+          "prompt": "Sofia wohnt in einer Stadt, in der Menschen vieler verschiedener Kulturen zusammenleben: 'Sofia lives in Santa Ana, a ... town in California.' Welches englische Adjektiv für 'multikulturell' fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Adjektiv eintragen...",
+          "correctAnswers": [
+            "multicultural",
+            "multi-cultural"
+          ],
+          "hint": "Verbinde die Vorsilbe für viele mit dem englischen Adjektiv für kulturell – achte auf das 'c' statt 'k'.",
+          "sampleSolution": "multicultural"
+        },
+        {
+          "id": "jce-02",
+          "prompt": "Welches englische Wort passt genau zur Erklärung 'a new company, often in IT'?",
+          "interactionType": "choice",
+          "options": [
+            "canyon",
+            "grapes",
+            "start-up",
+            "producer"
+          ],
+          "correctAnswers": [
+            "start-up"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Überlege, wie man ein frisch gegründetes junges Unternehmen im Silicon Valley nennt.",
+          "sampleSolution": "start-up"
+        },
+        {
+          "id": "jce-03",
+          "prompt": "In der Nähe der Kleinstadt liegt eine tiefe Felsschlucht: 'The town is near a ... .' Welches englische Wort für 'Schlucht' fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "canyon",
+            "a canyon"
+          ],
+          "hint": "Dieses sechsbuchstabige Wort kennst du auch aus dem Namen einer berühmten riesigen Schlucht im Südwesten der USA.",
+          "sampleSolution": "canyon"
+        },
+        {
+          "id": "jce-04",
+          "prompt": "Klicke im Satz auf das englische Adjektiv, das ausdrückt, dass ein Unternehmen in seiner Branche ganz an der Spitze steht:",
+          "interactionType": "word_select",
+          "words": [
+            "Her",
+            "brother",
+            "built",
+            "a",
+            "leading",
+            "video",
+            "game",
+            "company",
+            "in",
+            "Silicon",
+            "Valley."
+          ],
+          "correctAnswers": [
+            "leading"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche das Eigenschaftswort direkt nach dem unbestimmten Artikel 'a'.",
+          "sampleSolution": "leading"
+        },
+        {
+          "id": "jce-05",
+          "prompt": "Welche englische Erklärung beschreibt das Wort 'Hispanic' genau richtig?",
+          "interactionType": "choice",
+          "options": [
+            "A person from a country in America where people speak Spanish",
+            "A person from a country in Europe where people grow green pears",
+            "A person who creates new computer games in a big IT company",
+            "A person who visits a deep rocky valley during summer holidays"
+          ],
+          "correctAnswers": [
+            "A person from a country in America where people speak Spanish"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Denke an den Zusammenhang mit spanischsprachigen Ländern auf dem amerikanischen Kontinent.",
+          "sampleSolution": "A person from a country in America where people speak Spanish"
+        },
+        {
+          "id": "jce-06",
+          "prompt": "Die Familie von Sofias Freundin Aiko stammt aus Asien: 'Her friend Aiko's family is ... .' Welches großgeschriebene englische Adjektiv für 'asiatisch' fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Adjektiv eintragen...",
+          "correctAnswers": [
+            "Asian",
+            "asian"
+          ],
+          "hint": "Leite das fünfbuchstabige Herkunftsadjektiv direkt vom englischen Kontinentnamen Asia ab.",
+          "sampleSolution": "Asian"
+        },
+        {
+          "id": "jce-07",
+          "prompt": "Bringe die Satzbausteine über die Firmengründung von Sofias Bruder in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "some years ago",
+            "founded a start-up",
+            "for video games",
+            "sofia's brother"
+          ],
+          "correctAnswers": [
+            "Sofia's brother founded a start-up for video games some years ago.",
+            "Some years ago, Sofia's brother founded a start-up for video games.",
+            "Some years ago Sofia's brother founded a start-up for video games."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle die Person als Subjekt nach vorn, nenne dann die Gründung samt Branche und setze die Zeitangabe an den Anfang oder ans Ende.",
+          "sampleSolution": "Sofia's brother founded a start-up for video games some years ago."
+        },
+        {
+          "id": "jce-08",
+          "prompt": "Sofia möchte später eigene Marmelade herstellen: 'Sofia wants to become a jam ... .' Welches englische Wort für 'Produzent / Produzentin' ('a person who makes something') fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "producer",
+            "a producer"
+          ],
+          "hint": "Leite die Personenbezeichnung direkt vom englischen Verb 'to produce' ab.",
+          "sampleSolution": "producer"
+        },
+        {
+          "id": "jce-09",
+          "prompt": "Welcher englische Begriff passt genau zur Definition 'having many different cultures in a community'?",
+          "interactionType": "choice",
+          "options": [
+            "leading",
+            "producer",
+            "Hispanic",
+            "multicultural"
+          ],
+          "correctAnswers": [
+            "multicultural"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Achte auf die Schlüsselwörter 'many different cultures' in der englischen Beschreibung.",
+          "sampleSolution": "multicultural"
+        },
+        {
+          "id": "jce-10",
+          "prompt": "Im eigenen Garten wächst süßes Obst: 'Her mom grows ... in the garden.' Welches englische Wort für 'Birnen' (Plural) fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen im Plural eintragen...",
+          "correctAnswers": [
+            "pears",
+            "pear"
+          ],
+          "hint": "Diese grüngelbe, unten rundliche Frucht klingt auf Englisch wie 'pair', wird aber mit 'ea' geschrieben – denke an das Plural-s.",
+          "sampleSolution": "pears"
+        },
+        {
+          "id": "jce-11",
+          "prompt": "Klicke im Satz auf das englische Wort für die süße Fruchtsorte, für die Kalifornien weithin berühmt ist:",
+          "interactionType": "word_select",
+          "words": [
+            "Warm",
+            "sunny",
+            "California",
+            "is",
+            "also",
+            "very",
+            "famous",
+            "for",
+            "its",
+            "sweet",
+            "grapes."
+          ],
+          "correctAnswers": [
+            "grapes"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche das Nomen im Plural ganz am Ende des Satzes direkt hinter 'sweet'.",
+          "sampleSolution": "grapes"
+        },
+        {
+          "id": "jce-12",
+          "prompt": "Welche englische Erklärung passt genau zum Adjektiv 'leading' in Bezug auf eine Firma im Silicon Valley?",
+          "interactionType": "choice",
+          "options": [
+            "Having many different languages in a small town",
+            "Being top or first in an industry or competition",
+            "Growing sweet fruit in a sunny private backyard",
+            "Making homemade jam inside a tiny family kitchen"
+          ],
+          "correctAnswers": [
+            "Being top or first in an industry or competition"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Denke an das Verb 'to lead' (anführen) und was das für ein Unternehmen in seiner Branche bedeutet.",
+          "sampleSolution": "Being top or first in an industry or competition"
+        },
+        {
+          "id": "jce-13",
+          "prompt": "Welche kleinen, runden, grünen oder dunklen Früchte wachsen in dichten Büscheln an Reben: 'California is famous for its sweet ... .'? Trage das englische Wort im Plural ein.",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen im Plural eintragen...",
+          "correctAnswers": [
+            "grapes",
+            "grape"
+          ],
+          "hint": "Aus diesen süßen Früchten macht man auch Rosinen und Saft – das gesuchte Wort hat sechs Buchstaben mit Plural-s.",
+          "sampleSolution": "grapes"
+        },
+        {
+          "id": "jce-14",
+          "prompt": "Bringe die Satzbausteine über Sofia und ihre Familientraditionen in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "and she loves",
+            "sofia is hispanic",
+            "traditions",
+            "her family's"
+          ],
+          "correctAnswers": [
+            "Sofia is Hispanic and she loves her family's traditions.",
+            "Sofia is Hispanic, and she loves her family's traditions."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nenne zuerst Sofias Herkunft im ersten Teilsatz und verbinde ihn dann mit 'and' sowie ihrer Vorliebe für Familientraditionen.",
+          "sampleSolution": "Sofia is Hispanic, and she loves her family's traditions."
+        }
+      ]
+    },
+    {
+      "id": "englisch-california-nature-weather",
+      "topicSlug": "california-nature-weather",
+      "date": "07.01.2026",
+      "title": "California Nature & Weather: Coast, Daylight & Wildfires",
+      "subject": "Englisch",
+      "topic": "California Nature & Weather",
+      "dateBadge": "Nature & Weather",
+      "description": "Natur, Klima und berühmte Orte in Kalifornien: saisonale Wechsel, der Shasta-Stausee, sommerliche Waldbrände, Sonnenaufgänge und Sonnenuntergänge am Strand, langes Tageslicht, San Francisco auf seiner Halbinsel und Nebel an der Golden Gate Bridge.",
+      "type": "input",
+      "inputQuestions": [
+        {
+          "id": "jcn-01",
+          "prompt": "In Kalifornien wechseln die Jahreszeiten zwischen warmen Sommern und kühlen Wintern: 'California has ... changes, with warm summers and cool winters.' Welches englische Adjektiv für 'saisonal' fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Adjektiv eintragen...",
+          "correctAnswers": [
+            "seasonal"
+          ],
+          "hint": "Hänge an das englische Wort für Jahreszeit ('season') die Adjektivendung -al an.",
+          "sampleSolution": "seasonal"
+        },
+        {
+          "id": "jcn-02",
+          "prompt": "Was ist der bekannte Shasta Reservoir ('California's largest water reservoir')?",
+          "interactionType": "choice",
+          "options": [
+            "A narrow sandy beach along the warm Pacific coast",
+            "A tall mountain range covered in thick green trees",
+            "A dry desert valley with temperatures above 110°F",
+            "A huge man-made lake used to store fresh water"
+          ],
+          "correctAnswers": [
+            "A huge man-made lake used to store fresh water"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Überlege, welchen Zweck ein großer Stausee (water reservoir) für eine sonnige, trockene Region erfüllt.",
+          "sampleSolution": "A huge man-made lake used to store fresh water"
+        },
+        {
+          "id": "jcn-03",
+          "prompt": "Im Sommer entsteht bei Trockenheit und starkem Wind eine gefährliche Naturkatastrophe: 'In the summer, ... can happen because of dry weather and strong winds.' Welches englische Wort für 'Waldbrände / Flächenbrände' (Plural) fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen im Plural eintragen...",
+          "correctAnswers": [
+            "wildfires",
+            "wildfire"
+          ],
+          "hint": "Verbinde das englische Wort für wild mit dem Wort für Feuer zu einem zusammengesetzten Nomen im Plural.",
+          "sampleSolution": "wildfires"
+        },
+        {
+          "id": "jcn-04",
+          "prompt": "Klicke im Satz auf das englische Wort, das die frühe Morgenzeit beim Aufgehen der Sonne nennt:",
+          "interactionType": "word_select",
+          "words": [
+            "In",
+            "sunny",
+            "California,",
+            "many",
+            "small",
+            "cafés",
+            "already",
+            "open",
+            "at",
+            "sunrise."
+          ],
+          "correctAnswers": [
+            "sunrise"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche das zusammengesetzte Nomen ganz am Satzende direkt hinter 'at'.",
+          "sampleSolution": "sunrise"
+        },
+        {
+          "id": "jcn-05",
+          "prompt": "Welcher englische Satz unterscheidet Morgen und Abend an der kalifornischen Küste genau richtig?",
+          "interactionType": "choice",
+          "options": [
+            "Cafés open early at sunrise, and colorful sunsets at the beaches are spectacular.",
+            "Cafés open early at sunset, and colorful sunrises happen late at midnight.",
+            "Cafés close early at daylight, and dark wildfires shine over the ocean water.",
+            "Cafés open at peninsula, and thick reservoirs cover the Golden Gate Bridge."
+          ],
+          "correctAnswers": [
+            "Cafés open early at sunrise, and colorful sunsets at the beaches are spectacular."
+          ],
+          "placeholder": "Passenden Satz auswählen...",
+          "hint": "Achte darauf, wann Cafés früh öffnen und wann am Strand der Himmel abends farbenfroh leuchtet.",
+          "sampleSolution": "Cafés open early at sunrise, and colorful sunsets at the beaches are spectacular."
+        },
+        {
+          "id": "jcn-06",
+          "prompt": "Im Sommer bleibt es in Kalifornien besonders lange hell: 'There are 14 to 15 hours of ... in the summer.' Welches zusammengesetzte englische Wort für 'Tageslicht' fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "daylight",
+            "day light"
+          ],
+          "hint": "Setze die beiden englischen Grundwörter für Tag und Licht ohne Leerzeichen zusammen.",
+          "sampleSolution": "daylight"
+        },
+        {
+          "id": "jcn-07",
+          "prompt": "San Francisco liegt auf einer Landzunge, die von drei Seiten von Wasser umgeben ist: 'San Francisco is one of California's most popular cities. It's on a ... .' Welches englische Wort für 'Halbinsel' fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "peninsula",
+            "a peninsula"
+          ],
+          "hint": "Das neunbuchstabige geografische Fachwort stammt aus dem Lateinischen und endet auf -sula.",
+          "sampleSolution": "peninsula"
+        },
+        {
+          "id": "jcn-08",
+          "prompt": "Welches typische Wetterphänomen macht Fotos der roten Golden Gate Bridge in San Francisco weltweit berühmt?",
+          "interactionType": "choice",
+          "options": [
+            "Heavy hail storms around the bridge",
+            "Deep winter snow on the red bridge",
+            "Thick grey fog around the red bridge",
+            "Bright summer lightning on the road"
+          ],
+          "correctAnswers": [
+            "Thick grey fog around the red bridge"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Denke an die graue, tief hängende Wolkenschicht, die in San Francisco oft vom Pazifik über die Brücke zieht.",
+          "sampleSolution": "Thick grey fog around the red bridge"
+        },
+        {
+          "id": "jcn-09",
+          "prompt": "Bringe die Satzbausteine über die weltberühmten Fotos aus San Francisco in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "in the fog",
+            "are famous",
+            "around the world",
+            "the pictures of golden gate bridge"
+          ],
+          "correctAnswers": [
+            "The pictures of Golden Gate Bridge in the fog are famous around the world."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Stelle die Fotos samt der Brücke und dem Wetter als langes Subjekt an den Anfang und ergänze danach das Verb 'are famous'.",
+          "sampleSolution": "The pictures of Golden Gate Bridge in the fog are famous around the world."
+        },
+        {
+          "id": "jcn-10",
+          "prompt": "Wortsuchrätsel-Check! Wie heißt das englische Wort für 'Stausee / Wasserspeicher', das in 'Shasta ... is California's largest water ...' zweimal passt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Nomen eintragen...",
+          "correctAnswers": [
+            "reservoir",
+            "a reservoir"
+          ],
+          "hint": "Das neunbuchstabige Wort stammt aus dem Französischen und wird auch im Deutschen für einen großen Speicher benutzt.",
+          "sampleSolution": "reservoir"
+        },
+        {
+          "id": "jcn-11",
+          "prompt": "Klicke im Satz auf das englische Wort, das die abendlichen Sonnenuntergänge am Strand benennt:",
+          "interactionType": "word_select",
+          "words": [
+            "Tourists",
+            "love",
+            "taking",
+            "photos",
+            "because",
+            "sunsets",
+            "at",
+            "the",
+            "beaches",
+            "are",
+            "spectacular."
+          ],
+          "correctAnswers": [
+            "sunsets"
+          ],
+          "placeholder": "Klicke auf das passende Wort...",
+          "hint": "Suche das zusammengesetzte Nomen im Plural direkt hinter dem Bindewort 'because'.",
+          "sampleSolution": "sunsets"
+        },
+        {
+          "id": "jcn-12",
+          "prompt": "Warum können im kalifornischen Sommer besonders leicht Waldbrände ('wildfires') entstehen?",
+          "interactionType": "choice",
+          "options": [
+            "Because of heavy coastal fog and cold winter temperatures",
+            "Because of very dry weather and strong summer winds",
+            "Because of deep mountain reservoirs and long rainfalls",
+            "Because of short winter daylight and cool ocean waves"
+          ],
+          "correctAnswers": [
+            "Because of very dry weather and strong summer winds"
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Überlege, welche beiden sommerlichen Wetterbedingungen Feuer besonders schnell ausbreiten lassen.",
+          "sampleSolution": "Because of very dry weather and strong summer winds"
+        },
+        {
+          "id": "jcn-13",
+          "prompt": "Wortsuchrätsel-Check! Ergänze das kurze englische Wort mit drei Buchstaben für 'Nebel': 'The pictures of Golden Gate Bridge in the ... are famous around the world.'",
+          "interactionType": "input",
+          "placeholder": "Kurzes englisches Nomen eintragen...",
+          "correctAnswers": [
+            "fog",
+            "the fog"
+          ],
+          "hint": "Das dreibuchstabige Wetterwort reimt sich im Englischen auf 'dog' und 'frog'.",
+          "sampleSolution": "fog"
+        },
+        {
+          "id": "jcn-14",
+          "prompt": "Bringe die Satzbausteine über die langen, hellen Sommertage in Kalifornien in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "in the summer",
+            "of daylight",
+            "there are",
+            "14 to 15 hours"
+          ],
+          "correctAnswers": [
+            "There are 14 to 15 hours of daylight in the summer.",
+            "In the summer, there are 14 to 15 hours of daylight.",
+            "In the summer there are 14 to 15 hours of daylight."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Nutze die einleitende Wendung für 'Es gibt', gefolgt von der Stundenzahl, dem Licht und der Jahreszeit.",
+          "sampleSolution": "There are 14 to 15 hours of daylight in the summer."
+        }
+      ]
+    },
+    {
+      "id": "englisch-speaking-going-to-the-west",
+      "topicSlug": "speaking-going-to-the-west",
+      "date": "07.01.2026",
+      "title": "Speaking Lab: Describing the American West & Explaining Words",
+      "subject": "Englisch",
+      "topic": "Oral Fluency: Going to the West",
+      "dateBadge": "Speaking & Paraphrasing",
+      "description": "Flüssig auf Englisch über Klima, Natur und Kultur im amerikanischen Westen sprechen: Fachwörter souverän umschreiben, Regionen vergleichen und überzeugende 3-Satz-Wortmeldungen frei formulieren.",
+      "type": "input",
+      "readingText": {
+        "title": "Speaking Booster – Describing Places, Climate & Explaining Words",
+        "content": "Mit diesen vier Bausteinen meldest du dich im Unterricht sicher und flüssig zum Thema 'Going to the West':\n\n1. BEGRIFFE AUF ENGLISCH UMSCHREIBEN (Paraphrasing):\n   - \"It's a piece of land with water on almost all its sides.\" (peninsula)\n   - \"It's a very deep, narrow valley with steep rocky sides.\" (canyon)\n   - \"It's a young, newly founded company, often in tech or IT.\" (start-up)\n   - \"It's a huge lake where cities store fresh water.\" (reservoir)\n\n2. REGIONEN & KLIMA BESCHREIBEN (Describing places & weather):\n   - \"San Francisco is located on a peninsula in California.\"\n   - \"California is famous for its sweet grapes, beaches and Silicon Valley.\"\n   - \"Wildfires often happen because of dry weather and strong winds.\"\n\n3. VERGLEICHEN & REAGIEREN (Comparing & reacting):\n   - \"Most other countries use degrees Celsius, while people in the USA use degrees Fahrenheit.\"\n   - \"Wow, that's really impressive! I'd love to see ... one day.\"\n   - \"In addition, you can visit ...\"\n\n4. 3-SATZ-REGEL FÜR WORTMELDUNGEN (Point – Reason – Example):\n   - Satz 1 (Point): Klare Meinung oder Wunschziel nennen (\"I would really like to visit ...\")\n   - Satz 2 (Reason): Kurze Begründung (\"One reason why ... is so interesting is ...\")\n   - Satz 3 (Example): Konkretes Beispiel (\"For example, you can ...\")",
+        "source": "Speaking Guide: Going to the West & Paraphrasing"
+      },
+      "inputQuestions": [
+        {
+          "id": "jsw-01",
+          "prompt": "Du möchtest im Unterricht das Wort 'peninsula' auf Englisch umschreiben, ohne Deutsch zu benutzen. Welche Erklärung hilft deiner Klasse am besten?",
+          "interactionType": "choice",
+          "options": [
+            "It's a very dry place with almost no rain and hot sand.",
+            "It's a piece of land with water on almost all its sides.",
+            "It's a brand-new company that builds online video games.",
+            "It's a large mountain where hot lava comes out on top."
+          ],
+          "correctAnswers": [
+            "It's a piece of land with water on almost all its sides."
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Überlege, was eine Halbinsel geografisch von einer normalen Insel oder einer Wüste unterscheidet.",
+          "sampleSolution": "It's a piece of land with water on almost all its sides."
+        },
+        {
+          "id": "jsw-02",
+          "prompt": "Ergänze den praktischen Satzbaustein, um die Lage einer Stadt zu beschreiben: 'San Francisco is ... on a peninsula in California.' Welches englische Wort für 'gelegen' (von 'locate') fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Verb im Passiv eintragen...",
+          "correctAnswers": [
+            "located",
+            "situated"
+          ],
+          "hint": "Setze das englische Verb 'to locate' in die dritte Verbform mit der Endung -ed.",
+          "sampleSolution": "located"
+        },
+        {
+          "id": "jsw-03",
+          "prompt": "Bringe die Satzbausteine für einen flüssigen Vergleich der beiden Temperaturskalen im Unterricht in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "use degrees celsius",
+            "while people in the usa",
+            "most other countries",
+            "use degrees fahrenheit"
+          ],
+          "correctAnswers": [
+            "Most other countries use degrees Celsius while people in the USA use degrees Fahrenheit.",
+            "Most other countries use degrees Celsius, while people in the USA use degrees Fahrenheit.",
+            "While people in the USA use degrees Fahrenheit, most other countries use degrees Celsius.",
+            "While people in the USA use degrees Fahrenheit most other countries use degrees Celsius."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Verbinde jeweils die richtige Region mit ihrer passenden Temperaturskala und verknüpfe beide Hälften mit 'while'.",
+          "sampleSolution": "Most other countries use degrees Celsius, while people in the USA use degrees Fahrenheit."
+        },
+        {
+          "id": "jsw-04",
+          "prompt": "Klicke im Satz auf die beiden Wörter, mit denen du auf Englisch einen Grund direkt vor einem Nomen angibst:",
+          "interactionType": "word_select",
+          "words": [
+            "In",
+            "California,",
+            "wildfires",
+            "often",
+            "start",
+            "because",
+            "of",
+            "dry",
+            "weather",
+            "and",
+            "strong",
+            "winds."
+          ],
+          "correctAnswers": [
+            "because of"
+          ],
+          "placeholder": "Klicke auf die passenden Wörter...",
+          "hint": "Suche die zweigliedrige Wendung für 'wegen' direkt vor 'dry weather'.",
+          "sampleSolution": "because of"
+        },
+        {
+          "id": "jsw-05",
+          "prompt": "Wie erklärst du das Wort 'canyon' im Englischunterricht am anschaulichsten, ohne das deutsche Wort zu nennen?",
+          "interactionType": "choice",
+          "options": [
+            "It's a huge lake where cities store clean drinking water.",
+            "It's a thick grey cloud that hangs low over bridges.",
+            "It's a small green fruit that grows on sunny vines.",
+            "It's a very deep, narrow valley with steep rocky sides."
+          ],
+          "correctAnswers": [
+            "It's a very deep, narrow valley with steep rocky sides."
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Achte auf die Beschreibung einer tiefen, engen Landschaftsform mit steilen Felswänden.",
+          "sampleSolution": "It's a very deep, narrow valley with steep rocky sides."
+        },
+        {
+          "id": "jsw-06",
+          "prompt": "Ergänze den häufigen Redemittel-Baustein für Länderbeschreibungen: 'California is ... for its sweet grapes and Silicon Valley.' Welches englische Adjektiv für 'berühmt' fehlt?",
+          "interactionType": "input",
+          "placeholder": "Englisches Adjektiv eintragen...",
+          "correctAnswers": [
+            "famous",
+            "well-known",
+            "well known",
+            "known"
+          ],
+          "hint": "Dieses sechsbuchstabige Adjektiv steht im Englischen fast immer zusammen mit der Präposition 'for'.",
+          "sampleSolution": "famous"
+        },
+        {
+          "id": "jsw-07",
+          "prompt": "Dein Gesprächspartner erzählt erstaunt: 'Did you know that Hawaiian volcanoes can get over 1,000°F hot?' Welche natürliche Reaktion führt das Gespräch sinnvoll weiter?",
+          "interactionType": "choice",
+          "options": [
+            "Wow, that's really impressive! I'd love to see Hawaii one day.",
+            "Wait, that's very cold! Water always freezes inside a volcano.",
+            "Sorry, that's a pear! My mom grows volcanoes in our garden.",
+            "Actually, that's sunrise! Every café opens at 1,000°F daily."
+          ],
+          "correctAnswers": [
+            "Wow, that's really impressive! I'd love to see Hawaii one day."
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Wähle die begeisterte Antwort, die sachlich passt und direkt an das Thema Hawaii anknüpft.",
+          "sampleSolution": "Wow, that's really impressive! I'd love to see Hawaii one day."
+        },
+        {
+          "id": "jsw-08",
+          "prompt": "Bringe die Satzbausteine für eine starke Begründung in einer Wortmeldung über Kalifornien in die richtige Reihenfolge.",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "is so interesting",
+            "why california",
+            "is its mix",
+            "one reason",
+            "of nature and cities"
+          ],
+          "correctAnswers": [
+            "One reason why California is so interesting is its mix of nature and cities."
+          ],
+          "placeholder": "Ordne die Satzbausteine...",
+          "hint": "Beginne mit der Begründungsformel 'One reason', ergänze den 'why'-Teil über Kalifornien und schließe mit 'is its mix ...' ab.",
+          "sampleSolution": "One reason why California is so interesting is its mix of nature and cities."
+        },
+        {
+          "id": "jsw-09",
+          "prompt": "Klicke auf die beiden Wörter im Satz, mit denen du einen zusätzlichen Punkt ('Außerdem') in deiner Wortmeldung einleitest:",
+          "interactionType": "word_select",
+          "words": [
+            "California",
+            "has",
+            "spectacular",
+            "sunsets.",
+            "In",
+            "addition,",
+            "you",
+            "can",
+            "visit",
+            "famous",
+            "IT",
+            "companies."
+          ],
+          "correctAnswers": [
+            "In addition,",
+            "In addition"
+          ],
+          "placeholder": "Klicke auf die passenden Wörter...",
+          "hint": "Suche den zweigliedrigen Übergang direkt am Anfang des zweiten Satzes.",
+          "sampleSolution": "In addition"
+        },
+        {
+          "id": "jsw-10",
+          "prompt": "Welche englische Paraphrase erklärt das Wort 'start-up' für deine Mitschülerinnen und Mitschüler am klarsten?",
+          "interactionType": "choice",
+          "options": [
+            "It's a scientist who invents a new temperature scale.",
+            "It's an early morning hour when cafés open their doors.",
+            "It's a young, newly founded company, often in tech or IT.",
+            "It's a warm coastal beach with bright evening colors."
+          ],
+          "correctAnswers": [
+            "It's a young, newly founded company, often in tech or IT."
+          ],
+          "placeholder": "Passende Option auswählen...",
+          "hint": "Suche die Erklärung, die ein neu gegründetes Unternehmen in der IT-Branche beschreibt.",
+          "sampleSolution": "It's a young, newly founded company, often in tech or IT."
+        },
+        {
+          "id": "jsw-11",
+          "prompt": "Speaking Challenge 1 – Visiting the American West (3-Satz-Regel):\nStell dir vor, deine Lehrkraft fragt im Unterricht: 'Which place in the American West would you like to visit – Hawaii, Arizona, or California – and why?'\n\nSprich deine Antwort zuerst dreimal laut auf Englisch aus:\n1. Aussage (Point): 'I would really like to visit ...'\n2. Begründung (Reason): 'One reason why it is so interesting is that ...'\n3. Beispiel (Example): 'For example, you can see / visit ...'\n\nNotiere deine gesprochenen Sätze danach hier:",
+          "interactionType": "input",
+          "isOpenEnded": true,
+          "placeholder": "Zuerst laut auf Englisch sprechen! Danach deine drei Sätze hier notieren...",
+          "hint": "Nutze neue Wörter wie 'Hawaiian volcanoes', 'Arizona desert', 'multicultural', 'canyon', 'peninsula', 'sunsets', 'fog' oder 'leading start-ups'.",
+          "sampleSolution": "I would really like to visit California one day. One reason why it is so interesting is its great mix of nature, warm weather, and multicultural cities. For example, you can watch spectacular sunsets at the beaches and see the Golden Gate Bridge in the fog on San Francisco's peninsula."
+        },
+        {
+          "id": "jsw-12",
+          "prompt": "Speaking Challenge 2 – Explain Two Nature Words Without German (Paraphrasieren):\nStell dir vor, ein Austauschschüler kennt die beiden Wörter 'reservoir' und 'wildfire' noch nicht. Erkläre beide Begriffe klar auf Englisch, ohne ein deutsches Wort zu benutzen.\n\nSprich beide Erklärungen zuerst laut und flüssig (mindestens 2 Sätze pro Begriff):\n1. Was ist es? ('It's a huge lake ... / It's a dangerous fire ...')\n2. Warum ist es wichtig oder wann passiert es? ('Cities use it to ... / It often happens because of ...')\n\nSchreibe deine gesprochenen Umschreibungen anschließend hier auf:",
+          "interactionType": "input",
+          "isOpenEnded": true,
+          "placeholder": "Laut und deutlich sprechen! Danach deine Erklärungen hier eintragen...",
+          "hint": "Nutze Satzbausteine wie 'store fresh water', 'in California', 'because of dry weather and strong winds' und 'in the summer'.",
+          "sampleSolution": "A reservoir is a very large lake where people store fresh water. For example, Shasta Reservoir is California's largest water reservoir. A wildfire is a big, dangerous fire in nature or in a forest. In California, wildfires often happen in the summer because of dry weather and strong winds."
+        }
+      ]
+    }
+  ]
+}

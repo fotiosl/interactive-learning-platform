@@ -1,0 +1,14 @@
+{
+  "slug": "englisch-grammatik-reading",
+  "name": "Englisch: Reading Comprehension, Tenses & Questions",
+  "grade": "Mittelstufe • Textverstehen & Grammatik",
+  "schoolType": "Leseverstehen & Grammatik",
+  "subject": "Englisch",
+  "avatarLetter": "R",
+  "notesForTeacher": "Didaktischer Schwerpunkt: Reading Comprehension (Scanning, Tabellendetails, ganze Antwortsätze, Kontextvokabeln), Subject & Object Questions (Present & Past, mit/ohne Präpositionen), Zeitenvergleich (Simple Present, Simple Past, Present Progressive, going-to future) sowie Komparativ.",
+  "units": [
+    "unit-01-01-2026.json",
+    "unit-02-01-2026.json",
+    "unit-03-01-2026.json"
+  ]
+}

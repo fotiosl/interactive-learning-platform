@@ -1,0 +1,764 @@
+{
+  "id": "mathematik-modul-3",
+  "date": "03.01.2026",
+  "title": "Modul 3: Pythagoras-Vertiefung (3D, Umkehraufgaben), Brüche & Klapustri-Meisterstufe",
+  "description": "Anspruchsvolle Rechenaufgaben mit Rechenweg und Musterlösung: 3D-Raumdiagonalen, Umkehraufgaben an Trapez und Deltoid, Alltags- und Berufsbeispiele, rationale Zahlen mit Brüchen/Distributivgesetz sowie Klapustri mit Potenzen und Doppelklammern.",
+  "tasks": [
+    {
+      "id": "mathematik-vertiefung-diagnose",
+      "topicSlug": "pythagoras-vertiefung-praxis",
+      "date": "03.01.2026",
+      "title": "Knacknüsse: Leiter rückwärts, 3D-Raumdiagonale & Tunnel",
+      "subject": "Mathematik",
+      "topic": "Geometrie: Fehleranalyse & Transfer",
+      "dateBadge": "Geometrie: Fehleranalyse & Transfer",
+      "description": "Löse Transferaufgaben rund um den Test: saubere Skizzen machen, Fahrzeughöhe abziehen, 3D-Raumdiagonale und Aufgaben im Halbkreistunnel rückwärts rechnen.",
+      "type": "rechnung",
+      "hideSampleSolution": false,
+      "inputQuestions": [
+        {
+          "id": "m3-diag-01",
+          "prompt": "Drehleiter rückwärts: Eine 17 m lange Leiter ist auf dem Feuerwehrwagen in 2,2 m Höhe festgemacht und erreicht einen Balkon in 10,2 m Höhe über dem Boden. Wie weit darf das Auto höchstens von der Wand wegstehen (Abstand b)?",
+          "interactionType": "rechnung",
+          "placeholder": "Wandabstand mit Einheit eingeben...",
+          "correctAnswers": [
+            "15 m",
+            "15m",
+            "15",
+            "b = 15 m",
+            "b = 15m",
+            "b = 15"
+          ],
+          "hint": "Zeichne Wand, Auto und Leiter: Die Leiter fängt erst oben auf dem Auto an, also ist die senkrechte Kathete die Balkonhöhe minus die Autohöhe. Weil die schräge Leiter die lange Hypotenuse ist, ziehst du das Höhenquadrat vom Leiterquadrat ab und ziehst zuletzt die Wurzel.",
+          "sampleSolution": "Gegeben: Balkonhöhe H = 10,2 m, Autohöhe h_auto = 2,2 m, Leiterlänge c = 17 m.\n1. Senkrechte Kathete: h = 10,2 m - 2,2 m = 8 m.\n2. Waagrechte Kathete: b = sqrt(c^2 - h^2) = sqrt(17^2 - 8^2) = sqrt(289 - 64) = sqrt(225) = 15 m.\nDas Auto darf höchstens 15 m von der Wand wegstehen."
+        },
+        {
+          "id": "m3-diag-02",
+          "prompt": "Welche Angaben müssen in der Skizze zu einer Leiteraufgabe unbedingt stehen, damit niemand Punkte abzieht?",
+          "interactionType": "choice",
+          "options": [
+            "Die Angabe aller Gesamthöhen sowie eine realistische Farbgebung des Gebäudes",
+            "Das Eintragen des rechten Winkels sowie die Trennung von Montagehöhe und Kathete",
+            "Das Einzeichnen der exakten Dachneigung sowie der Stockwerkanzahl im Grundriss",
+            "Die maßstäbliche Konstruktion mit Zirkel sowie das Ausmessen der Hypotenuse"
+          ],
+          "correctAnswers": [
+            "Das Eintragen des rechten Winkels sowie die Trennung von Montagehöhe und Kathete"
+          ],
+          "placeholder": "Passende Begründung wählen...",
+          "hint": "Frag dich, was man direkt auf den ersten Blick erkennen muss: Wo steckt der rechte Winkel, und warum wird nicht die volle Gebäudehöhe ab Boden gerechnet?",
+          "sampleSolution": "Das Eintragen des rechten Winkels sowie die Trennung von Montagehöhe und Kathete"
+        },
+        {
+          "id": "m3-diag-03",
+          "prompt": "Raumdiagonale (3D): Ein rechteckiger Raum ist 12 m lang, 4 m breit und 3 m hoch. Ein Seil wird gerade von einer Ecke vorne unten bis zur Ecke schräg gegenüber hinten oben gespannt. Wie lang ist das Seil d?",
+          "interactionType": "rechnung",
+          "placeholder": "Raumdiagonale mit Einheit eingeben...",
+          "correctAnswers": [
+            "13 m",
+            "13m",
+            "13",
+            "d = 13 m",
+            "d = 13m",
+            "d = 13"
+          ],
+          "hint": "Geh in zwei Dreiecken durch den Raum: Zuerst bildest du auf dem Boden aus Länge² + Breite² das Quadrat der Bodendiagonale. Diese Bodenstrecke steht im 90°-Winkel zur Raumhöhe – darum addierst du am Schluss einfach alle drei Kantenquadrate unter einer großen Wurzel.",
+          "sampleSolution": "Gegeben: Länge a = 12 m, Breite b = 4 m, Höhe h = 3 m.\n1. Bodendiagonale (Quadrat): d_Boden^2 = 12^2 + 4^2 = 144 + 16 = 160.\n2. Raumdiagonale: d = sqrt(d_Boden^2 + h^2) = sqrt(160 + 3^2) = sqrt(169) = 13 m.\nDas Spannseil ist genau 13 m lang."
+        },
+        {
+          "id": "m3-diag-04",
+          "prompt": "3D-Zielwurf: Ein Spieler wirft 9 m vor der Mitte eines 4,8 m breiten Tors aus 2,1 m Höhe direkt ins linke untere Toreck (Höhe 0 m). Wie lang ist die Flugstrecke s (auf 2 Kommastellen runden)?",
+          "interactionType": "rechnung",
+          "placeholder": "Auf 2 Kommastellen runden...",
+          "correctAnswers": [
+            "9,55 m",
+            "9.55 m",
+            "9,55m",
+            "9.55m",
+            "9,55",
+            "9.55",
+            "s = 9,55 m",
+            "s = 9.55 m",
+            "s = 9,55",
+            "s = 9.55"
+          ],
+          "hint": "Schreib alle drei Richtungen heraus, die senkrecht aufeinander stehen: den Abstand zum Tor, den halben Weg zur Seite (halbe Torbreite!) und die Wurfhöhe. Genau wie bei der Raumdiagonale im Quader kommen alle drei Werte quadriert zusammen unter eine Wurzel.",
+          "sampleSolution": "Gegeben: Tiefenabstand x = 9 m, seitlicher Versatz y = 4,8 m / 2 = 2,4 m, Höhenunterschied z = 2,1 m.\n1. Alle drei zueinander senkrechten Komponenten quadrieren und addieren:\ns = sqrt(9^2 + 2,4^2 + 2,1^2) = sqrt(81 + 5,76 + 4,41) = sqrt(91,17).\n2. Wurzel ziehen: s = 9,5482... ≈ 9,55 m."
+        },
+        {
+          "id": "m3-diag-05",
+          "prompt": "Warum stehen bei der Raumdiagonale d eines Quaders (Kanten a, b und h) genau drei Quadrate unter der Wurzel?",
+          "interactionType": "choice",
+          "options": [
+            "Weil ein Quader immer drei parallele Kantenpaare in jede Raumrichtung besitzt",
+            "Weil man den Flächeninhalt der Grundfläche zusätzlich zur Höhe addieren muss",
+            "Weil die Raumdiagonale auf der Bodendiagonale aus a und b als Kathete aufbaut",
+            "Weil man jede Seitenfläche zweimal quadrieren und durch drei teilen muss"
+          ],
+          "correctAnswers": [
+            "Weil die Raumdiagonale auf der Bodendiagonale aus a und b als Kathete aufbaut"
+          ],
+          "placeholder": "Begründung auswählen...",
+          "hint": "Schau dir beide Dreiecke hintereinander an: Im ersten Dreieck berechnest du die Diagonale auf dem Boden über a² + b². Im zweiten Dreieck nutzt du diese Bodendiagonale zusammen mit h – so stehen am Ende alle drei Quadrate unter einer Wurzel.",
+          "sampleSolution": "Weil die Raumdiagonale auf der Bodendiagonale aus a und b als Kathete aufbaut"
+        },
+        {
+          "id": "m3-diag-06",
+          "prompt": "Halbkreistunnel (LKW): Eine halbkreisförmige Unterführung ist am Boden 10 m breit (Durchmesser). Ein mittig fahrender LKW ist 3,6 m breit. Wie hoch darf der LKW an seiner äußeren Dachkante höchstens sein (auf 2 Kommastellen runden)?",
+          "interactionType": "rechnung",
+          "placeholder": "Auf 2 Kommastellen runden...",
+          "correctAnswers": [
+            "4,66 m",
+            "4.66 m",
+            "4,66m",
+            "4.66m",
+            "4,66",
+            "4.66",
+            "h = 4,66 m",
+            "h = 4.66 m",
+            "h = 4,66",
+            "h = 4.66"
+          ],
+          "hint": "Zeichne den Halbkreis mit dem LKW genau in der Mitte: Seine Dachkante liegt um die halbe LKW-Breite neben der Tunnelmitte. Vom Boden-Mittelpunkt bis genau dorthin am Bogen misst die schräge Strecke immer den Radius (Hypotenuse) – also Radiusquadrat minus halbe Breite hoch 2, dann Wurzel ziehen.",
+          "sampleSolution": "Gegeben: Tunneldurchmesser = 10 m => Radius r = 5 m.\nDa der LKW mittig fährt, liegt seine Außenkante bei x = 3,6 m / 2 = 1,8 m.\nIm rechtwinkligen Dreieck (r Hypotenuse, x und h Katheten):\nh = sqrt(r^2 - x^2) = sqrt(5^2 - 1,8^2) = sqrt(25 - 3,24) = sqrt(21,76) = 4,6647... ≈ 4,66 m."
+        },
+        {
+          "id": "m3-diag-07",
+          "prompt": "Halbkreistunnel (rückwärts): Ein halbkreisförmiger Tunnel hat 13 m Durchmesser. Ein Wohnmobil ist 2,5 m hoch und fährt genau mittig durch. Wie breit dürfte ein 2,5 m hohes Fahrzeug hier höchstens sein?",
+          "interactionType": "rechnung",
+          "placeholder": "Gesamtbreite mit Einheit eingeben...",
+          "correctAnswers": [
+            "12 m",
+            "12m",
+            "12",
+            "b = 12 m",
+            "b = 12m",
+            "b = 12"
+          ],
+          "hint": "Der Radius ist die halbe Tunnelbreite und bildet wieder die schräge Hypotenuse vom Mittelpunkt bis zur Decke. Über Radius und Fahrzeughöhe rechnest du zuerst die halbe Breite nach einer Seite aus – vergiss nicht, am Schluss für links + rechts zu verdoppeln!",
+          "sampleSolution": "Gegeben: Durchmesser = 13 m => Radius r = 6,5 m, Höhe h = 2,5 m.\n1. Halbe Breite zur Seitenachse: x = sqrt(r^2 - h^2) = sqrt(6,5^2 - 2,5^2) = sqrt(42,25 - 6,25) = sqrt(36) = 6 m.\n2. Gesamte Fahrzeugbreite (links + rechts): b = 2 * 6 m = 12 m."
+        },
+        {
+          "id": "m3-diag-08",
+          "prompt": "Bringe die wichtigste Grundidee für den Halbkreistunnel in die richtige Reihenfolge:",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "hypotenuse",
+            "bildet",
+            "der",
+            "zum",
+            "stets",
+            "mittelpunkt",
+            "bogen",
+            "radius",
+            "vom",
+            "die"
+          ],
+          "correctAnswers": [
+            "der radius vom mittelpunkt zum bogen bildet stets die hypotenuse",
+            "stets bildet der radius vom mittelpunkt zum bogen die hypotenuse"
+          ],
+          "hint": "Bei jedem Kreis hat jeder Punkt auf dem Bogen genau denselben Abstand zur Mitte – welche Seite im Stützdreieck ist das also?",
+          "sampleSolution": "der radius vom mittelpunkt zum bogen bildet stets die hypotenuse"
+        }
+      ]
+    },
+    {
+      "id": "mathematik-vertiefung-figuren",
+      "topicSlug": "pythagoras-dreiecke-vierecke-vertiefung",
+      "date": "03.01.2026",
+      "title": "Knifflige Figuren: Umkehraufgaben, rechtwinkliges Trapez & Deltoid",
+      "subject": "Mathematik",
+      "topic": "Geometrie: Ebene Figuren & Flächeninhalt",
+      "dateBadge": "Geometrie: Ebene Figuren & Flächeninhalt",
+      "description": "Löse mehrstufige Aufgaben mit Pythagoras: rechtwinkliges Trapez, Raute rückwärts, Deltoid, Parallelogramm-Diagonale und Dreieck-Umkehrungen.",
+      "type": "rechnung",
+      "hideSampleSolution": false,
+      "inputQuestions": [
+        {
+          "id": "m3-fig-01",
+          "prompt": "Rechtwinkliges Trapez: Die parallelen Seiten sind a = 19 cm und c = 11 cm. Die senkrechte Seite (Höhe) misst h = 6 cm. Berechne den gesamten Umfang U.",
+          "interactionType": "rechnung",
+          "placeholder": "Umfang mit Einheit eingeben...",
+          "correctAnswers": [
+            "46 cm",
+            "46cm",
+            "46",
+            "U = 46 cm",
+            "U = 46cm",
+            "U = 46",
+            "u = 46 cm",
+            "u = 46"
+          ],
+          "hint": "Zeichne ein rechtwinkliges Trapez: Eine Seite steht schon gerade im 90°-Winkel, die andere fällt schräg ab. Deshalb landet der ganze Längenunterschied (a minus c) als Basis auf einem einzigen Dreieck an der schrägen Seite. Berechne damit die schräge Kante und addiere dann alle vier Seiten.",
+          "sampleSolution": "Gegeben: a = 19 cm, c = 11 cm, d = h = 6 cm.\n1. Basisabschnitt an der schrägen Seite: x = a - c = 19 - 11 = 8 cm.\n2. Schräge Seite b (Hypotenuse): b = sqrt(x^2 + h^2) = sqrt(8^2 + 6^2) = sqrt(64 + 36) = sqrt(100) = 10 cm.\n3. Gesamtumfang: U = a + b + c + d = 19 + 10 + 11 + 6 = 46 cm."
+        },
+        {
+          "id": "m3-fig-02",
+          "prompt": "Gleichschenkliges Dreieck (rückwärts): Der Umfang ist U = 50 cm, die Basis ist c = 16 cm. Berechne den Flächeninhalt A.",
+          "interactionType": "rechnung",
+          "placeholder": "Flächeninhalt mit Einheit eingeben...",
+          "correctAnswers": [
+            "120 cm²",
+            "120 cm^2",
+            "120 cm2",
+            "120cm²",
+            "120",
+            "A = 120 cm²",
+            "A = 120 cm^2",
+            "A = 120 cm2",
+            "A = 120"
+          ],
+          "hint": "Arbeite dich Schritt für Schritt vor: Zieh die Basis vom Umfang ab und teile durch 2, so hast du einen Schenkel. Mit Schenkel und halber Basis holst du über Pythagoras die Höhe – und damit über Grundseite mal Höhe durch 2 die Fläche.",
+          "sampleSolution": "Gegeben: U = 50 cm, Basis c = 16 cm.\n1. Schenkellänge a: 2a = 50 - 16 = 34 cm => a = 17 cm.\n2. Halbe Basis: c/2 = 8 cm.\n3. Basishöhe hc: hc = sqrt(17^2 - 8^2) = sqrt(289 - 64) = sqrt(225) = 15 cm.\n4. Flächeninhalt: A = (c * hc) / 2 = (16 * 15) / 2 = 120 cm²."
+        },
+        {
+          "id": "m3-fig-03",
+          "prompt": "Worin unterscheidet sich das Stück x beim Pythagoras zwischen einem rechtwinkligen Trapez und einem gleichschenkligen Trapez (mit a > c)?",
+          "interactionType": "choice",
+          "options": [
+            "Beim rechtwinkligen Trapez halbiert man die Differenz (a - c) für beide Seiten",
+            "Beim rechtwinkligen Trapez nutzt man statt x die volle Länge der kürzeren Seite c",
+            "Beim gleichschenkligen Trapez fällt der gesamte Überstand nur auf ein einzelnes Dreieck",
+            "Beim rechtwinkligen Trapez entfällt der gesamte Unterschied (a - c) auf ein Dreieck"
+          ],
+          "correctAnswers": [
+            "Beim rechtwinkligen Trapez entfällt der gesamte Unterschied (a - c) auf ein Dreieck"
+          ],
+          "placeholder": "Unterschied wählen...",
+          "hint": "Vergleiche beide Skizzen: Wo gibt es rechts UND links ein überstehendes Dreieck (durch 2 teilen), und wo fällt der ganze Überstand nur auf eine einzige Seite?",
+          "sampleSolution": "Beim rechtwinkligen Trapez entfällt der gesamte Unterschied (a - c) auf ein Dreieck"
+        },
+        {
+          "id": "m3-fig-04",
+          "prompt": "Raute (rückwärts): Eine Raute hat den Umfang U = 60 cm und die Diagonale e = 18 cm. Berechne den Flächeninhalt A.",
+          "interactionType": "rechnung",
+          "placeholder": "Flächeninhalt mit Einheit eingeben...",
+          "correctAnswers": [
+            "216 cm²",
+            "216 cm^2",
+            "216 cm2",
+            "216cm²",
+            "216",
+            "A = 216 cm²",
+            "A = 216 cm^2",
+            "A = 216 cm2",
+            "A = 216"
+          ],
+          "hint": "Geh in drei kleinen Schritten vor: Zuerst Umfang durch 4 teilen gibt die Seite a. Mit a (Hypotenuse) und halber Diagonale e/2 findest du im Vierteldreieck zuerst f/2 und dann die ganze Diagonale f. Zum Schluss rechnest du wie beim Deltoid (e mal f) durch 2.",
+          "sampleSolution": "Gegeben: U = 60 cm, e = 18 cm.\n1. Seitenlänge: a = 60 / 4 = 15 cm.\n2. Halbe Diagonale: e/2 = 9 cm.\n3. Halbe zweite Diagonale: f/2 = sqrt(a^2 - (e/2)^2) = sqrt(15^2 - 9^2) = sqrt(225 - 81) = sqrt(144) = 12 cm => f = 24 cm.\n4. Flächeninhalt: A = (e * f) / 2 = (18 * 24) / 2 = 216 cm²."
+        },
+        {
+          "id": "m3-fig-05",
+          "prompt": "Deltoid (Fläche berechnen): Ein Deltoid hat die Seiten a = 13 cm und b = 20 cm sowie die Querdiagonale f = 24 cm. Berechne den gesamten Flächeninhalt A.",
+          "interactionType": "rechnung",
+          "placeholder": "Flächeninhalt mit Einheit eingeben...",
+          "correctAnswers": [
+            "252 cm²",
+            "252 cm^2",
+            "252 cm2",
+            "252cm²",
+            "252",
+            "A = 252 cm²",
+            "A = 252 cm^2",
+            "A = 252 cm2",
+            "A = 252"
+          ],
+          "hint": "Die lange Diagonale halbiert f genau im rechten Winkel: Oben rechnest du mit Seite a und f/2 das obere Stück e₁ aus, unten mit Seite b und f/2 das untere Stück e₂. Zähle e₁ + e₂ zur vollen Diagonale e zusammen und nimm (e mal f) durch 2.",
+          "sampleSolution": "Gegeben: a = 13 cm, b = 20 cm, f = 24 cm => f/2 = 12 cm.\n1. Oberer Teilabschnitt: e1 = sqrt(13^2 - 12^2) = sqrt(169 - 144) = sqrt(25) = 5 cm.\n2. Unterer Teilabschnitt: e2 = sqrt(20^2 - 12^2) = sqrt(400 - 144) = sqrt(256) = 16 cm.\n3. Hauptdiagonale: e = e1 + e2 = 5 + 16 = 21 cm.\n4. Flächeninhalt: A = (e * f) / 2 = (21 * 24) / 2 = 252 cm²."
+        },
+        {
+          "id": "m3-fig-06",
+          "prompt": "Gleichseitiges Dreieck (rückwärts): Ein gleichseitiges Dreieck hat die Höhe h = 9 cm. Berechne seine Seitenlänge a (auf 2 Kommastellen runden).",
+          "interactionType": "rechnung",
+          "placeholder": "Auf 2 Kommastellen runden...",
+          "correctAnswers": [
+            "10,39 cm",
+            "10.39 cm",
+            "10,39cm",
+            "10.39cm",
+            "10,39",
+            "10.39",
+            "a = 10,39 cm",
+            "a = 10.39 cm",
+            "a = 10,39",
+            "a = 10.39"
+          ],
+          "hint": "Skizziere ein halbes gleichseitiges Dreieck: a ist die Hypotenuse, a/2 und h sind die Katheten. Ziehst du (a/2)² (ein Viertel von a²) vom vollen a² ab, bleiben drei Viertel von a² für das Quadrat von h übrig. Multipliziere h² also mit 4, teile durch 3 und zieh am Ende die Wurzel.",
+          "sampleSolution": "Gegeben: h = 9 cm.\n1. Pythagoras im halben gleichseitigen Dreieck:\na^2 - (a/2)^2 = h^2 => a^2 - (1/4)a^2 = h^2 => (3/4)a^2 = 81.\n2. Nach a^2 umstellen: a^2 = 81 * 4 / 3 = 108.\n3. Wurzel ziehen: a = sqrt(108) = 10,3923... ≈ 10,39 cm."
+        },
+        {
+          "id": "m3-fig-07",
+          "prompt": "Parallelogramm-Diagonale: In einem Parallelogramm (spitzer Winkel links unten) sind a = 21 cm und b = 13 cm. Die Höhe vom oberen Eck schneidet außen ein Stück x = 5 cm ab. Wie lang ist die kürzere Diagonale f?",
+          "interactionType": "rechnung",
+          "placeholder": "Diagonale mit Einheit eingeben...",
+          "correctAnswers": [
+            "20 cm",
+            "20cm",
+            "20",
+            "f = 20 cm",
+            "f = 20cm",
+            "f = 20"
+          ],
+          "hint": "Mach eine Skizze: Links draußen rechnest du aus x und der schrägen Seite b zuerst die Höhe h aus. Die kürzere Diagonale f läuft schräg vom oberen linken zum unteren rechten Eck – ihr waagrechter Abstand beträgt genau (a minus x). Mit diesem Rest und h findest du f über Pythagoras.",
+          "sampleSolution": "Gegeben: a = 21 cm, b = 13 cm, x = 5 cm.\n1. Höhe h berechnen: h = sqrt(b^2 - x^2) = sqrt(13^2 - 5^2) = sqrt(169 - 25) = sqrt(144) = 12 cm.\n2. Waagrechte Kathete für die kürzere Diagonale f: (a - x) = 21 - 5 = 16 cm.\n3. Kürzere Diagonale f: f = sqrt(16^2 + 12^2) = sqrt(256 + 144) = sqrt(400) = 20 cm."
+        },
+        {
+          "id": "m3-fig-08",
+          "prompt": "Bringe die Begründung der Flächenformel für Deltoid und Raute in die richtige Reihenfolge:",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "hälfte",
+            "das",
+            "genau",
+            "aus",
+            "des",
+            "deltoid",
+            "füllt",
+            "diagonalenrechtecks",
+            "die"
+          ],
+          "correctAnswers": [
+            "das deltoid füllt genau die hälfte des diagonalenrechtecks aus",
+            "genau die hälfte des diagonalenrechtecks füllt das deltoid aus"
+          ],
+          "hint": "Denk an das Rechteck außen um das Deltoid: Jedes der vier inneren Dreiecke findet genau ein passendes Gegenstück in den Ecken außen.",
+          "sampleSolution": "das deltoid füllt genau die hälfte des diagonalenrechtecks aus"
+        }
+      ]
+    },
+    {
+      "id": "mathematik-vertiefung-alltag",
+      "topicSlug": "alltags-berufsbeispiele-vertiefung",
+      "date": "03.01.2026",
+      "title": "Alltags- & Berufsbeispiele: Dach, Strommast, Grundstück & Steigung",
+      "subject": "Mathematik",
+      "topic": "Sachaufgaben: Pythagoras, Umfang & Fläche",
+      "dateBadge": "Sachaufgaben: Pythagoras, Umfang & Fläche",
+      "description": "Praxisnahe Aufgaben aus Bauen, Vermessung und Alltag, bei denen du Skizze, Pythagoras, Umfang und Fläche geschickt kombinierst.",
+      "type": "rechnung",
+      "hideSampleSolution": false,
+      "inputQuestions": [
+        {
+          "id": "m3-alltag-01",
+          "prompt": "Dachfläche: Ein Haus ist 16 m breit und 12 m lang. Der gleichmäßige Dachstuhl hat in der Mitte eine Firsthöhe von 6 m. Berechne die gesamte Dachfläche A auf beiden Dachseiten zusammen (ohne Dachüberstand).",
+          "interactionType": "rechnung",
+          "placeholder": "Dachfläche mit Einheit eingeben...",
+          "correctAnswers": [
+            "240 m²",
+            "240 m^2",
+            "240 m2",
+            "240m²",
+            "240",
+            "A = 240 m²",
+            "A = 240 m^2",
+            "A = 240 m2",
+            "A = 240"
+          ],
+          "hint": "Schau zuerst von vorne auf das Giebeldreieck: Halbe Hausbreite und Höhe geben über Pythagoras die schräge Sparrenlänge. Klapp dann gedanklich beide Dachseiten auf – das sind zwei Rechtecke aus Hauslänge mal Sparrenlänge!",
+          "sampleSolution": "Gegeben: Gebäudebreite = 16 m => halbe Spannweite = 8 m, Firsthöhe = 6 m, Länge = 12 m.\n1. Sparrenlänge s: s = sqrt(8^2 + 6^2) = sqrt(64 + 36) = sqrt(100) = 10 m.\n2. Zwei rechteckige Dachflächen: A = 2 * (12 m * 10 m) = 240 m²."
+        },
+        {
+          "id": "m3-alltag-02",
+          "prompt": "Strommast: Ein 25 m hoher Mast knickt im Sturm in der Höhe h so ab, dass die Spitze 5 m vom Fuß entfernt auf dem Boden aufkommt. In welcher Höhe h ist er geknickt?",
+          "interactionType": "rechnung",
+          "placeholder": "Knickhöhe mit Einheit eingeben...",
+          "correctAnswers": [
+            "12 m",
+            "12m",
+            "12",
+            "h = 12 m",
+            "h = 12m",
+            "h = 12"
+          ],
+          "hint": "Beide Teile sind zusammen noch genau 25 m lang: Der stehende Teil ist h, das umgeknickte Stück (Hypotenuse) ist also (25 minus h). Setz das mit den 5 m am Boden in den Pythagoras ein und multipliziere die Klammer (25 minus h) mal sich selbst aus – dann fällt h² einfach weg!",
+          "sampleSolution": "Gegeben: Gesamthöhe = 25 m, Bodenabstand = 5 m.\nStehender Teil = h, abgeknickte Hypotenuse = 25 - h.\nAnsatz: h^2 + 5^2 = (25 - h)^2\nh^2 + 25 = 625 - 50h + h^2\n50h = 600 => h = 12 m."
+        },
+        {
+          "id": "m3-alltag-03",
+          "prompt": "Rampe: Ein Steg verbindet ein Podest in 0,7 m Höhe mit einer Terrasse in 2,2 m Höhe. Der waagrechte Abstand dazwischen ist 3,6 m. Wie lang muss der Steg L sein?",
+          "interactionType": "rechnung",
+          "placeholder": "Steglänge mit Einheit eingeben...",
+          "correctAnswers": [
+            "3,9 m",
+            "3.9 m",
+            "3,9m",
+            "3.9m",
+            "3,9",
+            "3.9",
+            "L = 3,9 m",
+            "L = 3.9 m",
+            "L = 3,9",
+            "L = 3.9"
+          ],
+          "hint": "Genau wie bei der Feuerwehrleiter fängt der Steg nicht am Boden an: Zieh zuerst die untere Höhe von der oberen ab, damit du den echten Höhenunterschied hast. Mit diesem Unterschied und dem waagrechten Abstand ergibt Pythagoras die Steglänge.",
+          "sampleSolution": "Gegeben: Podest 1 = 0,7 m, Podest 2 = 2,2 m, waagrechter Abstand = 3,6 m.\n1. Wirksamer Höhenunterschied: dh = 2,2 m - 0,7 m = 1,5 m.\n2. Schräge Länge L: L = sqrt(1,5^2 + 3,6^2) = sqrt(2,25 + 12,96) = sqrt(15,21) = 3,9 m."
+        },
+        {
+          "id": "m3-alltag-04",
+          "prompt": "Grundstückszaun: Ein Grundstück hat die Form eines rechtwinkligen Trapezes mit den parallelen Seiten a = 45 m und c = 25 m und der geraden Seite (Tiefe) h = 48 m. An Seite a bleibt eine 4 m breite Einfahrt offen. Wie viele Meter Zaun braucht man?",
+          "interactionType": "rechnung",
+          "placeholder": "Zaunlänge mit Einheit eingeben...",
+          "correctAnswers": [
+            "166 m",
+            "166m",
+            "166",
+            "Zaun = 166 m",
+            "U = 166 m"
+          ],
+          "hint": "Dir fehlt noch die vierte, schräge Grundstücksseite: Weil links ein 90°-Winkel ist, bildet der gesamte Unterschied (a minus c) rechts mit der Tiefe h genau ein rechtwinkliges Dreieck. Rechne damit die Schrägseite aus, zähle alle vier Seiten zusammen und zieh am Ende die 4 m Einfahrt ab.",
+          "sampleSolution": "Gegeben: a = 45 m, c = 25 m, d = h = 48 m, Einfahrt = 4 m.\n1. Basisüberstand: x = 45 - 25 = 20 m.\n2. Schräge Grenze b: b = sqrt(20^2 + 48^2) = sqrt(400 + 2304) = sqrt(2704) = 52 m.\n3. Gesamtumfang: U = 45 + 52 + 25 + 48 = 170 m.\n4. Zaunlänge ohne Einfahrt: 170 m - 4 m = 166 m."
+        },
+        {
+          "id": "m3-alltag-05",
+          "prompt": "Ein rechteckiger Park ist 40 m lang und 30 m breit. Jemand geht schräg quer über die Wiese statt außen am Rand entlang von Ecke zu Ecke. Wie rechnet man aus, wie viel Weg gespart wird?",
+          "interactionType": "choice",
+          "options": [
+            "Man berechnet zuerst den vollen Umfang und teilt ihn durch die Diagonale",
+            "Man zieht die Diagonale aus Pythagoras von der Summe aus Länge und Breite ab",
+            "Man subtrahiert erst Breite von Länge und quadriert diesen Unterschied",
+            "Man addiert Länge und Breite und halbiert anschließend das Ergebnis"
+          ],
+          "correctAnswers": [
+            "Man zieht die Diagonale aus Pythagoras von der Summe aus Länge und Breite ab"
+          ],
+          "placeholder": "Rechenweg auswählen...",
+          "hint": "Vergleiche beide Wege zwischen den zwei Ecken genau: Wer außen entlang geht, läuft einmal die Länge und einmal die Breite (nicht den ganzen Park-Umfang!). Zieh davon einfach die schräge Abkürzung ab.",
+          "sampleSolution": "Man zieht die Diagonale aus Pythagoras von der Summe aus Länge und Breite ab"
+        },
+        {
+          "id": "m3-alltag-06",
+          "prompt": "Seilbahn: Die Talstation liegt auf 640 m Höhe, die Bergstation auf 1440 m Höhe. Auf der Karte sind sie waagrecht 1,5 km voneinander weg. Berechne die direkte Seillänge L in Kilometern.",
+          "interactionType": "rechnung",
+          "placeholder": "Seillänge in km eingeben...",
+          "correctAnswers": [
+            "1,7 km",
+            "1.7 km",
+            "1,7km",
+            "1.7km",
+            "1,7",
+            "1.7",
+            "L = 1,7 km",
+            "L = 1.7 km",
+            "L = 1,7",
+            "L = 1.7"
+          ],
+          "hint": "Bring zuerst alles auf die gleiche Einheit (Kilometer): Rechne den Höhenunterschied in Metern aus und wandle ihn in km um. Waagrechter Abstand und Höhengewinn stehen im 90°-Winkel – so liefert Pythagoras direkt die Seillänge.",
+          "sampleSolution": "Gegeben: Tal = 640 m, Berg = 1440 m, horizontaler Abstand = 1,5 km.\n1. Höhenunterschied: 1440 m - 640 m = 800 m = 0,8 km.\n2. Direkte Seillänge: L = sqrt(0,8^2 + 1,5^2) = sqrt(0,64 + 2,25) = sqrt(2,89) = 1,7 km."
+        },
+        {
+          "id": "m3-alltag-07",
+          "prompt": "Metallgitter: Ein rautenförmiges Eisengitter hat einen ganzen Außenrahmen (Umfang) von U = 104 dm und eine waagrechte Strebe f = 20 dm. Wie lang muss die senkrechte Strebe e sein?",
+          "interactionType": "rechnung",
+          "placeholder": "Strebenlänge mit Einheit eingeben...",
+          "correctAnswers": [
+            "48 dm",
+            "48dm",
+            "48",
+            "e = 48 dm",
+            "e = 48dm",
+            "e = 48"
+          ],
+          "hint": "Bei einer Raute sind alle vier Außenseiten gleich lang, also ist eine Seite genau ein Viertel vom Umfang (Hypotenuse). Weil sich die beiden Streben in der Mitte im rechten Winkel halbieren, berechnest du mit der Seite und f/2 zuerst die halbe zweite Strebe – am Schluss verdoppeln!",
+          "sampleSolution": "Gegeben: U = 104 dm, f = 20 dm.\n1. Rautenseite: a = 104 / 4 = 26 dm.\n2. Halbe gegebene Strebe: f/2 = 10 dm.\n3. Halbe gesuchte Strebe: e/2 = sqrt(26^2 - 10^2) = sqrt(676 - 100) = sqrt(576) = 24 dm.\n4. Volle Strebenlänge: e = 2 * 24 dm = 48 dm."
+        },
+        {
+          "id": "m3-alltag-08",
+          "prompt": "Kontrolle in einer Zimmerecke: Man misst 2,4 m an einer Wand entlang, 1,8 m an der anderen Wand entlang und 3,1 m schräg zwischen beiden Punkten. Was weißt du jetzt über den Winkel in dieser Ecke?",
+          "interactionType": "choice",
+          "options": [
+            "Der Winkel ist exakt 90°, da die Messwerte innerhalb der Rundungstoleranz liegen",
+            "Der Winkel ist kleiner als 90°, da 2,4² + 1,8² größer als 3,1² ausfällt",
+            "Der Winkel ist größer als 90°, da 3,1² größer ist als die Summe 2,4² + 1,8²",
+            "Der Winkel lässt sich ohne dritte Wandlänge grundsätzlich nicht beurteilen"
+          ],
+          "correctAnswers": [
+            "Der Winkel ist größer als 90°, da 3,1² größer ist als die Summe 2,4² + 1,8²"
+          ],
+          "placeholder": "Winkelaussage auswählen...",
+          "hint": "Rechne zuerst aus, wie lang die Schräge bei genau 90° über Pythagoras sein müsste, und vergleiche mit 3,1 m: Wenn du zwei Wände weiter als 90° auseinanderklappst, wird die Verbindung dazwischen länger oder kürzer?",
+          "sampleSolution": "Der Winkel ist größer als 90°, da 3,1² größer ist als die Summe 2,4² + 1,8²"
+        }
+      ]
+    },
+    {
+      "id": "mathematik-vertiefung-rationale",
+      "topicSlug": "rationale-zahlen-brueche-dezimal",
+      "date": "03.01.2026",
+      "title": "Rationale Zahlen: Brüche, Kommazahlen, Betrag & Distributivgesetz",
+      "subject": "Mathematik",
+      "topic": "Arithmetik: Rationale Zahlen im Vertiefungsniveau",
+      "dateBadge": "Arithmetik: Rationale Zahlen im Vertiefungsniveau",
+      "description": "Rechne mit negativen Brüchen und Kommazahlen, ordne negative Zahlen, teile mit dem Kehrwert, berechne Beträge und hebe Faktoren mit dem Distributivgesetz heraus.",
+      "type": "rechnung",
+      "hideSampleSolution": false,
+      "inputQuestions": [
+        {
+          "id": "m3-rat-01",
+          "prompt": "Berechne: (-1,25) - (-3/4) + (-0,5)",
+          "interactionType": "rechnung",
+          "placeholder": "Ergebnis eingeben...",
+          "correctAnswers": [
+            "-1",
+            "-1,0",
+            "-1.0",
+            "-1/1",
+            "- 1",
+            "- 1,0",
+            "- 1.0"
+          ],
+          "hint": "Bring zuerst alles in dieselbe Form (entweder nur Kommazahlen oder nur Brüche). Löse danach die Klammern auf: Minus minus wird zu Plus, Plus minus bleibt Minus.",
+          "sampleSolution": "Rechnung:\n1. Gemeinsame Dezimalform: -3/4 = -0,75.\n2. Klammern auflösen: -1,25 + 0,75 - 0,5.\n3. Schrittweise rechnen: -0,5 - 0,5 = -1."
+        },
+        {
+          "id": "m3-rat-02",
+          "prompt": "Berechne und kürze vollständig (als Bruch oder Kommazahl): (-5/12) * (-9/10)",
+          "interactionType": "rechnung",
+          "placeholder": "Gekürztes Ergebnis eingeben...",
+          "correctAnswers": [
+            "3/8",
+            "+3/8",
+            "0,375",
+            "0.375",
+            "3 / 8"
+          ],
+          "hint": "Schau zuerst aufs Vorzeichen: Minus mal Minus wird zu Plus! Kürze danach gleich über Kreuz (5 mit 10 und 9 mit 12), bevor du Zähler mal Zähler und Nenner mal Nenner rechnest.",
+          "sampleSolution": "Rechnung:\n1. Vorzeichen: (-) * (-) = (+).\n2. Über Kreuz kürzen (5 gegen 10 => 1/2; 9 gegen 12 => 3/4): (1 * 3) / (4 * 2) = 3/8 (= 0,375)."
+        },
+        {
+          "id": "m3-rat-03",
+          "prompt": "Berechne und gib das Ergebnis als gekürzten Bruch an: (-4/9) : (8/15)",
+          "interactionType": "rechnung",
+          "placeholder": "Gekürzten Bruch (Zähler/Nenner) eingeben...",
+          "correctAnswers": [
+            "-5/6",
+            "- 5/6",
+            "-5 / 6",
+            "- 5 / 6"
+          ],
+          "hint": "Zuerst das Vorzeichen: Minus durch Plus bleibt Minus. Und durch einen Bruch teilst du immer, indem du mit dem Kehrwert (Zähler und Nenner umdrehen) malnimmst – dann wieder über Kreuz kürzen!",
+          "sampleSolution": "Rechnung:\n1. Vorzeichen: (-) : (+) = (-).\n2. Mit dem Kehrwert multiplizieren: -(4/9) * (15/8).\n3. Über Kreuz kürzen (4 mit 8 => 1 und 2; 15 mit 9 => 5 und 3): -(1 * 5) / (3 * 2) = -5/6."
+        },
+        {
+          "id": "m3-rat-04",
+          "prompt": "Ordne diese vier Zahlen von der kleinsten bis zur größten: -0,7 ; -3/4 ; -0,68 ; -4/5.",
+          "interactionType": "choice",
+          "options": [
+            "-0,68 < -0,7 < -3/4 < -4/5",
+            "-3/4 < -4/5 < -0,7 < -0,68",
+            "-4/5 < -0,7 < -3/4 < -0,68",
+            "-4/5 < -3/4 < -0,7 < -0,68"
+          ],
+          "correctAnswers": [
+            "-4/5 < -3/4 < -0,7 < -0,68"
+          ],
+          "placeholder": "Richtige Sortierung wählen...",
+          "hint": "Wandle alle Brüche in Kommazahlen mit zwei Nachkommastellen um. Denk dann an den Zahlenstrahl: Je weiter links eine Minuszahl liegt (größerer Minus-Betrag), desto kleiner ist sie!",
+          "sampleSolution": "-4/5 < -3/4 < -0,7 < -0,68"
+        },
+        {
+          "id": "m3-rat-05",
+          "prompt": "Rechne geschickt durch Herausheben (Distributivgesetz): (-2,4) * 13,5 + (-2,4) * (-3,5)",
+          "interactionType": "rechnung",
+          "placeholder": "Ergebnis eingeben...",
+          "correctAnswers": [
+            "-24",
+            "- 24"
+          ],
+          "hint": "Schau, welche Zahl in beiden Mal-Teilen genau gleich drinsteckt. Heb sie genau einmal vor die Klammer heraus – die beiden übrigen Zahlen in der Klammer lassen sich dann viel leichter zusammenzählen!",
+          "sampleSolution": "Rechnung (Distributivgesetz rückwärts):\n1. Gemeinsamen Faktor (-2,4) herausheben: (-2,4) * (13,5 + (-3,5)).\n2. Klammer ausrechnen: (-2,4) * 10 = -24."
+        },
+        {
+          "id": "m3-rat-06",
+          "prompt": "Berechne den Betrag (Abstand zur Null): |-3,75 - 2,5|",
+          "interactionType": "rechnung",
+          "placeholder": "Betrag eingeben...",
+          "correctAnswers": [
+            "6,25",
+            "6.25",
+            "25/4",
+            "6 1/4"
+          ],
+          "hint": "Rechne zuerst normal das aus, was zwischen den zwei senkrechten Strichen steht. Der Betrag macht aus dem Ergebnis danach einfach seinen positiven Abstand zur 0 (das Minuszeichen fällt also weg).",
+          "sampleSolution": "Rechnung:\n1. Inneres der Betragsstriche berechnen: -3,75 - 2,5 = -6,25.\n2. Betrag (Abstand zu 0) nehmen: |-6,25| = 6,25 (= 25/4)."
+        },
+        {
+          "id": "m3-rat-07",
+          "prompt": "Berechne den Bruchterm (Ergebnis als gekürzter Bruch oder Kommazahl): (-5/6) - (-1/4) - 2/3",
+          "interactionType": "rechnung",
+          "placeholder": "Ergebnis eingeben...",
+          "correctAnswers": [
+            "-5/4",
+            "-1,25",
+            "-1.25",
+            "-1 1/4",
+            "- 5/4",
+            "-5 / 4",
+            "- 1,25",
+            "- 1.25"
+          ],
+          "hint": "Löse zuerst die Minusklammer nach Minus-Minus wird zu Plus auf. Danach bringst du alle drei Brüche auf einen gemeinsamen Nenner, damit du die Zähler zusammenrechnen kannst.",
+          "sampleSolution": "Rechnung:\n1. Klammer auflösen: -5/6 + 1/4 - 2/3.\n2. Auf gemeinsamen Nenner 12 erweitern: -10/12 + 3/12 - 8/12.\n3. Zähler zusammenfassen: (-10 + 3 - 8) / 12 = -15/12 = -5/4 (= -1,25)."
+        },
+        {
+          "id": "m3-rat-08",
+          "prompt": "Bringe die Regel fürs Teilen durch einen Bruch in die richtige Reihenfolge:",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "bruch",
+            "division",
+            "dem",
+            "wird",
+            "eine",
+            "durch",
+            "einen",
+            "kehrwert",
+            "zur",
+            "mit",
+            "multiplikation"
+          ],
+          "correctAnswers": [
+            "eine division durch einen bruch wird zur multiplikation mit dem kehrwert",
+            "zur multiplikation mit dem kehrwert wird eine division durch einen bruch"
+          ],
+          "hint": "Mit welchem einfachen Trick ersetzt man beim Bruchrechnen das Geteilt-Zeichen und dreht dabei den zweiten Bruch um?",
+          "sampleSolution": "eine division durch einen bruch wird zur multiplikation mit dem kehrwert"
+        }
+      ]
+    },
+    {
+      "id": "mathematik-vertiefung-klapustri",
+      "topicSlug": "klapustri-potenzen-brueche-terme",
+      "date": "03.01.2026",
+      "title": "Klapustri-Meisterstufe: Potenzen, Doppelklammern, Brüche & Fallen",
+      "subject": "Mathematik",
+      "topic": "Terme: Vorrangregeln im Vertiefungsniveau",
+      "dateBadge": "Terme: Vorrangregeln im Vertiefungsniveau",
+      "description": "Rechne knifflige Terme mit doppelten Klammern, Hochzahlen (mit und ohne Klammer), Brüchen, Kommazahlen und entdecke typische Vorzeichenfallen.",
+      "type": "rechnung",
+      "hideSampleSolution": false,
+      "inputQuestions": [
+        {
+          "id": "m3-kla-01",
+          "prompt": "Berechne genau nach Vorzeichen und Hochzahl: -2^4 + (-3)^2 * (-2) - (-4)^2",
+          "interactionType": "rechnung",
+          "placeholder": "Termwert eingeben...",
+          "correctAnswers": [
+            "-50",
+            "- 50"
+          ],
+          "hint": "Schau bei jeder Hochzahl genau auf die Klammern: Ohne Klammer gilt die Hochzahl nur für die Zahl, das Minus bleibt einfach davor stehen! Rechne zuerst alle Hochzahlen aus, dann das Malnehmen und ganz zum Schluss Plus und Minus.",
+          "sampleSolution": "Rechnung:\n1. Potenzen auswerten: -2^4 = -16, (-3)^2 = 9, (-4)^2 = 16.\n2. Punktrechnung: 9 * (-2) = -18.\n3. Strichrechnung: -16 + (-18) - 16 = -50."
+        },
+        {
+          "id": "m3-kla-02",
+          "prompt": "Berechne von innen nach außen nach Klapustri: 36 - 2 * [15 - (-3)^2 * (4 - 6)]",
+          "interactionType": "rechnung",
+          "placeholder": "Termwert eingeben...",
+          "correctAnswers": [
+            "-30",
+            "- 30"
+          ],
+          "hint": "Arbeite dich streng von innen nach außen: Erst die innere runde Klammer und die Potenz (-3)^2. Achte in der eckigen Klammer darauf, das Malnehmen VOR dem Minus zu rechnen! Erst ganz am Schluss außen mal 2 und abziehen.",
+          "sampleSolution": "Rechnung:\n1. Innere Klammer und Potenz: (4 - 6) = -2, (-3)^2 = 9.\n2. Punktrechnung in der eckigen Klammer: 9 * (-2) = -18.\n3. Eckige Klammer auflösen: 15 - (-18) = 15 + 18 = 33.\n4. Äußere Punkt- vor Strichrechnung: 36 - 2 * 33 = 36 - 66 = -30."
+        },
+        {
+          "id": "m3-kla-03",
+          "prompt": "Gegeben ist 4 - 3 * (-2)^3. Welchen Rechenschritt musst du unbedingt zuerst machen?",
+          "interactionType": "choice",
+          "options": [
+            "Zuerst 4 - 3 rechnen und die Differenz mit (-2)^3 malnehmen",
+            "Zuerst die Potenz (-2)^3 ausrechnen und danach mit 3 malnehmen",
+            "Zuerst -3 mit -2 multiplizieren und das Ergebnis hoch 3 nehmen",
+            "Zuerst die Hochzahl 3 auf den Vorfaktor 3 und auf -2 verteilen"
+          ],
+          "correctAnswers": [
+            "Zuerst die Potenz (-2)^3 ausrechnen und danach mit 3 malnehmen"
+          ],
+          "placeholder": "Ersten Rechenschritt wählen...",
+          "hint": "Denk an die Reihenfolge zwischen Mal-Zahl (3) und Hochzahl (³): Eine Hochzahl bindet immer stärker als ein Malzeichen davor!",
+          "sampleSolution": "Zuerst die Potenz (-2)^3 ausrechnen und danach mit 3 malnehmen"
+        },
+        {
+          "id": "m3-kla-04",
+          "prompt": "Berechne nach Klapustri (als gekürzten Bruch oder Kommazahl): (1/2 - 5/6) : (-2/3) + (-1/4)",
+          "interactionType": "rechnung",
+          "placeholder": "Ergebnis eingeben...",
+          "correctAnswers": [
+            "1/4",
+            "+1/4",
+            "0,25",
+            "0.25",
+            "1 / 4"
+          ],
+          "hint": "Zuerst löst du vorne die Klammer mit einem gemeinsamen Nenner auf. Danach teilst du das Ergebnis durch den zweiten Bruch (Kehrwert-Regel und Vorzeichen beachten!) und rechnest erst ganz zum Schluss plus (-1/4).",
+          "sampleSolution": "Rechnung:\n1. Klammer: 1/2 - 5/6 = 3/6 - 5/6 = -2/6 = -1/3.\n2. Division (mit Kehrwert multiplizieren): (-1/3) : (-2/3) = (-1/3) * (-3/2) = +1/2.\n3. Addition: 1/2 + (-1/4) = 2/4 - 1/4 = 1/4 (= 0,25)."
+        },
+        {
+          "id": "m3-kla-05",
+          "prompt": "Berechne mit Kommazahlen und Potenz: (-1,5)^2 + [4,8 : (-0,6) - 2,25]",
+          "interactionType": "rechnung",
+          "placeholder": "Ergebnis eingeben...",
+          "correctAnswers": [
+            "-8",
+            "- 8"
+          ],
+          "hint": "Rechne vorne (-1,5)^2 und in der eckigen Klammer zuerst das Geteilt aus. Tipp fürs Teilen durch eine Kommazahl: Verschieb bei beiden Zahlen das Komma um gleich viele Stellen nach rechts, bis du glatt teilen kannst!",
+          "sampleSolution": "Rechnung:\n1. Potenz: (-1,5)^2 = 2,25.\n2. Punktrechnung in Klammer: 4,8 : (-0,6) = 48 : (-6) = -8.\n3. Eckige Klammer: -8 - 2,25 = -10,25.\n4. Gesamtsumme: 2,25 + (-10,25) = -8."
+        },
+        {
+          "id": "m3-kla-06",
+          "prompt": "Berechne Schritt für Schritt: [(-5)^2 - 3 * (4 - 9)] : (-8)",
+          "interactionType": "rechnung",
+          "placeholder": "Ergebnis eingeben...",
+          "correctAnswers": [
+            "-5",
+            "- 5"
+          ],
+          "hint": "Arbeite zuerst in der eckigen Klammer: Berechne die innere Klammer und (-5)^2, danach 3 mal (-5) und pass beim Abziehen auf die zwei Minuszeichen auf. Ganz am Ende teilst du durch (-8).",
+          "sampleSolution": "Rechnung:\n1. Innere Klammer und Potenz: (4 - 9) = -5, (-5)^2 = 25.\n2. Produkt: 3 * (-5) = -15.\n3. Eckige Klammer: 25 - (-15) = 25 + 15 = 40.\n4. Division: 40 : (-8) = -5."
+        },
+        {
+          "id": "m3-kla-07",
+          "prompt": "Bei 20 - 4 * (3 - 7) schreibt jemand falsch 20 - 12 - 28 hin. Welcher Fehler ist beim Ausmultiplizieren passiert?",
+          "interactionType": "choice",
+          "options": [
+            "Das Minus vor der 4 wurde beim zweiten Glied in der Klammer vergessen",
+            "Die Subtraktion 20 minus 4 hätte vor dem Multiplizieren erfolgen müssen",
+            "Innerhalb der Klammer hätte der Wert zuerst positiv bleiben müssen",
+            "Beim Ausmultiplizieren hätte man statt minus eine Division wählen müssen"
+          ],
+          "correctAnswers": [
+            "Das Minus vor der 4 wurde beim zweiten Glied in der Klammer vergessen"
+          ],
+          "placeholder": "Fehlerursache auswählen...",
+          "hint": "Schau beim Verteilen der -4 genau auf die Vorzeichen: Vor der 4 steht ein Minus, und vor der 7 in der Klammer auch – was ergibt Minus mal Minus?",
+          "sampleSolution": "Das Minus vor der 4 wurde beim zweiten Glied in der Klammer vergessen"
+        },
+        {
+          "id": "m3-kla-08",
+          "prompt": "Bringe die erweiterte Vorrangregel (mit Hochzahlen) in die richtige Reihenfolge:",
+          "interactionType": "sentence_builder",
+          "tiles": [
+            "und",
+            "potenzen",
+            "strichrechnungen",
+            "punktrechnungen",
+            "zuerst",
+            "danach",
+            "dann",
+            "zuletzt",
+            "kommen",
+            "klammern"
+          ],
+          "correctAnswers": [
+            "zuerst kommen klammern dann potenzen danach punktrechnungen und zuletzt strichrechnungen",
+            "zuerst kommen klammern danach potenzen dann punktrechnungen und zuletzt strichrechnungen"
+          ],
+          "hint": "Ordne alle vier Rechenarten von dem Schritt, den man immer ganz zuerst macht, bis zu dem Schritt ganz am Schluss.",
+          "sampleSolution": "zuerst kommen klammern dann potenzen danach punktrechnungen und zuletzt strichrechnungen"
+        }
+      ]
+    }
+  ]
+}
